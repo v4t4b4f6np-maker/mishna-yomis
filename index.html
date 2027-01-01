@@ -8,9 +8,9 @@
 <meta property="og:title" content="Mishna Yomis">
 <meta property="og:description" content="Two mishnayos a day with the Bartenura, in Hebrew and English: animated videos, comics, pictures of the cases, review questions, games and printable cards. Free.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://mishna-yomis.mpnp2gsdyj.workers.dev/">
-<meta property="og:image" content="https://mishna-yomis.mpnp2gsdyj.workers.dev/img/share.jpg">
-<link rel="canonical" href="https://mishna-yomis.mpnp2gsdyj.workers.dev/">
+<meta property="og:url" content="https://mishnayomis.org/">
+<meta property="og:image" content="https://mishnayomis.org/img/share.jpg">
+<link rel="canonical" href="https://mishnayomis.org/">
 <link rel="icon" href="img/icon-192.png">
 <link rel="apple-touch-icon" href="img/icon-180.png">
 <link rel="manifest" href="manifest.webmanifest">
@@ -590,7 +590,7 @@ bdi[lang=he]{font-family:var(--heb);font-size:1.1em}
     (d.card||[]).forEach(sec=>{ const m=document.createElement('div');
       const h4=document.createElement('h4'); const r=document.createElement('span'); r.textContent='Mishna '+sec.m; const cue=document.createElement('span'); cue.className='cue'; cue.textContent=sec.he||''; h4.append(r,cue); m.appendChild(h4);
       const ul=document.createElement('ul'); (sec.pts||[]).forEach(p=>{ const li=document.createElement('li'); li.textContent=p; ul.appendChild(li); }); m.appendChild(ul); c.appendChild(m); });
-    const ca=document.createElement('div'); ca.className='ca'; ca.textContent='More on these mishnayos: mishna-yomis.mpnp2gsdyj.workers.dev'; c.appendChild(ca);
+    const ca=document.createElement('div'); ca.className='ca'; ca.textContent='More on these mishnayos: mishnayomis.org'; c.appendChild(ca);
     return c; }
   function fit(c){ $('measure').appendChild(c); let f=11; c.style.fontSize=f+'pt'; while(c.scrollHeight>c.clientHeight+1&&f>6){ f-=.25; c.style.fontSize=f+'pt'; } return c; }
   function renderCard(){ const b=$('cardBox'); $('printBtn2').disabled=!(DAY&&DAY.card);
@@ -673,7 +673,7 @@ bdi[lang=he]{font-family:var(--heb);font-size:1.1em}
 
   /* ---------- Print menu ----------
      Each choice makes a PDF on letter paper. A sheet is a list of blocks: every block is painted on its own and moved whole to the next page if it does not fit. */
-  const PUB='mishna-yomis.mpnp2gsdyj.workers.dev';
+  const PUB='mishnayomis.org';
   const ptag=(t,c,txt)=>{ const e=document.createElement(t); if(c) e.className=c; if(txt!=null) e.textContent=txt; return e; };
   const loadImg=src=>new Promise((ok,no)=>{ const im=new Image(); im.onload=()=>ok(im); im.onerror=()=>no(new Error('image')); im.src=src; });
   async function sheetPdf(build){

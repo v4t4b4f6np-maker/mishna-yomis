@@ -1,7 +1,7 @@
 # Mishna Yomis website
 
 Static site, deployed by Cloudflare as the Worker "mishna-yomis" from the root of this repository (branch main).
-Address: https://mishna-yomis.mpnp2gsdyj.workers.dev
+Address: https://mishnayomis.org
 
 - `index.html`: the page
 - `days/`: each day's material, with `days/index.json` listing the dates
