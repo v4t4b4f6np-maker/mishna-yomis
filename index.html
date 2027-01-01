@@ -257,7 +257,7 @@ bdi[lang=he]{font-family:var(--heb);font-size:1.1em}
 .comics{display:grid;gap:14px}.comics img{display:block;width:100%;height:auto;border-radius:8px;border:1px solid var(--rule);background:#fff}.comics a{display:block}
 .vids video{display:block;width:100%;aspect-ratio:16/9;border-radius:8px;background:#1f1612}.vids h3{margin:0 0 10px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.vids h3 bdi{font-family:var(--heb)}.vids .intro{margin:10px 0 0}.vids .toggles{margin-top:10px}.vids .chip{min-height:44px}
 @media (max-width:700px){.photo::after{display:none}.photo img{height:auto;aspect-ratio:16/9;object-position:64% 50%}.cap{position:static;padding-block:14px 18px}}
-.cap .by{font-size:.84rem;color:#c9bfb4;margin-top:12px}.foot h2{font-family:var(--display);font-size:1.25rem;color:var(--ink);margin:0 0 6px}.foot ul{margin:0 0 10px;padding-left:1.1em;max-width:70ch}.foot li{margin:0 0 6px}.foot b{color:var(--ink)}.foot .sp{margin-top:20px}.foot a,.credit a{color:var(--gilt)}.foot .oops{margin-top:14px;font-size:1rem}.foot .oops a{display:inline-block;padding:10px 0;overflow-wrap:anywhere}.foot .priv{margin-top:14px}.foot .priv summary{cursor:pointer;color:var(--gilt);text-decoration:underline;padding:10px 0;width:max-content}.foot .priv[open] summary{margin-bottom:4px}.prog[hidden],.maplink[hidden]{display:none}.today .ask{margin-top:12px}.finish{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 24px;margin:18px 0 26px;padding:18px 20px;background:var(--sheet);border:1px solid var(--rule);border-radius:14px}.fin{display:flex;flex-direction:column;align-items:flex-start;gap:6px}@media (max-width:700px){.finish{grid-template-columns:minmax(0,1fr);padding:14px 12px}.fin .learnbtn,.fin .printbtn{width:100%}}.foot .cr{color:var(--ink);margin-top:14px}
+.cap .by{font-size:.84rem;color:#c9bfb4;margin-top:12px}.foot h2{font-family:var(--display);font-size:1.25rem;color:var(--ink);margin:0 0 6px}.foot ul{margin:0 0 10px;padding-left:1.1em;max-width:70ch}.foot li{margin:0 0 6px}.foot b{color:var(--ink)}.foot .sp{margin-top:20px}.foot a,.credit a{color:var(--gilt)}.foot .oops{margin-top:14px;font-size:1rem}.foot .oops a{display:inline-block;padding:10px 0;overflow-wrap:anywhere}.foot .priv{margin-top:14px}.foot .priv summary{cursor:pointer;color:var(--gilt);text-decoration:underline;padding:10px 0;width:max-content}.foot .priv[open] summary{margin-bottom:4px}.prog[hidden],.maplink[hidden]{display:none}.today .ask{margin-top:12px}.finish{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 24px;margin:18px 0 26px;padding:18px 20px;background:var(--sheet);border:1px solid var(--rule);border-radius:14px}.fin{display:flex;flex-direction:column;align-items:flex-start;gap:6px}@media (max-width:700px){.finish{grid-template-columns:minmax(0,1fr);padding:14px 12px}.fin .learnbtn,.fin .printbtn{width:100%}}.comics h3{margin:0;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.comics h3 bdi{font-family:var(--heb)}.comics .empty{margin:0}.morecomics .intro{margin:6px 0 0}.morecomics .toggles{margin-top:10px}.morecomics .chip{min-height:44px}.foot .cr{color:var(--ink);margin-top:14px}
 /* Print menu and printed sheets */
 #pmenu{border:0;border-radius:16px;padding:0;background:var(--sheet);color:var(--ink);width:min(480px,calc(100vw - 24px));max-height:calc(100dvh - 24px);overflow:auto}
 #pmenu::backdrop{background:rgba(15,8,5,.6)}#pmenu .pin{padding:18px 18px 16px}
@@ -541,13 +541,25 @@ bdi[lang=he]{font-family:var(--heb);font-size:1.1em}
     if(!DAY||!DAY.pics||!DAY.pics.length){ b.innerHTML='<p class="empty">The diagrams for this day are being prepared. The mishnayos themselves are under המשנה.</p>'; return; }
     b.innerHTML=DAY.pics.map(p=>'<figure class="pic"><h3>'+esc(p.t||'')+'<small>Mishna '+esc(p.m||'')+'</small></h3><div class="frame">'+cleanSvg(p.svg)+'</div><figcaption>'+esc(p.cap||'')+'</figcaption></figure>').join(''); }
   let CL=ls.get('comicLang','he');
-  function renderComic(){ const b=$('comics'), row=$('comicLangs');
-    const c=DAY&&DAY.comic, set=c?(Array.isArray(c)?{he:c}:c):{}, have=['he','en'].filter(k=>set[k]&&set[k].length);
-    if(!have.length){ row.hidden=true; b.innerHTML='<p class="empty">'+(iso(CUR)<iso(todayD())?'There is no comic for this day.':'The comic for this day is being prepared.')+' The mishnayos themselves are under המשנה.</p>'; return; }
-    if(!have.includes(CL)) CL=have[0];
-    row.hidden=have.length<2; row.querySelectorAll('[data-clang]').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.clang===CL)));
-    const pg=set[CL];
-    b.innerHTML=pg.map((src,i)=>'<a href="'+esc(src)+'" target="_blank" rel="noopener"><img src="'+esc(src)+'" alt="'+(CL==='he'?'Hebrew':'English')+' comic, page '+(i+1)+' of '+pg.length+'" loading="lazy"></a>').join(''); }
+  /* Earlier comics are found by looking back through the day files, two weeks at a time, so there is no separate list to keep up. */
+  const COMIC0='2026-12-29'; let CSEEN={}, CBACK=14;
+  const comicSet=c=>c?(Array.isArray(c)?{he:c}:c):{}, comicHas=c=>{ const s=comicSet(c); return ['he','en'].filter(k=>s[k]&&s[k].length); };
+  async function renderComic(){ const b=$('comics'), row=$('comicLangs'), day=iso(CUR), t=iso(todayD());
+    const past=INDEX.filter(x=>x>=COMIC0&&x<=t&&x!==day).sort().reverse(), look=past.slice(0,CBACK);
+    const pages=(c,ref)=>{ const s=comicSet(c), h=comicHas(c), l=h.includes(CL)?CL:h[0]; row.hidden=h.length<2; row.querySelectorAll('[data-clang]').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.clang===l)));
+      return s[l].map((src,i)=>'<a href="'+esc(src)+'" target="_blank" rel="noopener"><img src="'+esc(src)+'" alt="'+(l==='he'?'Hebrew':'English')+' comic'+(ref?' of '+esc(ref):'')+', page '+(i+1)+' of '+s[l].length+'" loading="lazy"></a>').join(''); };
+    const own=comicHas(DAY&&DAY.comic).length>0, note=day<t?'There is no comic for this day.':day===t?"Today's comic isn't ready yet.":'The comic for this day is being prepared.';
+    if(own) b.innerHTML=pages(DAY.comic); else { row.hidden=true; b.innerHTML='<p class="empty">'+note+'</p>'; }
+    await Promise.all(look.filter(x=>!(x in CSEEN)).map(async x=>{ try{ const d=await getJSON('days/'+x+'.json'); CSEEN[x]={refs:d.refs||[],comic:d.comic}; }catch(e){} }));
+    if(iso(CUR)!==day||DOOR!=='comic') return;
+    const old=look.filter(x=>CSEEN[x]&&comicHas(CSEEN[x].comic).length);
+    if(!own&&old.length){ const d=CSEEN[old[0]], ref=refEn(d.refs); b.innerHTML='<p class="empty">'+note+' Here is the latest one:</p><h3><span>'+esc(ref)+'</span><bdi lang="he" dir="rtl">'+esc(refHe(d.refs))+'</bdi></h3>'+pages(d.comic,ref); }
+    b.querySelectorAll('.morecomics').forEach(x=>x.remove());
+    const more=past.length>CBACK; if(!old.length&&!more) return;
+    const m=document.createElement('div'); m.className='morecomics';
+    m.innerHTML='<p class="intro">Other comics:</p><div class="toggles">'+old.map(x=>'<button type="button" class="chip" data-cday="'+x+'">'+esc(refEn(CSEEN[x].refs))+'</button>').join('')+(more?'<button type="button" class="chip" data-cmore>Show earlier</button>':'')+'</div>'; b.appendChild(m);
+    m.querySelectorAll('[data-cday]').forEach(x=>x.addEventListener('click',()=>{ CUR=fromIso(x.dataset.cday); load(); }));
+    const mb=m.querySelector('[data-cmore]'); if(mb) mb.addEventListener('click',()=>{ CBACK+=14; mb.disabled=true; renderComic(); }); }
   document.querySelectorAll('[data-clang]').forEach(x=>x.addEventListener('click',()=>{ CL=x.dataset.clang; ls.set('comicLang',CL); renderComic(); }));
   /* Videos are listed in video/index.json: one entry per day that has one. */
   let VIDS=null, VSPEED=ls.get('vspeed',0.6);
