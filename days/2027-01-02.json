@@ -1,0 +1,252 @@
+{
+ "date": "2027-01-02",
+ "refs": [
+  [
+   "Negaim",
+   13,
+   2
+  ],
+  [
+   "Negaim",
+   13,
+   3
+  ]
+ ],
+ "title": "נגעים פרק י״ג משניות ב׳–ג׳",
+ "summary": "Mishna 13:2 deals with a corner stone shared by two neighbors' houses that has a nega. When the stones with the nega are removed (chalitzah), the whole stone is taken out, because the Torah says “and they shall remove” in the plural, teaching that both owners remove it (Bartenura). But when the house is torn down (netitzah), he tears down only his own part and leaves his neighbor's, since the Torah says “its stones” – his own. So removing is stricter than tearing down. Rabbi Elazar adds: in a wall built of “head” stones that cross both owners' rows and small stones that sit in one row, a nega on a head stone means he removes all of it, but a nega on the small stones means he removes his and leaves his neighbor's. Mishna 13:3 teaches that if a house with a nega has an upper room above it, the beams count as part of the upper room (and are not torn down), and if the nega is in the upper room, the beams count as part of the house below. With no upper room, its stones, wood and earth are all torn down with it, but he may save the malbenim and the window lattices; Rabbi Yehuda says a malben built on the house is torn down with it. The stones, wood and earth of such a house make tamei at the size of a kezayis; Rabbi Elazar Chisma says at any amount, but the halacha is not like him (Bartenura).",
+ "tr": [
+  "A stone in the corner (shared by two houses): when he has to pull out the stones with the nega, he pulls out the whole stone. When the house has to be torn down, he takes down only his side and his neighbor's side stays. So pulling out stones is stricter in this way than tearing down. Rabbi Elazar says: if a house is built with head stones (which reach across into the neighbor's row) and small stones (which sit in one row only), then if the nega appears on a head stone, he removes all of it. If it appears on the small stones, he removes his own and leaves his neighbor's.",
+  "If a nega appeared in a house that has an upper story above it, the beams are counted as part of the upper story. If it appeared in the upper story, the beams are counted as part of the house below. If there was no upper story above it, everything in it comes down: its stones, its wood and its earth. The window frames and lattices may be saved. Rabbi Yehuda says: a beam frame built on top of the wall comes down along with the house. Its stones, its wood and its earth make things tamei when there is as much as a kezayis. Rabbi Elazar Chisma says: any amount at all."
+ ],
+ "card": [
+  {
+   "m": "13:2",
+   "he": "הָאֶבֶן שֶׁבַּזָּוִית · רֹאשׁ וּפִתִּין",
+   "pts": [
+    "Stone in a corner shared with a neighbor: when stones are removed, all of it comes out.",
+    "When the house is torn down, he takes down his own part and leaves the neighbor's.",
+    "So here, removing stones is stricter than tearing down the house.",
+    "R' Elazar: nega on a stone spanning both houses, all of it goes; on a small stone, only his."
+   ]
+  },
+  {
+   "m": "13:3",
+   "he": "עֲלִיָּה · הַקּוֹרוֹת · מַלְבְּנִים",
+   "pts": [
+    "Nega downstairs: the ceiling beams stay with the upper room. Nega upstairs: they stay with the house.",
+    "No upper room: its stones, wood and earth come down, but frames and window lattices are saved.",
+    "R' Yehuda: a frame (malben) built onto the house comes down too.",
+    "Its stones, wood and earth are metamei at a kezayis. R' Elazar Chisma: any amount (not the halacha)."
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "he": "חֲלִיצָה",
+   "en": "Removing the stones",
+   "x": "Taking out the stones that have the nega, when the nega stayed or spread during the isolation. For a shared stone, both owners remove it, so the whole stone comes out (Bartenura)."
+  },
+  {
+   "he": "נְתִיצָה",
+   "en": "Tearing down the house",
+   "x": "Tearing down the whole house when the nega returns. The Torah says “its stones and its wood,” so he tears down only what is his (Bartenura)."
+  },
+  {
+   "he": "רֹאשׁ וּפִתִּין",
+   "en": "Head stones and small stones",
+   "x": "Bartenura (citing the Aruch): a “head” is a stone or beam that holds his row of the wall on one side and his neighbor's row on the other; “pitin” are the stones that are in only one row."
+  },
+  {
+   "he": "עֲלִיָּה",
+   "en": "Upper room",
+   "x": "A room built on top of the house. The beams between them belong to whichever part has no nega, because only the stones, wood and earth “of the house” with the nega are torn down (Bartenura)."
+  },
+  {
+   "he": "כַּזַּיִת",
+   "en": "Kezayis (olive's size)",
+   "x": "The stones, wood and earth of a torn-down nega house make tamei at an olive's size, since tzara'as is compared to a dead body (Bartenura)."
+  }
+ ],
+ "vocab": [
+  {
+   "he": "זָּוִית",
+   "en": "corner"
+  },
+  {
+   "he": "חוֹלֵץ",
+   "en": "removes, takes out (the stone)"
+  },
+  {
+   "he": "נוֹתֵץ",
+   "en": "tears down"
+  },
+  {
+   "he": "וּמַנִּיחַ",
+   "en": "and leaves (in place)"
+  },
+  {
+   "he": "חֲבֵרוֹ",
+   "en": "his neighbor (the other owner)"
+  },
+  {
+   "he": "נִמְצָא",
+   "en": "it turns out, so it follows"
+  },
+  {
+   "he": "חֹמֶר",
+   "en": "a stringency"
+  },
+  {
+   "he": "פִּתִּין",
+   "en": "small stones in only one row"
+  },
+  {
+   "he": "עֲלִיָּה",
+   "en": "upper room, upper story"
+  },
+  {
+   "he": "הַקּוֹרוֹת",
+   "en": "the beams"
+  },
+  {
+   "he": "מַלְבְּנִים",
+   "en": "square bricks on the roof, or decorative frames on the windows (Bartenura)"
+  },
+  {
+   "he": "שְׂרִיגֵי הַחַלּוֹנוֹת",
+   "en": "window lattices (a grill to look out to the street)"
+  }
+ ],
+ "questions": [
+  {
+   "q": "אֶבֶן בַּזָּוִית שֶׁל שְׁנֵי שֻׁתָּפִים וְנִרְאָה בָּהּ נֶגַע – בַּחֲלִיצָה, כַּמָּה חוֹלֵץ?",
+   "a": "חוֹלֵץ אֶת כֻּלָּהּ, שֶׁנֶּאֱמַר וְחִלְּצוּ – שְׁנֵיהֶם חוֹלְצִים.",
+   "qEn": "A corner stone shared by two owners has a nega. When removing stones, how much does he take out?",
+   "aEn": "All of it – “and they shall remove” teaches that both remove it (Bartenura)."
+  },
+  {
+   "q": "וּבִנְתִיצַת הַבַּיִת, מָה הַדִּין בָּאֶבֶן הַזֹּאת?",
+   "a": "נוֹתֵץ אֶת שֶׁלּוֹ וּמַנִּיחַ אֶת שֶׁל חֲבֵרוֹ, שֶׁנֶּאֱמַר אֲבָנָיו – שֶׁלּוֹ.",
+   "qEn": "And when the house is torn down, what about this stone?",
+   "aEn": "He tears down his own part and leaves his neighbor's – “its stones” means his own."
+  },
+  {
+   "q": "לְפִי רַבִּי אֶלְעָזָר, מָה הַדִּין אִם נִרְאָה הַנֶּגַע בָּרֹאשׁ, וּמָה אִם בַּפִּתִּין?",
+   "a": "בָּרֹאשׁ – נוֹטֵל אֶת כֻּלּוֹ; בַּפִּתִּין – נוֹטֵל אֶת שֶׁלּוֹ וּמַנִּיחַ אֶת שֶׁל חֲבֵרוֹ.",
+   "qEn": "According to Rabbi Elazar, what if the nega is on a head stone, and what if on the small stones?",
+   "aEn": "On a head stone he removes all of it; on the small stones he removes his and leaves his neighbor's."
+  },
+  {
+   "q": "בַּיִת שֶׁנִּרְאָה בוֹ נֶגַע וְיֵשׁ עֲלִיָּה עַל גַּבָּיו – לְמִי שַׁיָּכוֹת הַקּוֹרוֹת?",
+   "a": "לָעֲלִיָּה, וְאֵינוֹ נוֹתְצָן; וְאִם נִרְאָה בָּעֲלִיָּה – הַקּוֹרוֹת לַבַּיִת.",
+   "qEn": "A house with a nega has an upper room on it. To which do the beams belong?",
+   "aEn": "To the upper room, and he does not tear them down; if the nega is in the upper room, the beams belong to the house."
+  },
+  {
+   "q": "אִם אֵין עֲלִיָּה, מָה נִתָּץ עִמּוֹ וְעַל מָה מַצִּיל?",
+   "a": "אֲבָנָיו וְעֵצָיו וַעֲפָרוֹ נִתָּצִין עִמּוֹ; וּמַצִּיל עַל הַמַּלְבְּנִים וְעַל שְׂרִיגֵי הַחַלּוֹנוֹת. רַבִּי יְהוּדָה: מַלְבֵּן הַבָּנוּי עַל גַּבָּיו נִתָּץ עִמּוֹ.",
+   "qEn": "If there is no upper room, what is torn down with it, and what may he save?",
+   "aEn": "Its stones, wood and earth are torn down; he may save the malbenim and the window lattices. Rabbi Yehuda: a malben built on it is torn down with it."
+  },
+  {
+   "q": "בְּכַמָּה מְטַמְּאִין אֲבָנָיו וְעֵצָיו וַעֲפָרוֹ?",
+   "a": "בְּכַזַּיִת. רַבִּי אֶלְעָזָר חִסְמָא אוֹמֵר: בְּמַה שֶּׁהֵן, וְאֵין הֲלָכָה כְּמוֹתוֹ.",
+   "qEn": "At what size do its stones, wood and earth make tamei?",
+   "aEn": "At a kezayis. Rabbi Elazar Chisma says: at any amount – but the halacha is not like him (Bartenura)."
+  }
+ ],
+ "tf": [
+  {
+   "en": "When removing a shared corner stone with a nega, he removes only his half.",
+   "ok": false,
+   "why": "False – he removes the whole stone (13:2)."
+  },
+  {
+   "en": "Removing stones is stricter than tearing down the house.",
+   "ok": true,
+   "why": "True – the mishna says so outright (13:2)."
+  },
+  {
+   "en": "When tearing down, he must also tear down his neighbor's part of the corner stone.",
+   "ok": false,
+   "why": "False – he tears down his own and leaves his neighbor's (13:2)."
+  },
+  {
+   "en": "If the nega is in the house below, the beams count as part of the upper room.",
+   "ok": true,
+   "why": "True – he gives the beams to the upper room (13:3)."
+  },
+  {
+   "en": "With no upper room, he may save the window lattices.",
+   "ok": true,
+   "why": "True – he saves the malbenim and window lattices (13:3)."
+  },
+  {
+   "en": "The stones of a torn-down house make tamei only if they are as big as an egg.",
+   "ok": false,
+   "why": "False – at a kezayis; Rabbi Elazar Chisma: any amount (13:3)."
+  }
+ ],
+ "which": [
+  {
+   "en": "A corner stone shared by two neighbors' houses",
+   "m": "13:2"
+  },
+  {
+   "en": "A head stone versus small stones in the wall",
+   "m": "13:2"
+  },
+  {
+   "en": "The beams between a house and its upper room",
+   "m": "13:3"
+  },
+  {
+   "en": "Saving the window lattices",
+   "m": "13:3"
+  }
+ ],
+ "who": [
+  {
+   "en": "In a wall of head and small stones: nega on the head, he removes it all; on the small stones, only his",
+   "who": "Rabbi Elazar"
+  },
+  {
+   "en": "A malben built on the house is torn down with it",
+   "who": "Rabbi Yehuda"
+  },
+  {
+   "en": "Its stones, wood and earth make tamei at a kezayis",
+   "who": "the Chachamim"
+  },
+  {
+   "en": "Its stones, wood and earth make tamei at any amount",
+   "who": "Rabbi Elazar Chisma"
+  }
+ ],
+ "pics": [
+  {
+   "m": "13:2",
+   "t": "A shared corner stone: removing vs. tearing down",
+   "svg": "<svg viewBox=\"0 0 360 232\" role=\"img\" aria-label=\"Two panels. A corner stone with a nega is shared by two neighbors' houses. Left, removing stones: the whole stone is taken out, his part and his neighbor's. Right, tearing down: he tears down his own house and leaves the neighbor's part of the stone.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Corner stone shared by two houses (13:2)</text><g transform=\"translate(6,0)\"><text x=\"84\" y=\"40\" text-anchor=\"middle\" class=\"s b\">Removing stones (חֲלִיצָה)</text><rect x=\"0\" y=\"176\" width=\"168\" height=\"14\" class=\"gr\"/><line x1=\"0\" y1=\"176\" x2=\"168\" y2=\"176\" class=\"ln\"/><text x=\"40\" y=\"58\" text-anchor=\"middle\" class=\"s m\">his house</text><text x=\"128\" y=\"58\" text-anchor=\"middle\" class=\"s m\">neighbor</text><rect x=\"92\" y=\"86\" width=\"70\" height=\"90\" class=\"vs\"/><rect x=\"76\" y=\"86\" width=\"16\" height=\"90\" class=\"cv\"/><rect x=\"6\" y=\"86\" width=\"70\" height=\"90\" class=\"vs\"/><text x=\"84\" y=\"78\" text-anchor=\"middle\" class=\"s b r\">whole stone comes out</text><rect x=\"66\" y=\"96\" width=\"36\" height=\"16\" class=\"pk\"/><line x1=\"84\" y1=\"114\" x2=\"84\" y2=\"132\" class=\"ar\"/><polygon points=\"84,140 79,131 89,131\" class=\"ah\"/><rect x=\"66\" y=\"142\" width=\"36\" height=\"16\" class=\"tl\"/><circle cx=\"84\" cy=\"150\" r=\"4\" class=\"tm\"/><text x=\"84\" y=\"208\" text-anchor=\"middle\" class=\"s\">both owners remove it</text><text x=\"84\" y=\"222\" text-anchor=\"middle\" class=\"s m\">(Torah: וְחִלְּצוּ, plural)</text></g><line x1=\"180\" y1=\"30\" x2=\"180\" y2=\"226\" class=\"pt\"/><g transform=\"translate(186,0)\"><text x=\"84\" y=\"40\" text-anchor=\"middle\" class=\"s b\">Tearing down (נְתִיצָה)</text><rect x=\"0\" y=\"176\" width=\"168\" height=\"14\" class=\"gr\"/><line x1=\"0\" y1=\"176\" x2=\"168\" y2=\"176\" class=\"ln\"/><text x=\"40\" y=\"58\" text-anchor=\"middle\" class=\"s m\">his house</text><text x=\"128\" y=\"58\" text-anchor=\"middle\" class=\"s m\">neighbor</text><rect x=\"92\" y=\"86\" width=\"70\" height=\"90\" class=\"vs\"/><rect x=\"76\" y=\"86\" width=\"16\" height=\"90\" class=\"cv\"/><line x1=\"12\" y1=\"100\" x2=\"66\" y2=\"170\" class=\"stp\"/><line x1=\"12\" y1=\"170\" x2=\"66\" y2=\"100\" class=\"stp\"/><text x=\"40\" y=\"78\" text-anchor=\"middle\" class=\"s b r\">his: torn down</text><rect x=\"66\" y=\"96\" width=\"18\" height=\"16\" class=\"pk\"/><rect x=\"84\" y=\"96\" width=\"18\" height=\"16\" class=\"th\"/><circle cx=\"90\" cy=\"104\" r=\"4\" class=\"tm\"/><text x=\"128\" y=\"78\" text-anchor=\"middle\" class=\"s b g\">neighbor's stays</text><text x=\"84\" y=\"208\" text-anchor=\"middle\" class=\"s\">tears down only his own</text><text x=\"84\" y=\"222\" text-anchor=\"middle\" class=\"s m\">(Torah: אֲבָנָיו, “its stones”)</text></g></svg>",
+   "cap": "A corner stone belongs to two neighbors. When the stones with the nega are removed, the whole stone comes out – both owners remove it. When the house is torn down, he tears down only his own and leaves his neighbor's part. So removing is stricter than tearing down."
+  },
+  {
+   "m": "13:2",
+   "t": "Rabbi Elazar: head stones and small stones",
+   "svg": "<svg viewBox=\"0 0 360 220\" role=\"img\" aria-label=\"Plan from above of a wall built of two rows of stones, his row and his neighbor's row. A long head stone crosses both rows. Small stones sit in only one row. Rabbi Elazar: a nega on the head stone, he removes all of it; a nega on the small stones, he removes his and leaves his neighbor's.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Rabbi Elazar: “head” and small stones (13:2)</text><text x=\"180\" y=\"34\" text-anchor=\"middle\" class=\"s m\">the wall seen from above</text><text x=\"20\" y=\"81\" text-anchor=\"end\" class=\"s b\">his</text><text x=\"20\" y=\"109\" text-anchor=\"end\" class=\"s b\">nbr</text><rect x=\"30\" y=\"64\" width=\"44\" height=\"26\" class=\"vs\"/><rect x=\"30\" y=\"92\" width=\"44\" height=\"26\" class=\"vs\"/><rect x=\"80\" y=\"64\" width=\"44\" height=\"26\" class=\"vs\"/><rect x=\"80\" y=\"92\" width=\"44\" height=\"26\" class=\"vs\"/><rect x=\"130\" y=\"64\" width=\"44\" height=\"26\" class=\"vs\"/><rect x=\"130\" y=\"92\" width=\"44\" height=\"26\" class=\"vs\"/><rect x=\"230\" y=\"64\" width=\"44\" height=\"26\" class=\"vs\"/><rect x=\"230\" y=\"92\" width=\"44\" height=\"26\" class=\"vs\"/><rect x=\"280\" y=\"64\" width=\"44\" height=\"26\" class=\"vs\"/><rect x=\"280\" y=\"92\" width=\"44\" height=\"26\" class=\"vs\"/><rect x=\"180\" y=\"64\" width=\"44\" height=\"54\" class=\"cv\"/><circle cx=\"202\" cy=\"91\" r=\"6\" class=\"tm\"/><circle cx=\"152\" cy=\"77\" r=\"5\" class=\"tm\"/><text x=\"202\" y=\"138\" text-anchor=\"middle\" class=\"s b\">רֹאשׁ: head stone</text><text x=\"202\" y=\"152\" text-anchor=\"middle\" class=\"s m\">crosses both rows</text><text x=\"202\" y=\"168\" text-anchor=\"middle\" class=\"s b r\">nega here: remove all of it</text><line x1=\"152\" y1=\"62\" x2=\"120\" y2=\"50\" class=\"ln\"/><text x=\"100\" y=\"50\" text-anchor=\"middle\" class=\"s b\">פִּתִּין: small stone</text><text x=\"76\" y=\"148\" text-anchor=\"middle\" class=\"s b\">nega on a small stone:</text><text x=\"76\" y=\"162\" text-anchor=\"middle\" class=\"s r\">remove his,</text><text x=\"76\" y=\"176\" text-anchor=\"middle\" class=\"s g\">leave neighbor's</text><text x=\"180\" y=\"206\" text-anchor=\"middle\" class=\"s m\">Bartenura (Aruch): the head stone holds his row and his neighbor's row.</text></svg>",
+   "cap": "Seen from above: a wall built of his row of stones and his neighbor's row. A “head” stone crosses both rows; small stones are in one row only. A nega on a head stone: he removes all of it. On a small stone: he removes his and leaves his neighbor's."
+  },
+  {
+   "m": "13:3",
+   "t": "Whose are the beams?",
+   "svg": "<svg viewBox=\"0 0 360 244\" role=\"img\" aria-label=\"Side view of a house with an upper room over it, the beams between them. Left: nega in the house below, the beams count as part of the upper room and are not torn down. Right: nega in the upper room, the beams count as part of the house below.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Whose are the beams? (13:3)</text><g transform=\"translate(6,0)\"><text x=\"84\" y=\"40\" text-anchor=\"middle\" class=\"s b\">Nega in the house below</text><rect x=\"0\" y=\"188\" width=\"168\" height=\"14\" class=\"gr\"/><line x1=\"0\" y1=\"188\" x2=\"168\" y2=\"188\" class=\"ln\"/><rect x=\"24\" y=\"58\" width=\"120\" height=\"62\" class=\"vs\"/><rect x=\"24\" y=\"126\" width=\"120\" height=\"62\" class=\"vs\"/><rect x=\"18\" y=\"119\" width=\"132\" height=\"8\" class=\"rf\"/><text x=\"84\" y=\"76\" text-anchor=\"middle\" class=\"s m\">upper room</text><text x=\"84\" y=\"180\" text-anchor=\"middle\" class=\"s m\">house</text><rect x=\"40\" y=\"146\" width=\"14\" height=\"12\" class=\"tm\"/><text x=\"98\" y=\"156\" text-anchor=\"middle\" class=\"s r\">nega</text><text x=\"84\" y=\"216\" text-anchor=\"middle\" class=\"s b g\">beams go with upper room</text></g><line x1=\"180\" y1=\"30\" x2=\"180\" y2=\"222\" class=\"pt\"/><g transform=\"translate(186,0)\"><text x=\"84\" y=\"40\" text-anchor=\"middle\" class=\"s b\">Nega in the upper room</text><rect x=\"0\" y=\"188\" width=\"168\" height=\"14\" class=\"gr\"/><line x1=\"0\" y1=\"188\" x2=\"168\" y2=\"188\" class=\"ln\"/><rect x=\"24\" y=\"58\" width=\"120\" height=\"62\" class=\"vs\"/><rect x=\"24\" y=\"126\" width=\"120\" height=\"62\" class=\"vs\"/><rect x=\"18\" y=\"119\" width=\"132\" height=\"8\" class=\"rf\"/><text x=\"84\" y=\"76\" text-anchor=\"middle\" class=\"s m\">upper room</text><text x=\"84\" y=\"180\" text-anchor=\"middle\" class=\"s m\">house</text><rect x=\"40\" y=\"88\" width=\"14\" height=\"12\" class=\"tm\"/><text x=\"98\" y=\"98\" text-anchor=\"middle\" class=\"s r\">nega</text><text x=\"84\" y=\"216\" text-anchor=\"middle\" class=\"s b g\">beams go with house below</text></g><text x=\"180\" y=\"238\" text-anchor=\"middle\" class=\"s m\">Bartenura: he props the beams on posts and does not tear them down.</text></svg>",
+   "cap": "If the nega is in the house below, the beams count as part of the upper room, so they are not torn down – Bartenura: he props them up on posts. If the nega is in the upper room, the beams count as part of the house below."
+  },
+  {
+   "m": "13:3",
+   "t": "What is torn down, what is saved, and how much makes tamei",
+   "svg": "<svg viewBox=\"0 0 360 226\" role=\"img\" aria-label=\"Chart: if there is no upper room, the stones, wood and earth are torn down with the house. He may save the square bricks or frames and the window lattices. Rabbi Yehuda: a beam-ledge built on it is torn down with it. The stones, wood and earth make tamei at a kezayis; Rabbi Elazar Chisma: at any amount.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">What goes, what is saved, how much (13:3)</text><rect x=\"8\" y=\"30\" width=\"344\" height=\"30\" rx=\"4\" class=\"vs\"/><text x=\"16\" y=\"49\" text-anchor=\"start\" class=\"s b\">No upper room above it</text><text x=\"344\" y=\"49\" text-anchor=\"end\" class=\"s b r\">stones, wood, earth torn down</text><rect x=\"8\" y=\"64\" width=\"344\" height=\"30\" rx=\"4\" class=\"vs\"/><text x=\"16\" y=\"83\" text-anchor=\"start\" class=\"s b\">Square bricks / window frames, lattices</text><text x=\"344\" y=\"83\" text-anchor=\"end\" class=\"s b g\">he may save them</text><rect x=\"8\" y=\"98\" width=\"344\" height=\"30\" rx=\"4\" class=\"vs\"/><text x=\"16\" y=\"117\" text-anchor=\"start\" class=\"s b\">Rabbi Yehuda: beam-ledge built on it</text><text x=\"344\" y=\"117\" text-anchor=\"end\" class=\"s b r\">torn down with it</text><rect x=\"8\" y=\"132\" width=\"344\" height=\"30\" rx=\"4\" class=\"vs\"/><text x=\"16\" y=\"151\" text-anchor=\"start\" class=\"s b\">Its stones, wood, earth make tamei</text><text x=\"344\" y=\"151\" text-anchor=\"end\" class=\"s b r\">a kezayis (olive)</text><rect x=\"8\" y=\"166\" width=\"344\" height=\"30\" rx=\"4\" class=\"vs\"/><text x=\"16\" y=\"185\" text-anchor=\"start\" class=\"s b\">Rabbi Elazar Chisma</text><text x=\"344\" y=\"185\" text-anchor=\"end\" class=\"s b r\">any amount</text><text x=\"180\" y=\"210\" text-anchor=\"middle\" class=\"s m\">Bartenura: the halacha is not like Rabbi Elazar Chisma.</text></svg>",
+   "cap": "With no upper room, the stones, wood and earth are all torn down, but he may save the malbenim and the window lattices (Rabbi Yehuda: a malben built on it goes too). Its stones, wood and earth make tamei at a kezayis; Rabbi Elazar Chisma says any amount."
+  }
+ ]
+}

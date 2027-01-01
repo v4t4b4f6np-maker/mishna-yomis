@@ -1,0 +1,246 @@
+{
+ "date": "2026-12-09",
+ "refs": [
+  [
+   "Negaim",
+   7,
+   1
+  ],
+  [
+   "Negaim",
+   7,
+   2
+  ]
+ ],
+ "title": "נגעים פרק ז׳, משניות א׳–ב׳",
+ "summary": "Mishna 1 lists white spots (baheres) that are tahor because they appeared when the person could not yet become tamei: a spot he had before the Torah was given, a spot on a non-Jew who then converted, on a baby before it was born, in a fold of skin that later opened up, on the head or beard, or on a boil, burn or blister that has not healed. Bartenura explains that a nega counts only if it began at a time when he could become tamei from it. Even if the head or beard later went bald, or the boil or burn became a scar, the spot stays tahor. If a spot went from a stage that can be tamei, to a tahor stage, and back again (a head before hair grew, then hair grew, then it went bald; or plain skin, then a boil came, then it became a scar), Rabbi Eliezer ben Yaakov rules it tamei since its beginning and end were tamei, but the Chachamim rule it tahor because the tahor time in between broke it, and the halacha follows them. Mishna 2 asks what happens when such a tahor spot changes its shade, either weaker (lenient), like snow becoming like the lime of the Heichal, or stronger (stringent), like egg membrane becoming like white wool or snow. Rabbi Elazar ben Azarya rules it tahor; Rabbi Elazar Chisma says a weaker change is tahor but a stronger one is examined as a new nega; Rabbi Akiva, whom the halacha follows, says either way it is examined as a new nega.",
+ "card": [
+  {
+   "m": "7:1",
+   "he": "קֹדֶם לְמַתַּן תּוֹרָה · בְּנָכְרִי וְנִתְגַּיֵּר · בְּקֶמֶט וְנִגְלָה",
+   "pts": [
+    "Tahor spots: before Matan Torah, on a convert, a newborn, a crease uncovered",
+    "On head/beard or unhealed boil, later bald or scarred: still tahor",
+    "Tamei → tahor → tamei again: R' Eliezer ben Yaakov says tamei",
+    "Chachamim (halacha): tahor, the tahor time in between breaks it"
+   ]
+  },
+  {
+   "m": "7:2",
+   "he": "נִשְׁתַּנּוּ מַרְאֵיהֶן · לְהָקֵל · לְהַחְמִיר",
+   "pts": [
+    "A tahor spot changed shade: weaker (lenient) or stronger (stringent)",
+    "R' Elazar ben Azarya: tahor",
+    "R' Elazar Chisma: weaker tahor; stronger examined as a new nega",
+    "R' Akiva (halacha): either way, examined as a new nega"
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "he": "בֶּהָרוֹת טְהוֹרוֹת",
+   "en": "Spots that were tahor from the start",
+   "x": "The Torah says 'a person, when there is in the skin of his flesh'. Bartenura learns that a nega counts only if it appeared when he could become tamei from it, so a spot from before Matan Torah, before conversion or before birth never makes him tamei."
+  },
+  {
+   "he": "בֵּית הַסְּתָרִים",
+   "en": "Hidden places",
+   "x": "A spot inside a fold of skin is hidden and was tahor. Even when the fold opens and the spot can be seen, it stays tahor (Bartenura)."
+  },
+  {
+   "he": "שְׁחִין וּמִכְוָה הַמּוֹרְדִין",
+   "en": "An unhealed boil or burn",
+   "x": "A boil or burn that has not healed or grown a crust as thin as a garlic peel. Once it heals into a crust it is a 'tzarevet', a scar (Bartenura)."
+  },
+  {
+   "he": "תְּחִלָּתָן וְסוֹפָן טָמֵא",
+   "en": "Tamei at the start and the end",
+   "x": "Rabbi Eliezer ben Yaakov ignores a tahor stage in the middle. The Chachamim say the tahor stage in between breaks it, and the halacha follows them (Bartenura)."
+  },
+  {
+   "he": "תֵּרָאֶה בַתְּחִלָּה",
+   "en": "Examined as a new nega",
+   "x": "After its shade changed, the spot is treated as a new nega and the kohen looks at it from the beginning. Rabbi Akiva says so whether it got weaker or stronger, and the halacha follows him (Bartenura)."
+  }
+ ],
+ "vocab": [
+  {
+   "he": "בֶהָרוֹת",
+   "en": "bright white spots on the skin"
+  },
+  {
+   "he": "קֹדֶם לְמַתַּן תּוֹרָה",
+   "en": "before the Torah was given"
+  },
+  {
+   "he": "בְּנָכְרִי וְנִתְגַּיֵּר",
+   "en": "on a non-Jew, who then converted"
+  },
+  {
+   "he": "בְּקָטָן וְנוֹלַד",
+   "en": "on a baby (in the womb), who was then born"
+  },
+  {
+   "he": "בְּקֶמֶט וְנִגְלָה",
+   "en": "in a fold of skin, which then opened up"
+  },
+  {
+   "he": "וְנִקְרְחוּ",
+   "en": "and they became bald"
+  },
+  {
+   "he": "צָרֶבֶת",
+   "en": "a healed scar"
+  },
+  {
+   "he": "שֶׁתְּחִלָּתָן וְסוֹפָן טָמֵא",
+   "en": "since at the beginning and the end they were tamei"
+  },
+  {
+   "he": "נִשְׁתַּנּוּ מַרְאֵיהֶן",
+   "en": "their shade (color) changed"
+  },
+  {
+   "he": "כְסִיד הַהֵיכָל",
+   "en": "like the whitewash (lime) of the Heichal"
+  },
+  {
+   "he": "כִקְרוּם בֵּיצָה",
+   "en": "like the thin skin inside an egg"
+  },
+  {
+   "he": "תֵּרָאֶה בַתְּחִלָּה",
+   "en": "it is looked at as at the start (as a new nega)"
+  }
+ ],
+ "questions": [
+  {
+   "q": "נָכְרִי שֶׁהָיְתָה בוֹ בַהֶרֶת וְנִתְגַּיֵּר – מָה דִּינוֹ, וְלָמָּה?",
+   "a": "טָהוֹר, שֶׁהַנֶּגַע צָרִיךְ לְהִוָּלֵד בְּשָׁעָה שֶׁרָאוּי לְהִטַּמֵּא בוֹ (ברטנורא).",
+   "qEn": "A non-Jew had a white spot and then converted. What is the ruling, and why?",
+   "aEn": "Tahor, because a nega must begin at a time when he can become tamei from it (Bartenura)."
+  },
+  {
+   "q": "בַּהֶרֶת שֶׁהָיְתָה בְקֶמֶט וְנִגְלְתָה – מָה דִּינָהּ?",
+   "a": "טְהוֹרָה, שֶׁבַּתְּחִלָּה הָיְתָה בְּבֵית הַסְּתָרִים.",
+   "qEn": "A spot was in a fold of skin and then became uncovered. What is the ruling?",
+   "aEn": "Tahor, since at first it was in a hidden place."
+  },
+  {
+   "q": "בַּהֶרֶת בִּשְׁחִין שֶׁלֹּא נִתְרַפָּא, וְאַחַר כָּךְ נַעֲשָׂה הַשְּׁחִין צָרֶבֶת – מָה הַדִּין?",
+   "a": "טְהוֹרָה.",
+   "qEn": "A spot was on an unhealed boil, and later the boil became a scar. What is the ruling?",
+   "aEn": "Tahor."
+  },
+  {
+   "q": "בַּהֶרֶת בָּרֹאשׁ עַד שֶׁלֹּא הֶעֱלָה שֵׂעָר, הֶעֱלָה שֵׂעָר וְנִקְרַח – מָה הַמַּחְלֹקֶת?",
+   "a": "רַבִּי אֱלִיעֶזֶר בֶּן יַעֲקֹב מְטַמֵּא, שֶׁתְּחִלָּתָן וְסוֹפָן טָמֵא; וַחֲכָמִים מְטַהֲרִים, שֶׁהַטָּהֳרָה שֶׁבֵּינְתַיִם הִפְסִיקָה. הֲלָכָה כַּחֲכָמִים.",
+   "qEn": "A spot on a head before it grew hair; then hair grew and it went bald. What is the dispute?",
+   "aEn": "Rabbi Eliezer ben Yaakov says tamei, since its beginning and end were tamei; the Chachamim say tahor, since the tahor time in between broke it. The halacha follows the Chachamim."
+  },
+  {
+   "q": "מַהוּ שִׁנּוּי לְהָקֵל, וּמַהוּ שִׁנּוּי לְהַחְמִיר?",
+   "a": "לְהָקֵל: הָיְתָה כַשֶּׁלֶג וְנַעֲשֵׂית כְּסִיד הַהֵיכָל, אוֹ כְצֶמֶר לָבָן וְנַעֲשֵׂית כִּקְרוּם בֵּיצָה. לְהַחְמִיר: הָיְתָה כִקְרוּם בֵּיצָה וְנַעֲשֵׂית כְּצֶמֶר לָבָן, כְּסִיד הַהֵיכָל אוֹ כַשֶּׁלֶג.",
+   "qEn": "What is a lenient change, and what is a stringent change?",
+   "aEn": "Lenient: from snow to lime of the Heichal, or from white wool to egg membrane. Stringent: from egg membrane to white wool, lime of the Heichal or snow."
+  },
+  {
+   "q": "מָה אוֹמֵר רַבִּי עֲקִיבָא, וּכְמִי הֲלָכָה?",
+   "a": "בֵּין לְהָקֵל בֵּין לְהַחְמִיר, תֵּרָאֶה בַתְּחִלָּה; וַהֲלָכָה כְּרַבִּי עֲקִיבָא.",
+   "qEn": "What does Rabbi Akiva say, and whom does the halacha follow?",
+   "aEn": "Whether the change was lenient or stringent, it is examined as a new nega; the halacha follows Rabbi Akiva."
+  }
+ ],
+ "tf": [
+  {
+   "en": "A white spot a person had before the Torah was given made him tamei after Matan Torah.",
+   "ok": false,
+   "why": "False — it is tahor (7:1)."
+  },
+  {
+   "en": "A spot hidden in a fold of skin that later became uncovered is tahor.",
+   "ok": true,
+   "why": "True — 'bekemet venigla' is tahor (7:1)."
+  },
+  {
+   "en": "A spot on an unhealed burn becomes tamei once the burn turns into a scar.",
+   "ok": false,
+   "why": "False — it stays tahor (7:1)."
+  },
+  {
+   "en": "The Chachamim rule tahor when a spot went from bare head, to hair, to bald again.",
+   "ok": true,
+   "why": "True — the tahor time in between breaks it; halacha like them (7:1)."
+  },
+  {
+   "en": "Rabbi Akiva says a tahor spot that got stronger must be examined as a new nega.",
+   "ok": true,
+   "why": "True — weaker or stronger, it is examined anew (7:2)."
+  },
+  {
+   "en": "Rabbi Elazar Chisma says a spot that got weaker is examined as a new nega.",
+   "ok": false,
+   "why": "False — weaker is tahor; only a stronger change is examined anew (7:2)."
+  }
+ ],
+ "which": [
+  {
+   "en": "A spot on a non-Jew who later converted",
+   "m": "7:1"
+  },
+  {
+   "en": "Beginning and end were tamei, says Rabbi Eliezer ben Yaakov",
+   "m": "7:1"
+  },
+  {
+   "en": "A spot white as snow became like the lime of the Heichal",
+   "m": "7:2"
+  },
+  {
+   "en": "Rabbi Akiva: examine it as a new nega either way",
+   "m": "7:2"
+  }
+ ],
+ "who": [
+  {
+   "en": "Tamei, since at the start and at the end it could be tamei",
+   "who": "Rabbi Eliezer ben Yaakov"
+  },
+  {
+   "en": "Tahor, because the tahor time in between breaks it",
+   "who": "the Chachamim"
+  },
+  {
+   "en": "A tahor spot whose shade changed is tahor",
+   "who": "Rabbi Elazar ben Azarya"
+  },
+  {
+   "en": "Weaker: tahor; stronger: examined as a new nega",
+   "who": "Rabbi Elazar Chisma"
+  },
+  {
+   "en": "Weaker or stronger: examined as a new nega",
+   "who": "Rabbi Akiva"
+  }
+ ],
+ "pics": [
+  {
+   "m": "7:1",
+   "t": "Spots that were tahor from the start",
+   "svg": "<svg viewBox=\"0 0 360 236\" role=\"img\" aria-label=\"Chart of spots that are tahor because they appeared when the person could not become tamei: before the Torah was given, on a non-Jew who then converted, on a baby before birth, in a fold of skin later uncovered, on the head or beard, on an unhealed boil, burn or blister. Even if the head later went bald or the boil became a scar, they stay tahor.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Spots that stay tahor (7:1)</text><rect x=\"4\" y=\"26\" width=\"352\" height=\"22\" class=\"cv\"/><text x=\"12\" y=\"41\" text-anchor=\"start\" class=\"s b\">The spot appeared…</text><text x=\"310\" y=\"41\" text-anchor=\"middle\" class=\"s b\">Ruling</text><text x=\"12\" y=\"64\" text-anchor=\"start\" class=\"s\">before the Torah was given</text><text x=\"310\" y=\"64\" text-anchor=\"middle\" class=\"s g b\">tahor</text><line x1=\"4\" y1=\"70\" x2=\"356\" y2=\"70\" class=\"dm\"/><text x=\"12\" y=\"86\" text-anchor=\"start\" class=\"s\">on a non-Jew, who then converted</text><text x=\"310\" y=\"86\" text-anchor=\"middle\" class=\"s g b\">tahor</text><line x1=\"4\" y1=\"92\" x2=\"356\" y2=\"92\" class=\"dm\"/><text x=\"12\" y=\"108\" text-anchor=\"start\" class=\"s\">on a baby before it was born</text><text x=\"310\" y=\"108\" text-anchor=\"middle\" class=\"s g b\">tahor</text><line x1=\"4\" y1=\"114\" x2=\"356\" y2=\"114\" class=\"dm\"/><text x=\"12\" y=\"130\" text-anchor=\"start\" class=\"s\">in a fold of skin, later uncovered</text><text x=\"310\" y=\"130\" text-anchor=\"middle\" class=\"s g b\">tahor</text><line x1=\"4\" y1=\"136\" x2=\"356\" y2=\"136\" class=\"dm\"/><text x=\"12\" y=\"152\" text-anchor=\"start\" class=\"s\">on the head or beard (with hair)</text><text x=\"310\" y=\"152\" text-anchor=\"middle\" class=\"s g b\">tahor</text><line x1=\"4\" y1=\"158\" x2=\"356\" y2=\"158\" class=\"dm\"/><text x=\"12\" y=\"174\" text-anchor=\"start\" class=\"s\">on an unhealed boil, burn or blister</text><text x=\"310\" y=\"174\" text-anchor=\"middle\" class=\"s g b\">tahor</text><line x1=\"4\" y1=\"180\" x2=\"356\" y2=\"180\" class=\"dm\"/><line x1=\"264\" y1=\"26\" x2=\"264\" y2=\"180\" class=\"dm\"/><text x=\"180\" y=\"200\" text-anchor=\"middle\" class=\"s g b\">Later the head went bald or the boil became a scar: still tahor</text><text x=\"180\" y=\"222\" text-anchor=\"middle\" class=\"s m\">A nega counts only if it began when he could become tamei</text></svg>",
+   "cap": "A nega counts only if it began when the person could become tamei from it (Bartenura). So all these spots are tahor, and they stay tahor even if the head later goes bald or the boil or burn becomes a scar."
+  },
+  {
+   "m": "7:1",
+   "t": "Tamei, then tahor, then tamei again",
+   "svg": "<svg viewBox=\"0 0 360 222\" role=\"img\" aria-label=\"Two timelines. A spot on a head before hair grew, then hair grew, then the head went bald. A spot on plain skin, then a boil or burn came, then it became a scar. Each goes could-be-tamei, then tahor, then could-be-tamei. Rabbi Eliezer ben Yaakov rules tamei; the Chachamim rule tahor, and the halacha follows them.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Tamei → tahor → tamei again (7:1)</text><text x=\"12\" y=\"40\" text-anchor=\"start\" class=\"s b\">A spot on a head or beard:</text><rect x=\"12\" y=\"46\" width=\"96\" height=\"30\" rx=\"4\" class=\"tl\"/><text x=\"60\" y=\"65\" text-anchor=\"middle\" class=\"s\">no hair yet</text><rect x=\"132\" y=\"46\" width=\"96\" height=\"30\" rx=\"4\" class=\"th\"/><text x=\"180\" y=\"65\" text-anchor=\"middle\" class=\"s\">hair grew</text><rect x=\"252\" y=\"46\" width=\"96\" height=\"30\" rx=\"4\" class=\"tl\"/><text x=\"300\" y=\"65\" text-anchor=\"middle\" class=\"s\">went bald</text><line x1=\"110\" y1=\"61\" x2=\"124\" y2=\"61\" class=\"ar2\"/><polygon points=\"130,61 123,58 123,64\" class=\"ah2\"/><line x1=\"230\" y1=\"61\" x2=\"244\" y2=\"61\" class=\"ar2\"/><polygon points=\"250,61 243,58 243,64\" class=\"ah2\"/><text x=\"60\" y=\"90\" text-anchor=\"middle\" class=\"s r\">could be tamei</text><text x=\"180\" y=\"90\" text-anchor=\"middle\" class=\"s g\">tahor</text><text x=\"300\" y=\"90\" text-anchor=\"middle\" class=\"s r\">could be tamei</text><text x=\"12\" y=\"112\" text-anchor=\"start\" class=\"s b\">A spot on plain skin:</text><rect x=\"12\" y=\"118\" width=\"96\" height=\"30\" rx=\"4\" class=\"tl\"/><text x=\"60\" y=\"137\" text-anchor=\"middle\" class=\"s\">plain skin</text><rect x=\"132\" y=\"118\" width=\"96\" height=\"30\" rx=\"4\" class=\"th\"/><text x=\"180\" y=\"137\" text-anchor=\"middle\" class=\"s\">boil/burn came</text><rect x=\"252\" y=\"118\" width=\"96\" height=\"30\" rx=\"4\" class=\"tl\"/><text x=\"300\" y=\"137\" text-anchor=\"middle\" class=\"s\">became a scar</text><line x1=\"110\" y1=\"133\" x2=\"124\" y2=\"133\" class=\"ar2\"/><polygon points=\"130,133 123,130 123,136\" class=\"ah2\"/><line x1=\"230\" y1=\"133\" x2=\"244\" y2=\"133\" class=\"ar2\"/><polygon points=\"250,133 243,130 243,136\" class=\"ah2\"/><text x=\"60\" y=\"162\" text-anchor=\"middle\" class=\"s r\">could be tamei</text><text x=\"180\" y=\"162\" text-anchor=\"middle\" class=\"s g\">tahor</text><text x=\"300\" y=\"162\" text-anchor=\"middle\" class=\"s r\">could be tamei</text><line x1=\"4\" y1=\"176\" x2=\"356\" y2=\"176\" class=\"dm\"/><text x=\"180\" y=\"194\" text-anchor=\"middle\" class=\"s r b\">R' Eliezer ben Yaakov: tamei (start and end tamei)</text><text x=\"180\" y=\"214\" text-anchor=\"middle\" class=\"s g b\">Chachamim: tahor, the middle breaks it (halacha)</text></svg>",
+   "cap": "A head with no hair or plain skin can become tamei; once hair grows or a boil comes, it cannot; after baldness or a scar it can again. Rabbi Eliezer ben Yaakov rules tamei because the start and end match, but the Chachamim rule tahor because the tahor time in between broke it, and the halacha follows them."
+  },
+  {
+   "m": "7:2",
+   "t": "When a tahor spot changes its shade",
+   "svg": "<svg viewBox=\"0 0 360 254\" role=\"img\" aria-label=\"The four white shades from strongest to weakest: snow, lime of the Heichal, white wool, egg membrane. Going down is weaker, lenient; going up is stronger, stringent. Table: Rabbi Elazar ben Azarya rules tahor; Rabbi Elazar Chisma rules weaker tahor, stronger examined anew; Rabbi Akiva, the halacha, says both are examined anew.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">A tahor spot changed its shade (7:2)</text><rect x=\"10\" y=\"28\" width=\"150\" height=\"22\" rx=\"3\" class=\"vs\"/><text x=\"85\" y=\"43\" text-anchor=\"middle\" class=\"s\">snow (baheres)</text><rect x=\"10\" y=\"54\" width=\"150\" height=\"22\" rx=\"3\" class=\"vs\"/><text x=\"85\" y=\"69\" text-anchor=\"middle\" class=\"s\">lime of the Heichal</text><rect x=\"10\" y=\"80\" width=\"150\" height=\"22\" rx=\"3\" class=\"vs\"/><text x=\"85\" y=\"95\" text-anchor=\"middle\" class=\"s\">white wool (se'es)</text><rect x=\"10\" y=\"106\" width=\"150\" height=\"22\" rx=\"3\" class=\"vs\"/><text x=\"85\" y=\"121\" text-anchor=\"middle\" class=\"s\">egg membrane</text><line x1=\"176\" y1=\"32\" x2=\"176\" y2=\"118\" class=\"ar2\"/><polygon points=\"176,126 173,118 179,118\" class=\"ah2\"/><text x=\"186\" y=\"70\" text-anchor=\"start\" class=\"s b\">weaker</text><text x=\"186\" y=\"84\" text-anchor=\"start\" class=\"s g\">= lenient</text><line x1=\"266\" y1=\"126\" x2=\"266\" y2=\"40\" class=\"ar2\"/><polygon points=\"266,32 263,40 269,40\" class=\"ah2\"/><text x=\"276\" y=\"70\" text-anchor=\"start\" class=\"s b\">stronger</text><text x=\"276\" y=\"84\" text-anchor=\"start\" class=\"s r\">= stringent</text><rect x=\"4\" y=\"146\" width=\"352\" height=\"22\" class=\"cv\"/><text x=\"10\" y=\"161\" text-anchor=\"start\" class=\"s b\">Who</text><text x=\"232\" y=\"161\" text-anchor=\"middle\" class=\"s b\">Weaker</text><text x=\"316\" y=\"161\" text-anchor=\"middle\" class=\"s b\">Stronger</text><text x=\"10\" y=\"183\" text-anchor=\"start\" class=\"s\">R' Elazar ben Azarya</text><text x=\"232\" y=\"183\" text-anchor=\"middle\" class=\"s g b\">tahor</text><text x=\"316\" y=\"183\" text-anchor=\"middle\" class=\"s g b\">tahor</text><line x1=\"4\" y1=\"190\" x2=\"356\" y2=\"190\" class=\"dm\"/><text x=\"10\" y=\"205\" text-anchor=\"start\" class=\"s\">R' Elazar Chisma</text><text x=\"232\" y=\"205\" text-anchor=\"middle\" class=\"s g b\">tahor</text><text x=\"316\" y=\"205\" text-anchor=\"middle\" class=\"s b\">examine anew</text><line x1=\"4\" y1=\"212\" x2=\"356\" y2=\"212\" class=\"dm\"/><text x=\"10\" y=\"227\" text-anchor=\"start\" class=\"s\">R' Akiva (halacha)</text><text x=\"232\" y=\"227\" text-anchor=\"middle\" class=\"s b\">examine anew</text><text x=\"316\" y=\"227\" text-anchor=\"middle\" class=\"s b\">examine anew</text><line x1=\"4\" y1=\"234\" x2=\"356\" y2=\"234\" class=\"dm\"/><line x1=\"190\" y1=\"146\" x2=\"190\" y2=\"234\" class=\"dm\"/><line x1=\"274\" y1=\"146\" x2=\"274\" y2=\"234\" class=\"dm\"/><text x=\"180\" y=\"248\" text-anchor=\"middle\" class=\"s m\">“Examine anew” = the kohen looks at it as a new nega</text></svg>",
+   "cap": "The four white shades, from snow at the top to egg membrane at the bottom. A tahor spot that changed shade: Rabbi Elazar ben Azarya says tahor, Rabbi Elazar Chisma says only a stronger change is examined anew, and Rabbi Akiva (the halacha) says any change is examined as a new nega."
+  }
+ ]
+}

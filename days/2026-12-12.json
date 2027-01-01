@@ -1,0 +1,234 @@
+{
+ "date": "2026-12-12",
+ "refs": [
+  [
+   "Negaim",
+   8,
+   2
+  ],
+  [
+   "Negaim",
+   8,
+   3
+  ]
+ ],
+ "title": "נגעים פרק ח׳, משניות ב׳–ג׳",
+ "summary": "These two mishnayos continue the rule that when the white of tzaraas spreads over a person's whole body (poreach bechulo), he becomes tahor. Mishna 2: a spot the size of a gris with a lentil-size patch of healthy flesh (michyah) in it is tamei; if the white then covers his whole body and the healthy flesh is gone (in either order), he is tahor. If new healthy flesh appears afterwards he is tamei again; if new white hair appears, Rabbi Yehoshua says tamei and the Chachamim say tahor. Mishna 3: the same is true for a spot with white hair (even if the hair is still there) and for a spot that spread — once the white covers everything, he is tahor. But in all these cases, if bare flesh shows again at the tips of his limbs, he is tamei. White over part of his body (Bartenura: even most of it) leaves him tamei; only white over all of it makes him tahor.",
+ "card": [
+  {
+   "m": "8:2",
+   "he": "מִחְיָה כָעֲדָשָׁה · פָּרְחָה בְכֻלּוֹ",
+   "pts": [
+    "Gris spot with lentil of michyah, then white over all and michyah gone: tahor",
+    "Either order (michyah gone first, or spreading first): tahor",
+    "New michyah afterwards: tamei",
+    "New white hair afterwards: R' Yehoshua tamei; Chachamim tahor"
+   ]
+  },
+  {
+   "m": "8:3",
+   "he": "שֵׂעָר לָבָן · פִּשְׂיוֹן · מִקְצָתוֹ",
+   "pts": [
+    "Spot with white hair, then white over all: tahor, even with hair still there",
+    "Spot that spread (pisyon), then white over all: tahor",
+    "Tips of limbs show again: tamei in all these cases",
+    "White over part (even most): tamei; over all: tahor"
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "he": "פָּרְחָה בְכֻלּוֹ",
+   "en": "Spread over his whole body",
+   "x": "The white of the tzaraas covers the person from head to foot. Someone who was tamei becomes tahor through this; Bartenura says it makes him tahor after every sign of tumah."
+  },
+  {
+   "he": "מִחְיָה",
+   "en": "Healthy flesh (michyah)",
+   "x": "A patch of normal-looking flesh inside the white spot, at least the size of a lentil. It is a sign of tumah; in 8:2 it must be gone (covered) for the spreading to make him tahor (Bartenura)."
+  },
+  {
+   "he": "שֵׂעָר לָבָן",
+   "en": "White hair",
+   "x": "Two white hairs growing inside the spot are a sign of tumah. In 8:3, once the white covers the whole body he is tahor even though the white hair is still there."
+  },
+  {
+   "he": "פִּשְׂיוֹן",
+   "en": "Spreading of the spot",
+   "x": "When the spot grows larger during the weeks of checking, that is a sign of tumah. Spreading over part of the body makes him tamei; spreading over all makes him tahor."
+  },
+  {
+   "he": "רָאשֵׁי אֵבָרִים",
+   "en": "Tips of the limbs",
+   "x": "Places like the fingers, toes and nose. If bare flesh shows there again after the white covered everything, he is tamei (8:3)."
+  }
+ ],
+ "vocab": [
+  {
+   "he": "בַּהֶרֶת",
+   "en": "a bright white spot (on the skin)"
+  },
+  {
+   "he": "כַּגְּרִיס",
+   "en": "the size of a split bean (the smallest size of a nega)"
+  },
+  {
+   "he": "מִחְיָה",
+   "en": "healthy (living) flesh inside the spot"
+  },
+  {
+   "he": "כָעֲדָשָׁה",
+   "en": "the size of a lentil"
+  },
+  {
+   "he": "פָּרְחָה בְכֻלּוֹ",
+   "en": "it broke out over all of him"
+  },
+  {
+   "he": "הָלְכָה לָהּ",
+   "en": "went away; disappeared"
+  },
+  {
+   "he": "נוֹלְדָה לוֹ",
+   "en": "newly appeared on him"
+  },
+  {
+   "he": "מְטַמֵּא",
+   "en": "rules him tamei"
+  },
+  {
+   "he": "מְטַהֲרִין",
+   "en": "rule him tahor"
+  },
+  {
+   "he": "פִּשְׂיוֹן",
+   "en": "spreading (of the spot)"
+  },
+  {
+   "he": "בִּמְקוֹמוֹ",
+   "en": "in its place (still there)"
+  },
+  {
+   "he": "בְמִקְצָתוֹ",
+   "en": "on part of him"
+  }
+ ],
+ "questions": [
+  {
+   "q": "בַּהֶרֶת כַּגְּרִיס וּבָהּ מִחְיָה כָעֲדָשָׁה, פָּרְחָה בְכֻלּוֹ וְאַחַר כָּךְ הָלְכָה הַמִּחְיָה – מַה דִּינוֹ?",
+   "a": "טָהוֹר.",
+   "qEn": "A gris-size spot with a lentil of healthy flesh in it; the white spread over his whole body and then the healthy flesh went away. What is the ruling?",
+   "aEn": "He is tahor."
+  },
+  {
+   "q": "מָה הַדִּין אִם הָלְכָה הַמִּחְיָה קֹדֶם וְאַחַר כָּךְ פָּרְחָה בְכֻלּוֹ?",
+   "a": "גַּם כֵּן טָהוֹר.",
+   "qEn": "What if the healthy flesh went away first and then the white spread over all?",
+   "aEn": "He is also tahor."
+  },
+  {
+   "q": "אַחַר שֶׁטָּהַר, נוֹלַד לוֹ שֵׂעָר לָבָן – מַה דִּינוֹ?",
+   "a": "רַבִּי יְהוֹשֻׁעַ מְטַמֵּא, וַחֲכָמִים מְטַהֲרִין.",
+   "qEn": "After he became tahor, white hair appeared. What is the ruling?",
+   "aEn": "Rabbi Yehoshua says tamei; the Chachamim say tahor."
+  },
+  {
+   "q": "בַּהֶרֶת וּבָהּ שֵׂעָר לָבָן שֶׁפָּרְחָה בְכֻלּוֹ, וְהַשֵּׂעָר עֲדַיִן בִּמְקוֹמוֹ – מַה דִּינוֹ?",
+   "a": "טָהוֹר, שֶׁהַפְּרִיחָה מְטַהֶרֶת אַחַר כָּל סִימָנֵי טֻמְאָה (ברטנורא).",
+   "qEn": "A spot with white hair spread over his whole body, and the hair is still there. What is the ruling?",
+   "aEn": "Tahor; spreading over all makes him tahor after every sign of tumah (Bartenura)."
+  },
+  {
+   "q": "מַה הַדִּין אִם חָזְרוּ בוֹ רָאשֵׁי אֵבָרִים?",
+   "a": "טָמֵא.",
+   "qEn": "What if bare flesh shows again at the tips of his limbs?",
+   "aEn": "He is tamei."
+  },
+  {
+   "q": "פָּרְחָה בְרֻבּוֹ וְלֹא בְכֻלּוֹ – מַה דִּינוֹ?",
+   "a": "טָמֵא, דְּלָא אָמְרִינַן רֻבּוֹ כְּכֻלּוֹ (ברטנורא).",
+   "qEn": "It spread over most of his body but not all. What is the ruling?",
+   "aEn": "Tamei; we do not say 'most is like all' here (Bartenura)."
+  }
+ ],
+ "tf": [
+  {
+   "en": "If the white covers the whole body but the healthy flesh is still there, he is tahor.",
+   "ok": false,
+   "why": "The healthy flesh must be gone (covered) for him to be tahor (8:2, Bartenura)."
+  },
+  {
+   "en": "After becoming tahor, if new healthy flesh appears he is tamei.",
+   "ok": true,
+   "why": "8:2: 'nolda lo michyah, tamei'."
+  },
+  {
+   "en": "Rabbi Yehoshua and the Chachamim both say new white hair makes him tamei.",
+   "ok": false,
+   "why": "Rabbi Yehoshua says tamei; the Chachamim say tahor (8:2)."
+  },
+  {
+   "en": "A spot with white hair that spread over all is tahor even if the hair is still there.",
+   "ok": true,
+   "why": "8:3."
+  },
+  {
+   "en": "White over most of the body is enough to make him tahor.",
+   "ok": false,
+   "why": "Only over all of him; part, even most, is tamei (8:3, Bartenura)."
+  },
+  {
+   "en": "If the tips of the limbs show again, he is tamei.",
+   "ok": true,
+   "why": "8:3: 'all of them where the tips returned are tamei'."
+  }
+ ],
+ "which": [
+  {
+   "en": "A spot with a lentil of healthy flesh in it",
+   "m": "8:2"
+  },
+  {
+   "en": "A dispute about new white hair",
+   "m": "8:2"
+  },
+  {
+   "en": "Tahor even though the white hair is still in its place",
+   "m": "8:3"
+  },
+  {
+   "en": "Spreading over part of the body: tamei",
+   "m": "8:3"
+  }
+ ],
+ "who": [
+  {
+   "en": "New white hair after he became tahor makes him tamei",
+   "who": "Rabbi Yehoshua"
+  },
+  {
+   "en": "New white hair after he became tahor does not make him tamei",
+   "who": "the Chachamim"
+  }
+ ],
+ "pics": [
+  {
+   "m": "8:2",
+   "t": "A spot with healthy flesh in it",
+   "svg": "<svg viewBox=\"0 0 360 236\" role=\"img\" aria-label=\"Timeline for 8:2. A spot the size of a gris with healthy flesh the size of a lentil is tamei. The white spreads over his whole body and the healthy flesh is gone: tahor. Afterwards new healthy flesh appears: tamei. Afterwards new white hair appears: Rabbi Yehoshua says tamei, the Chachamim say tahor.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">A spot with healthy flesh in it (8:2)</text><rect x=\"12\" y=\"30\" width=\"96\" height=\"40\" rx=\"4\" class=\"tl\"/><text x=\"60.0\" y=\"47\" text-anchor=\"middle\" class=\"s\">spot (gris) +</text><text x=\"60.0\" y=\"62\" text-anchor=\"middle\" class=\"s\">lentil of flesh</text><text x=\"60.0\" y=\"86\" text-anchor=\"middle\" class=\"s b r\">tamei</text><line x1=\"111\" y1=\"50\" x2=\"122\" y2=\"50\" class=\"ar2\"/><polygon points=\"130,50 122,46 122,54\" class=\"ah2\"/><rect x=\"132\" y=\"30\" width=\"96\" height=\"40\" rx=\"4\" class=\"th\"/><text x=\"180.0\" y=\"47\" text-anchor=\"middle\" class=\"s\">white over all;</text><text x=\"180.0\" y=\"62\" text-anchor=\"middle\" class=\"s\">flesh is gone</text><text x=\"180.0\" y=\"86\" text-anchor=\"middle\" class=\"s b g\">tahor</text><text x=\"180\" y=\"102\" text-anchor=\"middle\" class=\"s m\">either order</text><line x1=\"228\" y1=\"50\" x2=\"240\" y2=\"50\" class=\"ln\"/><line x1=\"240\" y1=\"50\" x2=\"240\" y2=\"160\" class=\"ln\"/><line x1=\"240\" y1=\"50\" x2=\"244\" y2=\"50\" class=\"ar2\"/><polygon points=\"252,50 244,46 244,54\" class=\"ah2\"/><rect x=\"252\" y=\"30\" width=\"96\" height=\"40\" rx=\"4\" class=\"tl\"/><text x=\"300.0\" y=\"47\" text-anchor=\"middle\" class=\"s\">then new</text><text x=\"300.0\" y=\"62\" text-anchor=\"middle\" class=\"s\">healthy flesh</text><text x=\"300.0\" y=\"86\" text-anchor=\"middle\" class=\"s b r\">tamei</text><line x1=\"240\" y1=\"160\" x2=\"244\" y2=\"160\" class=\"ar2\"/><polygon points=\"252,160 244,156 244,164\" class=\"ah2\"/><rect x=\"252\" y=\"140\" width=\"96\" height=\"40\" rx=\"4\" class=\"vs\"/><text x=\"300\" y=\"157\" text-anchor=\"middle\" class=\"s\">then new</text><text x=\"300\" y=\"172\" text-anchor=\"middle\" class=\"s\">white hair</text><text x=\"300\" y=\"198\" text-anchor=\"middle\" class=\"s b r\">R' Yehoshua: tamei</text><text x=\"300\" y=\"214\" text-anchor=\"middle\" class=\"s b g\">Chachamim: tahor</text><text x=\"12\" y=\"138\" class=\"s m\">gris = split bean</text><text x=\"12\" y=\"154\" class=\"s m\">(the smallest spot);</text><text x=\"12\" y=\"170\" class=\"s m\">healthy flesh (michyah)</text><text x=\"12\" y=\"186\" class=\"s m\">of a lentil is a sign</text><text x=\"12\" y=\"202\" class=\"s m\">of tumah</text></svg>",
+   "cap": "A spot with a lentil of healthy flesh in it is tamei. When the white covers his whole body and the healthy flesh is gone, in either order, he is tahor. New healthy flesh afterwards makes him tamei; about new white hair, Rabbi Yehoshua says tamei and the Chachamim say tahor."
+  },
+  {
+   "m": "8:3",
+   "t": "Any sign of tumah, then white over all",
+   "svg": "<svg viewBox=\"0 0 360 214\" role=\"img\" aria-label=\"Chart for 8:3. A spot with white hair, or a spot that spread, then the white covers the whole body: tahor, even if the white hair is still there. If the tips of the limbs show again: tamei.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Any sign of tumah, then white over all (8:3)</text><rect x=\"12\" y=\"32\" width=\"104\" height=\"40\" rx=\"4\" class=\"tl\"/><text x=\"64.0\" y=\"49\" text-anchor=\"middle\" class=\"s\">spot with</text><text x=\"64.0\" y=\"64\" text-anchor=\"middle\" class=\"s\">white hair</text><text x=\"64.0\" y=\"88\" text-anchor=\"middle\" class=\"s b r\">tamei</text><rect x=\"12\" y=\"110\" width=\"104\" height=\"40\" rx=\"4\" class=\"tl\"/><text x=\"64.0\" y=\"127\" text-anchor=\"middle\" class=\"s\">spot that</text><text x=\"64.0\" y=\"142\" text-anchor=\"middle\" class=\"s\">spread (pisyon)</text><text x=\"64.0\" y=\"166\" text-anchor=\"middle\" class=\"s b r\">tamei</text><line x1=\"116\" y1=\"52\" x2=\"128\" y2=\"52\" class=\"ln\"/><line x1=\"116\" y1=\"130\" x2=\"128\" y2=\"130\" class=\"ln\"/><line x1=\"128\" y1=\"52\" x2=\"128\" y2=\"130\" class=\"ln\"/><line x1=\"128\" y1=\"91\" x2=\"138\" y2=\"91\" class=\"ar2\"/><polygon points=\"146,91 138,87 138,95\" class=\"ah2\"/><rect x=\"146\" y=\"71\" width=\"96\" height=\"40\" rx=\"4\" class=\"th\"/><text x=\"194.0\" y=\"88\" text-anchor=\"middle\" class=\"s\">white over</text><text x=\"194.0\" y=\"103\" text-anchor=\"middle\" class=\"s\">his whole body</text><text x=\"194.0\" y=\"127\" text-anchor=\"middle\" class=\"s b g\">tahor</text><text x=\"194\" y=\"142\" text-anchor=\"middle\" class=\"s m\">even with the white</text><text x=\"194\" y=\"156\" text-anchor=\"middle\" class=\"s m\">hair still in place</text><line x1=\"242\" y1=\"91\" x2=\"250\" y2=\"91\" class=\"ar2\"/><polygon points=\"258,91 250,87 250,95\" class=\"ah2\"/><rect x=\"258\" y=\"71\" width=\"92\" height=\"40\" rx=\"4\" class=\"tl\"/><text x=\"304.0\" y=\"88\" text-anchor=\"middle\" class=\"s\">tips of limbs</text><text x=\"304.0\" y=\"103\" text-anchor=\"middle\" class=\"s\">show again</text><text x=\"304.0\" y=\"127\" text-anchor=\"middle\" class=\"s b r\">tamei</text><text x=\"180\" y=\"190\" text-anchor=\"middle\" class=\"s\">Bartenura: spreading over all makes him tahor</text><text x=\"180\" y=\"206\" text-anchor=\"middle\" class=\"s\">after every sign of tumah.</text></svg>",
+   "cap": "A spot with white hair, or a spot that spread, is tamei. Once the white covers his whole body he is tahor, even if the white hair is still there. If bare flesh shows again at the tips of his limbs, he is tamei."
+  },
+  {
+   "m": "8:3",
+   "t": "White on part of the body, or all of it",
+   "svg": "<svg viewBox=\"0 0 360 226\" role=\"img\" aria-label=\"Two figures. Left: white over part of the body, even most of it: tamei. Right: white over the whole body: tahor.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Part of the body or all of it (8:3)</text><g transform=\"translate(20,0)\"><circle cx=\"70\" cy=\"48\" r=\"12\" class=\"dg\"/><rect x=\"54\" y=\"62\" width=\"32\" height=\"56\" rx=\"10\" class=\"dg\"/><rect x=\"56\" y=\"66\" width=\"28\" height=\"44\" rx=\"8\" class=\"vs\"/><line x1=\"56\" y1=\"68\" x2=\"30\" y2=\"112\" class=\"pp\"/><line x1=\"84\" y1=\"68\" x2=\"110\" y2=\"112\" class=\"pp\"/><line x1=\"62\" y1=\"118\" x2=\"52\" y2=\"170\" class=\"pp\"/><line x1=\"78\" y1=\"118\" x2=\"88\" y2=\"170\" class=\"pp\"/></g><g transform=\"translate(200,0)\"><circle cx=\"70\" cy=\"48\" r=\"12\" class=\"vs\"/><rect x=\"54\" y=\"62\" width=\"32\" height=\"56\" rx=\"10\" class=\"vs\"/><line x1=\"56\" y1=\"68\" x2=\"30\" y2=\"112\" class=\"pp\"/><line x1=\"84\" y1=\"68\" x2=\"110\" y2=\"112\" class=\"pp\"/><line x1=\"62\" y1=\"118\" x2=\"52\" y2=\"170\" class=\"pp\"/><line x1=\"78\" y1=\"118\" x2=\"88\" y2=\"170\" class=\"pp\"/></g><line x1=\"180\" y1=\"30\" x2=\"180\" y2=\"180\" class=\"dm\"/><text x=\"90\" y=\"194\" text-anchor=\"middle\" class=\"s b r\">white on part: tamei</text><text x=\"90\" y=\"210\" text-anchor=\"middle\" class=\"s m\">(even on most of him)</text><text x=\"270\" y=\"194\" text-anchor=\"middle\" class=\"s b g\">white on all: tahor</text><text x=\"270\" y=\"210\" text-anchor=\"middle\" class=\"s m\">(head to foot)</text></svg>",
+   "cap": "White over only part of the body leaves him tamei; Bartenura says even over most of it, since here 'most' is not counted like 'all'. Only white from head to foot makes him tahor."
+  }
+ ]
+}

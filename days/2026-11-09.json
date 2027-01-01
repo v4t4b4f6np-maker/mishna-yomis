@@ -1,0 +1,230 @@
+{
+ "date": "2026-11-09",
+ "refs": [
+  [
+   "Ohalos",
+   16,
+   4
+  ],
+  [
+   "Ohalos",
+   16,
+   5
+  ]
+ ],
+ "title": "אהלות פרק ט״ז, משניות ד׳–ה׳",
+ "summary": "These mishnayos continue the search of 20 amos around a burial area (from 16:3). Mishna 4 explains how to search: he does not dig up everything, but digs one square amah, skips an amah, and so on, digging each spot down until he reaches rock or virgin soil (earth never dug before). A kohen who happens to do this search and carries out the earth may still eat his terumah, since no tumah has been established there; but a kohen who clears away a heap of stones that fell on a person may not, because tumah is established there and we fear he overshadowed the body. Mishna 5: if the searcher reaches a stream, a water channel, or a public road, he stops, because people are not buried there. In a field where people were killed, when someone moves a grave out of his field, or in a pit where miscarried babies or slain people were thrown, he gathers the bones one by one and the rest is tahor — there is no need to take the surrounding earth (tevusah). Rabbi Shimon says that if the pit was prepared as a grave from the start, its earth must be taken too; the halacha does not follow him.",
+ "card": [
+  {
+   "m": "16:4",
+   "he": "הַבּוֹדֵק · אוֹכֵל בְּדִמְעוֹ · הַמְפַקֵּחַ בַּגַּל",
+   "pts": [
+    "Search: dig an amah, skip an amah, down to rock or virgin soil",
+    "Kohen carrying out the searched earth may eat terumah",
+    "Kohen clearing a fallen stone heap may not eat terumah"
+   ]
+  },
+  {
+   "m": "16:5",
+   "he": "נַחַל · שְׁלוּלִית · מְלַקֵּט עֶצֶם עֶצֶם",
+   "pts": [
+    "Searcher reaching a stream, water channel or public road stops",
+    "Battlefield, moved grave, pit of bodies: gather bones one by one, all else tahor",
+    "R' Shimon: a pit made as a grave from the start has tevusah (not halacha)"
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "he": "בְּדִיקָה",
+   "en": "Searching the 20 amos",
+   "x": "After finding a burial area one must search 20 amos further for graves. He digs one square amah, leaves an amah undug, and continues this way until the end of the 20 amos."
+  },
+  {
+   "he": "בְּתוּלָה",
+   "en": "Virgin soil",
+   "x": "Earth that was never dug (Bartenura). When he reaches it, or rock, he knows no body is buried below, so he can stop digging that spot."
+  },
+  {
+   "he": "דֶּמַע / תְּרוּמָה",
+   "en": "A kohen's terumah",
+   "x": "'Eating his dema' means a kohen eating his terumah (Bartenura). Kohanim should not do the search, but if one did, he may still eat terumah where no tumah was established."
+  },
+  {
+   "he": "הֻחְזְקָה שָׁם טֻמְאָה",
+   "en": "Tumah has been established",
+   "x": "When a stone heap fell on a person, we know there is likely a body, so a kohen clearing it may have overshadowed it — even if it is unclear whether the person was alive or dead."
+  },
+  {
+   "he": "תְּבוּסָה",
+   "en": "The earth taken with a body",
+   "x": "Normally the earth around a buried body must be removed with it. In a battlefield, a moved grave or a pit where bodies were thrown, only the bones are gathered; R' Shimon requires tevusah if the pit was made as a grave."
+  }
+ ],
+ "vocab": [
+  {
+   "he": "אַמָּה עַל אַמָּה",
+   "en": "a square amah (one amah by one amah)"
+  },
+  {
+   "he": "וּמַנִּיחַ אַמָּה",
+   "en": "and leaves an amah (undug)"
+  },
+  {
+   "he": "לְסֶלַע",
+   "en": "to rock"
+  },
+  {
+   "he": "לִבְתוּלָה",
+   "en": "to virgin soil, never dug"
+  },
+  {
+   "he": "אוֹכֵל בְּדִמְעוֹ",
+   "en": "(a kohen) eats his terumah"
+  },
+  {
+   "he": "הַמְפַקֵּחַ בַּגַּל",
+   "en": "one who clears away a heap (of fallen stones)"
+  },
+  {
+   "he": "לְנַחַל",
+   "en": "to a stream, river"
+  },
+  {
+   "he": "לִשְׁלוּלִית",
+   "en": "to a water channel that feeds smaller channels (Bartenura)"
+  },
+  {
+   "he": "מַפְסִיק",
+   "en": "he stops (searching)"
+  },
+  {
+   "he": "שֶׁנֶּהֶרְגוּ בָהּ הֲרוּגִים",
+   "en": "where people were killed"
+  },
+  {
+   "he": "מְלַקֵּט עֶצֶם עֶצֶם",
+   "en": "he gathers the bones one by one"
+  },
+  {
+   "he": "הַמְפַנֶּה קִבְרוֹ",
+   "en": "one who moves (clears out) his grave"
+  },
+  {
+   "he": "נְפָלִים",
+   "en": "miscarried babies"
+  },
+  {
+   "he": "הִתְקִינוֹ",
+   "en": "prepared it"
+  }
+ ],
+ "questions": [
+  {
+   "q": "כֵּיצַד בּוֹדֵק אֶת הָעֶשְׂרִים אַמָּה?",
+   "a": "בּוֹדֵק אַמָּה עַל אַמָּה וּמַנִּיחַ אַמָּה, עַד שֶׁמַּגִּיעַ לְסֶלַע אוֹ לִבְתוּלָה.",
+   "qEn": "How does he search the 20 amos?",
+   "aEn": "He digs one square amah and leaves an amah, digging until he reaches rock or virgin soil."
+  },
+  {
+   "q": "כֹּהֵן הַמּוֹצִיא אֶת הֶעָפָר מִמְּקוֹם הַבְּדִיקָה — הַאִם אוֹכֵל בִּתְרוּמָתוֹ?",
+   "a": "כֵּן, אוֹכֵל בְּדִמְעוֹ, שֶׁלֹּא הֻחְזְקָה שָׁם טֻמְאָה.",
+   "qEn": "May a kohen who carries out the earth from the search eat his terumah?",
+   "aEn": "Yes, he may eat his terumah, since no tumah was established there."
+  },
+  {
+   "q": "לָמָּה הַמְפַקֵּחַ בַּגַּל אֵינוֹ אוֹכֵל בְּדִמְעוֹ? (ברטנורא)",
+   "a": "שֶׁהֻחְזְקָה שָׁם טֻמְאָה — גַּל שֶׁנָּפַל עַל אָדָם — וְחוֹשְׁשִׁים שֶׁמָּא הֶאֱהִיל, אֲפִלּוּ סָפֵק חַי סָפֵק מֵת.",
+   "qEn": "Why may one who clears a stone heap not eat his terumah? (Bartenura)",
+   "aEn": "Because tumah is established — the heap fell on a person — so we fear he overshadowed the body, even if it is unclear whether the person was alive or dead."
+  },
+  {
+   "q": "הָיָה בוֹדֵק וְהִגִּיעַ לְנַחַל אוֹ לְדֶרֶךְ הָרַבִּים — מָה עוֹשֶׂה?",
+   "a": "מַפְסִיק, שֶׁאֵין קוֹבְרִים שָׁם מֵתִים.",
+   "qEn": "He was searching and reached a stream or a public road. What does he do?",
+   "aEn": "He stops, because the dead are not buried there."
+  },
+  {
+   "q": "שָׂדֶה שֶׁנֶּהֶרְגוּ בָהּ הֲרוּגִים — הַאִם צָרִיךְ לִטֹּל תְּבוּסָה?",
+   "a": "לֹא, מְלַקֵּט עֶצֶם עֶצֶם וְהַכֹּל טָהוֹר.",
+   "qEn": "In a field where people were killed, must one take the surrounding earth?",
+   "aEn": "No, he gathers the bones one by one and everything else is tahor."
+  },
+  {
+   "q": "מָה אוֹמֵר רַבִּי שִׁמְעוֹן בְּבוֹר שֶׁמַּטִּילִים לְתוֹכוֹ נְפָלִים?",
+   "a": "אִם הִתְקִינוֹ לְקֶבֶר מִתְּחִלָּה, יֶשׁ לוֹ תְבוּסָה. וְאֵין הֲלָכָה כְּמוֹתוֹ.",
+   "qEn": "What does Rabbi Shimon say about a pit into which miscarried babies are thrown?",
+   "aEn": "If it was prepared as a grave from the start, its earth (tevusah) must be taken. The halacha does not follow him."
+  }
+ ],
+ "tf": [
+  {
+   "en": "When searching the 20 amos, one must dig up every bit of ground.",
+   "ok": false,
+   "why": "He digs an amah and leaves an amah (16:4)."
+  },
+  {
+   "en": "Each spot is dug until reaching rock or virgin soil.",
+   "ok": true,
+   "why": "He digs until rock or virgin soil (16:4)."
+  },
+  {
+   "en": "A kohen who clears away a fallen heap of stones may eat his terumah.",
+   "ok": false,
+   "why": "He may not, since tumah is established there (16:4)."
+  },
+  {
+   "en": "A searcher who reaches a public road stops searching.",
+   "ok": true,
+   "why": "At a stream, water channel or public road he stops (16:5)."
+  },
+  {
+   "en": "One who moves a grave out of his field must also take the earth around the bones.",
+   "ok": false,
+   "why": "He gathers the bones one by one and all is tahor (16:5)."
+  },
+  {
+   "en": "The halacha follows Rabbi Shimon that a pit made as a grave has tevusah.",
+   "ok": false,
+   "why": "Bartenura: the halacha does not follow Rabbi Shimon (16:5)."
+  }
+ ],
+ "which": [
+  {
+   "en": "Digging an amah and leaving an amah during the search",
+   "m": "16:4"
+  },
+  {
+   "en": "A kohen clearing a heap of stones may not eat terumah",
+   "m": "16:4"
+  },
+  {
+   "en": "Stopping the search at a stream or public road",
+   "m": "16:5"
+  },
+  {
+   "en": "Gathering bones one by one in a field where people were killed",
+   "m": "16:5"
+  }
+ ],
+ "who": [
+  {
+   "en": "A pit that was prepared as a grave from the start has tevusah (the earth must be taken with the bones).",
+   "who": "Rabbi Shimon"
+  }
+ ],
+ "pics": [
+  {
+   "m": "16:4",
+   "t": "How to search the 20 amos",
+   "svg": "<svg viewBox=\"0 0 360 196\" role=\"img\" aria-label=\"The search: dig one square amah, skip one, and so on; each dug square goes down to rock or virgin soil.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Seen from above</text><rect x=\"20\" y=\"26\" width=\"24\" height=\"24\" rx=\"0\" class=\"dg\"/><rect x=\"44\" y=\"26\" width=\"24\" height=\"24\" rx=\"0\" class=\"sk\"/><rect x=\"68\" y=\"26\" width=\"24\" height=\"24\" rx=\"0\" class=\"dg\"/><rect x=\"92\" y=\"26\" width=\"24\" height=\"24\" rx=\"0\" class=\"sk\"/><rect x=\"116\" y=\"26\" width=\"24\" height=\"24\" rx=\"0\" class=\"dg\"/><rect x=\"140\" y=\"26\" width=\"24\" height=\"24\" rx=\"0\" class=\"sk\"/><rect x=\"164\" y=\"26\" width=\"24\" height=\"24\" rx=\"0\" class=\"dg\"/><rect x=\"188\" y=\"26\" width=\"24\" height=\"24\" rx=\"0\" class=\"sk\"/><rect x=\"212\" y=\"26\" width=\"24\" height=\"24\" rx=\"0\" class=\"dg\"/><rect x=\"236\" y=\"26\" width=\"24\" height=\"24\" rx=\"0\" class=\"sk\"/><rect x=\"260\" y=\"26\" width=\"24\" height=\"24\" rx=\"0\" class=\"dg\"/><rect x=\"284\" y=\"26\" width=\"24\" height=\"24\" rx=\"0\" class=\"sk\"/><rect x=\"308\" y=\"26\" width=\"24\" height=\"24\" rx=\"0\" class=\"dg\"/><text x=\"32\" y=\"66\" text-anchor=\"middle\" class=\"s\">dig</text><text x=\"56\" y=\"66\" text-anchor=\"middle\" class=\"m s\">skip</text><text x=\"80\" y=\"66\" text-anchor=\"middle\" class=\"s\">dig</text><text x=\"104\" y=\"66\" text-anchor=\"middle\" class=\"m s\">skip</text><text x=\"180\" y=\"82\" text-anchor=\"middle\" class=\"m s\">each square is 1 amah by 1 amah</text><text x=\"180\" y=\"106\" text-anchor=\"middle\" class=\"b\">Each dug square, from the side</text><rect x=\"60\" y=\"118\" width=\"240\" height=\"54\" rx=\"0\" class=\"gr\"/><line x1=\"60\" y1=\"118\" x2=\"300\" y2=\"118\" class=\"ln\"/><rect x=\"60\" y=\"172\" width=\"240\" height=\"16\" rx=\"0\" class=\"rk\"/><text x=\"180\" y=\"184\" text-anchor=\"middle\" class=\"s\">rock or virgin soil</text><rect x=\"160\" y=\"118\" width=\"40\" height=\"54\" rx=\"0\" class=\"pit\"/><line x1=\"180\" y1=\"124\" x2=\"180\" y2=\"168\" class=\"ar2\"/><polygon points=\"180.0,168.0 177.0,161.7 183.0,161.7\" class=\"ah2\"/><text x=\"212\" y=\"148\" text-anchor=\"start\" class=\"s\">dig down to it</text></svg>",
+   "cap": "You do not dig up all 20 amos. Dig a square amah, leave an amah, and so on to the end. Each square you dig goes down until rock or virgin soil, earth that was never dug before (Bartenura)."
+  },
+  {
+   "m": "16:5",
+   "t": "The search ends at a stream or road",
+   "svg": "<svg viewBox=\"0 0 360 170\" role=\"img\" aria-label=\"The searcher digs squares toward a stream and stops when he reaches it.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"150\" y=\"16\" text-anchor=\"middle\" class=\"b\">The search stops here</text><rect x=\"20\" y=\"40\" width=\"24\" height=\"24\" rx=\"0\" class=\"dg\"/><rect x=\"44\" y=\"40\" width=\"24\" height=\"24\" rx=\"0\" class=\"sk\"/><rect x=\"68\" y=\"40\" width=\"24\" height=\"24\" rx=\"0\" class=\"dg\"/><rect x=\"92\" y=\"40\" width=\"24\" height=\"24\" rx=\"0\" class=\"sk\"/><rect x=\"116\" y=\"40\" width=\"24\" height=\"24\" rx=\"0\" class=\"dg\"/><rect x=\"140\" y=\"40\" width=\"24\" height=\"24\" rx=\"0\" class=\"sk\"/><rect x=\"164\" y=\"40\" width=\"24\" height=\"24\" rx=\"0\" class=\"dg\"/><rect x=\"188\" y=\"40\" width=\"24\" height=\"24\" rx=\"0\" class=\"sk\"/><rect x=\"212\" y=\"40\" width=\"24\" height=\"24\" rx=\"0\" class=\"dg\"/><rect x=\"236\" y=\"28\" width=\"52\" height=\"48\" rx=\"0\" class=\"wt\"/><text x=\"262\" y=\"92\" text-anchor=\"middle\" class=\"s\">stream</text><line x1=\"232\" y1=\"24\" x2=\"232\" y2=\"80\" class=\"stp\"/><text x=\"232\" y=\"112\" text-anchor=\"middle\" class=\"r b\">STOP</text><text x=\"120\" y=\"92\" text-anchor=\"middle\" class=\"m s\">searching…</text><text x=\"180\" y=\"140\" text-anchor=\"middle\" class=\"s\">Also stop at a water channel or a public road,</text><text x=\"180\" y=\"156\" text-anchor=\"middle\" class=\"m s\">because no one buries the dead there.</text></svg>",
+   "cap": "If the searcher reaches a stream, a water channel or a public road before the 20 amos are done, he stops, since people are not buried there (Bartenura)."
+  }
+ ]
+}

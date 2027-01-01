@@ -1,0 +1,247 @@
+{
+ "date": "2026-12-07",
+ "refs": [
+  [
+   "Negaim",
+   6,
+   5
+  ],
+  [
+   "Negaim",
+   6,
+   6
+  ]
+ ],
+ "title": "נגעים פרק ו׳, משניות ה׳–ו׳",
+ "summary": "Mishna 5 describes a white spot the size of a gris, surrounded by a ring of healthy (raw) flesh a lentil wide, with another white spot around the outside of that ring. The inner spot is shut in for a week (hesger), since it has no healthy flesh in its middle; the outer spot is certified tamei, because the healthy flesh is inside it. Rabbi Yosi says the flesh is not a sign for the outer spot, since the inner spot is inside the flesh, but the halacha is not like him (Bartenura). If the ring of flesh shrank or disappeared, Rabban Gamliel says: if the inner spot spread onto it, the inner spot is certified because it spread and the outer one is tahor; if the outer spot spread onto it, the outer one is tahor (a nega does not spread inward) and the inner one stays shut in. Rabbi Akiva says it is tahor either way, and the halacha is like him. Mishna 6: Rabbi Shimon says this is only when the flesh was exactly a lentil; if it was wider, the extra counts as spreading for the inner spot, and the outer stays tamei. A patch of bohak smaller than a lentil next to the inner spot is a sign of spreading for the inner spot if it covers it, but not for the outer spot.",
+ "card": [
+  {
+   "m": "6:5",
+   "he": "פְּנִימִית · חִיצוֹנָה",
+   "pts": [
+    "Gris spot, ring of flesh a lentil wide, a second spot outside",
+    "Inner: hesger; outer: certified (R' Yosi: no, inner spot is inside)",
+    "Flesh lost, R' Gamliel: inner spread on it → inner certified, outer tahor",
+    "Outer spread on it: outer tahor, inner hesger; R' Akiva: tahor either way"
+   ]
+  },
+  {
+   "m": "6:6",
+   "he": "כָעֲדָשָׁה מוּבֵאת · בֹהַק",
+   "pts": [
+    "R' Shimon: outer tahor only if the flesh was exactly a lentil",
+    "Flesh wider: the extra is spreading for the inner; outer still tamei",
+    "Bohak under a lentil: spreading for the inner, not for the outer"
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "he": "מִחְיָה",
+   "en": "Michya (healthy flesh)",
+   "x": "Raw, healthy flesh at least a lentil in size. It is a sign of tumah for a white spot that surrounds it: spot on each side and flesh in the middle (Bartenura)."
+  },
+  {
+   "he": "לְהַסְגִּיר",
+   "en": "Hesger (shutting in)",
+   "x": "A white spot with no sign of tumah is shut in for a week to see what happens. The inner spot is shut in, since it has no flesh in its middle (Bartenura)."
+  },
+  {
+   "he": "לְהַחְלִיט",
+   "en": "Hechlet (certified tamei)",
+   "x": "The spot is declared definitely tamei. The outer spot is certified because the ring of flesh is inside it (Bartenura)."
+  },
+  {
+   "he": "פִּשְׂיוֹן",
+   "en": "Pisyon (spreading)",
+   "x": "A spot that grows outward is a sign of tumah. A spot spreading inward onto flesh inside it is not spreading (Bartenura)."
+  },
+  {
+   "he": "בֹּהַק",
+   "en": "Bohak (dull white patch)",
+   "x": "A dull patch that is not a nega. Bartenura: a lentil of it would count as healthy flesh, but less than a lentil is not flesh."
+  }
+ ],
+ "vocab": [
+  {
+   "he": "מַקַּפְתָּהּ",
+   "en": "surrounds it"
+  },
+  {
+   "he": "חוּץ לַמִּחְיָה",
+   "en": "outside the healthy flesh"
+  },
+  {
+   "he": "הַפְּנִימִית",
+   "en": "the inner one (spot)"
+  },
+  {
+   "he": "הַחִיצוֹנָה",
+   "en": "the outer one (spot)"
+  },
+  {
+   "he": "לְהַסְגִּיר",
+   "en": "to be shut in (for a week)"
+  },
+  {
+   "he": "לְהַחְלִיט",
+   "en": "to be certified (definitely tamei)"
+  },
+  {
+   "he": "נִתְמַעֲטָה וְהָלְכָה לָהּ",
+   "en": "it shrank, or went away completely"
+  },
+  {
+   "he": "אִם מִבִּפְנִים הִיא כָלָה",
+   "en": "if it was used up from the inside"
+  },
+  {
+   "he": "בֵּין כָּךְ וּבֵין כָּךְ",
+   "en": "either way"
+  },
+  {
+   "he": "כָעֲדָשָׁה מוּבֵאת",
+   "en": "exactly the size of a lentil"
+  },
+  {
+   "he": "הַמּוֹתָר",
+   "en": "the extra (part)"
+  },
+  {
+   "he": "בֹהַק",
+   "en": "a dull white patch that is not a nega"
+  }
+ ],
+ "questions": [
+  {
+   "q": "בַּהֶרֶת כַּגְּרִיס, מִחְיָה כָּעֲדָשָׁה מַקַּפְתָּהּ, וּבַהֶרֶת חוּץ לַמִּחְיָה – מַה דִּין הַפְּנִימִית וּמַה דִּין הַחִיצוֹנָה?",
+   "a": "הַפְּנִימִית לְהַסְגִּיר, שֶׁאֵין לָהּ מִחְיָה בְּאֶמְצָעָהּ; הַחִיצוֹנָה לְהַחְלִיט, שֶׁהַמִּחְיָה בְּתוֹכָהּ.",
+   "qEn": "A gris spot, a lentil-wide ring of flesh around it, and another spot outside the flesh: what is the ruling for the inner and the outer spot?",
+   "aEn": "The inner is shut in, since it has no flesh in its middle; the outer is certified, since the flesh is inside it."
+  },
+  {
+   "q": "מָה אוֹמֵר רַבִּי יוֹסֵי, וּמַדּוּעַ?",
+   "a": "אֵין הַמִּחְיָה סִימַן טֻמְאָה לַחִיצוֹנָה, שֶׁהַבַּהֶרֶת לְתוֹכָהּ – צָרִיךְ נֶגַע מִכָּאן וְנֶגַע מִכָּאן וּמִחְיָה בָּאֶמְצַע בְּלִי הֶפְסֵק (ברטנורא). אֵין הֲלָכָה כְּמוֹתוֹ.",
+   "qEn": "What does Rabbi Yosi say, and why?",
+   "aEn": "The flesh is not a sign of tumah for the outer spot, because the inner spot is inside the flesh; we need spot, flesh, spot with nothing else inside the flesh (Bartenura). The halacha is not like him."
+  },
+  {
+   "q": "כָּלְתָה הַמִּחְיָה מִבִּפְנִים – מָה אוֹמֵר רַבָּן גַּמְלִיאֵל?",
+   "a": "סִימַן פִּשְׂיוֹן לַפְּנִימִית וּמַחְלִיטָהּ, וְהַחִיצוֹנָה טְהוֹרָה שֶׁהָלְכָה מִחְיָתָהּ.",
+   "qEn": "The flesh was used up from the inside: what does Rabban Gamliel say?",
+   "aEn": "It is a sign of spreading for the inner spot, which is certified; the outer is tahor, since its flesh is gone."
+  },
+  {
+   "q": "כָּלְתָה מִבַּחוּץ – מָה אוֹמֵר רַבָּן גַּמְלִיאֵל?",
+   "a": "הַחִיצוֹנָה טְהוֹרָה, שֶׁאֵין הַנֶּגַע פּוֹשֶׂה לְתוֹכוֹ; וְהַפְּנִימִית לְהַסְגִּיר, שֶׁעָמְדָה בְּעֵינָהּ.",
+   "qEn": "It was used up from the outside: what does Rabban Gamliel say?",
+   "aEn": "The outer is tahor, since a nega does not spread inward; the inner is shut in, since it stayed the same."
+  },
+  {
+   "q": "מָה אוֹמֵר רַבִּי עֲקִיבָא, וּכְמִי הֲלָכָה?",
+   "a": "בֵּין כָּךְ וּבֵין כָּךְ טְהוֹרָה – גַּם פִּשְׂיוֹן הַפְּנִימִית עַל הַמִּחְיָה שֶׁבְּתוֹךְ הַחִיצוֹנָה אֵינוֹ פִשְׂיוֹן. הֲלָכָה כְּרַבִּי עֲקִיבָא.",
+   "qEn": "What does Rabbi Akiva say, and whom does the halacha follow?",
+   "aEn": "Either way it is tahor: the inner spot spreading onto the flesh inside the outer spot is also not spreading. The halacha follows Rabbi Akiva."
+  },
+  {
+   "q": "הָיְתָה הַמִּחְיָה יְתֵרָה מִכָּעֲדָשָׁה – מָה אוֹמֵר רַבִּי שִׁמְעוֹן?",
+   "a": "הַמּוֹתָר סִימַן פִּשְׂיוֹן לַפְּנִימִית, וְהַחִיצוֹנָה טְמֵאָה מִשּׁוּם הַמִּחְיָה שֶׁנִּשְׁאֲרָה.",
+   "qEn": "The flesh was wider than a lentil: what does Rabbi Shimon say?",
+   "aEn": "The extra is a sign of spreading for the inner spot, and the outer is tamei because of the flesh that is left."
+  }
+ ],
+ "tf": [
+  {
+   "en": "The inner spot, with the ring of flesh around it, is certified tamei.",
+   "ok": false,
+   "why": "No — the inner is shut in; the outer is certified (6:5)."
+  },
+  {
+   "en": "Rabbi Yosi says the ring of flesh is not a sign of tumah for the outer spot.",
+   "ok": true,
+   "why": "True — the inner spot is inside the flesh (6:5)."
+  },
+  {
+   "en": "Rabban Gamliel: if the outer spot spread onto the flesh, the outer spot is certified for spreading.",
+   "ok": false,
+   "why": "No — the outer is tahor; a nega does not spread inward (6:5)."
+  },
+  {
+   "en": "The halacha follows Rabbi Akiva: tahor either way.",
+   "ok": true,
+   "why": "True — Bartenura on 6:5."
+  },
+  {
+   "en": "Rabbi Shimon: if the flesh was wider than a lentil, the outer spot stays tamei.",
+   "ok": true,
+   "why": "True — the extra is spreading for the inner (6:6)."
+  },
+  {
+   "en": "Bohak smaller than a lentil covered by the outer spot is a sign of spreading for the outer spot.",
+   "ok": false,
+   "why": "No — only for the inner spot, not the outer (6:6)."
+  }
+ ],
+ "which": [
+  {
+   "en": "A spot, a ring of flesh, and another spot outside it",
+   "m": "6:5"
+  },
+  {
+   "en": "Rabban Gamliel and Rabbi Akiva argue when the flesh is used up",
+   "m": "6:5"
+  },
+  {
+   "en": "Flesh exactly the size of a lentil",
+   "m": "6:6"
+  },
+  {
+   "en": "A patch of bohak smaller than a lentil",
+   "m": "6:6"
+  }
+ ],
+ "who": [
+  {
+   "en": "The flesh is not a sign of tumah for the outer spot, since the inner spot is inside it",
+   "who": "Rabbi Yosi"
+  },
+  {
+   "en": "Flesh used up from inside: the inner spot spread, the outer is tahor",
+   "who": "Rabban Gamliel"
+  },
+  {
+   "en": "Whether the flesh was used up from inside or outside: tahor",
+   "who": "Rabbi Akiva"
+  },
+  {
+   "en": "The outer is tahor only when the flesh was exactly a lentil; the extra is spreading for the inner",
+   "who": "Rabbi Shimon"
+  }
+ ],
+ "pics": [
+  {
+   "m": "6:5",
+   "t": "Spot, ring of flesh, spot",
+   "svg": "<svg viewBox=\"0 0 360 206\" role=\"img\" aria-label=\"Plan from above: an inner bright spot the size of a gris, a ring of healthy flesh a lentil wide around it, and an outer bright spot around the ring. Inner spot: hesger. Outer spot: certified tamei. Rabbi Yosi disagrees about the outer spot.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Spot, ring of flesh, spot (6:5)</text><rect x=\"16\" y=\"32\" width=\"140\" height=\"140\" class=\"tl\"/><rect x=\"38\" y=\"54\" width=\"96\" height=\"96\" class=\"vs\"/><rect x=\"60\" y=\"76\" width=\"52\" height=\"52\" class=\"tl\"/><text x=\"86\" y=\"47\" text-anchor=\"middle\" class=\"s\">outer spot</text><text x=\"86\" y=\"69\" text-anchor=\"middle\" class=\"s b\">flesh</text><text x=\"86\" y=\"106\" text-anchor=\"middle\" class=\"s\">inner</text><text x=\"86\" y=\"190\" text-anchor=\"middle\" class=\"s m\">seen from above</text><text x=\"172\" y=\"44\" text-anchor=\"start\" class=\"s b\">Inner spot, a gris:</text><text x=\"172\" y=\"58\" text-anchor=\"start\" class=\"s\">no flesh in its middle</text><text x=\"172\" y=\"74\" text-anchor=\"start\" class=\"r b\">hesger (shut in a week)</text><text x=\"172\" y=\"98\" text-anchor=\"start\" class=\"s b\">Ring of healthy flesh,</text><text x=\"172\" y=\"112\" text-anchor=\"start\" class=\"s\">a lentil wide</text><text x=\"172\" y=\"136\" text-anchor=\"start\" class=\"s b\">Outer spot: the flesh is</text><text x=\"172\" y=\"150\" text-anchor=\"start\" class=\"s b\">inside it</text><text x=\"172\" y=\"166\" text-anchor=\"start\" class=\"r b\">certified tamei</text><text x=\"172\" y=\"186\" text-anchor=\"start\" class=\"s m\">R. Yosi: no — the inner spot is</text><text x=\"172\" y=\"198\" text-anchor=\"start\" class=\"s m\">inside the flesh</text></svg>",
+   "cap": "An inner spot the size of a gris, a ring of healthy flesh a lentil wide around it, and an outer spot around that. The inner spot is shut in for a week, since no flesh is in its middle. The outer spot is certified tamei, since the flesh is inside it. Rabbi Yosi disagrees, but the halacha is not like him."
+  },
+  {
+   "m": "6:5",
+   "t": "The ring of flesh is covered",
+   "svg": "<svg viewBox=\"0 0 360 250\" role=\"img\" aria-label=\"Two cases where the ring of healthy flesh was covered. Left: the inner spot spread out onto it. Rabban Gamliel: the inner spot is certified because it spread, the outer is tahor. Right: the outer spot spread in onto it. Rabban Gamliel: the outer is tahor, the inner stays in hesger. Rabbi Akiva: in both cases tahor.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">The ring of flesh is covered (6:5)</text><text x=\"90\" y=\"36\" text-anchor=\"middle\" class=\"s b\">Inner spot spread out</text><text x=\"270\" y=\"36\" text-anchor=\"middle\" class=\"s b\">Outer spot spread in</text><rect x=\"35\" y=\"46\" width=\"110\" height=\"110\" class=\"tl\"/><rect x=\"52\" y=\"78\" width=\"76\" height=\"76\" class=\"sz\" stroke-dasharray=\"3 2\"/><rect x=\"69\" y=\"80\" width=\"42\" height=\"42\" class=\"sz\" stroke-dasharray=\"3 2\"/><line x1=\"69\" y1=\"101\" x2=\"51\" y2=\"101\" class=\"ar\"/><polygon points=\"45,101 52,98 52,104\" class=\"ah\"/><line x1=\"111\" y1=\"101\" x2=\"129\" y2=\"101\" class=\"ar\"/><polygon points=\"135,101 128,98 128,104\" class=\"ah\"/><rect x=\"215\" y=\"46\" width=\"110\" height=\"110\" class=\"tl\"/><rect x=\"232\" y=\"78\" width=\"76\" height=\"76\" class=\"sz\" stroke-dasharray=\"3 2\"/><rect x=\"249\" y=\"80\" width=\"42\" height=\"42\" class=\"sz\" stroke-dasharray=\"3 2\"/><line x1=\"219\" y1=\"101\" x2=\"239\" y2=\"101\" class=\"ar\"/><polygon points=\"245,101 238,98 238,104\" class=\"ah\"/><line x1=\"321\" y1=\"101\" x2=\"301\" y2=\"101\" class=\"ar\"/><polygon points=\"295,101 302,98 302,104\" class=\"ah\"/><text x=\"180\" y=\"172\" text-anchor=\"middle\" class=\"s m\">dashed = where the ring of flesh was</text><line x1=\"180\" y1=\"28\" x2=\"180\" y2=\"160\" class=\"dm\"/><line x1=\"0\" y1=\"180\" x2=\"360\" y2=\"180\" class=\"dm\"/><text x=\"4\" y=\"196\" text-anchor=\"start\" class=\"s b\">R. Gamliel:</text><text x=\"90\" y=\"212\" text-anchor=\"middle\" class=\"r s\">inner: certified (spread)</text><text x=\"90\" y=\"226\" text-anchor=\"middle\" class=\"g s\">outer: tahor</text><text x=\"270\" y=\"212\" text-anchor=\"middle\" class=\"g s\">outer: tahor (no inward spread)</text><text x=\"270\" y=\"226\" text-anchor=\"middle\" class=\"r s\">inner: still hesger</text><text x=\"180\" y=\"246\" text-anchor=\"middle\" class=\"s b\">R. Akiva: either way tahor — halacha like him</text></svg>",
+   "cap": "Rabban Gamliel: if the inner spot spread onto the flesh, the inner is certified for spreading and the outer is tahor, having lost its flesh. If the outer spot spread onto it, the outer is tahor (a nega does not spread inward) and the inner stays shut in. Rabbi Akiva says tahor either way, and the halacha is like him."
+  },
+  {
+   "m": "6:6",
+   "t": "Flesh wider than a lentil",
+   "svg": "<svg viewBox=\"0 0 360 252\" role=\"img\" aria-label=\"Rabbi Shimon: the ring of healthy flesh was wider than a lentil. Left: the inner spot spread onto the extra flesh: both spots certified, the inner because it spread and the outer because a lentil of flesh is still inside it. Right: the outer spot spread onto the extra: the outer is still certified because of the flesh, the inner stays in hesger.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">R. Shimon: flesh wider than a lentil (6:6)</text><text x=\"90\" y=\"36\" text-anchor=\"middle\" class=\"s b\">Inner spread on the extra</text><text x=\"270\" y=\"36\" text-anchor=\"middle\" class=\"s b\">Outer spread on the extra</text><rect x=\"30\" y=\"46\" width=\"120\" height=\"120\" class=\"tl\"/><rect x=\"44\" y=\"60\" width=\"92\" height=\"92\" class=\"vs\"/><rect x=\"58\" y=\"74\" width=\"64\" height=\"64\" class=\"tl\"/><rect x=\"70\" y=\"86\" width=\"40\" height=\"40\" class=\"sz\" stroke-dasharray=\"3 2\"/><rect x=\"210\" y=\"46\" width=\"120\" height=\"120\" class=\"tl\"/><rect x=\"224\" y=\"60\" width=\"92\" height=\"92\" class=\"vs\"/><rect x=\"224\" y=\"60\" width=\"92\" height=\"92\" class=\"tl\"/><rect x=\"236\" y=\"72\" width=\"68\" height=\"68\" class=\"vs\"/><rect x=\"224\" y=\"60\" width=\"92\" height=\"92\" class=\"sz\" stroke-dasharray=\"3 2\"/><rect x=\"250\" y=\"86\" width=\"40\" height=\"40\" class=\"tl\"/><line x1=\"180\" y1=\"28\" x2=\"180\" y2=\"170\" class=\"dm\"/><text x=\"180\" y=\"182\" text-anchor=\"middle\" class=\"s m\">white = flesh still a lentil wide; dashed = before it spread</text><text x=\"90\" y=\"202\" text-anchor=\"middle\" class=\"r s\">inner: certified (spread)</text><text x=\"90\" y=\"216\" text-anchor=\"middle\" class=\"r s\">outer: certified (flesh)</text><text x=\"270\" y=\"202\" text-anchor=\"middle\" class=\"r s\">outer: certified (flesh)</text><text x=\"270\" y=\"216\" text-anchor=\"middle\" class=\"r s\">inner: hesger</text><text x=\"180\" y=\"244\" text-anchor=\"middle\" class=\"s m\">Bartenura: the halacha is not like R. Shimon.</text></svg>",
+   "cap": "Rabbi Shimon: when the flesh was wider than a lentil, and a spot spreads onto only the extra, a lentil of flesh is still inside the outer spot, so the outer stays certified. If the inner spread onto the extra, the inner is certified too, for spreading; if the outer spread, the inner stays shut in. The halacha is not like Rabbi Shimon (Bartenura)."
+  },
+  {
+   "m": "6:6",
+   "t": "Bohak smaller than a lentil",
+   "svg": "<svg viewBox=\"0 0 360 234\" role=\"img\" aria-label=\"A patch of bohak, less than a lentil, next to the inner spot, with the outer spot around it. If the inner spot spreads over the bohak, that is spreading for the inner spot. If the outer spot spreads over it, it is not spreading for the outer spot.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Bohak smaller than a lentil (6:6)</text><text x=\"4\" y=\"40\" text-anchor=\"start\" class=\"s b\">The inner spot covers the bohak:</text><rect x=\"10\" y=\"46\" width=\"80\" height=\"44\" class=\"tl\"/><text x=\"50\" y=\"62\" text-anchor=\"middle\" class=\"s\">inner spot</text><rect x=\"90\" y=\"46\" width=\"26\" height=\"44\" class=\"cv\"/><text x=\"103\" y=\"104\" text-anchor=\"middle\" class=\"s m\">bohak</text><rect x=\"116\" y=\"46\" width=\"80\" height=\"44\" class=\"tl\"/><text x=\"156\" y=\"62\" text-anchor=\"middle\" class=\"s\">outer spot</text><line x1=\"70\" y1=\"78\" x2=\"104\" y2=\"78\" class=\"ar\"/><polygon points=\"110,78 103,75 103,81\" class=\"ah\"/><text x=\"208\" y=\"60\" text-anchor=\"start\" class=\"s\">spreading for the inner:</text><text x=\"208\" y=\"76\" text-anchor=\"start\" class=\"r b\">certified</text><text x=\"4\" y=\"130\" text-anchor=\"start\" class=\"s b\">The outer spot covers the bohak:</text><rect x=\"10\" y=\"136\" width=\"80\" height=\"44\" class=\"tl\"/><text x=\"50\" y=\"152\" text-anchor=\"middle\" class=\"s\">inner spot</text><rect x=\"90\" y=\"136\" width=\"26\" height=\"44\" class=\"cv\"/><text x=\"103\" y=\"194\" text-anchor=\"middle\" class=\"s m\">bohak</text><rect x=\"116\" y=\"136\" width=\"80\" height=\"44\" class=\"tl\"/><text x=\"156\" y=\"152\" text-anchor=\"middle\" class=\"s\">outer spot</text><line x1=\"136\" y1=\"168\" x2=\"102\" y2=\"168\" class=\"ar\"/><polygon points=\"96,168 103,165 103,171\" class=\"ah\"/><text x=\"208\" y=\"150\" text-anchor=\"start\" class=\"s\">not spreading for the outer:</text><text x=\"208\" y=\"166\" text-anchor=\"start\" class=\"s m\">a nega does not</text><text x=\"208\" y=\"180\" text-anchor=\"start\" class=\"s m\">spread inward</text><text x=\"180\" y=\"226\" text-anchor=\"middle\" class=\"s m\">A lentil of bohak would count as healthy flesh (Bartenura).</text></svg>",
+   "cap": "A patch of bohak, less than a lentil, lies next to the inner spot with the outer spot around it. If the inner spot spreads over it, that is spreading and the inner is certified. If the outer spot spreads over it, it is not spreading, since a nega does not spread inward."
+  }
+ ]
+}

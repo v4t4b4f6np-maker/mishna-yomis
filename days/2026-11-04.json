@@ -1,0 +1,188 @@
+{
+ "date": "2026-11-04",
+ "refs": [
+  [
+   "Ohalos",
+   15,
+   4
+  ],
+  [
+   "Ohalos",
+   15,
+   5
+  ]
+ ],
+ "title": "אהלות טו:ד–ה",
+ "summary": "A house divided by a partition of boards or curtains. If the partition is along the walls or under the ceiling beams, it protects what is behind it from tumah in the house, but tumah behind it still spreads into the house. Vessels in the partitioned space together with the tumah are tamei only if that space is a tefach wide. If the partition is a raised floor, tumah under it spreads up into the house; but when the tumah is in the house, vessels under the floor are protected only if they have a space of a cubic tefach, because the floor of a house counts as part of the house all the way down.",
+ "concepts": [
+  {
+   "he": "חֲצִיצָה",
+   "en": "Chatzitzah (a partition)",
+   "x": "Something that stands between the tumah and an object and blocks the tumah from reaching it."
+  },
+  {
+   "he": "טֶפַח עַל טֶפַח עַל רוּם טֶפַח",
+   "en": "A cubic handbreadth",
+   "x": "A space a tefach wide, long and high: the smallest space that counts as its own 'room' for the laws of ohel."
+  },
+  {
+   "he": "צָמִיד פָּתִיל",
+   "en": "A tightly sealed lid",
+   "x": "Bartenura's comparison: a sealed earthenware vessel protects what is inside from tumah outside, but not the reverse."
+  },
+  {
+   "he": "אַרְצוֹ שֶׁל בַּיִת כָּמוֹהוּ עַד הַתְּהוֹם",
+   "en": "The floor counts as the house down to the depths",
+   "x": "The ground under a house is treated as part of the house, so a small space under the floor is like being inside."
+  }
+ ],
+ "vocab": [
+  {
+   "he": "חֲצָצוֹ",
+   "en": "he partitioned it"
+  },
+  {
+   "he": "נְסָרִים",
+   "en": "boards; planks"
+  },
+  {
+   "he": "יְרִיעוֹת",
+   "en": "curtains; sheets"
+  },
+  {
+   "he": "צְדָדִים",
+   "en": "the sides"
+  },
+  {
+   "he": "קוֹרוֹת",
+   "en": "(roof) beams"
+  },
+  {
+   "he": "חֲצָץ",
+   "en": "the partitioned space"
+  },
+  {
+   "he": "אַרְצוֹ",
+   "en": "its floor"
+  },
+  {
+   "he": "רוּם",
+   "en": "height"
+  },
+  {
+   "he": "תְּהוֹם",
+   "en": "the deep; the depths"
+  },
+  {
+   "he": "וְאִם לָאו",
+   "en": "and if not"
+  }
+ ],
+ "questions": [
+  {
+   "q": "בַּיִת שֶׁחֲצָצוֹ בִנְסָרִים מִן הַצְּדָדִים, וְטֻמְאָה בַבַּיִת – מַה דִּין הַכֵּלִים שֶׁבַּחֲצָץ?",
+   "a": "טְהוֹרִים, שֶׁהַנְּסָרִים חוֹצְצִים.",
+   "qEn": "A house is partitioned with boards along the sides, and the tumah is in the house. What about the vessels behind the partition?",
+   "aEn": "They are tahor; the boards block the tumah."
+  },
+  {
+   "q": "טֻמְאָה בַחֲצָץ – מַה דִּין הַכֵּלִים שֶׁבַּבַּיִת?",
+   "a": "טְמֵאִין, דְּאֵין חֲצִיצָה לַטֻּמְאָה (ברטנורא).",
+   "qEn": "If the tumah is behind the partition, what about the vessels in the house?",
+   "aEn": "They are tamei; the partition does not hold the tumah in (Bartenura)."
+  },
+  {
+   "q": "כֵּלִים שֶׁבַּחֲצָץ יַחַד עִם הַטֻּמְאָה – מָתַי הֵם טְמֵאִים?",
+   "a": "אִם יֵשׁ שָׁם פּוֹתֵחַ טֶפַח.",
+   "qEn": "Vessels behind the partition together with the tumah: when are they tamei?",
+   "aEn": "If the space there is at least a tefach."
+  },
+  {
+   "q": "חֲצָצוֹ מֵאַרְצוֹ וְטֻמְאָה בַבַּיִת – מָתַי הַכֵּלִים שֶׁבַּחֲצָץ טְהוֹרִים?",
+   "a": "אִם יֵשׁ בִּמְקוֹמָן טֶפַח עַל טֶפַח עַל רוּם טֶפַח.",
+   "qEn": "The partition is a raised floor and the tumah is in the house. When are the vessels under it tahor?",
+   "aEn": "If their place is a cubic tefach."
+  },
+  {
+   "q": "מָה הַטַּעַם שֶׁבְּלֹא טֶפַח הֵם טְמֵאִין?",
+   "a": "שֶׁאַרְצוֹ שֶׁל בַּיִת כָּמוֹהוּ עַד הַתְּהוֹם.",
+   "qEn": "Why are they tamei without a tefach of space?",
+   "aEn": "Because the floor of the house counts as the house all the way down."
+  }
+ ],
+ "tf": [
+  {
+   "en": "Tumah in the house makes vessels behind a side partition tamei.",
+   "ok": false,
+   "why": "The partition protects them (15:4)."
+  },
+  {
+   "en": "Tumah behind the partition makes the vessels in the house tamei.",
+   "ok": true,
+   "why": "15:4: 'kelim shebabayis temeiin'."
+  },
+  {
+   "en": "Vessels under a raised floor are always protected from tumah in the house.",
+   "ok": false,
+   "why": "Only if they have a cubic tefach of space (15:5)."
+  },
+  {
+   "en": "The ground under a house is treated as part of the house.",
+   "ok": true,
+   "why": "'Artzo shel bayis kamohu ad hatehom.'"
+  }
+ ],
+ "which": [
+  {
+   "en": "A partition along the walls or under the beams",
+   "m": "15:4"
+  },
+  {
+   "en": "Vessels in the partitioned space with the tumah",
+   "m": "15:4"
+  },
+  {
+   "en": "A partition made from the floor",
+   "m": "15:5"
+  },
+  {
+   "en": "The floor of the house reaches to the depths",
+   "m": "15:5"
+  }
+ ],
+ "who": [],
+ "card": [
+  {
+   "m": "15:4",
+   "he": "חֲצָצוֹ בִנְסָרִים",
+   "pts": [
+    "Partition along the walls or under the beams: tumah in the house, behind it tahor",
+    "Tumah behind the partition: the house is tamei",
+    "Keilim behind it with the tumah: tamei only if the space is a tefach"
+   ]
+  },
+  {
+   "m": "15:5",
+   "he": "חֲצָצוֹ מֵאַרְצוֹ",
+   "pts": [
+    "Tumah under a raised floor: the house is tamei",
+    "Tumah in the house: keilim under the floor tahor only with a cubic tefach",
+    "Reason: the floor counts as the house down to the depths"
+   ]
+  }
+ ],
+ "pics": [
+  {
+   "m": "15:4",
+   "t": "A house with a partition along the wall",
+   "svg": "<svg viewBox=\"0 0 360 184\" role=\"img\" aria-label=\"Left: tumah in the house, the partition protects the vessel behind it. Right: tumah behind the partition makes the house tamei.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"85\" y=\"18\" text-anchor=\"middle\" class=\"b\">Tumah in the house</text><text x=\"275\" y=\"18\" text-anchor=\"middle\" class=\"b\">Tumah behind the partition</text><line x1=\"5\" y1=\"40\" x2=\"5\" y2=\"140\" class=\"ln\"/><line x1=\"165\" y1=\"40\" x2=\"165\" y2=\"140\" class=\"ln\"/><rect x=\"1\" y=\"34\" width=\"168\" height=\"6\" rx=\"0\" class=\"rf\"/><line x1=\"5\" y1=\"140\" x2=\"165\" y2=\"140\" class=\"ln\"/><line x1=\"123\" y1=\"40\" x2=\"123\" y2=\"140\" class=\"pt\"/><text x=\"123\" y=\"31\" text-anchor=\"middle\" class=\"m s\">partition</text><circle cx=\"45\" cy=\"134\" r=\"6\" class=\"tm\"/><path d=\"M73.0,140 L71.0,128 Q71.0,124 75.0,124 L85.0,124 Q89.0,124 89.0,128 L87.0,140 Z\" class=\"tl\"/><path d=\"M138.0,140 L136.0,128 Q136.0,124 140.0,124 L150.0,124 Q154.0,124 154.0,128 L152.0,140 Z\" class=\"th\"/><line x1=\"53\" y1=\"110\" x2=\"117\" y2=\"110\" class=\"ar\" stroke-dasharray=\"4 3\"/><polygon points=\"117.0,110.0 110.7,113.0 110.7,107.0\" class=\"ah\"/><text x=\"85\" y=\"102\" text-anchor=\"middle\" class=\"m s\">blocked</text><text x=\"80\" y=\"158\" text-anchor=\"middle\" class=\"r s\">tamei</text><text x=\"145\" y=\"158\" text-anchor=\"middle\" class=\"g s\">tahor</text><line x1=\"195\" y1=\"40\" x2=\"195\" y2=\"140\" class=\"ln\"/><line x1=\"355\" y1=\"40\" x2=\"355\" y2=\"140\" class=\"ln\"/><rect x=\"191\" y=\"34\" width=\"168\" height=\"6\" rx=\"0\" class=\"rf\"/><line x1=\"195\" y1=\"140\" x2=\"355\" y2=\"140\" class=\"ln\"/><line x1=\"313\" y1=\"40\" x2=\"313\" y2=\"140\" class=\"pt\"/><text x=\"313\" y=\"31\" text-anchor=\"middle\" class=\"m s\">partition</text><circle cx=\"323\" cy=\"134\" r=\"6\" class=\"tm\"/><path d=\"M338.0,140 L336.0,128 Q336.0,124 340.0,124 L350.0,124 Q354.0,124 354.0,128 L352.0,140 Z\" class=\"tl\"/><path d=\"M248.0,140 L246.0,128 Q246.0,124 250.0,124 L260.0,124 Q264.0,124 264.0,128 L262.0,140 Z\" class=\"tl\"/><line x1=\"307\" y1=\"110\" x2=\"265\" y2=\"110\" class=\"ar\" stroke-dasharray=\"4 3\"/><polygon points=\"265.0,110.0 271.3,107.0 271.3,113.0\" class=\"ah\"/><text x=\"285\" y=\"102\" text-anchor=\"middle\" class=\"r s\">goes out</text><text x=\"255\" y=\"158\" text-anchor=\"middle\" class=\"r s\">tamei</text><text x=\"345\" y=\"158\" text-anchor=\"middle\" class=\"r s\">tamei*</text><text x=\"275\" y=\"176\" text-anchor=\"middle\" class=\"m s\">*only if the space is a tefach</text></svg>",
+   "cap": "The boards or curtain keep the tumah of the house away from what is behind them. They do not keep tumah behind them from going out into the house. A vessel behind the partition together with the tumah is tamei only if that space is a tefach wide."
+  },
+  {
+   "m": "15:5",
+   "t": "A house with a raised floor of boards",
+   "svg": "<svg viewBox=\"0 0 360 180\" role=\"img\" aria-label=\"Left: tumah under the floor boards rises into the house. Right: tumah in the house; a vessel under the boards with a cubic tefach of space is tahor, without it tamei.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"85\" y=\"18\" text-anchor=\"middle\" class=\"b\">Tumah under the boards</text><text x=\"275\" y=\"18\" text-anchor=\"middle\" class=\"b\">Tumah in the house</text><line x1=\"5\" y1=\"40\" x2=\"5\" y2=\"140\" class=\"ln\"/><line x1=\"165\" y1=\"40\" x2=\"165\" y2=\"140\" class=\"ln\"/><rect x=\"1\" y=\"34\" width=\"168\" height=\"6\" rx=\"0\" class=\"rf\"/><line x1=\"5\" y1=\"140\" x2=\"165\" y2=\"140\" class=\"ln\"/><rect x=\"5\" y=\"114\" width=\"160\" height=\"5\" rx=\"0\" class=\"oh\"/><circle cx=\"50\" cy=\"133\" r=\"6\" class=\"tm\"/><path d=\"M108.0,114 L106.0,102 Q106.0,98 110.0,98 L120.0,98 Q124.0,98 124.0,102 L122.0,114 Z\" class=\"tl\"/><line x1=\"50\" y1=\"126\" x2=\"50\" y2=\"72\" class=\"ar\" stroke-dasharray=\"4 3\"/><polygon points=\"50.0,72.0 53.0,78.3 47.0,78.3\" class=\"ah\"/><text x=\"57\" y=\"80\" text-anchor=\"start\" class=\"r s\">rises into the house</text><text x=\"115\" y=\"158\" text-anchor=\"middle\" class=\"r s\">tamei</text><text x=\"27\" y=\"158\" text-anchor=\"middle\" class=\"m s\">boards</text><line x1=\"195\" y1=\"40\" x2=\"195\" y2=\"140\" class=\"ln\"/><line x1=\"355\" y1=\"40\" x2=\"355\" y2=\"140\" class=\"ln\"/><rect x=\"191\" y=\"34\" width=\"168\" height=\"6\" rx=\"0\" class=\"rf\"/><line x1=\"195\" y1=\"140\" x2=\"355\" y2=\"140\" class=\"ln\"/><rect x=\"195\" y=\"114\" width=\"160\" height=\"5\" rx=\"0\" class=\"oh\"/><circle cx=\"240\" cy=\"107\" r=\"6\" class=\"tm\"/><path d=\"M238.0,140 L236.0,128 Q236.0,124 240.0,124 L250.0,124 Q254.0,124 254.0,128 L252.0,140 Z\" class=\"th\"/><path d=\"M310.0,140 L308.0,134 Q308.0,130 312.0,130 L318.0,130 Q322.0,130 322.0,134 L320.0,140 Z\" class=\"tl\"/><text x=\"245\" y=\"158\" text-anchor=\"middle\" class=\"g s\">tahor</text><text x=\"245\" y=\"171\" text-anchor=\"middle\" class=\"g s\">tefach³ space</text><text x=\"315\" y=\"158\" text-anchor=\"middle\" class=\"r s\">tamei</text><text x=\"315\" y=\"171\" text-anchor=\"middle\" class=\"r s\">less space</text></svg>",
+   "cap": "Tumah under the boards goes up into the house. When the tumah is in the house, a vessel under the boards is safe only in a space a tefach wide, long and high, because the floor of a house counts as the house all the way down."
+  }
+ ]
+}

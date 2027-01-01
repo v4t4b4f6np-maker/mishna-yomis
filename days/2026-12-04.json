@@ -1,0 +1,235 @@
+{
+ "date": "2026-12-04",
+ "refs": [
+  [
+   "Negaim",
+   5,
+   4
+  ],
+  [
+   "Negaim",
+   5,
+   5
+  ]
+ ],
+ "title": "נגעים פרק ה׳, משניות ד׳–ה׳",
+ "summary": "These two mishnayos give a rule for doubts in negaim: before a person has been declared tamei, a doubt is tahor; once he has been declared tamei, a doubt is tamei. Mishna 4: two bright spots, one the size of a gris and one the size of a sela, are quarantined. At the end of the week each one is a sela, so one of them spread, but we do not know which. Whether both spots are on one man or on two men, he is tahor, because the Torah says the kohen declares tamei only a nega that is certain (Bartenura). Rabbi Akiva says that on one man he is tamei (either way he has a spot that spread), and on two men both are tahor; the halacha is not like Rabbi Akiva. Mishna 5: the same start, but at the end of the week each spot is a sela and a bit more, so both spread and both men are tamei. Even if both shrink back to a sela (so one of them should now be tahor, but we do not know which), both stay tamei, since the kohen declares tahor only when it is certain; only when both go back to a gris are both tahor.",
+ "card": [
+  {
+   "m": "5:4",
+   "he": "כָּל סְפֵק נְגָעִים בַּתְּחִלָּה · כַּגְּרִיס וְכַסֶּלַע",
+   "pts": [
+    "Before declared tamei, a doubt in negaim is tahor",
+    "Gris and sela quarantined; both a sela at week's end: which spread? Tahor",
+    "Same whether on one man or two men",
+    "R' Akiva: one man tamei, two men tahor (halacha not like him)"
+   ]
+  },
+  {
+   "m": "5:5",
+   "he": "מִשֶּׁנִּזְקַק לְטֻמְאָה · כַּסֶּלַע וָעוֹד",
+   "pts": [
+    "After declared tamei, a doubt is tamei",
+    "Both a sela and more at week's end: both spread, both tamei",
+    "Shrank back to a sela each: still both tamei",
+    "Only when both go back to a gris: tahor"
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "he": "נִזְקַק לְטֻמְאָה",
+   "en": "Established as tamei",
+   "x": "Once the kohen has declared a person tamei because of his nega. Before that, a doubt is tahor (5:4); after it, a doubt is tamei (5:5)."
+  },
+  {
+   "he": "גְּרִיס וְסֶלַע",
+   "en": "A gris and a sela",
+   "x": "A gris (a split bean) is the smallest size of a nega. A sela is a coin, much bigger. A spot that grew from a gris to a sela has spread."
+  },
+  {
+   "he": "פִּשְׂיוֹן",
+   "en": "Spreading",
+   "x": "If a quarantined spot grows by the end of the week, it spread and the person is declared tamei. A spot that stays the same needs a second week of quarantine (Bartenura on 5:4)."
+  },
+  {
+   "he": "וַדַּאי וְסָפֵק",
+   "en": "Certain and doubtful",
+   "x": "Bartenura learns from the verses that the kohen declares tamei only a nega that is certain, and declares tahor only one that is certain. So the status before the doubt stays."
+  }
+ ],
+ "vocab": [
+  {
+   "he": "בַּתְּחִלָּה",
+   "en": "at the beginning (before being declared tamei)"
+  },
+  {
+   "he": "עַד שֶׁלֹּא נִזְקַק לְטֻמְאָה",
+   "en": "before he was established as tamei"
+  },
+  {
+   "he": "מִשֶּׁנִּזְקַק לְטֻמְאָה",
+   "en": "once he was established as tamei"
+  },
+  {
+   "he": "סְפֵקוֹ טָמֵא",
+   "en": "its doubt is tamei"
+  },
+  {
+   "he": "שְׁנַיִם שֶׁבָּאוּ אֵצֶל כֹּהֵן",
+   "en": "two who came to a kohen"
+  },
+  {
+   "he": "בָּזֶה ... וּבָזֶה",
+   "en": "in this one ... and in that one"
+  },
+  {
+   "he": "כַּגְּרִיס",
+   "en": "the size of a gris (a split bean)"
+  },
+  {
+   "he": "כַּסֶּלַע",
+   "en": "the size of a sela coin"
+  },
+  {
+   "he": "וְאֵינוֹ יָדוּעַ בְּאֵיזֶה מֵהֶן פָּשָׂה",
+   "en": "and it is not known in which of them it spread"
+  },
+  {
+   "he": "כַּסֶּלַע וָעוֹד",
+   "en": "a sela and a bit more"
+  },
+  {
+   "he": "אַף עַל פִּי שֶׁחָזְרוּ",
+   "en": "even though they went back"
+  },
+  {
+   "he": "עַד שֶׁיַּחְזְרוּ",
+   "en": "until they go back"
+  }
+ ],
+ "questions": [
+  {
+   "q": "מָה הַכְּלָל בִּסְפֵק נְגָעִים לִפְנֵי וְאַחֲרֵי שֶׁנִּזְקַק לְטֻמְאָה?",
+   "a": "בַּתְּחִלָּה סְפֵקוֹ טָהוֹר; מִשֶּׁנִּזְקַק לְטֻמְאָה סְפֵקוֹ טָמֵא.",
+   "qEn": "What is the rule for a doubt in negaim before and after he was established as tamei?",
+   "aEn": "At the beginning a doubt is tahor; once he was established as tamei, a doubt is tamei."
+  },
+  {
+   "q": "בָּזֶה כַּגְּרִיס וּבָזֶה כַּסֶּלַע, וּבְסוֹף שָׁבוּעַ שְׁנֵיהֶם כַּסֶּלַע – מַה הַסָּפֵק וּמַה הַדִּין?",
+   "a": "אֵינוֹ יָדוּעַ בְּאֵיזֶה מֵהֶן פָּשָׂה; טָהוֹר, בֵּין בְּאִישׁ אֶחָד בֵּין בִּשְׁנֵי אֲנָשִׁים.",
+   "qEn": "One spot is a gris and one a sela, and at the end of the week both are a sela: what is the doubt and what is the ruling?",
+   "aEn": "We do not know which one spread. Tahor, whether on one man or on two men."
+  },
+  {
+   "q": "בְּאִישׁ אֶחָד, הֲרֵי מַה נַּפְשָׁךְ יֵשׁ בּוֹ בַהֶרֶת שֶׁפָּשְׂתָה – לָמָּה טָהוֹר?",
+   "a": "שֶׁאֵינוֹ יוֹדֵעַ עַל אֵיזֶה נֶגַע מַחְלִיט, וְהַכֹּהֵן מְטַמֵּא רַק נֶגַע וַדַּאי (ברטנורא).",
+   "qEn": "On one man, either way he has a spot that spread: why is he tahor?",
+   "aEn": "Because the kohen does not know which nega to declare tamei, and he declares tamei only a certain nega (Bartenura)."
+  },
+  {
+   "q": "מָה אוֹמֵר רַבִּי עֲקִיבָא?",
+   "a": "בְּאִישׁ אֶחָד טָמֵא, וּבִשְׁנֵי אֲנָשִׁים טָהוֹר; וְאֵין הֲלָכָה כְּמוֹתוֹ.",
+   "qEn": "What does Rabbi Akiva say?",
+   "aEn": "On one man, tamei; on two men, tahor. The halacha is not like him."
+  },
+  {
+   "q": "בְּסוֹף שָׁבוּעַ בָּזֶה כַּסֶּלַע וָעוֹד וּבָזֶה כַּסֶּלַע וָעוֹד – מָה הַדִּין?",
+   "a": "שְׁנֵיהֶן טְמֵאִין, שֶׁבִּשְׁנֵיהֶם פָּשָׂה.",
+   "qEn": "At the end of the week each is a sela and a bit more: what is the ruling?",
+   "aEn": "Both are tamei, because both spread."
+  },
+  {
+   "q": "חָזְרוּ לִהְיוֹת כַּסֶּלַע וְכַסֶּלַע – לָמָּה עֲדַיִן טְמֵאִין, וְעַד מָתַי?",
+   "a": "שֶׁהַכֹּהֵן מְטַהֵר רַק אֶת הַוַּדַּאי; עַד שֶׁיַּחְזְרוּ לִהְיוֹת כַּגְּרִיס.",
+   "qEn": "They went back to a sela each: why are they still tamei, and until when?",
+   "aEn": "Because the kohen declares tahor only what is certain. Until both go back to a gris (Bartenura)."
+  }
+ ],
+ "tf": [
+  {
+   "en": "Before a person is declared tamei, a doubt in negaim is tahor.",
+   "ok": true,
+   "why": "True — 'bat'chila tahor' (5:4)."
+  },
+  {
+   "en": "A gris and a sela are both a sela at week's end, on one man: the Tanna Kamma says tamei.",
+   "ok": false,
+   "why": "No — tahor, whether one man or two; Rabbi Akiva says one man is tamei (5:4)."
+  },
+  {
+   "en": "Rabbi Akiva agrees that with two men, both are tahor.",
+   "ok": true,
+   "why": "True — he differs only about one man (5:4)."
+  },
+  {
+   "en": "Each spot became a sela and a bit more: both are tamei.",
+   "ok": true,
+   "why": "True — both spread (5:5)."
+  },
+  {
+   "en": "Once the spots shrink back to a sela each, both are tahor.",
+   "ok": false,
+   "why": "No — both stay tamei until they go back to a gris (5:5)."
+  },
+  {
+   "en": "The halacha follows Rabbi Akiva in 5:4.",
+   "ok": false,
+   "why": "No — Bartenura says the halacha is not like Rabbi Akiva (5:4)."
+  }
+ ],
+ "which": [
+  {
+   "en": "Both spots end the week exactly a sela; we do not know which spread",
+   "m": "5:4"
+  },
+  {
+   "en": "Rabbi Akiva: one man tamei, two men tahor",
+   "m": "5:4"
+  },
+  {
+   "en": "Both spots end the week a sela and a bit more",
+   "m": "5:5"
+  },
+  {
+   "en": "Tamei until they go back to a gris",
+   "m": "5:5"
+  }
+ ],
+ "who": [
+  {
+   "en": "Not known which spot spread: tahor, whether on one man or two men",
+   "who": "the Tanna Kamma"
+  },
+  {
+   "en": "Not known which spot spread: on one man tamei, on two men tahor",
+   "who": "Rabbi Akiva"
+  }
+ ],
+ "pics": [
+  {
+   "m": "5:4",
+   "t": "A gris and a sela: which one spread?",
+   "svg": "<svg viewBox=\"0 0 360 236\" role=\"img\" aria-label=\"Start of the week: one bright spot the size of a gris and one the size of a sela, both quarantined. End of the week: both are the size of a sela. One of them spread, but we do not know which. Whether in one man or two men: tahor. Rabbi Akiva: in one man tamei, in two men tahor.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Which one spread? (5:4)</text><text x=\"90\" y=\"38\" text-anchor=\"middle\" class=\"s b\">Start: quarantined</text><rect x=\"39\" y=\"59\" width=\"22\" height=\"22\" rx=\"4\" class=\"tl\"/><text x=\"50\" y=\"102\" text-anchor=\"middle\" class=\"s\">gris</text><ellipse cx=\"125\" cy=\"70\" rx=\"30\" ry=\"18\" class=\"tl\"/><text x=\"125\" y=\"102\" text-anchor=\"middle\" class=\"s\">sela</text><line x1=\"168\" y1=\"70\" x2=\"192\" y2=\"70\" class=\"ar2\"/><polygon points=\"196,70 189,67 189,73\" class=\"ah2\"/><text x=\"182\" y=\"60\" text-anchor=\"middle\" class=\"s m\">week</text><text x=\"280\" y=\"38\" text-anchor=\"middle\" class=\"s b\">End of week</text><ellipse cx=\"240\" cy=\"70\" rx=\"30\" ry=\"18\" class=\"tl\"/><text x=\"240\" y=\"75\" text-anchor=\"middle\" class=\"b\">?</text><text x=\"240\" y=\"102\" text-anchor=\"middle\" class=\"s\">sela</text><ellipse cx=\"320\" cy=\"70\" rx=\"30\" ry=\"18\" class=\"tl\"/><text x=\"320\" y=\"75\" text-anchor=\"middle\" class=\"b\">?</text><text x=\"320\" y=\"102\" text-anchor=\"middle\" class=\"s\">sela</text><text x=\"180\" y=\"124\" text-anchor=\"middle\" class=\"s m\">One of them spread, but we do not know which.</text><line x1=\"0\" y1=\"136\" x2=\"360\" y2=\"136\" class=\"dm\"/><line x1=\"180\" y1=\"144\" x2=\"180\" y2=\"204\" class=\"dm\"/><text x=\"90\" y=\"158\" text-anchor=\"middle\" class=\"s b\">Tanna Kamma</text><text x=\"94\" y=\"176\" text-anchor=\"end\" class=\"s\">one man:</text><text x=\"100\" y=\"176\" class=\"g b\">tahor</text><text x=\"94\" y=\"194\" text-anchor=\"end\" class=\"s\">two men:</text><text x=\"100\" y=\"194\" class=\"g b\">tahor</text><text x=\"270\" y=\"158\" text-anchor=\"middle\" class=\"s b\">Rabbi Akiva</text><text x=\"274\" y=\"176\" text-anchor=\"end\" class=\"s\">one man:</text><text x=\"280\" y=\"176\" class=\"r b\">tamei</text><text x=\"274\" y=\"194\" text-anchor=\"end\" class=\"s\">two men:</text><text x=\"280\" y=\"194\" class=\"g b\">tahor</text><text x=\"180\" y=\"226\" text-anchor=\"middle\" class=\"s m\">Halacha: tahor, not like Rabbi Akiva (Bartenura).</text></svg>",
+   "cap": "A gris spot and a sela spot are quarantined, and at the end of the week both are a sela. One of them spread, but we do not know which. The Tanna Kamma says tahor, whether on one man or two; Rabbi Akiva says one man is tamei. The halacha is tahor."
+  },
+  {
+   "m": "5:4",
+   "t": "Why the doubt is tahor",
+   "svg": "<svg viewBox=\"0 0 360 206\" role=\"img\" aria-label=\"Chart of the reasons. One man: either way one of his spots spread, but the kohen does not know which spot to declare tamei, so he is tahor. Two men: one needs a second week of quarantine and the other should be declared tamei, but since we do not know which, both are tahor.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Why tahor? (5:4, Bartenura)</text><rect x=\"0\" y=\"24\" width=\"360\" height=\"24\" class=\"cv\"/><text x=\"6\" y=\"40\" class=\"s b\">Case</text><text x=\"104\" y=\"40\" class=\"s b\">What we know</text><text x=\"6\" y=\"70\" class=\"s b\">Both spots</text><text x=\"6\" y=\"84\" class=\"s b\">on one man</text><text x=\"104\" y=\"66\" class=\"s\">Either way he has a spot that spread,</text><text x=\"104\" y=\"80\" class=\"s\">but which spot do we declare tamei?</text><text x=\"104\" y=\"96\" class=\"g b\">tahor</text><line x1=\"0\" y1=\"106\" x2=\"360\" y2=\"106\" class=\"dm\"/><text x=\"6\" y=\"128\" class=\"s b\">One spot on</text><text x=\"6\" y=\"142\" class=\"s b\">each of two men</text><text x=\"104\" y=\"124\" class=\"s\">One needs a 2nd week of quarantine,</text><text x=\"104\" y=\"138\" class=\"s\">one should be declared tamei: who?</text><text x=\"104\" y=\"154\" class=\"g b\">both tahor</text><line x1=\"0\" y1=\"164\" x2=\"360\" y2=\"164\" class=\"dm\"/><line x1=\"98\" y1=\"24\" x2=\"98\" y2=\"164\" class=\"dm\"/><text x=\"180\" y=\"182\" text-anchor=\"middle\" class=\"s m\">“The kohen shall declare him tamei”: only a nega</text><text x=\"180\" y=\"198\" text-anchor=\"middle\" class=\"s m\">that is certain, not one in doubt.</text></svg>",
+   "cap": "Bartenura: the kohen may declare tamei only a nega that is certain. On one man we do not know which spot to declare; on two men we do not know who needs a second week and who is tamei. So it is tahor."
+  },
+  {
+   "m": "5:5",
+   "t": "Both grew past a sela",
+   "svg": "<svg viewBox=\"0 0 360 214\" role=\"img\" aria-label=\"Timeline: at the start, a gris and a sela, both quarantined. End of the week: each is a sela and a bit more, so both spread and both are tamei. Then they went back to a sela each: both are still tamei. Only when they go back to a gris are both tahor.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Once tamei, a doubt stays tamei (5:5)</text><text x=\"48\" y=\"38\" text-anchor=\"middle\" class=\"s b\">1. Start</text><text x=\"48\" y=\"51\" text-anchor=\"middle\" class=\"s m\">quarantined</text><rect x=\"37\" y=\"65\" width=\"22\" height=\"22\" rx=\"4\" class=\"tl\"/><ellipse cx=\"48\" cy=\"126\" rx=\"30\" ry=\"18\" class=\"tl\"/><text x=\"48\" y=\"168\" text-anchor=\"middle\" class=\"s b\"></text><line x1=\"84\" y1=\"100\" x2=\"96\" y2=\"100\" class=\"ar2\"/><polygon points=\"100,100 93,97 93,103\" class=\"ah2\"/><text x=\"136\" y=\"38\" text-anchor=\"middle\" class=\"s b\">2. Week’s end</text><text x=\"136\" y=\"51\" text-anchor=\"middle\" class=\"s m\">sela + more</text><ellipse cx=\"136\" cy=\"76\" rx=\"38\" ry=\"22\" class=\"tl\"/><ellipse cx=\"136\" cy=\"126\" rx=\"38\" ry=\"22\" class=\"tl\"/><text x=\"136\" y=\"168\" text-anchor=\"middle\" class=\"r b\">both tamei</text><line x1=\"178\" y1=\"100\" x2=\"188\" y2=\"100\" class=\"ar2\"/><polygon points=\"192,100 185,97 185,103\" class=\"ah2\"/><text x=\"226\" y=\"38\" text-anchor=\"middle\" class=\"s b\">3. Back to</text><text x=\"226\" y=\"51\" text-anchor=\"middle\" class=\"s m\">a sela each</text><ellipse cx=\"226\" cy=\"76\" rx=\"30\" ry=\"18\" class=\"tl\"/><ellipse cx=\"226\" cy=\"126\" rx=\"30\" ry=\"18\" class=\"tl\"/><text x=\"226\" y=\"168\" text-anchor=\"middle\" class=\"r b\">still tamei</text><line x1=\"264\" y1=\"100\" x2=\"276\" y2=\"100\" class=\"ar2\"/><polygon points=\"280,100 273,97 273,103\" class=\"ah2\"/><text x=\"318\" y=\"38\" text-anchor=\"middle\" class=\"s b\">4. Back to</text><text x=\"318\" y=\"51\" text-anchor=\"middle\" class=\"s m\">a gris each</text><rect x=\"307\" y=\"65\" width=\"22\" height=\"22\" rx=\"4\" class=\"tl\"/><rect x=\"307\" y=\"115\" width=\"22\" height=\"22\" rx=\"4\" class=\"tl\"/><text x=\"318\" y=\"168\" text-anchor=\"middle\" class=\"g b\">both tahor</text><text x=\"180\" y=\"198\" text-anchor=\"middle\" class=\"s m\">At step 3 one is really tahor, but we do not know which.</text></svg>",
+   "cap": "This time each spot grew to a sela and a bit more, so both spread and both are tamei. Even if they shrink back to a sela each, both stay tamei, since a doubt after being declared tamei is tamei. Only when both go back to a gris are they tahor."
+  },
+  {
+   "m": "5:5",
+   "t": "5:4 and 5:5 side by side",
+   "svg": "<svg viewBox=\"0 0 360 178\" role=\"img\" aria-label=\"Comparison: in 5:4, at the end of the week each is exactly a sela, before any tumah, so the doubt is tahor. In 5:5, each is a sela and a bit more, both are tamei, and afterwards a doubt is tamei until both go back to a gris.\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"38\" class=\"cv\"/><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">5:4</text><text x=\"180\" y=\"31\" text-anchor=\"middle\" class=\"s\">each a sela</text><text x=\"296\" y=\"16\" text-anchor=\"middle\" class=\"b\">5:5</text><text x=\"296\" y=\"31\" text-anchor=\"middle\" class=\"s\">each a sela + more</text><text x=\"6\" y=\"58\" class=\"s b\">Declared tamei</text><text x=\"6\" y=\"72\" class=\"s b\">before the doubt?</text><text x=\"180\" y=\"64\" text-anchor=\"middle\" class=\"s\">No</text><text x=\"296\" y=\"64\" text-anchor=\"middle\" class=\"s\">Yes, both spread</text><line x1=\"0\" y1=\"84\" x2=\"360\" y2=\"84\" class=\"dm\"/><text x=\"6\" y=\"104\" class=\"s b\">A doubt is…</text><text x=\"180\" y=\"104\" text-anchor=\"middle\" class=\"g b\">tahor</text><text x=\"296\" y=\"104\" text-anchor=\"middle\" class=\"r b\">tamei</text><line x1=\"0\" y1=\"116\" x2=\"360\" y2=\"116\" class=\"dm\"/><text x=\"6\" y=\"136\" class=\"s b\">Verse</text><text x=\"180\" y=\"132\" text-anchor=\"middle\" class=\"s\">“declare him tamei”:</text><text x=\"180\" y=\"146\" text-anchor=\"middle\" class=\"s\">only if certain</text><text x=\"296\" y=\"132\" text-anchor=\"middle\" class=\"s\">“declare him tahor”:</text><text x=\"296\" y=\"146\" text-anchor=\"middle\" class=\"s\">only if certain</text><line x1=\"0\" y1=\"158\" x2=\"360\" y2=\"158\" class=\"dm\"/><line x1=\"120\" y1=\"0\" x2=\"120\" y2=\"158\" class=\"dm\"/><line x1=\"240\" y1=\"0\" x2=\"240\" y2=\"158\" class=\"dm\"/><text x=\"180\" y=\"174\" text-anchor=\"middle\" class=\"s m\">Gris = a split bean; sela = a coin, much bigger.</text></svg>",
+   "cap": "In 5:4 nobody was declared tamei yet, so the doubt is tahor. In 5:5 both were declared tamei first, so a later doubt stays tamei. Bartenura: the kohen declares tamei, and declares tahor, only what is certain."
+  }
+ ]
+}

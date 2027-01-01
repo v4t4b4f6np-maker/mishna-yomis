@@ -1,0 +1,232 @@
+{
+ "date": "2026-11-21",
+ "refs": [
+  [
+   "Negaim",
+   2,
+   2
+  ],
+  [
+   "Negaim",
+   2,
+   3
+  ]
+ ],
+ "title": "נגעים פרק ב׳, משניות ב׳–ג׳",
+ "summary": "These two mishnayos are about how and when the kohen looks at a nega. Mishna 2 says he must look in good, normal daylight: not in the early morning or evening, not inside a house and not on a cloudy day, because then a dull white spot looks bright; and not at noon, because then a bright white spot looks dull. Rabbi Meir allows the 3rd, 4th, 5th, 7th, 8th and 9th hours of the day; Rabbi Yehuda allows only the 4th, 5th, 8th and 9th, and Bartenura says the halacha follows Rabbi Yehuda. Mishna 3 says a kohen who is blind in one eye or whose eyesight is dim may not look at negaim, because the Torah says 'all that the kohen's eyes see.' And if a house with a nega is dark, one may not open new windows to see the nega; Bartenura learns from 'like a nega it appears to me' — to me, and not by my lamp.",
+ "card": [
+  {
+   "m": "2:2",
+   "he": "שַׁחֲרִית · צָהֳרַיִם · יוֹם הַמְעֻנָּן",
+   "pts": [
+    "No looking early morning, evening, in a house or cloudy day: dull looks bright",
+    "No looking at noon: bright looks dull",
+    "R' Meir: hours 3,4,5,7,8,9; R' Yehuda: 4,5,8,9 (halacha)"
+   ]
+  },
+  {
+   "m": "2:3",
+   "he": "כֹּהֵן סוּמָא · בַּיִת הָאָפֵל",
+   "pts": [
+    "Kohen blind in one eye or with dim sight may not look at negaim",
+    "Source: 'lechol mar'eh einei hakohen'",
+    "Dark house: no opening windows to see its nega (not by lamp — Bartenura)"
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "he": "נֶגַע",
+   "en": "Nega (a mark of tzaraas)",
+   "x": "A white spot on skin (or on a garment or house) that the kohen must look at and judge whether it is tamei. These mishnayos teach the conditions for looking."
+  },
+  {
+   "he": "עַזָּה וְכֵהָה",
+   "en": "Bright and dull white",
+   "x": "A nega's shade of white matters for its ruling. In poor light a dull spot looks bright, and in the strong noon light a bright spot looks dull, so the kohen may not look then."
+  },
+  {
+   "he": "לְכָל מַרְאֵה עֵינֵי הַכֹּהֵן",
+   "en": "All that the kohen's eyes see",
+   "x": "The verse (Vayikra 13) that requires a kohen with full eyesight. Bartenura learns from it that a day lacking light is also unfit for looking, just as a kohen lacking the light of his eyes is."
+  },
+  {
+   "he": "שָׁעוֹת הַיּוֹם",
+   "en": "Hours of the day",
+   "x": "The day is counted in twelve hours. Rabbi Meir allows looking in hours 3–5 and 7–9; Rabbi Yehuda only in 4–5 and 8–9, and the halacha follows Rabbi Yehuda (Bartenura)."
+  },
+  {
+   "he": "כְּנֶגַע נִרְאָה לִי",
+   "en": "'Like a nega it appears to me'",
+   "x": "The words of the owner of a house with a nega (Vayikra 14). Bartenura: 'to me' — and not to my lamp; from here a dark house may not get new windows to see the nega."
+  }
+ ],
+ "vocab": [
+  {
+   "he": "שַּׁחֲרִית",
+   "en": "early morning"
+  },
+  {
+   "he": "בֵּין הָעַרְבַּיִם",
+   "en": "towards evening"
+  },
+  {
+   "he": "הַיּוֹם הַמְעֻנָּן",
+   "en": "a cloudy day"
+  },
+  {
+   "he": "הַכֵּהָה",
+   "en": "the dull (dim) one"
+  },
+  {
+   "he": "עַזָּה",
+   "en": "bright, strong (white)"
+  },
+  {
+   "he": "צָּהֳרַיִם",
+   "en": "noon"
+  },
+  {
+   "he": "אֵימָתַי",
+   "en": "when?"
+  },
+  {
+   "he": "הַסּוּמָא בְאַחַת מֵעֵינָיו",
+   "en": "blind in one of his eyes"
+  },
+  {
+   "he": "כָּהָה מְאוֹר עֵינָיו",
+   "en": "the light of his eyes grew dim (weak eyesight)"
+  },
+  {
+   "he": "בַּיִת הָאָפֵל",
+   "en": "a dark house"
+  },
+  {
+   "he": "פּוֹתְחִין",
+   "en": "(they) open"
+  },
+  {
+   "he": "חַלּוֹנוֹת",
+   "en": "windows"
+  }
+ ],
+ "questions": [
+  {
+   "q": "לָמָּה אֵין רוֹאִין נְגָעִים בַּשַּׁחֲרִית, בַּבַּיִת אוֹ בַּיּוֹם הַמְעֻנָּן?",
+   "a": "שֶׁהַכֵּהָה נִרְאֵית עַזָּה.",
+   "qEn": "Why are negaim not inspected in the early morning, in a house or on a cloudy day?",
+   "aEn": "Because a dull spot looks bright."
+  },
+  {
+   "q": "לָמָּה אֵין רוֹאִין נְגָעִים בַּצָּהֳרַיִם?",
+   "a": "שֶׁהָעַזָּה נִרְאֵית כֵּהָה.",
+   "qEn": "Why are negaim not inspected at noon?",
+   "aEn": "Because a bright spot looks dull."
+  },
+  {
+   "q": "בְּאֵילוּ שָׁעוֹת רוֹאִין לְפִי רַבִּי מֵאִיר, וּלְפִי רַבִּי יְהוּדָה?",
+   "a": "רַבִּי מֵאִיר: ג׳, ד׳, ה׳, ז׳, ח׳, ט׳. רַבִּי יְהוּדָה: ד׳, ה׳, ח׳, ט׳ – וַהֲלָכָה כְּמוֹתוֹ.",
+   "qEn": "In which hours may one inspect according to Rabbi Meir, and according to Rabbi Yehuda?",
+   "aEn": "Rabbi Meir: 3, 4, 5, 7, 8, 9. Rabbi Yehuda: 4, 5, 8, 9 — and the halacha follows him."
+  },
+  {
+   "q": "מַה לּוֹמְדִים מִ״לְּכָל מַרְאֵה עֵינֵי הַכֹּהֵן״?",
+   "a": "שֶׁכֹּהֵן סוּמָא בְאַחַת מֵעֵינָיו אוֹ שֶׁכָּהָה מְאוֹר עֵינָיו לֹא יִרְאֶה; וְכֵן יוֹם שֶׁחָסֵר מְאוֹרוֹ (ברטנורא).",
+   "qEn": "What do we learn from 'all that the kohen's eyes see'?",
+   "aEn": "A kohen blind in one eye or with dim sight may not inspect; and likewise not on a day lacking light (Bartenura)."
+  },
+  {
+   "q": "בַּיִת אָפֵל שֶׁיֵּשׁ בּוֹ נֶגַע – מַה הַדִּין?",
+   "a": "אֵין פּוֹתְחִין בּוֹ חַלּוֹנוֹת לִרְאוֹת אֶת נִגְעוֹ.",
+   "qEn": "A dark house that has a nega — what is the law?",
+   "aEn": "One may not open windows in it to see its nega."
+  },
+  {
+   "q": "מֵאֵיזֶה פָּסוּק לוֹמֵד הַבַּרְטְנוּרָא אֶת דִּין בַּיִת אָפֵל?",
+   "a": "״כְּנֶגַע נִרְאָה לִי״ – לִי וְלֹא לְנֵרִי.",
+   "qEn": "From which verse does Bartenura learn the law of a dark house?",
+   "aEn": "'Like a nega it appears to me' — to me, and not to my lamp."
+  }
+ ],
+ "tf": [
+  {
+   "en": "Negaim may be inspected at noon, when the light is strongest.",
+   "ok": false,
+   "why": "No — at noon a bright spot looks dull (2:2)."
+  },
+  {
+   "en": "On a cloudy day a dull spot looks bright.",
+   "ok": true,
+   "why": "True — so one does not inspect on a cloudy day (2:2)."
+  },
+  {
+   "en": "Rabbi Yehuda allows more hours for inspecting than Rabbi Meir.",
+   "ok": false,
+   "why": "Fewer: R' Yehuda only 4, 5, 8, 9; R' Meir also 3 and 7 (2:2)."
+  },
+  {
+   "en": "A kohen blind in one eye may not inspect negaim.",
+   "ok": true,
+   "why": "True — 'all that the kohen's eyes see' (2:3)."
+  },
+  {
+   "en": "If a house with a nega is dark, one opens a window so the kohen can see it.",
+   "ok": false,
+   "why": "No — one may not open windows to see its nega (2:3)."
+  },
+  {
+   "en": "The halacha follows Rabbi Yehuda about the hours.",
+   "ok": true,
+   "why": "True — Bartenura on 2:2."
+  }
+ ],
+ "which": [
+  {
+   "en": "Not on a cloudy day",
+   "m": "2:2"
+  },
+  {
+   "en": "Inspecting in the fourth, fifth, eighth or ninth hour",
+   "m": "2:2"
+  },
+  {
+   "en": "A kohen whose eyesight has grown dim",
+   "m": "2:3"
+  },
+  {
+   "en": "No new windows in a dark house",
+   "m": "2:3"
+  }
+ ],
+ "who": [
+  {
+   "en": "Negaim may be inspected in the 3rd, 4th, 5th, 7th, 8th or 9th hour",
+   "who": "Rabbi Meir"
+  },
+  {
+   "en": "Negaim may be inspected only in the 4th, 5th, 8th or 9th hour",
+   "who": "Rabbi Yehuda"
+  }
+ ],
+ "pics": [
+  {
+   "m": "2:2",
+   "t": "The hours for looking at a nega",
+   "svg": "<svg viewBox=\"0 0 360 200\" role=\"img\" aria-label=\"Chart of the twelve hours of the day: Rabbi Meir allows looking at negaim in hours 3, 4, 5, 7, 8 and 9; Rabbi Yehuda only in hours 4, 5, 8 and 9.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Which hours of the day may the kohen look?</text><text x=\"24\" y=\"44\" text-anchor=\"start\" class=\"b s\">Rabbi Meir</text><rect x=\"25\" y=\"52\" width=\"24\" height=\"24\" rx=\"3\" class=\"tl\"/><text x=\"37\" y=\"68\" text-anchor=\"middle\" class=\"s\">1</text><rect x=\"51\" y=\"52\" width=\"24\" height=\"24\" rx=\"3\" class=\"tl\"/><text x=\"63\" y=\"68\" text-anchor=\"middle\" class=\"s\">2</text><rect x=\"77\" y=\"52\" width=\"24\" height=\"24\" rx=\"3\" class=\"th\"/><text x=\"89\" y=\"68\" text-anchor=\"middle\" class=\"s\">3</text><rect x=\"103\" y=\"52\" width=\"24\" height=\"24\" rx=\"3\" class=\"th\"/><text x=\"115\" y=\"68\" text-anchor=\"middle\" class=\"s\">4</text><rect x=\"129\" y=\"52\" width=\"24\" height=\"24\" rx=\"3\" class=\"th\"/><text x=\"141\" y=\"68\" text-anchor=\"middle\" class=\"s\">5</text><rect x=\"155\" y=\"52\" width=\"24\" height=\"24\" rx=\"3\" class=\"tl\"/><text x=\"167\" y=\"68\" text-anchor=\"middle\" class=\"s\">6</text><rect x=\"181\" y=\"52\" width=\"24\" height=\"24\" rx=\"3\" class=\"th\"/><text x=\"193\" y=\"68\" text-anchor=\"middle\" class=\"s\">7</text><rect x=\"207\" y=\"52\" width=\"24\" height=\"24\" rx=\"3\" class=\"th\"/><text x=\"219\" y=\"68\" text-anchor=\"middle\" class=\"s\">8</text><rect x=\"233\" y=\"52\" width=\"24\" height=\"24\" rx=\"3\" class=\"th\"/><text x=\"245\" y=\"68\" text-anchor=\"middle\" class=\"s\">9</text><rect x=\"259\" y=\"52\" width=\"24\" height=\"24\" rx=\"3\" class=\"tl\"/><text x=\"271\" y=\"68\" text-anchor=\"middle\" class=\"s\">10</text><rect x=\"285\" y=\"52\" width=\"24\" height=\"24\" rx=\"3\" class=\"tl\"/><text x=\"297\" y=\"68\" text-anchor=\"middle\" class=\"s\">11</text><rect x=\"311\" y=\"52\" width=\"24\" height=\"24\" rx=\"3\" class=\"tl\"/><text x=\"323\" y=\"68\" text-anchor=\"middle\" class=\"s\">12</text><text x=\"24\" y=\"96\" text-anchor=\"start\" class=\"b s\">Rabbi Yehuda (the halacha)</text><rect x=\"25\" y=\"104\" width=\"24\" height=\"24\" rx=\"3\" class=\"tl\"/><text x=\"37\" y=\"120\" text-anchor=\"middle\" class=\"s\">1</text><rect x=\"51\" y=\"104\" width=\"24\" height=\"24\" rx=\"3\" class=\"tl\"/><text x=\"63\" y=\"120\" text-anchor=\"middle\" class=\"s\">2</text><rect x=\"77\" y=\"104\" width=\"24\" height=\"24\" rx=\"3\" class=\"tl\"/><text x=\"89\" y=\"120\" text-anchor=\"middle\" class=\"s\">3</text><rect x=\"103\" y=\"104\" width=\"24\" height=\"24\" rx=\"3\" class=\"th\"/><text x=\"115\" y=\"120\" text-anchor=\"middle\" class=\"s\">4</text><rect x=\"129\" y=\"104\" width=\"24\" height=\"24\" rx=\"3\" class=\"th\"/><text x=\"141\" y=\"120\" text-anchor=\"middle\" class=\"s\">5</text><rect x=\"155\" y=\"104\" width=\"24\" height=\"24\" rx=\"3\" class=\"tl\"/><text x=\"167\" y=\"120\" text-anchor=\"middle\" class=\"s\">6</text><rect x=\"181\" y=\"104\" width=\"24\" height=\"24\" rx=\"3\" class=\"tl\"/><text x=\"193\" y=\"120\" text-anchor=\"middle\" class=\"s\">7</text><rect x=\"207\" y=\"104\" width=\"24\" height=\"24\" rx=\"3\" class=\"th\"/><text x=\"219\" y=\"120\" text-anchor=\"middle\" class=\"s\">8</text><rect x=\"233\" y=\"104\" width=\"24\" height=\"24\" rx=\"3\" class=\"th\"/><text x=\"245\" y=\"120\" text-anchor=\"middle\" class=\"s\">9</text><rect x=\"259\" y=\"104\" width=\"24\" height=\"24\" rx=\"3\" class=\"tl\"/><text x=\"271\" y=\"120\" text-anchor=\"middle\" class=\"s\">10</text><rect x=\"285\" y=\"104\" width=\"24\" height=\"24\" rx=\"3\" class=\"tl\"/><text x=\"297\" y=\"120\" text-anchor=\"middle\" class=\"s\">11</text><rect x=\"311\" y=\"104\" width=\"24\" height=\"24\" rx=\"3\" class=\"tl\"/><text x=\"323\" y=\"120\" text-anchor=\"middle\" class=\"s\">12</text><line x1=\"24\" y1=\"136\" x2=\"336\" y2=\"136\" class=\"dm\"/><text x=\"50\" y=\"152\" text-anchor=\"middle\" class=\"m s\">early morning</text><text x=\"167\" y=\"152\" text-anchor=\"middle\" class=\"m s\">noon</text><text x=\"297\" y=\"152\" text-anchor=\"middle\" class=\"m s\">evening</text><text x=\"50\" y=\"166\" text-anchor=\"middle\" class=\"r s\">dull looks bright</text><text x=\"167\" y=\"166\" text-anchor=\"middle\" class=\"r s\">bright looks dull</text><text x=\"297\" y=\"166\" text-anchor=\"middle\" class=\"r s\">dull looks bright</text><rect x=\"70\" y=\"180\" width=\"12\" height=\"12\" rx=\"2\" class=\"th\"/><text x=\"88\" y=\"190\" text-anchor=\"start\" class=\"g s\">may look</text><rect x=\"190\" y=\"180\" width=\"12\" height=\"12\" rx=\"2\" class=\"tl\"/><text x=\"208\" y=\"190\" text-anchor=\"start\" class=\"r s\">may not look</text></svg>",
+   "cap": "Pink hours are not allowed: early and late in the day a dull spot looks bright, and at noon a bright spot looks dull. Rabbi Meir allows hours 3, 4, 5, 7, 8 and 9; Rabbi Yehuda only 4, 5, 8 and 9, and the halacha follows Rabbi Yehuda (Bartenura)."
+  },
+  {
+   "m": "2:2",
+   "t": "Too little light, too much light",
+   "svg": "<svg viewBox=\"0 0 360 180\" role=\"img\" aria-label=\"Too little light (early morning, evening, inside a house, a cloudy day) makes dull white look bright; too much light at noon makes bright white look dull.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"90\" y=\"16\" text-anchor=\"middle\" class=\"b\">Too little light</text><text x=\"270\" y=\"16\" text-anchor=\"middle\" class=\"b\">Too much light</text><line x1=\"180\" y1=\"6\" x2=\"180\" y2=\"172\" class=\"dm\"/><line x1=\"8\" y1=\"62\" x2=\"52\" y2=\"62\" class=\"ln\"/><path d=\"M18,62 A12,12 0 0 1 42,62 Z\" class=\"dg\"/><text x=\"30\" y=\"80\" text-anchor=\"middle\" class=\"s\">morning,</text><text x=\"30\" y=\"93\" text-anchor=\"middle\" class=\"s\">evening</text><rect x=\"70\" y=\"44\" width=\"34\" height=\"18\" class=\"vs\"/><polygon points=\"66,44 87,30 108,44\" class=\"vs\"/><text x=\"87\" y=\"80\" text-anchor=\"middle\" class=\"s\">inside a</text><text x=\"87\" y=\"93\" text-anchor=\"middle\" class=\"s\">house</text><circle cx=\"138\" cy=\"48\" r=\"8\" class=\"cv\"/><circle cx=\"150\" cy=\"44\" r=\"10\" class=\"cv\"/><circle cx=\"162\" cy=\"50\" r=\"7\" class=\"cv\"/><rect x=\"132\" y=\"48\" width=\"34\" height=\"9\" class=\"cv\"/><text x=\"150\" y=\"80\" text-anchor=\"middle\" class=\"s\">cloudy</text><text x=\"150\" y=\"93\" text-anchor=\"middle\" class=\"s\">day</text><circle cx=\"270\" cy=\"48\" r=\"13\" class=\"dg\"/><line x1=\"289\" y1=\"48\" x2=\"295\" y2=\"48\" class=\"ln\"/><line x1=\"251\" y1=\"48\" x2=\"245\" y2=\"48\" class=\"ln\"/><line x1=\"270\" y1=\"67\" x2=\"270\" y2=\"73\" class=\"ln\"/><line x1=\"270\" y1=\"29\" x2=\"270\" y2=\"23\" class=\"ln\"/><line x1=\"283.3\" y1=\"61.3\" x2=\"287.5\" y2=\"65.5\" class=\"ln\"/><line x1=\"256.7\" y1=\"61.3\" x2=\"252.5\" y2=\"65.5\" class=\"ln\"/><line x1=\"283.3\" y1=\"34.7\" x2=\"287.5\" y2=\"30.5\" class=\"ln\"/><line x1=\"256.7\" y1=\"34.7\" x2=\"252.5\" y2=\"30.5\" class=\"ln\"/><text x=\"270\" y=\"93\" text-anchor=\"middle\" class=\"s\">noon</text><rect x=\"30\" y=\"108\" width=\"120\" height=\"40\" rx=\"6\" class=\"cv\"/><ellipse cx=\"90\" cy=\"128\" rx=\"22\" ry=\"12\" class=\"vs\"/><text x=\"90\" y=\"166\" text-anchor=\"middle\" class=\"r s\">a dull spot looks bright</text><rect x=\"210\" y=\"108\" width=\"120\" height=\"40\" rx=\"6\" class=\"cv\"/><ellipse cx=\"270\" cy=\"128\" rx=\"22\" ry=\"12\" class=\"cv\"/><text x=\"270\" y=\"166\" text-anchor=\"middle\" class=\"r s\">a bright spot looks dull</text></svg>",
+   "cap": "In the early morning, the evening, inside a house or on a cloudy day there is too little light, and a dull white spot looks bright. At noon the strong light makes a bright white spot look dull. So the kohen does not look at those times."
+  },
+  {
+   "m": "2:3",
+   "t": "The kohen's eyes and a dark house",
+   "svg": "<svg viewBox=\"0 0 360 200\" role=\"img\" aria-label=\"Left: a kohen blind in one eye or with dim sight may not look at negaim. Right: in a dark house one may not open a window to see the nega, nor use a lamp.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"90\" y=\"16\" text-anchor=\"middle\" class=\"b\">The kohen's eyes</text><text x=\"270\" y=\"16\" text-anchor=\"middle\" class=\"b\">A dark house</text><line x1=\"180\" y1=\"6\" x2=\"180\" y2=\"190\" class=\"dm\"/><circle cx=\"90\" cy=\"70\" r=\"30\" class=\"pp hd\"/><circle cx=\"79\" cy=\"64\" r=\"3\" class=\"rf\"/><line x1=\"97\" y1=\"59\" x2=\"107\" y2=\"69\" class=\"stp\"/><line x1=\"97\" y1=\"69\" x2=\"107\" y2=\"59\" class=\"stp\"/><line x1=\"80\" y1=\"86\" x2=\"100\" y2=\"86\" class=\"ln\"/><line x1=\"90\" y1=\"100\" x2=\"90\" y2=\"122\" class=\"pp\"/><text x=\"90\" y=\"140\" text-anchor=\"middle\" class=\"s\">blind in one eye,</text><text x=\"90\" y=\"154\" text-anchor=\"middle\" class=\"s\">or his sight is dim:</text><text x=\"90\" y=\"172\" text-anchor=\"middle\" class=\"r b s\">may not look at negaim</text><rect x=\"210\" y=\"44\" width=\"120\" height=\"80\" class=\"op2\"/><polygon points=\"202,44 270,22 338,44\" class=\"vs\"/><rect x=\"280\" y=\"72\" width=\"16\" height=\"12\" rx=\"3\" class=\"tl\"/><text x=\"288\" y=\"100\" text-anchor=\"middle\" class=\"r s\">nega</text><rect x=\"224\" y=\"58\" width=\"22\" height=\"22\" class=\"vs\"/><line x1=\"220\" y1=\"54\" x2=\"250\" y2=\"84\" class=\"stp\"/><line x1=\"220\" y1=\"84\" x2=\"250\" y2=\"54\" class=\"stp\"/><text x=\"270\" y=\"140\" text-anchor=\"middle\" class=\"r s\">may not open a window</text><text x=\"270\" y=\"154\" text-anchor=\"middle\" class=\"r s\">to see the nega</text><text x=\"270\" y=\"172\" text-anchor=\"middle\" class=\"m s\">not by lamplight either</text><text x=\"270\" y=\"186\" text-anchor=\"middle\" class=\"m s\">(Bartenura)</text></svg>",
+   "cap": "A kohen blind in one eye, or whose sight is dim, may not look at negaim: 'all that the kohen's eyes see.' If a house with a nega is dark, one may not open windows to see the nega; Bartenura adds from 'it appears to me' — not by my lamp."
+  }
+ ]
+}

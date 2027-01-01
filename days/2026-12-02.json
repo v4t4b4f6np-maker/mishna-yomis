@@ -1,0 +1,233 @@
+{
+ "date": "2026-12-02",
+ "refs": [
+  [
+   "Negaim",
+   4,
+   11
+  ],
+  [
+   "Negaim",
+   5,
+   1
+  ]
+ ],
+ "title": "נגעים פרק ד׳ משנה י״א – פרק ה׳ משנה א׳",
+ "summary": "Mishna 4:11 (the last mishna of perek 4): a bright spot the size of half a gris with nothing in it, and then another half-gris spot appeared next to it with two white hairs. The kohen declares him definitely tamei, because the bright spot came before the white hair. Bartenura explains that “with two hairs” always means the spot was there first and the hairs grew afterwards, so a full gris of spot came before the hairs. The mishna then gives the rule: if the spot came before the white hair, tamei; if the white hair came first, tahor, since the Torah says the spot turned the hair white; and if it is a doubt, tamei. Rabbi Yehoshua was troubled by this (he holds a doubt is tahor), but the halacha is not like him (Bartenura). Mishna 5:1 says that every doubt in negaim is tahor except that case and one more: a gris spot was quarantined, and at the end of the week it is as big as a sela. If it is the same spot, it spread and he should be declared tamei; if another spot came in its place, it would only be quarantined. Since we do not know, he is tamei.",
+ "card": [
+  {
+   "m": "4:11",
+   "he": "נוֹלְדָה בַהֶרֶת · שְׁתֵּי שְׂעָרוֹת",
+   "pts": [
+    "½ gris empty, then ½ gris with 2 hairs: declared tamei",
+    "Spot before white hair: tamei",
+    "White hair before spot: tahor",
+    "Doubt: tamei; R' Yehoshua troubled (halacha not like him)"
+   ]
+  },
+  {
+   "m": "5:1",
+   "he": "כָּל סְפֵק נְגָעִים · כַּסֶּלַע",
+   "pts": [
+    "Every doubt in negaim is tahor, except two cases",
+    "Doubt which came first, spot or hair: tamei",
+    "Gris quarantined, a sela at week's end; same or new? Tamei"
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "he": "הֶחְלֵט",
+   "en": "Declared definitely tamei",
+   "x": "When a sign of tumah is found, the kohen declares him a certain metzora at once, with no quarantine. In 4:11 he is declared tamei because of the two white hairs."
+  },
+  {
+   "he": "שֵׂעָר לָבָן",
+   "en": "White hair",
+   "x": "Two white hairs in a bright spot are a sign of tumah, but only if the spot came first: the Torah says “and it turned the hair white,” so the spot must be what made the hair white (Bartenura)."
+  },
+  {
+   "he": "סְפֵק נְגָעִים",
+   "en": "A doubt in negaim",
+   "x": "Normally when it is not clear whether a nega makes him tamei, he is tahor. Mishna 5:1 lists two exceptions where a doubt is tamei."
+  },
+  {
+   "he": "גְּרִיס וְסֶלַע",
+   "en": "A gris and a sela",
+   "x": "A bright spot must be at least the size of a gris to be a nega. A sela is a coin; in 5:1 the spot grew wide and big like a sela (Bartenura)."
+  },
+  {
+   "he": "פִּשְׂיוֹן",
+   "en": "Spreading",
+   "x": "A quarantined spot that grows is declared tamei. But a new spot in place of the first is not spreading, because spreading does not make tamei at the very start; it is quarantined (Bartenura on 5:1)."
+  }
+ ],
+ "vocab": [
+  {
+   "he": "וְאֵין בָּהּ כְּלוּם",
+   "en": "and there is nothing in it (no sign)"
+  },
+  {
+   "he": "נוֹלְדָה",
+   "en": "there appeared (a new spot)"
+  },
+  {
+   "he": "הֲרֵי זוֹ לְהַחְלִיט",
+   "en": "this one is to be declared definitely tamei"
+  },
+  {
+   "he": "קָדְמָה",
+   "en": "came first, came before"
+  },
+  {
+   "he": "וְאִם סָפֵק",
+   "en": "and if it is a doubt"
+  },
+  {
+   "he": "קִהָה",
+   "en": "was troubled by it (lit. it blunted his teeth)"
+  },
+  {
+   "he": "חוּץ מִזֶּה",
+   "en": "except for this one"
+  },
+  {
+   "he": "וְעוֹד אַחֵר",
+   "en": "and one more"
+  },
+  {
+   "he": "וְהִסְגִּירָהּ",
+   "en": "and he (the kohen) quarantined it"
+  },
+  {
+   "he": "כַּסֶּלַע",
+   "en": "as big as a sela coin"
+  },
+  {
+   "he": "שֶׁהִיא הִיא",
+   "en": "that it is the same one"
+  },
+  {
+   "he": "בָּאָה תַחְתֶּיהָ",
+   "en": "came in its place"
+  }
+ ],
+ "questions": [
+  {
+   "q": "בַּהֶרֶת כַּחֲצִי גְרִיס וְאֵין בָּהּ כְּלוּם, וְנוֹלְדָה בַהֶרֶת כַּחֲצִי גְרִיס וּבָהּ שְׁתֵּי שְׂעָרוֹת – מָה הַדִּין?",
+   "a": "הֲרֵי זוֹ לְהַחְלִיט.",
+   "qEn": "A half-gris spot with nothing in it, and then another half-gris spot appeared with two hairs: what is the ruling?",
+   "aEn": "He is declared definitely tamei."
+  },
+  {
+   "q": "מַה פֵּרוּשׁ ״וּבָהּ שְׁתֵּי שְׂעָרוֹת״?",
+   "a": "שֶׁהַבַּהֶרֶת קָדְמָה, וְאַחַר כָּךְ בָּאוּ הַשְּׂעָרוֹת (ברטנורא).",
+   "qEn": "What does “with two hairs” mean?",
+   "aEn": "The spot came first and the hairs came afterwards (Bartenura)."
+  },
+  {
+   "q": "שֵׂעָר לָבָן קָדַם לַבַּהֶרֶת – מָה הַדִּין, וּמָה הַטַּעַם?",
+   "a": "טָהוֹר, שֶׁנֶּאֱמַר ״וְהִיא הָפְכָה שֵׂעָר לָבָן״ – הַבַּהֶרֶת צְרִיכָה לַהֲפֹךְ אֶת הַשֵּׂעָר (ברטנורא).",
+   "qEn": "The white hair came before the spot: what is the ruling, and why?",
+   "aEn": "Tahor, because the verse says “and it turned the hair white”: the spot must be what turned the hair white (Bartenura)."
+  },
+  {
+   "q": "סָפֵק מִי קָדַם – מָה הַדִּין, וּמָה סָבַר רַבִּי יְהוֹשֻׁעַ?",
+   "a": "טָמֵא; רַבִּי יְהוֹשֻׁעַ קִהָה, שֶׁהוּא סָבַר סָפֵק טָהוֹר, וְאֵין הֲלָכָה כְּמוֹתוֹ (ברטנורא).",
+   "qEn": "It is a doubt which came first: what is the ruling, and what did Rabbi Yehoshua hold?",
+   "aEn": "Tamei. Rabbi Yehoshua was troubled by this, since he holds a doubt is tahor; the halacha is not like him (Bartenura)."
+  },
+  {
+   "q": "מַה הַכְּלָל בִּסְפֵק נְגָעִים, וּמָה הַיּוֹצְאִים מִן הַכְּלָל?",
+   "a": "כָּל סְפֵק נְגָעִים טָהוֹר, חוּץ מִסְּפֵק בַּהֶרֶת קָדְמָה אוֹ שֵׂעָר קָדַם, וְעוֹד אַחֵר.",
+   "qEn": "What is the rule for doubts in negaim, and what are the exceptions?",
+   "aEn": "Every doubt in negaim is tahor, except the doubt whether the spot or the hair came first, and one more case."
+  },
+  {
+   "q": "בַּהֶרֶת כַּגְּרִיס שֶׁהִסְגִּירָהּ, וּבְסוֹף שָׁבוּעַ הִיא כַּסֶּלַע – מַה הַסָּפֵק, וּמָה הַדִּין?",
+   "a": "סָפֵק שֶׁהִיא הִיא וּפָשְׂתָה, סָפֵק שֶׁאַחֶרֶת בָּאָה תַחְתֶּיהָ; טָמֵא, וּמַחְלִיטוֹ.",
+   "qEn": "A gris spot was quarantined, and at the end of the week it is as big as a sela: what is the doubt, and what is the ruling?",
+   "aEn": "Maybe it is the same spot and it spread, maybe another came in its place. He is tamei, and the kohen declares him tamei."
+  }
+ ],
+ "tf": [
+  {
+   "en": "Half a gris with nothing, then another half gris with two hairs: he is only quarantined.",
+   "ok": false,
+   "why": "No — he is declared definitely tamei, since the spot came first (4:11)."
+  },
+  {
+   "en": "If the white hair came before the bright spot, he is tahor.",
+   "ok": true,
+   "why": "True — the spot must turn the hair white (4:11, Bartenura)."
+  },
+  {
+   "en": "If we do not know whether the spot or the hair came first, he is tahor.",
+   "ok": false,
+   "why": "No — a doubt here is tamei; only Rabbi Yehoshua differs (4:11)."
+  },
+  {
+   "en": "Most doubts in negaim are tahor.",
+   "ok": true,
+   "why": "True — every doubt is tahor except two cases (5:1)."
+  },
+  {
+   "en": "A gris spot that is a sela at the end of the week is tahor, since it may be a new spot.",
+   "ok": false,
+   "why": "No — this doubt is tamei; he is declared tamei (5:1)."
+  },
+  {
+   "en": "If another spot came in place of the first, it would only be quarantined.",
+   "ok": true,
+   "why": "True — spreading does not make tamei at the start (5:1, Bartenura)."
+  }
+ ],
+ "which": [
+  {
+   "en": "A second half-gris spot appears with two white hairs",
+   "m": "4:11"
+  },
+  {
+   "en": "White hair that came before the spot is tahor",
+   "m": "4:11"
+  },
+  {
+   "en": "Every doubt in negaim is tahor, with two exceptions",
+   "m": "5:1"
+  },
+  {
+   "en": "The spot grows from a gris to a sela in one week",
+   "m": "5:1"
+  }
+ ],
+ "who": [
+  {
+   "en": "A doubt whether the spot or the hair came first is tamei",
+   "who": "the Chachamim"
+  },
+  {
+   "en": "Was troubled by this ruling; holds such a doubt is tahor",
+   "who": "Rabbi Yehoshua"
+  }
+ ],
+ "pics": [
+  {
+   "m": "4:11",
+   "t": "Two halves of a gris, then two hairs",
+   "svg": "<svg viewBox=\"0 0 360 214\" role=\"img\" aria-label=\"Three steps: a half-gris bright spot with nothing in it; a second half-gris spot appears next to it, making a full gris; then two white hairs grow in it. The spot came before the hairs, so he is declared tamei.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">The spot came first, then the hairs (4:11)</text><text x=\"55\" y=\"40\" text-anchor=\"middle\" class=\"s b\">1. Half a gris</text><rect x=\"25\" y=\"52\" width=\"40\" height=\"50\" rx=\"4\" class=\"tl\"/><text x=\"45\" y=\"118\" text-anchor=\"middle\" class=\"s m\">nothing in it</text><text x=\"180\" y=\"40\" text-anchor=\"middle\" class=\"s b\">2. Another ½ gris</text><rect x=\"140\" y=\"52\" width=\"40\" height=\"50\" rx=\"4\" class=\"tl\"/><rect x=\"180\" y=\"52\" width=\"40\" height=\"50\" rx=\"4\" class=\"tl\"/><text x=\"180\" y=\"118\" text-anchor=\"middle\" class=\"s\">now a full gris</text><text x=\"305\" y=\"40\" text-anchor=\"middle\" class=\"s b\">3. Two white hairs</text><rect x=\"265\" y=\"52\" width=\"40\" height=\"50\" rx=\"4\" class=\"tl\"/><rect x=\"305\" y=\"52\" width=\"40\" height=\"50\" rx=\"4\" class=\"tl\"/><line x1=\"318\" y1=\"92\" x2=\"321\" y2=\"76\" class=\"ln\"/><line x1=\"328\" y1=\"92\" x2=\"331\" y2=\"76\" class=\"ln\"/><text x=\"305\" y=\"118\" text-anchor=\"middle\" class=\"s\">hairs grew later</text><line x1=\"92\" y1=\"77\" x2=\"124\" y2=\"77\" class=\"ar2\"/><polygon points=\"128,77 121,74 121,80\" class=\"ah2\"/><line x1=\"229\" y1=\"77\" x2=\"254\" y2=\"77\" class=\"ar2\"/><polygon points=\"258,77 251,74 251,80\" class=\"ah2\"/><text x=\"180\" y=\"150\" text-anchor=\"middle\" class=\"s\">A full gris of spot was there before the two hairs,</text><text x=\"180\" y=\"166\" text-anchor=\"middle\" class=\"s\">so the hairs count as a sign of tumah.</text><text x=\"180\" y=\"190\" text-anchor=\"middle\" class=\"r b\">Declared tamei at once (lehachlit)</text><text x=\"180\" y=\"208\" text-anchor=\"middle\" class=\"s m\">“With two hairs” means the hairs came after the spot (Bartenura).</text></svg>",
+   "cap": "First there was a half-gris spot with nothing in it. Then another half-gris spot appeared next to it, and afterwards two white hairs grew in it. Since a full gris of spot was there before the hairs, he is declared tamei at once."
+  },
+  {
+   "m": "4:11",
+   "t": "Spot first or hair first?",
+   "svg": "<svg viewBox=\"0 0 360 206\" role=\"img\" aria-label=\"Chart: if the bright spot came before the white hair, tamei; if the white hair came before the spot, tahor; if it is a doubt, tamei. Rabbi Yehoshua was troubled by this and holds a doubt is tahor; the halacha is not like him.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Which came first? (4:11)</text><rect x=\"0\" y=\"24\" width=\"360\" height=\"24\" class=\"cv\"/><text x=\"8\" y=\"40\" class=\"s b\">What came first</text><text x=\"216\" y=\"40\" class=\"s b\">Ruling</text><text x=\"8\" y=\"68\" class=\"s b\">The bright spot,</text><text x=\"8\" y=\"82\" class=\"s b\">then the white hair</text><text x=\"216\" y=\"75\" class=\"r b\">tamei</text><line x1=\"0\" y1=\"92\" x2=\"360\" y2=\"92\" class=\"dm\"/><text x=\"8\" y=\"110\" class=\"s b\">The white hair,</text><text x=\"8\" y=\"124\" class=\"s b\">then the bright spot</text><text x=\"216\" y=\"110\" class=\"g b\">tahor</text><text x=\"216\" y=\"124\" class=\"s m\">the spot must turn it white</text><line x1=\"0\" y1=\"134\" x2=\"360\" y2=\"134\" class=\"dm\"/><text x=\"8\" y=\"152\" class=\"s b\">Not known which</text><text x=\"8\" y=\"166\" class=\"s b\">came first (safek)</text><text x=\"216\" y=\"152\" class=\"r b\">tamei</text><text x=\"216\" y=\"166\" class=\"s m\">R’ Yehoshua: kiha</text><line x1=\"0\" y1=\"176\" x2=\"360\" y2=\"176\" class=\"dm\"/><line x1=\"208\" y1=\"24\" x2=\"208\" y2=\"176\" class=\"dm\"/><text x=\"180\" y=\"196\" text-anchor=\"middle\" class=\"s m\">R’ Yehoshua holds a doubt is tahor; the halacha is not like him.</text></svg>",
+   "cap": "If the bright spot came before the white hair, tamei; if the white hair was there first, tahor, because the spot has to be what turned the hair white. If we do not know, tamei. Rabbi Yehoshua was troubled by this, but the halacha is not like him (Bartenura)."
+  },
+  {
+   "m": "5:1",
+   "t": "A gris that became a sela",
+   "svg": "<svg viewBox=\"0 0 360 236\" role=\"img\" aria-label=\"A bright spot the size of a gris is quarantined. At the end of the week it is as big as a sela. If it is the same spot, it spread and he is declared tamei; if another spot came in its place, it would only be quarantined. Since it is a doubt, he is tamei.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">From a gris to a sela (5:1)</text><text x=\"70\" y=\"40\" text-anchor=\"middle\" class=\"s b\">Start: a gris</text><text x=\"70\" y=\"53\" text-anchor=\"middle\" class=\"s m\">quarantined</text><rect x=\"52\" y=\"66\" width=\"36\" height=\"36\" rx=\"4\" class=\"tl\"/><line x1=\"110\" y1=\"84\" x2=\"176\" y2=\"84\" class=\"ar2\"/><polygon points=\"180,84 173,81 173,87\" class=\"ah2\"/><text x=\"145\" y=\"76\" text-anchor=\"middle\" class=\"s m\">1 week</text><text x=\"265\" y=\"40\" text-anchor=\"middle\" class=\"s b\">End of week: a sela</text><ellipse cx=\"265\" cy=\"84\" rx=\"58\" ry=\"26\" class=\"tl\"/><text x=\"265\" y=\"88\" text-anchor=\"middle\" class=\"s\">much bigger</text><line x1=\"0\" y1=\"124\" x2=\"360\" y2=\"124\" class=\"dm\"/><line x1=\"180\" y1=\"132\" x2=\"180\" y2=\"188\" class=\"dm\"/><text x=\"90\" y=\"142\" text-anchor=\"middle\" class=\"s b\">Maybe the same spot</text><text x=\"90\" y=\"157\" text-anchor=\"middle\" class=\"s\">it spread</text><text x=\"90\" y=\"174\" text-anchor=\"middle\" class=\"s r b\">→ declare tamei</text><text x=\"270\" y=\"142\" text-anchor=\"middle\" class=\"s b\">Maybe a new spot</text><text x=\"270\" y=\"157\" text-anchor=\"middle\" class=\"s\">the first one went away</text><text x=\"270\" y=\"174\" text-anchor=\"middle\" class=\"s b\">→ only quarantine</text><text x=\"180\" y=\"208\" text-anchor=\"middle\" class=\"r b\">A doubt here: tamei (declared tamei)</text><text x=\"180\" y=\"226\" text-anchor=\"middle\" class=\"s m\">Except for two cases, every doubt in negaim is tahor.</text></svg>",
+   "cap": "A gris spot was quarantined, and after a week it is as big as a sela. If it is the same spot, it spread and he is tamei; if a new spot came in its place, it would only be quarantined. This is one of the two doubts in negaim that are tamei."
+  }
+ ]
+}

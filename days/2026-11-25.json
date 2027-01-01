@@ -1,0 +1,227 @@
+{
+ "date": "2026-11-25",
+ "refs": [
+  [
+   "Negaim",
+   3,
+   5
+  ],
+  [
+   "Negaim",
+   3,
+   6
+  ]
+ ],
+ "title": "נגעים פרק ג׳, משניות ה׳–ו׳",
+ "summary": "These two mishnayos continue the list of the kinds of negaim on a person, giving each one's weeks of isolation and its signs of tumah. Mishna 5: nesakim, negaim in the hair of the head or the beard (Bartenura), can be isolated for two weeks and have two signs: thin yellow hair (yellow like gold, Bartenura) and spreading. Yellow hair makes it tamei at the start, at the end of the first or second week, or after it was freed; spreading only from the end of the first week on. Mishna 6: karachas and gabachas, a nega on a bald head (explained later in perek 10), also have two weeks and two signs, but the signs are healthy flesh (michya) and spreading, with the same timing. White hair is not a sign there, because hair does not grow on a bald spot (Bartenura). In both cases the two weeks are only thirteen days.",
+ "card": [
+  {
+   "m": "3:5",
+   "he": "הַנְּתָקִין",
+   "pts": [
+    "Nesek (nega in head or beard hair): 2 weeks, 2 signs",
+    "Thin yellow hair: tamei at start, end wk 1, wk 2, or after freed",
+    "Spreading: only end of wk 1, wk 2, or after freed",
+    "Two weeks = 13 days"
+   ]
+  },
+  {
+   "m": "3:6",
+   "he": "הַקָּרַחַת · הַגַּבַּחַת",
+   "pts": [
+    "Bald spot (back or front): 2 weeks, 2 signs",
+    "Healthy flesh: at start, end wk 1, wk 2, or after freed",
+    "Spreading: end of wk 1, wk 2, or after freed",
+    "No white-hair sign: no hair grows there"
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "he": "נֶתֶק",
+   "en": "Nesek (a nega in the hair)",
+   "x": "A nega in the place of hair, on the head or in the beard (Bartenura). Its signs are different from a nega on ordinary skin."
+  },
+  {
+   "he": "שֵׂעָר צָהֹב דַּק",
+   "en": "Thin yellow hair",
+   "x": "The sign of tumah of a nesek: a thin hair that is yellow, like gold (Bartenura). If it is there at the start, the kohen confirms him tamei."
+  },
+  {
+   "he": "קָרַחַת וְגַבַּחַת",
+   "en": "Karachas and gabachas (bald spots)",
+   "x": "A nega on the bald part of the head (back or front). Bartenura: perek 10 explains which is karachas and which is gabachas."
+  },
+  {
+   "he": "מִחְיָה",
+   "en": "Michya (healthy flesh)",
+   "x": "A patch of healthy, normal flesh inside the nega. It is a sign of tumah on a bald spot, as on ordinary skin."
+  },
+  {
+   "he": "פִּסְיוֹן",
+   "en": "Pisyon (spreading)",
+   "x": "The nega grew larger. It can only be seen after a week of isolation, so it never makes it tamei at the start (Bartenura)."
+  }
+ ],
+ "vocab": [
+  {
+   "he": "הַנְּתָקִין",
+   "en": "negaim in the hair of the head or beard"
+  },
+  {
+   "he": "שֵׂעָר צָהֹב",
+   "en": "yellow hair (golden)"
+  },
+  {
+   "he": "דַּק",
+   "en": "thin"
+  },
+  {
+   "he": "בִּשְׁנֵי שָׁבוּעוֹת",
+   "en": "for two weeks"
+  },
+  {
+   "he": "בִּשְׁנֵי סִימָנִין",
+   "en": "by two signs"
+  },
+  {
+   "he": "בַּתְּחִלָּה",
+   "en": "at the beginning (first look)"
+  },
+  {
+   "he": "לְאַחַר הַפְּטוּר",
+   "en": "after it was declared free (tahor)"
+  },
+  {
+   "he": "הַקָּרַחַת",
+   "en": "baldness (of the head)"
+  },
+  {
+   "he": "הַגַּבַּחַת",
+   "en": "baldness at the front (forehead)"
+  },
+  {
+   "he": "בְּמִחְיָה",
+   "en": "by healthy flesh"
+  },
+  {
+   "he": "שְׁלשָׁה עָשָׂר יוֹם",
+   "en": "thirteen days"
+  }
+ ],
+ "questions": [
+  {
+   "q": "מָה הֵם נְתָקִים?",
+   "a": "נְגָעִים שֶׁבָּרֹאשׁ אוֹ בַזָּקָן (ברטנורא).",
+   "qEn": "What are nesakim?",
+   "aEn": "Negaim on the head or in the beard (Bartenura)."
+  },
+  {
+   "q": "בְּאֵלּוּ סִימָנִים מִטַּמְּאִין הַנְּתָקִין?",
+   "a": "בְּשֵׂעָר צָהֹב דַּק וּבְפִסְיוֹן.",
+   "qEn": "By which signs do nesakim become tamei?",
+   "aEn": "By thin yellow hair and by spreading."
+  },
+  {
+   "q": "נֶתֶק שֶׁיֵּשׁ בּוֹ שֵׂעָר צָהֹב בַּתְּחִלָּה – מַה דִּינוֹ?",
+   "a": "מַחְלִיטוֹ – טָמֵא (ברטנורא).",
+   "qEn": "A nesek that has yellow hair at the start: what is its law?",
+   "aEn": "The kohen confirms him tamei (Bartenura)."
+  },
+  {
+   "q": "בְּאֵלּוּ סִימָנִים מִטַּמְּאוֹת הַקָּרַחַת וְהַגַּבַּחַת?",
+   "a": "בְּמִחְיָה וּבְפִסְיוֹן.",
+   "qEn": "By which signs do karachas and gabachas become tamei?",
+   "aEn": "By healthy flesh and by spreading."
+  },
+  {
+   "q": "לָמָּה אֵין קָרַחַת וְגַבַּחַת מִטַּמְּאוֹת בְּשֵׂעָר לָבָן?",
+   "a": "לְפִי שֶׁאֵין שֵׂעָר צוֹמֵחַ בָּהֶן (ברטנורא).",
+   "qEn": "Why do karachas and gabachas not become tamei by white hair?",
+   "aEn": "Because hair does not grow on them (Bartenura)."
+  },
+  {
+   "q": "כַּמָּה יָמִים הֵם שְׁנֵי הַשָּׁבוּעוֹת שֶׁל נְתָקִים וְקָרַחַת?",
+   "a": "שְׁלֹשָׁה עָשָׂר יוֹם.",
+   "qEn": "How many days are the two weeks for nesakim and a bald spot?",
+   "aEn": "Thirteen days."
+  }
+ ],
+ "tf": [
+  {
+   "en": "A nesek becomes tamei by white hair.",
+   "ok": false,
+   "why": "No — its hair sign is thin yellow hair (3:5)."
+  },
+  {
+   "en": "Thin yellow hair can make a nesek tamei at the very first look.",
+   "ok": true,
+   "why": "True — “batechila” (3:5)."
+  },
+  {
+   "en": "Spreading can make a bald-spot nega tamei at the start.",
+   "ok": false,
+   "why": "No — spreading only from the end of the first week (3:6)."
+  },
+  {
+   "en": "Healthy flesh (michya) is a sign of tumah for karachas and gabachas.",
+   "ok": true,
+   "why": "True — “b'michya u'vefisyon” (3:6)."
+  },
+  {
+   "en": "A nesek is isolated for only one week.",
+   "ok": false,
+   "why": "No — two weeks, thirteen days (3:5)."
+  },
+  {
+   "en": "A bald spot that spreads after it was freed becomes tamei.",
+   "ok": true,
+   "why": "True — “le'achar hapetur” (3:6)."
+  }
+ ],
+ "which": [
+  {
+   "en": "Thin yellow hair is a sign of tumah",
+   "m": "3:5"
+  },
+  {
+   "en": "A nega on the head or in the beard",
+   "m": "3:5"
+  },
+  {
+   "en": "Baldness at the back or front of the head",
+   "m": "3:6"
+  },
+  {
+   "en": "No white-hair sign, since no hair grows there",
+   "m": "3:6"
+  }
+ ],
+ "who": [],
+ "pics": [
+  {
+   "m": "3:5",
+   "t": "Where: nesek vs. bald spot",
+   "svg": "<svg viewBox=\"0 0 360 230\" role=\"img\" aria-label=\"Left: a head with hair and a beard; a nega in the beard is a nesek, with signs thin yellow hair and spreading. Right: a bald head; a nega on the bald part is karachas or gabachas, with signs healthy flesh and spreading.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"90\" y=\"16\" text-anchor=\"middle\" class=\"b\">Nesek: in head or beard hair</text><text x=\"270\" y=\"16\" text-anchor=\"middle\" class=\"b\">On a bald head</text><circle cx=\"90\" cy=\"96\" r=\"44\" class=\"vs\"/><path d=\"M46,92 Q46,46 90,48 Q134,46 134,92 Q120,62 90,64 Q60,62 46,92 Z\" class=\"cv\"/><path d=\"M52,112 Q60,162 90,166 Q120,162 128,112 Q110,134 90,134 Q70,134 52,112 Z\" class=\"cv\"/><circle cx=\"75\" cy=\"94\" r=\"3\" class=\"rf\"/><circle cx=\"105\" cy=\"94\" r=\"3\" class=\"rf\"/><line x1=\"80\" y1=\"122\" x2=\"100\" y2=\"122\" class=\"ln\"/><circle cx=\"112\" cy=\"148\" r=\"7\" class=\"tl\"/><line x1=\"120\" y1=\"150\" x2=\"150\" y2=\"160\" class=\"ar2\"/><text x=\"152\" y=\"164\" text-anchor=\"start\" class=\"s r\">nega</text><circle cx=\"270\" cy=\"96\" r=\"44\" class=\"vs\"/><circle cx=\"255\" cy=\"94\" r=\"3\" class=\"rf\"/><circle cx=\"285\" cy=\"94\" r=\"3\" class=\"rf\"/><line x1=\"260\" y1=\"120\" x2=\"280\" y2=\"120\" class=\"ln\"/><ellipse cx=\"270\" cy=\"62\" rx=\"12\" ry=\"7\" class=\"tl\"/><line x1=\"282\" y1=\"60\" x2=\"312\" y2=\"44\" class=\"ar2\"/><text x=\"314\" y=\"44\" text-anchor=\"start\" class=\"s r\">nega</text><line x1=\"180\" y1=\"26\" x2=\"180\" y2=\"186\" class=\"dm\"/><text x=\"90\" y=\"194\" text-anchor=\"middle\" class=\"s\">Signs: thin yellow hair,</text><text x=\"90\" y=\"208\" text-anchor=\"middle\" class=\"s\">spreading</text><text x=\"270\" y=\"194\" text-anchor=\"middle\" class=\"s\">Signs: healthy flesh,</text><text x=\"270\" y=\"208\" text-anchor=\"middle\" class=\"s\">spreading</text><text x=\"180\" y=\"226\" text-anchor=\"middle\" class=\"s m\">Both: two weeks of isolation (13 days).</text></svg>",
+   "cap": "A nesek is a nega where hair grows, on the head or in the beard (Bartenura); its signs are thin yellow hair and spreading. Karachas and gabachas are a nega on a bald head; there the signs are healthy flesh and spreading."
+  },
+  {
+   "m": "3:5",
+   "t": "Nesek: when each sign makes it tamei",
+   "svg": "<svg viewBox=\"0 0 360 200\" role=\"img\" aria-label=\"Chart for a nesek, a nega in the hair of the head or beard: thin yellow hair makes it tamei at the start, at the end of the first week, at the end of the second week, and after it was freed; spreading at all of these except the start.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Nesek (head or beard): when each sign makes it tamei</text><rect x=\"0\" y=\"26\" width=\"360\" height=\"36\" class=\"cv\"/><text x=\"129\" y=\"41\" text-anchor=\"middle\" class=\"s b\">At the</text><text x=\"129\" y=\"55\" text-anchor=\"middle\" class=\"s b\">start</text><text x=\"195\" y=\"41\" text-anchor=\"middle\" class=\"s b\">End of</text><text x=\"195\" y=\"55\" text-anchor=\"middle\" class=\"s b\">week 1</text><text x=\"261\" y=\"41\" text-anchor=\"middle\" class=\"s b\">End of</text><text x=\"261\" y=\"55\" text-anchor=\"middle\" class=\"s b\">week 2</text><text x=\"327\" y=\"41\" text-anchor=\"middle\" class=\"s b\">After</text><text x=\"327\" y=\"55\" text-anchor=\"middle\" class=\"s b\">freed</text><line x1=\"0\" y1=\"62\" x2=\"360\" y2=\"62\" class=\"dm\"/><text x=\"6\" y=\"84\" text-anchor=\"start\" class=\"s b\">Thin yellow hair</text><text x=\"6\" y=\"98\" text-anchor=\"start\" class=\"s m\">se'ar tzahov dak</text><text x=\"129\" y=\"92\" text-anchor=\"middle\" class=\"r s b\">tamei</text><text x=\"195\" y=\"92\" text-anchor=\"middle\" class=\"r s b\">tamei</text><text x=\"261\" y=\"92\" text-anchor=\"middle\" class=\"r s b\">tamei</text><text x=\"327\" y=\"92\" text-anchor=\"middle\" class=\"r s b\">tamei</text><line x1=\"0\" y1=\"110\" x2=\"360\" y2=\"110\" class=\"dm\"/><text x=\"6\" y=\"132\" text-anchor=\"start\" class=\"s b\">Spreading</text><text x=\"6\" y=\"146\" text-anchor=\"start\" class=\"s m\">pisyon</text><text x=\"129\" y=\"140\" text-anchor=\"middle\" class=\"m s\">—</text><text x=\"195\" y=\"140\" text-anchor=\"middle\" class=\"r s b\">tamei</text><text x=\"261\" y=\"140\" text-anchor=\"middle\" class=\"r s b\">tamei</text><text x=\"327\" y=\"140\" text-anchor=\"middle\" class=\"r s b\">tamei</text><line x1=\"0\" y1=\"158\" x2=\"360\" y2=\"158\" class=\"dm\"/><line x1=\"96\" y1=\"26\" x2=\"96\" y2=\"158\" class=\"dm\"/><line x1=\"162\" y1=\"26\" x2=\"162\" y2=\"158\" class=\"dm\"/><line x1=\"228\" y1=\"26\" x2=\"228\" y2=\"158\" class=\"dm\"/><line x1=\"294\" y1=\"26\" x2=\"294\" y2=\"158\" class=\"dm\"/><text x=\"180\" y=\"176\" text-anchor=\"middle\" class=\"s m\">Two weeks of isolation = 13 days (day 7 counts for both).</text><text x=\"180\" y=\"190\" text-anchor=\"middle\" class=\"s m\">Yellow = like gold (Bartenura).</text></svg>",
+   "cap": "Thin yellow hair makes a nesek tamei at any look: at the start, at the end of the first or second week, or after it was freed. Spreading counts only from the end of the first week on."
+  },
+  {
+   "m": "3:6",
+   "t": "Bald spot: when each sign makes it tamei",
+   "svg": "<svg viewBox=\"0 0 360 200\" role=\"img\" aria-label=\"Chart for a nega on a bald head: healthy flesh makes it tamei at the start, at the end of the first week, at the end of the second week, and after it was freed; spreading at all of these except the start.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Bald spot (karachas / gabachas): two signs</text><rect x=\"0\" y=\"26\" width=\"360\" height=\"36\" class=\"cv\"/><text x=\"129\" y=\"41\" text-anchor=\"middle\" class=\"s b\">At the</text><text x=\"129\" y=\"55\" text-anchor=\"middle\" class=\"s b\">start</text><text x=\"195\" y=\"41\" text-anchor=\"middle\" class=\"s b\">End of</text><text x=\"195\" y=\"55\" text-anchor=\"middle\" class=\"s b\">week 1</text><text x=\"261\" y=\"41\" text-anchor=\"middle\" class=\"s b\">End of</text><text x=\"261\" y=\"55\" text-anchor=\"middle\" class=\"s b\">week 2</text><text x=\"327\" y=\"41\" text-anchor=\"middle\" class=\"s b\">After</text><text x=\"327\" y=\"55\" text-anchor=\"middle\" class=\"s b\">freed</text><line x1=\"0\" y1=\"62\" x2=\"360\" y2=\"62\" class=\"dm\"/><text x=\"6\" y=\"84\" text-anchor=\"start\" class=\"s b\">Healthy flesh</text><text x=\"6\" y=\"98\" text-anchor=\"start\" class=\"s m\">michya</text><text x=\"129\" y=\"92\" text-anchor=\"middle\" class=\"r s b\">tamei</text><text x=\"195\" y=\"92\" text-anchor=\"middle\" class=\"r s b\">tamei</text><text x=\"261\" y=\"92\" text-anchor=\"middle\" class=\"r s b\">tamei</text><text x=\"327\" y=\"92\" text-anchor=\"middle\" class=\"r s b\">tamei</text><line x1=\"0\" y1=\"110\" x2=\"360\" y2=\"110\" class=\"dm\"/><text x=\"6\" y=\"132\" text-anchor=\"start\" class=\"s b\">Spreading</text><text x=\"6\" y=\"146\" text-anchor=\"start\" class=\"s m\">pisyon</text><text x=\"129\" y=\"140\" text-anchor=\"middle\" class=\"m s\">—</text><text x=\"195\" y=\"140\" text-anchor=\"middle\" class=\"r s b\">tamei</text><text x=\"261\" y=\"140\" text-anchor=\"middle\" class=\"r s b\">tamei</text><text x=\"327\" y=\"140\" text-anchor=\"middle\" class=\"r s b\">tamei</text><line x1=\"0\" y1=\"158\" x2=\"360\" y2=\"158\" class=\"dm\"/><line x1=\"96\" y1=\"26\" x2=\"96\" y2=\"158\" class=\"dm\"/><line x1=\"162\" y1=\"26\" x2=\"162\" y2=\"158\" class=\"dm\"/><line x1=\"228\" y1=\"26\" x2=\"228\" y2=\"158\" class=\"dm\"/><line x1=\"294\" y1=\"26\" x2=\"294\" y2=\"158\" class=\"dm\"/><text x=\"180\" y=\"176\" text-anchor=\"middle\" class=\"s m\">No white-hair sign: hair does not grow there (Bartenura).</text><text x=\"180\" y=\"190\" text-anchor=\"middle\" class=\"s m\">Two weeks of isolation = 13 days.</text></svg>",
+   "cap": "On a bald spot, healthy flesh (michya) makes it tamei at any look; spreading only from the end of the first week on. White hair is not a sign, since hair does not grow there (Bartenura)."
+  },
+  {
+   "m": "3:6",
+   "t": "Review: the four kinds so far",
+   "svg": "<svg viewBox=\"0 0 360 202\" role=\"img\" aria-label=\"Review table of the four kinds of nega on a person in this perek: skin, boil or burn, nesek, and bald spot, with their weeks of isolation and their signs.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Review: four kinds of nega on a person</text><rect x=\"0\" y=\"26\" width=\"360\" height=\"28\" class=\"cv\"/><text x=\"48\" y=\"45\" text-anchor=\"middle\" class=\"s b\">Where</text><text x=\"124\" y=\"45\" text-anchor=\"middle\" class=\"s b\">Isolation</text><text x=\"254\" y=\"45\" text-anchor=\"middle\" class=\"s b\">Signs of tumah</text><line x1=\"0\" y1=\"54\" x2=\"360\" y2=\"54\" class=\"dm\"/><text x=\"48\" y=\"74\" text-anchor=\"middle\" class=\"s\">Skin</text><text x=\"124\" y=\"74\" text-anchor=\"middle\" class=\"s\">2 wks</text><text x=\"254\" y=\"74\" text-anchor=\"middle\" class=\"s\">white hair, michya, spreading</text><line x1=\"0\" y1=\"84\" x2=\"360\" y2=\"84\" class=\"dm\"/><text x=\"48\" y=\"104\" text-anchor=\"middle\" class=\"s\">Boil / burn</text><text x=\"124\" y=\"104\" text-anchor=\"middle\" class=\"s\">1 wk</text><text x=\"254\" y=\"104\" text-anchor=\"middle\" class=\"s\">white hair, spreading</text><line x1=\"0\" y1=\"114\" x2=\"360\" y2=\"114\" class=\"dm\"/><text x=\"48\" y=\"134\" text-anchor=\"middle\" class=\"s b\">Nesek (hair)</text><text x=\"124\" y=\"134\" text-anchor=\"middle\" class=\"s\">2 wks</text><text x=\"254\" y=\"134\" text-anchor=\"middle\" class=\"s r\">thin yellow hair, spreading</text><line x1=\"0\" y1=\"144\" x2=\"360\" y2=\"144\" class=\"dm\"/><text x=\"48\" y=\"164\" text-anchor=\"middle\" class=\"s b\">Bald spot</text><text x=\"124\" y=\"164\" text-anchor=\"middle\" class=\"s\">2 wks</text><text x=\"254\" y=\"164\" text-anchor=\"middle\" class=\"s r\">michya, spreading</text><line x1=\"0\" y1=\"174\" x2=\"360\" y2=\"174\" class=\"dm\"/><line x1=\"96\" y1=\"26\" x2=\"96\" y2=\"174\" class=\"dm\"/><line x1=\"152\" y1=\"26\" x2=\"152\" y2=\"174\" class=\"dm\"/><text x=\"180\" y=\"192\" text-anchor=\"middle\" class=\"s m\">Bottom two rows: today (3:5, 3:6). Top two: 3:3, 3:4.</text></svg>",
+   "cap": "Mishnayos 3–6 of this perek side by side: each kind of nega has its own weeks of isolation and its own signs. Spreading is a sign in all of them."
+  }
+ ]
+}

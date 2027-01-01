@@ -1,0 +1,233 @@
+{
+ "date": "2026-11-08",
+ "refs": [
+  [
+   "Ohalos",
+   16,
+   2
+  ],
+  [
+   "Ohalos",
+   16,
+   3
+  ]
+ ],
+ "title": "אהלות פרק ט״ז, משניות ב׳–ג׳",
+ "summary": "Mishna 2 first illustrates the rule that a movable object brings tumah onto itself at any thickness: a spindle stuck in a wall with half an olive of a corpse above it and half below becomes tamei, even if the two halves are not lined up. A pot seller whose yoke overshadows a grave with one end does not make the pots on the other end tamei — unless the yoke is a full tefach wide. Next, mounds of earth: those near a city or road are tamei whether new or old, while far ones are tamei only if old; the Bartenura explains that women used to bury miscarried babies in nearby mounds, and an old far mound may once have been near a town that is now gone. Rabbi Meir defines near as 50 amos and old as 60 years; Rabbi Yehuda says near means no mound is closer, and old means no one remembers it (the halacha follows Rabbi Yehuda). Mishna 3: someone who unexpectedly finds one or two bodies buried in the normal way may move them, taking the earth beneath them along. If he finds three, 4 to 8 amos apart from first to last, it is a burial area (shechunas kevaros): they stay, and he must search 20 amos further — and if he finds another grave at the end of those 20, another 20 beyond it.",
+ "concepts": [
+  {
+   "he": "מְטַלְטְלִין מְבִיאִין טֻמְאָה לְעַצְמָן בְּכָל שֶׁהוּא",
+   "en": "A movable object takes tumah onto itself at any size",
+   "x": "A movable object needs a tefach of width to bring tumah to other things under it, but it becomes tamei itself even if it is very thin. So a spindle between two half-olives of a corpse becomes tamei, since together they make a full olive's worth over and under it."
+  },
+  {
+   "he": "פּוֹתֵחַ טֶפַח",
+   "en": "An opening (width) of a tefach",
+   "x": "An ohel only spreads tumah to things under it when it is at least a tefach wide. A potter's yoke over a grave spreads tumah to the pots hanging from its other end only if it is a tefach wide."
+  },
+  {
+   "he": "תְּלוּלִיּוֹת",
+   "en": "Mounds suspected of graves",
+   "x": "Heaps of earth near a town or road were used by women to bury miscarried babies (Bartenura), so they are treated as tamei. Far ones are tamei only if old, in case they were once near a town that was destroyed."
+  },
+  {
+   "he": "תְּבוּסָה (תְּפוּסָה)",
+   "en": "The earth taken with a body that is moved",
+   "x": "When a body may be moved to another place, the earth around it must be taken too. Bartenura: the loose earth under it plus three fingers of untouched soil; the Rambam explains it as the earth mixed with the body's blood and fluids."
+  },
+  {
+   "he": "שְׁכוּנַת קְבָרוֹת",
+   "en": "A burial area",
+   "x": "Finding three bodies 4 to 8 amos apart shows the place was set up for burial, so the bodies may not be moved, and one must search 20 amos further for more graves. With one or two, we assume they were buried there only for the time being."
+  }
+ ],
+ "vocab": [
+  {
+   "he": "כּוּשׁ",
+   "en": "a spindle (for spinning thread)"
+  },
+  {
+   "he": "תָחוּב בַּכֹּתֶל",
+   "en": "stuck into the wall"
+  },
+  {
+   "he": "מְכֻוָּנִין",
+   "en": "lined up exactly opposite each other"
+  },
+  {
+   "he": "הַקַּדָּר",
+   "en": "the potter / pot seller"
+  },
+  {
+   "he": "הַסַּל",
+   "en": "here: the yoke (pole) used to carry the pots (Bartenura)"
+  },
+  {
+   "he": "כְּתֵפוֹ",
+   "en": "his shoulder"
+  },
+  {
+   "he": "הֶאֱהִיל",
+   "en": "overshadowed, formed a cover over"
+  },
+  {
+   "he": "הַתְּלוּלִיּוֹת",
+   "en": "the mounds, heaps of earth"
+  },
+  {
+   "he": "שֶׁאֵין אָדָם זוֹכְרָהּ",
+   "en": "that no one remembers it (when it was made)"
+  },
+  {
+   "he": "מֻשְׁכָּב כְּדַרְכּוֹ",
+   "en": "lying in the normal way"
+  },
+  {
+   "he": "תְּבוּסָתוֹ",
+   "en": "the earth around and under the body"
+  },
+  {
+   "he": "שֶׁרַגְלַיִם לַדָּבָר",
+   "en": "since there is already a basis for it (a reason to suspect)"
+  }
+ ],
+ "questions": [
+  {
+   "q": "כּוּשׁ תָּחוּב בַּכֹּתֶל וְכַחֲצִי זַיִת מֵת מִתַּחְתָּיו וְכַחֲצִי זַיִת מֵעָלָיו, וְאֵינָם מְכֻוָּנִים — מָה דִּינוֹ?",
+   "a": "טָמֵא, שֶׁמְּטַלְטְלִין מְבִיאִין טֻמְאָה לְעַצְמָן בְּכָל שֶׁהוּא.",
+   "qEn": "A spindle stuck in a wall has half an olive of a corpse below it and half an olive above it, not lined up. What is its status?",
+   "aEn": "It is tamei, because a movable object brings tumah onto itself at any thickness."
+  },
+  {
+   "q": "קַדָּר שֶׁהָיָה הַסַּל עַל כְּתֵפוֹ וְצַד אֶחָד הֶאֱהִיל עַל הַקֶּבֶר — מָה דִּין הַכֵּלִים שֶׁבַּצַּד הַשֵּׁנִי?",
+   "a": "טְהוֹרִים, אֶלָּא אִם כֵּן יֵשׁ בַּסַּל פּוֹתֵחַ טֶפַח — אָז טְמֵאִים.",
+   "qEn": "A potter carries a yoke on his shoulder and one end overshadows a grave. What about the pots on the other end?",
+   "aEn": "They are tahor, unless the yoke is a tefach wide — then they are tamei."
+  },
+  {
+   "q": "מָה דִּין תְּלוּלִיּוֹת רְחוֹקוֹת מִן הָעִיר?",
+   "a": "חֲדָשׁוֹת טְהוֹרוֹת וִישָׁנוֹת טְמֵאוֹת.",
+   "qEn": "What is the law of mounds far from a city?",
+   "aEn": "New ones are tahor; old ones are tamei."
+  },
+  {
+   "q": "לָמָּה תְּלוּלִיּוֹת קְרוֹבוֹת טְמֵאוֹת אֲפִלּוּ חֲדָשׁוֹת? (ברטנורא)",
+   "a": "מִפְּנֵי שֶׁהַנָּשִׁים קוֹבְרוֹת שָׁם נִפְלֵיהֶן, שֶׁעַד חֲמִשִּׁים אַמָּה אִשָּׁה הוֹלֶכֶת לְבַדָּהּ.",
+   "qEn": "Why are near mounds tamei even if new? (Bartenura)",
+   "aEn": "Because women bury their miscarried babies there; up to 50 amos a woman would go alone."
+  },
+  {
+   "q": "הַמּוֹצֵא מֵת אוֹ שְׁנַיִם בַּתְּחִלָּה מֻשְׁכָּבִים כְּדַרְכָּם — מָה עוֹשֶׂה?",
+   "a": "נוֹטְלָם וְאֶת תְּבוּסָתָם וְקוֹבְרָם בְּמָקוֹם אַחֵר.",
+   "qEn": "Someone unexpectedly finds one or two bodies lying in the normal way. What does he do?",
+   "aEn": "He may remove them, together with the earth around them, and bury them elsewhere."
+  },
+  {
+   "q": "מָצָא שְׁלֹשָׁה מֵתִים בֵּין אַרְבַּע לִשְׁמֹנֶה אַמּוֹת — מָה הַדִּין?",
+   "a": "הֲרֵי זוֹ שְׁכוּנַת קְבָרוֹת; אָסוּר לְפַנּוֹתָם, וּבוֹדֵק עוֹד עֶשְׂרִים אַמָּה, וְאִם מָצָא בְּסוֹפָן — עוֹד עֶשְׂרִים.",
+   "qEn": "He found three bodies 4 to 8 amos apart. What is the law?",
+   "aEn": "It is a burial area: they may not be moved, he searches 20 more amos, and if he finds a grave at the end of them — another 20."
+  }
+ ],
+ "tf": [
+  {
+   "en": "A spindle with half an olive of a corpse above it and half below is tahor unless the two halves are exactly lined up.",
+   "ok": false,
+   "why": "It is tamei even if they are not lined up (16:2)."
+  },
+  {
+   "en": "A potter's pots on the far end of his yoke become tamei when the yoke is a tefach wide and its other end is over a grave.",
+   "ok": true,
+   "why": "If the yoke is a tefach wide, they are tamei (16:2)."
+  },
+  {
+   "en": "A new mound far from the city is tamei.",
+   "ok": false,
+   "why": "Far mounds are tamei only if old; new ones are tahor (16:2)."
+  },
+  {
+   "en": "According to Rabbi Meir, an 'old' mound is one that is 60 years old.",
+   "ok": true,
+   "why": "Rabbi Meir: old means 60 years (16:2)."
+  },
+  {
+   "en": "Someone who unexpectedly finds two buried bodies must treat the place as a graveyard and leave them there.",
+   "ok": false,
+   "why": "With one or two he may remove them with their earth; only three makes a burial area (16:3)."
+  },
+  {
+   "en": "After finding a burial area of three graves, one must search 20 amos further.",
+   "ok": true,
+   "why": "He searches 20 amos from there (16:3)."
+  }
+ ],
+ "which": [
+  {
+   "en": "A spindle stuck in a wall between two half-olives of a corpse",
+   "m": "16:2"
+  },
+  {
+   "en": "Mounds near a city or road are tamei, new or old",
+   "m": "16:2"
+  },
+  {
+   "en": "Finding three graves 4 to 8 amos apart makes a burial area",
+   "m": "16:3"
+  },
+  {
+   "en": "A body found unexpectedly may be moved together with the earth around it",
+   "m": "16:3"
+  }
+ ],
+ "who": [
+  {
+   "en": "A 'near' mound is within 50 amos, and an 'old' one is 60 years old.",
+   "who": "Rabbi Meir"
+  },
+  {
+   "en": "'Near' means there is no mound nearer, and 'old' means no one remembers when it was made (the halacha follows him).",
+   "who": "Rabbi Yehuda"
+  }
+ ],
+ "card": [
+  {
+   "m": "16:2",
+   "he": "כּוּשׁ · קַדָּר · תְּלוּלִיּוֹת",
+   "pts": [
+    "Spindle in a wall between two half-olives (even not lined up): tamei",
+    "Potter's yoke over a grave: pots on the other end tahor, unless the yoke is a tefach wide",
+    "Mounds near a city or road: tamei; far: new tahor, old tamei",
+    "R' Meir: near = 50 amos, old = 60 years; R' Yehuda: none nearer, no one remembers"
+   ]
+  },
+  {
+   "m": "16:3",
+   "he": "הַמּוֹצֵא מֵת",
+   "pts": [
+    "One or two bodies found unexpectedly: move them with their earth",
+    "Three, 4 to 8 amos apart: a burial area, they stay",
+    "Search 20 amos further; find another at the end, 20 more"
+   ]
+  }
+ ],
+ "pics": [
+  {
+   "m": "16:2",
+   "t": "A spindle between two half-olives",
+   "svg": "<svg viewBox=\"0 0 360 196\" role=\"img\" aria-label=\"A spindle sticks out of a wall with half an olive of a meis above it and half below, not lined up. The spindle is tamei.\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"150\" y=\"20\" width=\"40\" height=\"150\" rx=\"0\" class=\"wl\"/><text x=\"170\" y=\"186\" text-anchor=\"middle\" class=\"m s\">wall</text><rect x=\"190\" y=\"92\" width=\"120\" height=\"6\" rx=\"3\" class=\"tl\"/><text x=\"330\" y=\"99\" text-anchor=\"start\" class=\"s\">spindle</text><circle cx=\"230\" cy=\"80\" r=\"5\" class=\"tm\"/><text x=\"230\" y=\"66\" text-anchor=\"middle\" class=\"r s\">½ olive above</text><circle cx=\"276\" cy=\"110\" r=\"5\" class=\"tm\"/><text x=\"276\" y=\"130\" text-anchor=\"middle\" class=\"r s\">½ olive below</text><line x1=\"230\" y1=\"88\" x2=\"230\" y2=\"118\" class=\"dm\"/><line x1=\"276\" y1=\"72\" x2=\"276\" y2=\"104\" class=\"dm\"/><text x=\"253\" y=\"150\" text-anchor=\"middle\" class=\"m s\">not lined up</text><text x=\"70\" y=\"88\" text-anchor=\"middle\" class=\"r b\">spindle: tamei</text><text x=\"70\" y=\"104\" text-anchor=\"middle\" class=\"m s\">(itself, at any size)</text></svg>",
+   "cap": "Together the two halves make a k'zayis over and under the spindle. Since a movable thing takes tumah onto itself at any size, the spindle is tamei even though the halves are not lined up."
+  },
+  {
+   "m": "16:2",
+   "t": "The potter's yoke over a grave",
+   "svg": "<svg viewBox=\"0 0 360 196\" role=\"img\" aria-label=\"A potter carries a yoke with pots on both ends; one end is over a grave. The pots on the other end are tahor unless the yoke is a tefach wide.\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"150\" width=\"360\" height=\"12\" rx=\"0\" class=\"gr\"/><line x1=\"0\" y1=\"150\" x2=\"360\" y2=\"150\" class=\"ln\"/><path d=\"M10,150 Q50,120 90,150 Z\" class=\"st\"/><circle cx=\"50\" cy=\"143\" r=\"5\" class=\"tm\"/><text x=\"50\" y=\"176\" text-anchor=\"middle\" class=\"m s\">grave</text><circle cx=\"180\" cy=\"106\" r=\"7\" class=\"pp hd\"/><line x1=\"180\" y1=\"113\" x2=\"180\" y2=\"136\" class=\"pp\"/><line x1=\"180\" y1=\"136\" x2=\"173\" y2=\"150\" class=\"pp\"/><line x1=\"180\" y1=\"136\" x2=\"187\" y2=\"150\" class=\"pp\"/><line x1=\"30\" y1=\"106\" x2=\"330\" y2=\"106\" class=\"gd\"/><line x1=\"30\" y1=\"106\" x2=\"30\" y2=\"126\" class=\"ln\"/><line x1=\"330\" y1=\"106\" x2=\"330\" y2=\"128\" class=\"ln\"/><line x1=\"300\" y1=\"106\" x2=\"300\" y2=\"128\" class=\"ln\"/><path d=\"M25.0,140 L23.0,132 Q23.0,128 27.0,128 L33.0,128 Q37.0,128 37.0,132 L35.0,140 Z\" class=\"vs\"/><path d=\"M294.0,140 L292.0,132 Q292.0,128 296.0,128 L304.0,128 Q308.0,128 308.0,132 L306.0,140 Z\" class=\"th\"/><path d=\"M324.0,140 L322.0,132 Q322.0,128 326.0,128 L334.0,128 Q338.0,128 338.0,132 L336.0,140 Z\" class=\"th\"/><text x=\"315\" y=\"176\" text-anchor=\"middle\" class=\"g s\">tahor, unless the</text><text x=\"315\" y=\"190\" text-anchor=\"middle\" class=\"m s\">yoke is a tefach wide</text><text x=\"180\" y=\"92\" text-anchor=\"middle\" class=\"m s\">potter's yoke</text></svg>",
+   "cap": "One end of the yoke is over the grave. The pots hanging on the other end stay tahor, unless the yoke is a tefach wide; then it is an ohel that brings the tumah to them."
+  },
+  {
+   "m": "16:3",
+   "t": "Finding three graves (seen from above)",
+   "svg": "<svg viewBox=\"0 0 360 196\" role=\"img\" aria-label=\"Three graves 4 to 8 amos apart from first to last make a burial area; one searches 20 amos further, and 20 more if another grave is found at the end.\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"30\" width=\"360\" height=\"120\" rx=\"0\" class=\"fd\"/><rect x=\"26\" y=\"60\" width=\"16\" height=\"36\" rx=\"0\" class=\"cv\"/><rect x=\"56\" y=\"60\" width=\"16\" height=\"36\" rx=\"0\" class=\"cv\"/><rect x=\"86\" y=\"60\" width=\"16\" height=\"36\" rx=\"0\" class=\"cv\"/><circle cx=\"34\" cy=\"78\" r=\"4\" class=\"tm\"/><circle cx=\"64\" cy=\"78\" r=\"4\" class=\"tm\"/><circle cx=\"94\" cy=\"78\" r=\"4\" class=\"tm\"/><line x1=\"34\" y1=\"110\" x2=\"94\" y2=\"110\" class=\"dm\"/><line x1=\"34\" y1=\"106\" x2=\"34\" y2=\"114\" class=\"dm\"/><line x1=\"94\" y1=\"106\" x2=\"94\" y2=\"114\" class=\"dm\"/><text x=\"64.0\" y=\"105\" text-anchor=\"middle\" class=\"m s\"></text><text x=\"64\" y=\"128\" text-anchor=\"middle\" class=\"s\">4–8 amos</text><text x=\"64\" y=\"141\" text-anchor=\"middle\" class=\"m s\">first to last</text><text x=\"64\" y=\"50\" text-anchor=\"middle\" class=\"b s\">burial area</text><rect x=\"112\" y=\"56\" width=\"168\" height=\"44\" class=\"sz\" stroke-dasharray=\"5 4\"/><text x=\"196\" y=\"82\" text-anchor=\"middle\" class=\"b s\">search 20 amos</text><line x1=\"282\" y1=\"78\" x2=\"330\" y2=\"78\" class=\"ar2\"/><polygon points=\"330.0,78.0 323.7,81.0 323.7,75.0\" class=\"ah2\"/><text x=\"300\" y=\"48\" text-anchor=\"middle\" class=\"m s\">grave at the end?</text><text x=\"318\" y=\"120\" text-anchor=\"middle\" class=\"b s\">20 more</text><text x=\"180\" y=\"172\" text-anchor=\"middle\" class=\"s\">One or two bodies: move them with their earth</text><text x=\"180\" y=\"188\" text-anchor=\"middle\" class=\"m s\">Three: they stay, and you search</text></svg>",
+   "cap": "Finding one or two bodies by surprise, you may move them with the earth around them. Three, 4 to 8 amos from first to last, make a burial area: they stay, and you search 20 amos further. If you find a grave at the end of those 20, search another 20."
+  }
+ ]
+}

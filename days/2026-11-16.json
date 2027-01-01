@@ -1,0 +1,251 @@
+{
+ "date": "2026-11-16",
+ "refs": [
+  [
+   "Ohalos",
+   18,
+   8
+  ],
+  [
+   "Ohalos",
+   18,
+   9
+  ]
+ ],
+ "title": "אהלות פרק י״ח, משניות ח׳–ט׳",
+ "summary": "The previous mishna taught that the dwellings of non-Jews in Eretz Yisrael are tamei, because, as Bartenura explains, they would bury stillborn babies (nefalim) in their houses, so the place must be checked. Mishna 8 asks what must be checked: deep drains and foul-smelling water. Beis Shammai add garbage dumps and loose earth (Bartenura: the earth may be loose because a nefel was buried there), but Beis Hillel say any place a pig or a weasel can get to needs no checking, since such animals dig and would drag out anything buried. Mishna 9 says colonnades (built for beauty in front of houses) are not treated as a dwelling, since nefalim are not buried there; Rabban Shimon ben Gamliel says the same of a ruined non-Jewish city, because animals there remove any nefalim, but Bartenura says the halacha does not follow him. Finally it lists places: east and west of Caesarea are known graveyards; east of Acre was in doubt and the Chachamim declared it tahor; and Rebbi and his court voted about Keni and declared it tahor.",
+ "card": [
+  {
+   "m": "18:8",
+   "he": "בִּיבִים עֲמֻקִּים · מַיִם סְרוּחִים",
+   "pts": [
+    "Non-Jew's dwelling: check deep drains and foul-smelling water",
+    "Beis Shammai: also garbage dumps and loose earth",
+    "Beis Hillel: where a pig or weasel can go, no check needed"
+   ]
+  },
+  {
+   "m": "18:9",
+   "he": "אִצְטְוָנִיּוֹת · קִסְרִין · עַכּוֹ · קֵינִי",
+   "pts": [
+    "Colonnades: not a non-Jewish dwelling",
+    "RSBG: a ruined non-Jewish city is not a dwelling either",
+    "East and west of Caesarea: graveyards",
+    "East of Acre (doubtful) and Keni (Rebbi's court): declared tahor"
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "he": "מְדוֹר הַגּוֹיִם",
+   "en": "A non-Jew's dwelling",
+   "x": "A home where non-Jews lived in Eretz Yisrael is tamei out of doubt, because they would bury stillborn babies in their houses (Bartenura on 18:7); it needs checking."
+  },
+  {
+   "he": "נֵפֶל",
+   "en": "A stillborn baby",
+   "x": "A baby born dead. Its body makes tamei like any meis, which is why a buried nefel makes the whole dwelling a concern."
+  },
+  {
+   "he": "בְּדִיקָה",
+   "en": "Checking",
+   "x": "Searching the places where a nefel might be hidden, so that the dwelling can be treated as tahor."
+  },
+  {
+   "he": "עָפָר תִּחוֹחַ",
+   "en": "Loose, crumbly earth",
+   "x": "Bartenura: Beis Shammai worry that the earth is loose because a nefel was buried there."
+  },
+  {
+   "he": "סָפֵק",
+   "en": "A doubt",
+   "x": "East of Acre was in doubt, Bartenura says, whether it was Eretz Yisrael or the land of the nations (or whether there were graves there); the Chachamim declared it tahor."
+  }
+ ],
+ "vocab": [
+  {
+   "he": "הַבִּיבִים הָעֲמֻקִּים",
+   "en": "deep drains (that carry waste water out to the street)"
+  },
+  {
+   "he": "הַמַּיִם הַסְּרוּחִים",
+   "en": "foul-smelling water"
+  },
+  {
+   "he": "הָאַשְׁפַּתּוֹת",
+   "en": "garbage dumps"
+  },
+  {
+   "he": "עָפָר הַתִּחוֹחַ",
+   "en": "loose, crumbly earth"
+  },
+  {
+   "he": "הַחֲזִיר",
+   "en": "the pig"
+  },
+  {
+   "he": "הַחֻלְדָּה",
+   "en": "the weasel"
+  },
+  {
+   "he": "הָאִצְטְוָנִיּוֹת",
+   "en": "colonnades (porches with pillars)"
+  },
+  {
+   "he": "שֶׁחָרְבָה",
+   "en": "that was destroyed, in ruins"
+  },
+  {
+   "he": "קִסְרִין",
+   "en": "Caesarea"
+  },
+  {
+   "he": "עַכּוֹ",
+   "en": "Acre (Akko)"
+  },
+  {
+   "he": "וְטִהֲרוּהוּ",
+   "en": "and they declared it tahor"
+  },
+  {
+   "he": "נִמְנוּ",
+   "en": "they voted, took a count"
+  }
+ ],
+ "questions": [
+  {
+   "q": "מָה בּוֹדְקִים בִּמְדוֹר הַגּוֹיִם?",
+   "a": "אֶת הַבִּיבִים הָעֲמֻקִּים וְאֶת הַמַּיִם הַסְּרוּחִים.",
+   "qEn": "What is checked in a non-Jew's dwelling?",
+   "aEn": "The deep drains and the foul-smelling water."
+  },
+  {
+   "q": "מָה מוֹסִיפִים בֵּית שַׁמַּאי?",
+   "a": "אַף הָאַשְׁפַּתּוֹת וְעָפָר הַתִּחוֹחַ.",
+   "qEn": "What do Beis Shammai add?",
+   "aEn": "Also garbage dumps and loose earth."
+  },
+  {
+   "q": "לָמָּה מָקוֹם שֶׁהַחֲזִיר וְהַחֻלְדָּה מְהַלְּכִים בּוֹ אֵינוֹ צָרִיךְ בְּדִיקָה לְבֵית הִלֵּל?",
+   "a": "שֶׁדַּרְכָּם לַחְפֹּר, וְאִם יִמְצְאוּ נֵפֶל יוֹצִיאוּהוּ (ברטנורא).",
+   "qEn": "Why, according to Beis Hillel, does a place where a pig or weasel goes need no checking?",
+   "aEn": "They dig, and if they find a nefel they drag it out (Bartenura)."
+  },
+  {
+   "q": "לָמָּה אֵין בָּאִצְטְוָנִיּוֹת מִשּׁוּם מְדוֹר הַגּוֹיִם?",
+   "a": "שֶׁעֲשׂוּיוֹת לְנוֹי לִפְנֵי הַבָּתִּים, וְאֵין קוֹבְרִים שָׁם נְפָלִים (ברטנורא).",
+   "qEn": "Why are colonnades not treated as a non-Jew's dwelling?",
+   "aEn": "They are built for beauty in front of the houses, and nefalim are not buried there (Bartenura)."
+  },
+  {
+   "q": "מָה אוֹמֵר רַבָּן שִׁמְעוֹן בֶּן גַּמְלִיאֵל עַל עִיר גּוֹיִם שֶׁחָרְבָה, וּמַה הַטַּעַם?",
+   "a": "אֵין בָּהּ מִשּׁוּם מְדוֹר גּוֹיִם, שֶׁחַיּוֹת מְצוּיוֹת שָׁם וּמוֹצִיאוֹת הַנְּפָלִים.",
+   "qEn": "What does Rabban Shimon ben Gamliel say about a ruined non-Jewish city, and why?",
+   "aEn": "It is not treated as a dwelling, because wild animals there drag out the nefalim (Bartenura)."
+  },
+  {
+   "q": "מָה עָשׂוּ רַבִּי וּבֵית דִּינוֹ בְּקֵינִי?",
+   "a": "נִמְנוּ עָלָיו וְטִהֲרוּהוּ.",
+   "qEn": "What did Rebbi and his court do about Keni?",
+   "aEn": "They voted on it and declared it tahor."
+  }
+ ],
+ "tf": [
+  {
+   "en": "Everyone agrees that deep drains must be checked.",
+   "ok": true,
+   "why": "True — the mishna lists deep drains and foul water first (18:8)."
+  },
+  {
+   "en": "Beis Hillel say garbage dumps must always be checked.",
+   "ok": false,
+   "why": "That is Beis Shammai; Beis Hillel say where a pig or weasel goes needs no check (18:8)."
+  },
+  {
+   "en": "Colonnades are treated as a non-Jewish dwelling.",
+   "ok": false,
+   "why": "They are not, since nefalim are not buried there (18:9)."
+  },
+  {
+   "en": "East and west of Caesarea are graveyards.",
+   "ok": true,
+   "why": "True — 18:9."
+  },
+  {
+   "en": "The Chachamim declared east of Acre tamei.",
+   "ok": false,
+   "why": "It was doubtful and they declared it tahor (18:9)."
+  },
+  {
+   "en": "Rebbi and his court declared Keni tahor.",
+   "ok": true,
+   "why": "True — they voted and declared it tahor (18:9)."
+  }
+ ],
+ "which": [
+  {
+   "en": "Foul-smelling water must be checked",
+   "m": "18:8"
+  },
+  {
+   "en": "A place where a pig or weasel can go",
+   "m": "18:8"
+  },
+  {
+   "en": "A ruined non-Jewish city",
+   "m": "18:9"
+  },
+  {
+   "en": "The east side of Acre",
+   "m": "18:9"
+  }
+ ],
+ "who": [
+  {
+   "en": "Garbage dumps and loose earth must also be checked",
+   "who": "Beis Shammai"
+  },
+  {
+   "en": "Any place a pig or weasel can go needs no checking",
+   "who": "Beis Hillel"
+  },
+  {
+   "en": "A ruined non-Jewish city is not treated as a non-Jewish dwelling",
+   "who": "Rabban Shimon ben Gamliel"
+  },
+  {
+   "en": "East of Acre was doubtful, and they declared it tahor",
+   "who": "the Chachamim"
+  },
+  {
+   "en": "Voted about Keni and declared it tahor",
+   "who": "Rebbi and his court"
+  }
+ ],
+ "pics": [
+  {
+   "m": "18:8",
+   "t": "What is checked around the house",
+   "svg": "<svg viewBox=\"0 0 360 180\" role=\"img\" aria-label=\"Side view: a house with a deep drain under the ground, a pool of foul water and a garbage heap. The drain and the foul water must be checked.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">A non-Jew's dwelling: what is checked</text><rect x=\"0\" y=\"120\" width=\"360\" height=\"56\" class=\"gr\"/><line x1=\"0\" y1=\"120\" x2=\"360\" y2=\"120\" class=\"ln\"/><line x1=\"20\" y1=\"60\" x2=\"20\" y2=\"120\" class=\"ln\"/><line x1=\"130\" y1=\"60\" x2=\"130\" y2=\"120\" class=\"ln\"/><rect x=\"14\" y=\"54\" width=\"122\" height=\"6\" class=\"rf\"/><text x=\"75\" y=\"82\" text-anchor=\"middle\" class=\"m s\">house</text><polygon points=\"110,120 125,120 190,150 175,150\" class=\"op2\"/><text x=\"150\" y=\"170\" text-anchor=\"middle\" class=\"r s\">deep drain: check</text><ellipse cx=\"225\" cy=\"120\" rx=\"26\" ry=\"7\" class=\"wt\"/><text x=\"225\" y=\"104\" text-anchor=\"middle\" class=\"r s\">foul water: check</text><path d=\"M275,120 Q305,86 340,120 Z\" class=\"st\"/><text x=\"308\" y=\"62\" text-anchor=\"middle\" class=\"s\">dump, loose earth:</text><text x=\"308\" y=\"76\" text-anchor=\"middle\" class=\"r s\">Beis Shammai: check</text><text x=\"308\" y=\"90\" text-anchor=\"middle\" class=\"m s\">(see the chart)</text></svg>",
+   "cap": "A non-Jew's dwelling is tamei because a nefel may have been buried there, so it is checked. Everyone agrees to check the deep drains and the foul-smelling water. Garbage heaps and loose earth are the dispute in the next picture."
+  },
+  {
+   "m": "18:8",
+   "t": "Beis Shammai and Beis Hillel",
+   "svg": "<svg viewBox=\"0 0 360 186\" role=\"img\" aria-label=\"Chart: Beis Shammai check deep drains, foul water, garbage dumps and loose earth. Beis Hillel say any place a pig or weasel can go needs no checking.\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"0\" y1=\"34\" x2=\"360\" y2=\"34\" class=\"dm\"/><text x=\"6\" y=\"22\" text-anchor=\"start\" class=\"b\">Place</text><text x=\"205\" y=\"22\" text-anchor=\"middle\" class=\"b\">Beis Shammai</text><text x=\"305\" y=\"22\" text-anchor=\"middle\" class=\"b\">Beis Hillel</text><text x=\"6\" y=\"54\" text-anchor=\"start\" class=\"b s\">Deep drains</text><text x=\"205\" y=\"54\" text-anchor=\"middle\" class=\"r s\">check</text><line x1=\"0\" y1=\"64\" x2=\"360\" y2=\"64\" class=\"dm\"/><text x=\"6\" y=\"84\" text-anchor=\"start\" class=\"b s\">Foul water</text><text x=\"205\" y=\"84\" text-anchor=\"middle\" class=\"r s\">check</text><line x1=\"0\" y1=\"94\" x2=\"360\" y2=\"94\" class=\"dm\"/><text x=\"6\" y=\"114\" text-anchor=\"start\" class=\"b s\">Garbage dumps</text><text x=\"205\" y=\"114\" text-anchor=\"middle\" class=\"r s\">check</text><line x1=\"0\" y1=\"124\" x2=\"255\" y2=\"124\" class=\"dm\"/><text x=\"6\" y=\"144\" text-anchor=\"start\" class=\"b s\">Loose earth</text><text x=\"205\" y=\"144\" text-anchor=\"middle\" class=\"r s\">check</text><line x1=\"0\" y1=\"154\" x2=\"360\" y2=\"154\" class=\"dm\"/><text x=\"305\" y=\"54\" text-anchor=\"middle\" class=\"r s\">check</text><text x=\"305\" y=\"84\" text-anchor=\"middle\" class=\"r s\">check</text><text x=\"305\" y=\"108\" text-anchor=\"middle\" class=\"g s\">No check needed</text><text x=\"305\" y=\"122\" text-anchor=\"middle\" class=\"g s\">where a pig or</text><text x=\"305\" y=\"136\" text-anchor=\"middle\" class=\"g s\">weasel can go</text><line x1=\"150\" y1=\"0\" x2=\"150\" y2=\"154\" class=\"dm\"/><line x1=\"255\" y1=\"0\" x2=\"255\" y2=\"154\" class=\"dm\"/><text x=\"180\" y=\"176\" text-anchor=\"middle\" class=\"m s\">Animals dig and would drag out anything buried (Bartenura).</text></svg>",
+   "cap": "Beis Shammai also check garbage dumps and loose earth. Beis Hillel say any place a pig or weasel can reach needs no checking, because these animals dig and would pull out a buried nefel (Bartenura)."
+  },
+  {
+   "m": "18:9",
+   "t": "A colonnade is not a dwelling",
+   "svg": "<svg viewBox=\"0 0 360 192\" role=\"img\" aria-label=\"Side view: a non-Jew's house is tamei and needs checking; the colonnade with pillars in front of it is not treated as a dwelling.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">House and colonnade in front of it</text><rect x=\"0\" y=\"140\" width=\"360\" height=\"12\" class=\"gr\"/><line x1=\"0\" y1=\"140\" x2=\"360\" y2=\"140\" class=\"ln\"/><rect x=\"190\" y=\"50\" width=\"150\" height=\"90\" class=\"tl\"/><text x=\"265\" y=\"90\" text-anchor=\"middle\" class=\"r s\">non-Jew's house:</text><text x=\"265\" y=\"104\" text-anchor=\"middle\" class=\"r s\">tamei, needs checking</text><rect x=\"40\" y=\"62\" width=\"150\" height=\"6\" class=\"rf\"/><rect x=\"50\" y=\"68\" width=\"8\" height=\"72\" class=\"cv\"/><rect x=\"90\" y=\"68\" width=\"8\" height=\"72\" class=\"cv\"/><rect x=\"130\" y=\"68\" width=\"8\" height=\"72\" class=\"cv\"/><rect x=\"170\" y=\"68\" width=\"8\" height=\"72\" class=\"cv\"/><text x=\"110\" y=\"168\" text-anchor=\"middle\" class=\"g s\">colonnade: not a dwelling</text><text x=\"110\" y=\"182\" text-anchor=\"middle\" class=\"g s\">no checking needed</text></svg>",
+   "cap": "A colonnade is built for beauty in front of the houses, and nefalim are not buried there (Bartenura), so it is not treated as a non-Jewish dwelling."
+  },
+  {
+   "m": "18:9",
+   "t": "The places in the mishna",
+   "svg": "<svg viewBox=\"0 0 360 230\" role=\"img\" aria-label=\"Chart of places in the mishna: colonnades tahor; a ruined non-Jewish city per Rabban Shimon ben Gamliel not a dwelling; east and west of Caesarea graveyards, tamei; east of Acre doubtful but declared tahor; Keni declared tahor by Rebbi and his court.\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"0\" y1=\"4\" x2=\"360\" y2=\"4\" class=\"dm\"/><text x=\"6\" y=\"26\" text-anchor=\"start\" class=\"b s\">Colonnades</text><text x=\"212\" y=\"26\" text-anchor=\"middle\" class=\"s\">not a dwelling</text><text x=\"312\" y=\"26\" text-anchor=\"middle\" class=\"g s\">tahor</text><line x1=\"0\" y1=\"48\" x2=\"360\" y2=\"48\" class=\"dm\"/><text x=\"6\" y=\"70\" text-anchor=\"start\" class=\"b s\">Ruined non-Jewish city</text><text x=\"212\" y=\"70\" text-anchor=\"middle\" class=\"s\">RSBG: not a dwelling</text><text x=\"212\" y=\"84\" text-anchor=\"middle\" class=\"m s\">(halacha not like him)</text><line x1=\"0\" y1=\"92\" x2=\"360\" y2=\"92\" class=\"dm\"/><text x=\"6\" y=\"114\" text-anchor=\"start\" class=\"b s\">East & west of Caesarea</text><text x=\"212\" y=\"114\" text-anchor=\"middle\" class=\"s\">known graveyards</text><text x=\"312\" y=\"114\" text-anchor=\"middle\" class=\"r s\">tamei</text><line x1=\"0\" y1=\"136\" x2=\"360\" y2=\"136\" class=\"dm\"/><text x=\"6\" y=\"158\" text-anchor=\"start\" class=\"b s\">East of Acre</text><text x=\"212\" y=\"158\" text-anchor=\"middle\" class=\"s\">doubtful; Chachamim:</text><text x=\"312\" y=\"158\" text-anchor=\"middle\" class=\"g s\">tahor</text><line x1=\"0\" y1=\"180\" x2=\"360\" y2=\"180\" class=\"dm\"/><text x=\"6\" y=\"202\" text-anchor=\"start\" class=\"b s\">Keni</text><text x=\"212\" y=\"202\" text-anchor=\"middle\" class=\"s\">Rebbi's beis din voted</text><text x=\"312\" y=\"202\" text-anchor=\"middle\" class=\"g s\">tahor</text><line x1=\"0\" y1=\"224\" x2=\"360\" y2=\"224\" class=\"dm\"/><line x1=\"148\" y1=\"4\" x2=\"148\" y2=\"224\" class=\"dm\"/><line x1=\"276\" y1=\"4\" x2=\"276\" y2=\"224\" class=\"dm\"/></svg>",
+   "cap": "Rabban Shimon ben Gamliel says a ruined city is not a dwelling because animals remove the nefalim, but the halacha does not follow him (Bartenura). Caesarea's east and west are known graveyards. East of Acre and Keni were in doubt and were declared tahor."
+  }
+ ]
+}

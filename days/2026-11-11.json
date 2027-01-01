@@ -1,0 +1,212 @@
+{
+ "date": "2026-11-11",
+ "refs": [
+  [
+   "Ohalos",
+   17,
+   3
+  ],
+  [
+   "Ohalos",
+   17,
+   4
+  ]
+ ],
+ "title": "אהלות פרק י״ז, משניות ג׳–ד׳",
+ "summary": "A beis peras is a field that the Rabbis declared tamei because a grave in it was plowed up, which may have scattered small bone pieces through the soil. Mishna 3 lists cases where plowing does NOT create a beis peras: plowing a pit full of bones or a heap of bones (the Rabbis only made the decree for the common case of plowing a grave); plowing a field where a grave was lost (a double doubt: maybe he did not plow over the grave, and even if he did, maybe no bone was moved); a field where a grave was found only after the plowing (he did not know, so he is not penalized); plowing someone else's field (the Rabbis would not make another person's land a beis peras); and a non-Jew who plowed. The reason given is that beis peras was not applied even to Kusim, so certainly not to a non-Jew. Mishna 4: if a beis peras field lies above a tahor field and rain washes soil down into the tahor field, the lower field does not become a beis peras, even if its color clearly changed from red to white or white to red, because the decree was only on soil in its natural clod, not on soil carried by water.",
+ "card": [
+  {
+   "m": "17:3",
+   "he": "מְלָטַמְיָא · שָׂדֶה שֶׁאָבַד · נָכְרִי",
+   "pts": [
+    "Plowing a pit or heap of bones: no beis peras (uncommon case)",
+    "Field with a lost grave, or grave found later: no beis peras",
+    "Plowing another's field, or a non-Jew plowing: no beis peras",
+    "Reason: no beis peras even for Kusim"
+   ]
+  },
+  {
+   "m": "17:4",
+   "he": "שָׁטְפוּ גְשָׁמִים · אֲדֻמָּה וְהִלְבִּינוּהָ",
+   "pts": [
+    "Rain washes beis peras soil down into a tahor field below",
+    "Lower field stays tahor, even if its color visibly changed",
+    "Decree was only on a clod in place, not water-washed soil"
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "he": "בֵּית הַפְּרָס",
+   "en": "Beis peras",
+   "x": "A field made tamei by the Rabbis because a grave there was plowed, since bone pieces may have been spread through the soil."
+  },
+  {
+   "he": "קְנָס",
+   "en": "Penalty (k'nas)",
+   "x": "Part of the beis peras rule is a penalty on the one who plowed; Bartenura explains that the Rabbis did not penalize one who did not know, an owner for another's act, or a non-Jew."
+  },
+  {
+   "he": "סְפֵק סְפֵקָא",
+   "en": "Double doubt",
+   "x": "In a field where the grave's place was lost, maybe he did not plow over it, and even if he did, maybe no bone was moved; so it is not a beis peras."
+  },
+  {
+   "he": "גּוּשׁ כִּבְרִיָּתוֹ",
+   "en": "A clod in its natural state",
+   "x": "Bartenura: the tumah of beis peras was decreed only on its soil as it naturally lies, not on dirt washed away with rain water."
+  },
+  {
+   "he": "דְּרַבָּנָן",
+   "en": "Rabbinic law",
+   "x": "Beis peras is a rabbinic decree, which is why the Rabbis limited it to common cases and did not apply it where the plower did not know."
+  }
+ ],
+ "vocab": [
+  {
+   "he": "הַחוֹרֵשׁ",
+   "en": "one who plows"
+  },
+  {
+   "he": "מְלָטַמְיָא",
+   "en": "a pit full of bones of the dead, piled on each other"
+  },
+  {
+   "he": "צְבִירַת הָעֲצָמוֹת",
+   "en": "a heap of bones"
+  },
+  {
+   "he": "שֶׁאָבַד הַקֶּבֶר בְּתוֹכָהּ",
+   "en": "in which a grave was lost (its place unknown)"
+  },
+  {
+   "he": "שֶׁנִּמְצָא בָהּ קֶבֶר",
+   "en": "in which a grave was found (afterward)"
+  },
+  {
+   "he": "שֶׁאֵינוֹ שֶׁלּוֹ",
+   "en": "that is not his own"
+  },
+  {
+   "he": "נָכְרִי",
+   "en": "a non-Jew"
+  },
+  {
+   "he": "כּוּתִיִּים",
+   "en": "Kusim (Samaritans)"
+  },
+  {
+   "he": "עַל גַּבֵּי",
+   "en": "above, on top of"
+  },
+  {
+   "he": "שָׁטְפוּ גְשָׁמִים",
+   "en": "rain washed (soil) away"
+  },
+  {
+   "he": "אֲדֻמָּה וְהִלְבִּינוּהָ",
+   "en": "it was red and they turned it white"
+  },
+  {
+   "he": "לְבָנָה וְהֶאְדִּימוּהָ",
+   "en": "it was white and they turned it red"
+  }
+ ],
+ "questions": [
+  {
+   "q": "מַדּוּעַ הַחוֹרֵשׁ מְלָטַמְיָא אוֹ צְבִירַת עֲצָמוֹת אֵינוֹ עוֹשֶׂה בֵּית הַפְּרָס?",
+   "a": "כִּי זֶה דָּבָר שֶׁאֵינוֹ מָצוּי, וְלֹא גָּזְרוּ אֶלָּא בְּקֶבֶר שֶׁנֶּחֱרַשׁ, שֶׁהוּא מָצוּי.",
+   "qEn": "Why does plowing a pit full of bones or a heap of bones not make a beis peras?",
+   "aEn": "Because it is an uncommon case; the Rabbis decreed only on a plowed grave, which is common."
+  },
+  {
+   "q": "מַה הַטַּעַם בְּשָׂדֶה שֶׁאָבַד בָּהּ קֶבֶר?",
+   "a": "סְפֵק סְפֵקָא: שֶׁמָּא לֹא חָרַשׁ בִּמְקוֹם הַקֶּבֶר, וְאִם חָרַשׁ שֶׁמָּא לֹא הוֹלִיךְ עֶצֶם.",
+   "qEn": "What is the reason for a field in which a grave was lost?",
+   "aEn": "A double doubt: maybe he did not plow the grave's spot, and even if he did, maybe he moved no bone."
+  },
+  {
+   "q": "חָרַשׁ וְאַחַר כָּךְ נִמְצָא קֶבֶר, לָמָּה אֵינָהּ בֵּית הַפְּרָס?",
+   "a": "בֵּית הַפְּרָס דְּרַבָּנָן, וְלֹא קָנְסוּ אוֹתוֹ כֵּיוָן שֶׁלֹּא יָדַע.",
+   "qEn": "He plowed and then a grave was found; why is it not a beis peras?",
+   "aEn": "Beis peras is rabbinic, and they did not penalize him since he did not know."
+  },
+  {
+   "q": "מָה הַדִּין בְּנָכְרִי שֶׁחָרַשׁ, וּמַה הַטַּעַם?",
+   "a": "אֵינוֹ עוֹשֶׂה בֵּית הַפְּרָס, שֶׁאֲפִלּוּ עַל הַכּוּתִיִּים לֹא קָנְסוּ, כָּל שֶׁכֵּן נָכְרִי.",
+   "qEn": "What is the law when a non-Jew plowed, and why?",
+   "aEn": "It is not a beis peras; even Kusim were not penalized, all the more so a non-Jew."
+  },
+  {
+   "q": "גְּשָׁמִים שָׁטְפוּ עָפָר מִבֵּית הַפְּרָס לְשָׂדֶה טְהוֹרָה שֶׁלְּמַטָּה, מַה דִּינָהּ?",
+   "a": "טְהוֹרָה, אֲפִלּוּ אִם הִשְׁתַּנָּה צִבְעָהּ, כִּי לֹא גָּזְרוּ אֶלָּא עַל גּוּשׁ כִּבְרִיָּתוֹ.",
+   "qEn": "Rain washed soil from a beis peras into a tahor field below; what is its status?",
+   "aEn": "It stays tahor even if its color changed, since they decreed only on a clod in its natural state."
+  }
+ ],
+ "tf": [
+  {
+   "en": "Plowing a heap of human bones makes the field a beis peras.",
+   "ok": false,
+   "why": "False: no beis peras, since it is an uncommon case (17:3)."
+  },
+  {
+   "en": "One who plows a field that is not his own does not make it a beis peras.",
+   "ok": true,
+   "why": "True: the Rabbis did not make another person's land a beis peras (17:3)."
+  },
+  {
+   "en": "If a grave was found in the field only after it was plowed, the field becomes a beis peras.",
+   "ok": false,
+   "why": "False: he did not know, so he is not penalized (17:3)."
+  },
+  {
+   "en": "A non-Jew who plows over a grave does not create a beis peras.",
+   "ok": true,
+   "why": "True: beis peras does not apply even to Kusim (17:3)."
+  },
+  {
+   "en": "If washed-down soil turns the lower field's color from red to white, the lower field becomes a beis peras.",
+   "ok": false,
+   "why": "False: even with a visible color change it stays tahor (17:4)."
+  },
+  {
+   "en": "The decree of beis peras was made only on soil in its natural clod, not on water-washed soil.",
+   "ok": true,
+   "why": "True: Bartenura's reason in 17:4."
+  }
+ ],
+ "which": [
+  {
+   "en": "Plowing a pit full of bones does not make a beis peras",
+   "m": "17:3"
+  },
+  {
+   "en": "Rain washes soil from a beis peras field down to a tahor field",
+   "m": "17:4"
+  },
+  {
+   "en": "A non-Jew who plowed does not make a beis peras",
+   "m": "17:3"
+  },
+  {
+   "en": "The lower field's soil changed color from white to red",
+   "m": "17:4"
+  }
+ ],
+ "who": [],
+ "pics": [
+  {
+   "m": "17:3",
+   "t": "Six cases with no beis hapras",
+   "svg": "<svg viewBox=\"0 0 360 180\" role=\"img\" aria-label=\"Six cases where plowing does not make a beis hapras, each with its reason.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Plowing here does NOT make a beis hapras</text><rect x=\"4\" y=\"28\" width=\"114\" height=\"68\" rx=\"6\" class=\"th\"/><text x=\"61\" y=\"48\" text-anchor=\"middle\" class=\"s\">Pit full of</text><text x=\"61\" y=\"62\" text-anchor=\"middle\" class=\"s\">bones</text><text x=\"61\" y=\"84\" text-anchor=\"middle\" class=\"g s\">uncommon case</text><rect x=\"123\" y=\"28\" width=\"114\" height=\"68\" rx=\"6\" class=\"th\"/><text x=\"180\" y=\"48\" text-anchor=\"middle\" class=\"s\">Heap of</text><text x=\"180\" y=\"62\" text-anchor=\"middle\" class=\"s\">bones</text><text x=\"180\" y=\"84\" text-anchor=\"middle\" class=\"g s\">uncommon case</text><rect x=\"242\" y=\"28\" width=\"114\" height=\"68\" rx=\"6\" class=\"th\"/><text x=\"299\" y=\"48\" text-anchor=\"middle\" class=\"s\">Field where a</text><text x=\"299\" y=\"62\" text-anchor=\"middle\" class=\"s\">grave was lost</text><text x=\"299\" y=\"84\" text-anchor=\"middle\" class=\"g s\">double doubt</text><rect x=\"4\" y=\"104\" width=\"114\" height=\"68\" rx=\"6\" class=\"th\"/><text x=\"61\" y=\"124\" text-anchor=\"middle\" class=\"s\">Grave found</text><text x=\"61\" y=\"138\" text-anchor=\"middle\" class=\"s\">after plowing</text><text x=\"61\" y=\"160\" text-anchor=\"middle\" class=\"g s\">he didn't know</text><rect x=\"123\" y=\"104\" width=\"114\" height=\"68\" rx=\"6\" class=\"th\"/><text x=\"180\" y=\"124\" text-anchor=\"middle\" class=\"s\">Someone else's</text><text x=\"180\" y=\"138\" text-anchor=\"middle\" class=\"s\">field</text><text x=\"180\" y=\"160\" text-anchor=\"middle\" class=\"g s\">not his to fine</text><rect x=\"242\" y=\"104\" width=\"114\" height=\"68\" rx=\"6\" class=\"th\"/><text x=\"299\" y=\"124\" text-anchor=\"middle\" class=\"s\">A non-Jew</text><text x=\"299\" y=\"138\" text-anchor=\"middle\" class=\"s\">plowed</text><text x=\"299\" y=\"160\" text-anchor=\"middle\" class=\"g s\">not even Kusim</text></svg>",
+   "cap": "Each green box is tahor (no beis hapras), with Bartenura's reason in green. Bones in a pit or heap are uncommon; a lost grave is a double doubt; one who did not know, another's field and a non-Jew are not penalized."
+  },
+  {
+   "m": "17:4",
+   "t": "Rain washes soil down to a tahor field",
+   "svg": "<svg viewBox=\"0 0 360 184\" role=\"img\" aria-label=\"Rain washes soil from a beis hapras field above into a tahor field below; the lower field stays tahor.\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"0,70 140,70 220,130 360,130 360,180 0,180\" class=\"gr\"/><polyline points=\"0,70 140,70 220,130 360,130\" class=\"ln\"/><rect x=\"0\" y=\"70\" width=\"140\" height=\"8\" rx=\"0\" class=\"tl\"/><rect x=\"220\" y=\"130\" width=\"140\" height=\"8\" rx=\"0\" class=\"th\"/><text x=\"70\" y=\"96\" text-anchor=\"middle\" class=\"r b\">beis hapras</text><text x=\"70\" y=\"110\" text-anchor=\"middle\" class=\"r s\">(upper field)</text><text x=\"290\" y=\"156\" text-anchor=\"middle\" class=\"g b\">tahor field below</text><text x=\"290\" y=\"170\" text-anchor=\"middle\" class=\"g s\">stays tahor</text><line x1=\"30\" y1=\"14\" x2=\"24\" y2=\"34\" class=\"dm\"/><line x1=\"60\" y1=\"14\" x2=\"54\" y2=\"34\" class=\"dm\"/><line x1=\"90\" y1=\"14\" x2=\"84\" y2=\"34\" class=\"dm\"/><line x1=\"120\" y1=\"14\" x2=\"114\" y2=\"34\" class=\"dm\"/><text x=\"140\" y=\"28\" text-anchor=\"start\" class=\"m s\">rain</text><line x1=\"150\" y1=\"62\" x2=\"226\" y2=\"116\" class=\"ar\" stroke-dasharray=\"4 3\"/><polygon points=\"226.0,116.0 222.0,109.5 218.6,114.4\" class=\"ah\"/><text x=\"210\" y=\"80\" text-anchor=\"start\" class=\"r s\">soil washes down</text><circle cx=\"250\" cy=\"126\" r=\"4\" class=\"dg\"/><circle cx=\"262\" cy=\"127\" r=\"4\" class=\"dg\"/><circle cx=\"274\" cy=\"126\" r=\"4\" class=\"dg\"/><text x=\"300\" y=\"96\" text-anchor=\"middle\" class=\"m s\">even if it changed</text><text x=\"300\" y=\"108\" text-anchor=\"middle\" class=\"m s\">its color</text></svg>",
+   "cap": "Even if the washed-down soil turned the lower field from red to white (or white to red), the lower field does not become a beis hapras. The decree was only on soil lying in its natural place, not soil carried by water."
+  }
+ ]
+}

@@ -1,0 +1,248 @@
+{
+ "date": "2026-11-20",
+ "refs": [
+  [
+   "Negaim",
+   1,
+   6
+  ],
+  [
+   "Negaim",
+   2,
+   1
+  ]
+ ],
+ "title": "נגעים פרק א׳ ו׳ – פרק ב׳ א׳",
+ "summary": "Mishna 6 finishes the case from yesterday: the kohen could not look at the nega on Shabbos, so he looked after Shabbos, and in the meantime something changed. Yesterday's mishna listed changes that help the person; this one lists changes that make it strict. On Shabbos there was no sign of tumah, but after Shabbos there is one, so the kohen declares him muchlat (definitely tamei): white hairs appeared, turned white or grew long; a boil, burn or bohak that was next to, around or between the hairs went away (Bartenura: white hair is a sign only in the nega itself, and a healed boil becomes a scar that counts as skin); healthy flesh (michya) appeared, became square, became surrounded or came together; or spreading appeared, or a boil between the spot and its spreading went away. Mishna 2:1 asks how skin color affects the look of a nega: on a very fair-skinned person (a Germani) a bright-white spot looks dull, and on a very dark-skinned person (a Kushi) a dull spot looks bright; the first opinion judges by the person's own skin. Rabbi Yishmael says the Jewish people are in between, like boxwood, and Rabbi Akiva says to paint a middle shade around the spot and judge it against that. Rabbi Yehuda says to judge only in the lenient way — the fair person by his own skin and the dark person by the middle shade — and the Chachamim say both are judged by the middle shade, like Rabbi Akiva.",
+ "card": [
+  {
+   "m": "1:6",
+   "he": "לְהַחְמִיר · שֵׂעָר · מִחְיָה · פִסְיוֹן",
+   "pts": [
+    "Strict: no sign on Shabbos, a sign after Shabbos — he is muchlat",
+    "Hairs appeared, turned white, or grew long; boil or burn by them healed",
+    "Michya appeared, became square, surrounded, or gathered; boil by it healed",
+    "Spreading appeared, or a boil between spot and spreading healed"
+   ]
+  },
+  {
+   "m": "2:1",
+   "he": "גֶּרְמָנִי · כּוּשִׁי · סַם בֵּינוֹנִי",
+   "pts": [
+    "Bright spot looks dull on fair skin; dull spot looks bright on dark skin",
+    "R' Yishmael, R' Akiva: judge by a middle shade (paint around it)",
+    "R' Yehuda: only lenient — fair by his own skin, dark by the middle",
+    "Chachamim: both by the middle shade"
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "he": "לְהַחְמִיר",
+   "en": "Making it strict",
+   "x": "When the viewing is put off until after Shabbos, a sign of tumah may appear in the meantime. On Shabbos he would not have been declared tamei, but now the kohen declares him muchlat (Bartenura)."
+  },
+  {
+   "he": "שֵׂעָר לָבָן",
+   "en": "White hair",
+   "x": "Two white hairs are a sign of tumah only when they are in the nega itself, not inside a boil or a burn (Bartenura). When the boil heals it becomes a scar that counts as plain skin, and the hairs become a sign."
+  },
+  {
+   "he": "מִחְיָה",
+   "en": "Michya (healthy flesh)",
+   "x": "A patch of healthy flesh inside the spot, a sign of tumah. From the mishna: it counts when it is square, surrounded by the spot, and in one piece — so if it changed to that after Shabbos, it is strict."
+  },
+  {
+   "he": "פִּסְיוֹן",
+   "en": "Pisyon (spreading)",
+   "x": "The nega spreading beyond the original spot (the אוֹם). If a boil, burn or bohak separated the spreading from the spot on Shabbos and then went away, nothing separates them and it is strict (Bartenura)."
+  },
+  {
+   "he": "בַּהֶרֶת עַזָּה · כֵּהָה",
+   "en": "Bright and dull spots",
+   "x": "A spot's shade is seen against the skin around it. Bartenura: by the first opinion we go by the person's own skin, so a bright spot on very white skin looks dull and he is let go, and a dull spot on very dark skin looks bright and he is shut up (hesger)."
+  }
+ ],
+ "vocab": [
+  {
+   "he": "וְהֶאֱרִיכוּ",
+   "en": "and they grew long"
+  },
+  {
+   "he": "נִסְמַךְ",
+   "en": "came right next to"
+  },
+  {
+   "he": "חִלְּקוֹ",
+   "en": "split it; divided it"
+  },
+  {
+   "he": "מְבֻצֶּרֶת",
+   "en": "enclosed; surrounded on all sides"
+  },
+  {
+   "he": "מְפֻזֶּרֶת וְנִתְכַּנְּסָה",
+   "en": "scattered, and then came together"
+  },
+  {
+   "he": "פִסְיוֹן",
+   "en": "spreading (of the nega)"
+  },
+  {
+   "he": "הָאוֹם",
+   "en": "the original spot"
+  },
+  {
+   "he": "כֵּהָה",
+   "en": "dull, dim (white)"
+  },
+  {
+   "he": "גֶּרְמָנִי",
+   "en": "a German; a very fair-skinned person"
+  },
+  {
+   "he": "כּוּשִׁי",
+   "en": "a Kushite; a very dark-skinned person"
+  },
+  {
+   "he": "אֶשְׁכְּרוֹעַ",
+   "en": "boxwood: neither white nor black"
+  },
+  {
+   "he": "סַמְמָנִין",
+   "en": "paints; dyes"
+  }
+ ],
+ "questions": [
+  {
+   "q": "מָה פֵּרוּשׁ \"לְהַחְמִיר\" בְּמִשְׁנָה זוֹ?",
+   "a": "בַּשַּׁבָּת לֹא הָיָה סִימַן טֻמְאָה, וּלְאַחַר הַשַּׁבָּת נוֹלַד סִימָן, וְהַכֹּהֵן מַחְלִיטוֹ.",
+   "qEn": "What does \"to be strict\" mean in this mishna?",
+   "aEn": "On Shabbos there was no sign of tumah, but after Shabbos a sign appeared, and the kohen declares him muchlat."
+  },
+  {
+   "q": "שְׂעָרוֹת לְבָנוֹת שֶׁנִּסְמַךְ לָהֶן שְׁחִין – לָמָּה אֵינָן סִימַן טֻמְאָה?",
+   "a": "שֶׁאֵין שֵׂעָר לָבָן סִימַן טֻמְאָה אֶלָּא בַּנֶּגַע עַצְמוֹ, לֹא בְּתוֹךְ הַשְּׁחִין (ברטנורא).",
+   "qEn": "White hairs next to a boil: why are they not a sign of tumah?",
+   "aEn": "White hair is a sign only in the nega itself, not in a boil (Bartenura)."
+  },
+  {
+   "q": "הָלַךְ הַשְּׁחִין לְאַחַר הַשַּׁבָּת – מַה הַדִּין?",
+   "a": "נַעֲשָׂה צַלֶּקֶת כְּעוֹר בָּשָׂר, וְהַשֵּׂעָר בַּנֶּגַע, וּמַחְלִיטוֹ.",
+   "qEn": "The boil went away after Shabbos. What is the din?",
+   "aEn": "It became a scar that counts as skin, the hairs are in the nega, and he is declared muchlat."
+  },
+  {
+   "q": "בַּהֶרֶת עַזָּה בַּגֶּרְמָנִי וְכֵהָה בַּכּוּשִׁי – כֵּיצַד הֵן נִרְאוֹת?",
+   "a": "הָעַזָּה בַּגֶּרְמָנִי נִרְאֵית כֵּהָה, וְהַכֵּהָה בַּכּוּשִׁי נִרְאֵית עַזָּה.",
+   "qEn": "How does a bright spot look on a very fair person, and a dull spot on a very dark person?",
+   "aEn": "The bright spot looks dull on the fair person, and the dull spot looks bright on the dark person."
+  },
+  {
+   "q": "כֵּיצַד רוֹאִים אֶת הַנֶּגַע לְפִי רַבִּי עֲקִיבָא?",
+   "a": "מֵבִיא סַם בֵּינוֹנִי וּמַקִּיפוֹ מִבַּחוּץ, וְרוֹאֶה אוֹתוֹ כְּבֵינוֹנִי.",
+   "qEn": "How is the nega judged according to Rabbi Akiva?",
+   "aEn": "A paint of a middle shade is put all around it, and it is judged as on middle-shade skin."
+  },
+  {
+   "q": "מָה אוֹמֵר רַבִּי יְהוּדָה, וּמָה אוֹמְרִים חֲכָמִים?",
+   "a": "רַבִּי יְהוּדָה: לְהָקֵל – הַגֶּרְמָנִי בִּבְשָׂרוֹ וְהַכּוּשִׁי בַּבֵּינוֹנִי. חֲכָמִים: זֶה וָזֶה בַּבֵּינוֹנִי.",
+   "qEn": "What does Rabbi Yehuda say, and what do the Chachamim say?",
+   "aEn": "Rabbi Yehuda: only leniently — the fair person by his own skin, the dark person by the middle shade. Chachamim: both by the middle shade."
+  }
+ ],
+ "tf": [
+  {
+   "en": "If white hairs appeared only after Shabbos, he is declared muchlat.",
+   "ok": true,
+   "why": "True — this is one of the strict cases (1:6)."
+  },
+  {
+   "en": "White hairs inside a boil are a sign of tumah.",
+   "ok": false,
+   "why": "White hair is a sign only in the nega itself (1:6, Bartenura)."
+  },
+  {
+   "en": "Michya that changed from square to round after Shabbos makes it strict.",
+   "ok": false,
+   "why": "Round or long becoming square is strict (1:6); the reverse was lenient (1:5)."
+  },
+  {
+   "en": "On a very fair-skinned person, a bright-white spot looks dull.",
+   "ok": true,
+   "why": "True (2:1)."
+  },
+  {
+   "en": "Rabbi Yehuda says a very dark person is judged by his own skin.",
+   "ok": false,
+   "why": "He judges him by the middle shade, to be lenient (2:1)."
+  },
+  {
+   "en": "The Chachamim judge both the fair and the dark person by the middle shade.",
+   "ok": true,
+   "why": "True — like Rabbi Akiva (2:1, Bartenura)."
+  }
+ ],
+ "which": [
+  {
+   "en": "Hairs that were short grew long",
+   "m": "1:6"
+  },
+  {
+   "en": "A boil between the spot and its spreading went away",
+   "m": "1:6"
+  },
+  {
+   "en": "Paint of a middle shade is put around the spot",
+   "m": "2:1"
+  },
+  {
+   "en": "The Jewish people are like boxwood",
+   "m": "2:1"
+  }
+ ],
+ "who": [
+  {
+   "en": "The Jewish people are in between, like boxwood, neither black nor white",
+   "who": "Rabbi Yishmael"
+  },
+  {
+   "en": "Put a middle-shade paint around the spot and judge it against that",
+   "who": "Rabbi Akiva"
+  },
+  {
+   "en": "Judge negaim only to be lenient: fair by his own skin, dark by the middle shade",
+   "who": "Rabbi Yehuda"
+  },
+  {
+   "en": "Both the fair and the dark person are judged by the middle shade",
+   "who": "the Chachamim"
+  }
+ ],
+ "pics": [
+  {
+   "m": "1:6",
+   "t": "White hairs and a boil that healed",
+   "svg": "<svg viewBox=\"0 0 360 196\" role=\"img\" aria-label=\"On Shabbos a boil divides two white hairs, so they are not a sign. After Shabbos the boil healed, the hairs are a sign and he is muchlat.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"85\" y=\"16\" text-anchor=\"middle\" class=\"b\">On Shabbos</text><rect x=\"5\" y=\"28\" width=\"160\" height=\"104\" rx=\"10\" class=\"vs\"/><ellipse cx=\"85\" cy=\"70\" rx=\"62\" ry=\"32\" class=\"cv\"/><line x1=\"63\" y1=\"84\" x2=\"60\" y2=\"56\" class=\"ln\"/><line x1=\"68\" y1=\"84\" x2=\"66\" y2=\"56\" class=\"ln\"/><line x1=\"107\" y1=\"84\" x2=\"104\" y2=\"56\" class=\"ln\"/><line x1=\"112\" y1=\"84\" x2=\"110\" y2=\"56\" class=\"ln\"/><ellipse cx=\"85\" cy=\"70\" rx=\"11\" ry=\"20\" class=\"dg\"/><text x=\"85\" y=\"116\" text-anchor=\"middle\" class=\"m s\">boil between</text><text x=\"85\" y=\"128\" text-anchor=\"middle\" class=\"m s\">the hairs</text><text x=\"275\" y=\"16\" text-anchor=\"middle\" class=\"b\">After Shabbos</text><rect x=\"195\" y=\"28\" width=\"160\" height=\"104\" rx=\"10\" class=\"vs\"/><ellipse cx=\"275\" cy=\"70\" rx=\"62\" ry=\"32\" class=\"cv\"/><line x1=\"253\" y1=\"84\" x2=\"250\" y2=\"56\" class=\"ln\"/><line x1=\"258\" y1=\"84\" x2=\"256\" y2=\"56\" class=\"ln\"/><line x1=\"297\" y1=\"84\" x2=\"294\" y2=\"56\" class=\"ln\"/><line x1=\"302\" y1=\"84\" x2=\"300\" y2=\"56\" class=\"ln\"/><ellipse cx=\"275\" cy=\"70\" rx=\"11\" ry=\"20\" class=\"pk\"/><text x=\"275\" y=\"116\" text-anchor=\"middle\" class=\"m s\">healed: a scar,</text><text x=\"275\" y=\"128\" text-anchor=\"middle\" class=\"m s\">counts as skin</text><text x=\"85\" y=\"150\" text-anchor=\"middle\" class=\"g s\">white hairs split by a boil:</text><text x=\"85\" y=\"164\" text-anchor=\"middle\" class=\"g s\">not a sign — no tumah yet</text><text x=\"275\" y=\"150\" text-anchor=\"middle\" class=\"r s\">two white hairs in the spot:</text><text x=\"275\" y=\"164\" text-anchor=\"middle\" class=\"r s\">muchlat — tamei</text><line x1=\"172\" y1=\"70\" x2=\"186\" y2=\"70\" class=\"ar2\"/><polygon points=\"188,70 181,66.5 181,73.5\" class=\"ah2\"/><text x=\"180\" y=\"188\" text-anchor=\"middle\" class=\"m s\">(the two hairs are drawn as pairs of lines)</text></svg>",
+   "cap": "On Shabbos a boil split the two white hairs, and white hair is a sign only in the nega itself, not in a boil. By after Shabbos the boil healed into a scar that counts as plain skin, so the two hairs are a sign and the kohen declares him muchlat."
+  },
+  {
+   "m": "1:6",
+   "t": "All the strict changes",
+   "svg": "<svg viewBox=\"0 0 360 306\" role=\"img\" aria-label=\"Chart: changes between Shabbos and after Shabbos that make him tamei\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Changes after Shabbos that are strict</text><text x=\"92\" y=\"40\" text-anchor=\"middle\" class=\"b s\">On Shabbos (no sign)</text><text x=\"272\" y=\"40\" text-anchor=\"middle\" class=\"b s\">After Shabbos (tamei)</text><line x1=\"0\" y1=\"48\" x2=\"360\" y2=\"48\" class=\"dm\"/><text x=\"92\" y=\"63\" text-anchor=\"middle\" class=\"g s\">No white hairs</text><text x=\"272\" y=\"63\" text-anchor=\"middle\" class=\"r s\">white hairs appeared</text><line x1=\"0\" y1=\"70\" x2=\"360\" y2=\"70\" class=\"dm\"/><text x=\"92\" y=\"85\" text-anchor=\"middle\" class=\"g s\">Hairs black or short</text><text x=\"272\" y=\"85\" text-anchor=\"middle\" class=\"r s\">turned white or grew long</text><line x1=\"0\" y1=\"92\" x2=\"360\" y2=\"92\" class=\"dm\"/><text x=\"92\" y=\"107\" text-anchor=\"middle\" class=\"g s\">Boil, burn or bohak by hairs</text><text x=\"272\" y=\"107\" text-anchor=\"middle\" class=\"r s\">went away</text><line x1=\"0\" y1=\"114\" x2=\"360\" y2=\"114\" class=\"dm\"/><text x=\"92\" y=\"129\" text-anchor=\"middle\" class=\"g s\">No michya</text><text x=\"272\" y=\"129\" text-anchor=\"middle\" class=\"r s\">michya appeared</text><line x1=\"0\" y1=\"136\" x2=\"360\" y2=\"136\" class=\"dm\"/><text x=\"92\" y=\"151\" text-anchor=\"middle\" class=\"g s\">Michya round or long</text><text x=\"272\" y=\"151\" text-anchor=\"middle\" class=\"r s\">became square</text><line x1=\"0\" y1=\"158\" x2=\"360\" y2=\"158\" class=\"dm\"/><text x=\"92\" y=\"173\" text-anchor=\"middle\" class=\"g s\">Michya at the side</text><text x=\"272\" y=\"173\" text-anchor=\"middle\" class=\"r s\">became surrounded</text><line x1=\"0\" y1=\"180\" x2=\"360\" y2=\"180\" class=\"dm\"/><text x=\"92\" y=\"195\" text-anchor=\"middle\" class=\"g s\">Michya scattered</text><text x=\"272\" y=\"195\" text-anchor=\"middle\" class=\"r s\">came together</text><line x1=\"0\" y1=\"202\" x2=\"360\" y2=\"202\" class=\"dm\"/><text x=\"92\" y=\"217\" text-anchor=\"middle\" class=\"g s\">Boil, burn or bohak by michya</text><text x=\"272\" y=\"217\" text-anchor=\"middle\" class=\"r s\">went away</text><line x1=\"0\" y1=\"224\" x2=\"360\" y2=\"224\" class=\"dm\"/><text x=\"92\" y=\"239\" text-anchor=\"middle\" class=\"g s\">No spreading</text><text x=\"272\" y=\"239\" text-anchor=\"middle\" class=\"r s\">spreading appeared</text><line x1=\"0\" y1=\"246\" x2=\"360\" y2=\"246\" class=\"dm\"/><text x=\"92\" y=\"261\" text-anchor=\"middle\" class=\"g s\">Boil etc. between spot</text><text x=\"272\" y=\"261\" text-anchor=\"middle\" class=\"r s\">went away</text><line x1=\"0\" y1=\"268\" x2=\"360\" y2=\"268\" class=\"dm\"/><line x1=\"184\" y1=\"30\" x2=\"184\" y2=\"268\" class=\"dm\"/><text x=\"180\" y=\"286\" text-anchor=\"middle\" class=\"m s\">Last row: a boil, burn or bohak between the original spot</text><text x=\"180\" y=\"300\" text-anchor=\"middle\" class=\"m s\">and its spreading went away, so they join.</text></svg>",
+   "cap": "Each row is a case where there was no sign of tumah on Shabbos, but by the time the kohen looked after Shabbos there was one. Waiting made it strict."
+  },
+  {
+   "m": "2:1",
+   "t": "Rabbi Akiva's painted ring",
+   "svg": "<svg viewBox=\"0 0 360 172\" role=\"img\" aria-label=\"Rabbi Akiva: a paint of middle shade is put all around the spot, and the spot is judged against it.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Rabbi Akiva: paint a middle shade around it</text><rect x=\"20\" y=\"28\" width=\"320\" height=\"104\" rx=\"12\" class=\"vs\"/><circle cx=\"180\" cy=\"80\" r=\"40\" class=\"cv\"/><circle cx=\"180\" cy=\"80\" r=\"22\" class=\"yd\"/><text x=\"180\" y=\"84\" text-anchor=\"middle\" class=\"s\">spot</text><line x1=\"124\" y1=\"80\" x2=\"136\" y2=\"80\" class=\"ar2\"/><polygon points=\"141,80 134,76.5 134,83.5\" class=\"ah2\"/><text x=\"28\" y=\"76\" text-anchor=\"start\" class=\"s\">middle-shade</text><text x=\"28\" y=\"89\" text-anchor=\"start\" class=\"s\">paint around</text><line x1=\"234\" y1=\"80\" x2=\"208\" y2=\"80\" class=\"ar2\"/><polygon points=\"203,80 210,76.5 210,83.5\" class=\"ah2\"/><text x=\"238\" y=\"76\" text-anchor=\"start\" class=\"s\">judge the spot</text><text x=\"238\" y=\"89\" text-anchor=\"start\" class=\"s\">against the ring</text><text x=\"180\" y=\"152\" text-anchor=\"middle\" class=\"m s\">The person's own skin color no longer matters:</text><text x=\"180\" y=\"166\" text-anchor=\"middle\" class=\"m s\">every skin is judged as a middle shade.</text></svg>",
+   "cap": "Painters have black, white and middle-shade paints. Rabbi Akiva says to put a middle-shade paint around the spot and judge the spot against it, so every person is judged as having middle-shade skin."
+  },
+  {
+   "m": "2:1",
+   "t": "Who judges by which shade",
+   "svg": "<svg viewBox=\"0 0 360 236\" role=\"img\" aria-label=\"Table: by which shade each Tanna judges the spot on very fair and very dark skin\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">A spot is judged against which shade?</text><text x=\"72\" y=\"44\" text-anchor=\"middle\" class=\"b s\">Who</text><text x=\"200\" y=\"38\" text-anchor=\"middle\" class=\"b s\">Very fair skin</text><text x=\"200\" y=\"51\" text-anchor=\"middle\" class=\"m s\">(Germani)</text><text x=\"300\" y=\"38\" text-anchor=\"middle\" class=\"b s\">Very dark skin</text><text x=\"300\" y=\"51\" text-anchor=\"middle\" class=\"m s\">(Kushi)</text><line x1=\"0\" y1=\"58\" x2=\"360\" y2=\"58\" class=\"dm\"/><text x=\"6\" y=\"77\" text-anchor=\"start\" class=\"b s\">First (anonymous) Tanna</text><text x=\"200\" y=\"77\" text-anchor=\"middle\" class=\"s\">own skin</text><text x=\"300\" y=\"77\" text-anchor=\"middle\" class=\"s\">own skin</text><line x1=\"0\" y1=\"86\" x2=\"360\" y2=\"86\" class=\"dm\"/><text x=\"6\" y=\"105\" text-anchor=\"start\" class=\"b s\">Rabbi Yishmael</text><text x=\"200\" y=\"105\" text-anchor=\"middle\" class=\"s\">middle shade</text><text x=\"300\" y=\"105\" text-anchor=\"middle\" class=\"s\">middle shade</text><line x1=\"0\" y1=\"114\" x2=\"360\" y2=\"114\" class=\"dm\"/><text x=\"6\" y=\"133\" text-anchor=\"start\" class=\"b s\">Rabbi Akiva</text><text x=\"200\" y=\"133\" text-anchor=\"middle\" class=\"s\">middle shade</text><text x=\"300\" y=\"133\" text-anchor=\"middle\" class=\"s\">middle shade</text><line x1=\"0\" y1=\"142\" x2=\"360\" y2=\"142\" class=\"dm\"/><text x=\"6\" y=\"161\" text-anchor=\"start\" class=\"b s\">Rabbi Yehuda</text><text x=\"200\" y=\"161\" text-anchor=\"middle\" class=\"g s\">own skin</text><text x=\"300\" y=\"161\" text-anchor=\"middle\" class=\"g s\">middle shade</text><line x1=\"0\" y1=\"170\" x2=\"360\" y2=\"170\" class=\"dm\"/><text x=\"6\" y=\"189\" text-anchor=\"start\" class=\"b s\">the Chachamim</text><text x=\"200\" y=\"189\" text-anchor=\"middle\" class=\"s\">middle shade</text><text x=\"300\" y=\"189\" text-anchor=\"middle\" class=\"s\">middle shade</text><line x1=\"0\" y1=\"198\" x2=\"360\" y2=\"198\" class=\"dm\"/><line x1=\"150\" y1=\"30\" x2=\"150\" y2=\"198\" class=\"dm\"/><line x1=\"250\" y1=\"30\" x2=\"250\" y2=\"198\" class=\"dm\"/><text x=\"180\" y=\"216\" text-anchor=\"middle\" class=\"m s\">Rabbi Yehuda (green): always the lenient way.</text><text x=\"180\" y=\"230\" text-anchor=\"middle\" class=\"m s\">Rabbi Yishmael: Jews are in between, like boxwood.</text></svg>",
+   "cap": "The first opinion goes by the person's own skin (Bartenura). Rabbi Yishmael and Rabbi Akiva use a middle shade, and so do the Chachamim. Rabbi Yehuda judges only the lenient way: a fair person by his own skin, a dark person by the middle shade."
+  }
+ ]
+}

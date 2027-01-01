@@ -1,0 +1,248 @@
+{
+ "date": "2026-11-30",
+ "refs": [
+  [
+   "Negaim",
+   4,
+   7
+  ],
+  [
+   "Negaim",
+   4,
+   8
+  ]
+ ],
+ "title": "נגעים פרק ד׳, משניות ז׳–ח׳",
+ "summary": "Mishna 7 starts with a bright spot that was quarantined and then declared definitely tamei because it had both healthy flesh and spreading (Bartenura). If one of the two signs goes away, the other still keeps it tamei; the same is true of white hair and spreading. Then it teaches changes during the quarantine: if the spot went away in the middle of the week and came back at the end of the week, it is as if it stayed the same, and he is quarantined a second time; but if it came back after the kohen already declared him tahor, it is examined as a new spot. A spot that changed from a bright shade to a dull one, or the reverse, is also as it was, as long as it did not fall below the four shades of nega (then he is tahor at once). If it shrank and then spread back only into the place it left, or spread and then shrank back, Rabbi Akiva says tamei, since it spread, and the Chachamim say tahor, since it is not real spreading. Mishna 8: a gris spot spread half a gris on one side and lost half a gris on the other side; Rabbi Akiva says it is examined as a new nega, and the Chachamim say tahor, because spreading counts only if the nega is bigger than it was at first (Bartenura).",
+ "card": [
+  {
+   "m": "4:7",
+   "he": "מִחְיָה וּפִסְיוֹן · כָּנְסָה וּפָשְׂתָה",
+   "pts": [
+    "Two signs (flesh + spreading, or hair + spreading): one goes, still tamei",
+    "Gone and back at end of week: as it was (2nd quarantine)",
+    "Back after declared tahor: examined from the start",
+    "Shade changed: as it was, unless below the four shades",
+    "Shrank and spread back: R' Akiva tamei, Chachamim tahor"
+   ]
+  },
+  {
+   "m": "4:8",
+   "he": "פָּשְׂתָה כַחֲצִי גְרִיס",
+   "pts": [
+    "Gris spot spread ½ gris, lost ½ gris on the other side",
+    "R' Akiva: a new nega, examined from the start",
+    "Chachamim: tahor, not bigger than at first"
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "he": "הֶסְגֵּר",
+   "en": "Quarantine (hesger)",
+   "x": "When a bright spot has no sign of tumah yet, the kohen shuts him in for a week and looks again; at the end of the week he may quarantine him a second week."
+  },
+  {
+   "he": "הֶחְלֵט",
+   "en": "Declared definitely tamei",
+   "x": "Once a sign of tumah is found (here healthy flesh and spreading) the kohen declares him a certain metzora (Bartenura on 4:7)."
+  },
+  {
+   "he": "פִּשְׂיוֹן",
+   "en": "Spreading",
+   "x": "The nega grows bigger at the end of the week; this is a sign of tumah. The Chachamim say it counts only if the nega is bigger than it was at first (Bartenura on 4:8)."
+  },
+  {
+   "he": "פְּטוּר",
+   "en": "Released (declared tahor)",
+   "x": "The kohen looks at the end of the week and frees him as tahor. If the spot comes back afterwards in the same place, it is examined as a new case (Bartenura)."
+  },
+  {
+   "he": "אַרְבָּעָה מַרְאוֹת",
+   "en": "The four shades of nega",
+   "x": "The shades of white that make a nega, from bright like snow to duller ones like lime or the membrane of an egg. If the spot becomes duller than all four, he is tahor at once (Bartenura)."
+  }
+ ],
+ "vocab": [
+  {
+   "he": "מִחְיָה",
+   "en": "healthy (raw) flesh inside the spot"
+  },
+  {
+   "he": "פִּסְיוֹן",
+   "en": "spreading"
+  },
+  {
+   "he": "הָלְכָה וְחָזְרָה",
+   "en": "it went away and came back"
+  },
+  {
+   "he": "בְסוֹף שָׁבוּעַ",
+   "en": "at the end of the week"
+  },
+  {
+   "he": "הֲרֵי הִיא כְמוֹת שֶׁהָיְתָה",
+   "en": "it is as it was before"
+  },
+  {
+   "he": "לְאַחַר הַפְּטוּר",
+   "en": "after he was released (declared tahor)"
+  },
+  {
+   "he": "תֵּרָאֶה כַתְּחִלָּה",
+   "en": "it is examined as at the beginning (a new case)"
+  },
+  {
+   "he": "עַזָּה",
+   "en": "bright, strong (shade)"
+  },
+  {
+   "he": "כֵּהָה",
+   "en": "dull, dim (shade)"
+  },
+  {
+   "he": "שֶׁלֹּא תִתְמַעֵט",
+   "en": "that it does not become less"
+  },
+  {
+   "he": "כָּנְסָה",
+   "en": "it shrank"
+  },
+  {
+   "he": "הָאוֹם",
+   "en": "the original spot (its first place)"
+  }
+ ],
+ "questions": [
+  {
+   "q": "בַּהֶרֶת וּבָהּ מִחְיָה וּפִסְיוֹן, הָלְכָה הַמִּחְיָה – מָה דִּינָהּ?",
+   "a": "טְמֵאָה מִפְּנֵי הַפִּסְיוֹן.",
+   "qEn": "A bright spot with healthy flesh and spreading: if the healthy flesh went away, what is the ruling?",
+   "aEn": "Tamei because of the spreading."
+  },
+  {
+   "q": "הָלְכָה הַבַּהֶרֶת בְּאֶמְצַע הַשָּׁבוּעַ וְחָזְרָה בְסוֹף הַשָּׁבוּעַ – מָה עוֹשִׂים?",
+   "a": "הֲרֵי הִיא כְמוֹת שֶׁהָיְתָה, וּמַסְגִּירוֹ הֶסְגֵּר שֵׁנִי (ברטנורא).",
+   "qEn": "The spot went away in the middle of the week and came back at the end of the week: what is done?",
+   "aEn": "It is as it was, and he is quarantined a second time (Bartenura)."
+  },
+  {
+   "q": "חָזְרָה לְאַחַר הַפְּטוּר – מָה הַדִּין?",
+   "a": "תֵּרָאֶה כַתְּחִלָּה.",
+   "qEn": "It came back after he was declared tahor: what is the ruling?",
+   "aEn": "It is examined from the beginning."
+  },
+  {
+   "q": "הָיְתָה עַזָּה וְנַעֲשֵׂית כֵּהָה – מָתַי הִיא כְמוֹת שֶׁהָיְתָה?",
+   "a": "כָּל זְמַן שֶׁלֹּא נִתְמַעֲטָה מֵאַרְבָּעָה מַרְאוֹת; אִם נִתְמַעֲטָה – פּוֹטְרוֹ מִיָּד.",
+   "qEn": "It was bright and became dull: when is it as it was?",
+   "aEn": "As long as it did not drop below the four shades; if it did, he is released as tahor at once."
+  },
+  {
+   "q": "כָּנְסָה וּפָשְׂתָה – מָה אוֹמְרִים רַבִּי עֲקִיבָא וַחֲכָמִים?",
+   "a": "רַבִּי עֲקִיבָא מְטַמֵּא, שֶׁהֲרֵי פָשָׂה; וַחֲכָמִים מְטַהֲרִין, שֶׁאֵין זֶה פִסְיוֹן.",
+   "qEn": "It shrank and then spread: what do Rabbi Akiva and the Chachamim say?",
+   "aEn": "Rabbi Akiva says tamei, since it spread; the Chachamim say tahor, since this is not spreading."
+  },
+  {
+   "q": "בַּהֶרֶת כַּגְּרִיס שֶׁפָּשְׂתָה כַחֲצִי גְרִיס וְהָלַךְ מִן הָאוֹם כַּחֲצִי גְרִיס – מָה טַעַם חֲכָמִים שֶׁמְּטַהֲרִין?",
+   "a": "שֶׁאֵין פִּשְׂיוֹן אֶלָּא אִם כֵּן מוֹסִיף עַל שִׁעוּר הַנֶּגַע שֶׁהָיָה בַתְּחִלָּה (ברטנורא).",
+   "qEn": "A gris spot spread half a gris and lost half a gris of the original: why do the Chachamim say tahor?",
+   "aEn": "Spreading counts only if it adds to the size the nega had at first (Bartenura)."
+  }
+ ],
+ "tf": [
+  {
+   "en": "If a spot has healthy flesh and spreading and the healthy flesh goes away, it becomes tahor.",
+   "ok": false,
+   "why": "No — it stays tamei because of the spreading (4:7)."
+  },
+  {
+   "en": "A spot that went away and came back at the end of the week is treated as if it stayed the same.",
+   "ok": true,
+   "why": "True — 'it is as it was'; he is quarantined again (4:7, Bartenura)."
+  },
+  {
+   "en": "A spot that comes back after he was declared tahor keeps its old status of tamei.",
+   "ok": false,
+   "why": "No — it is examined from the beginning (4:7)."
+  },
+  {
+   "en": "A spot that turned from bright to dull is as it was, if it is still one of the four shades.",
+   "ok": true,
+   "why": "True — as long as it is not below the four shades (4:7)."
+  },
+  {
+   "en": "Rabbi Akiva says a spot that shrank and then spread back is tahor.",
+   "ok": false,
+   "why": "No — Rabbi Akiva says tamei; the Chachamim say tahor (4:7)."
+  },
+  {
+   "en": "In 4:8 Rabbi Akiva says the spot must be examined as a new nega.",
+   "ok": true,
+   "why": "True — 'tera'eh batechila'; the Chachamim say tahor (4:8)."
+  }
+ ],
+ "which": [
+  {
+   "en": "One of two signs goes away, and the other keeps it tamei",
+   "m": "4:7"
+  },
+  {
+   "en": "The spot changes from a bright shade to a dull one",
+   "m": "4:7"
+  },
+  {
+   "en": "Half a gris spreads on one side while half a gris goes away on the other",
+   "m": "4:8"
+  },
+  {
+   "en": "The nega is the same size as at first, so the Chachamim say tahor",
+   "m": "4:8"
+  }
+ ],
+ "who": [
+  {
+   "en": "A spot that shrank and then spread back is tamei, since it spread",
+   "who": "Rabbi Akiva"
+  },
+  {
+   "en": "A spot that shrank and then spread back is tahor; it is not spreading",
+   "who": "the Chachamim"
+  },
+  {
+   "en": "A spot that spread half a gris and lost half a gris is examined as a new nega",
+   "who": "Rabbi Akiva"
+  },
+  {
+   "en": "A spot that spread half a gris and lost half a gris is tahor",
+   "who": "the Chachamim"
+  }
+ ],
+ "pics": [
+  {
+   "m": "4:7",
+   "t": "Two signs: if one goes, the other stays",
+   "svg": "<svg viewBox=\"0 0 360 236\" role=\"img\" aria-label=\"Two signs of tumah in one bright spot. Left: healthy flesh and spreading. Right: white hair and spreading. If one sign goes away, the other still makes it tamei.\" xmlns=\"http://www.w3.org/2000/svg\">\n<text x=\"90\" y=\"16\" text-anchor=\"middle\" class=\"b\">Healthy flesh + spreading</text><text x=\"270\" y=\"16\" text-anchor=\"middle\" class=\"b\">White hair + spreading</text>\n<rect x=\"4\" y=\"26\" width=\"172\" height=\"112\" rx=\"8\" class=\"vs\"/><rect x=\"184\" y=\"26\" width=\"172\" height=\"112\" rx=\"8\" class=\"vs\"/>\n<ellipse cx=\"72\" cy=\"82\" rx=\"40\" ry=\"30\" class=\"tl\"/><path d=\"M110,64 Q150,82 110,100\" class=\"tl\"/><circle cx=\"66\" cy=\"82\" r=\"11\" class=\"cv\"/>\n<text x=\"66\" y=\"126\" text-anchor=\"middle\" class=\"s\">gris spot</text><text x=\"140\" y=\"56\" text-anchor=\"middle\" class=\"s r\">spread</text><text x=\"66\" y=\"48\" text-anchor=\"middle\" class=\"s\">flesh</text><line x1=\"66\" y1=\"52\" x2=\"66\" y2=\"70\" class=\"dm\"/>\n<ellipse cx=\"252\" cy=\"82\" rx=\"40\" ry=\"30\" class=\"tl\"/><path d=\"M290,64 Q330,82 290,100\" class=\"tl\"/>\n<line x1=\"246\" y1=\"90\" x2=\"248\" y2=\"76\" class=\"ln\"/><line x1=\"253\" y1=\"90\" x2=\"255\" y2=\"76\" class=\"ln\"/>\n<text x=\"252\" y=\"126\" text-anchor=\"middle\" class=\"s\">gris spot</text><text x=\"320\" y=\"56\" text-anchor=\"middle\" class=\"s r\">spread</text><text x=\"250\" y=\"48\" text-anchor=\"middle\" class=\"s\">white hair</text><line x1=\"251\" y1=\"52\" x2=\"251\" y2=\"72\" class=\"dm\"/>\n<text x=\"90\" y=\"158\" text-anchor=\"middle\" class=\"s b\">Flesh covered over:</text><text x=\"90\" y=\"172\" text-anchor=\"middle\" class=\"s r b\">tamei (spreading)</text>\n<text x=\"90\" y=\"190\" text-anchor=\"middle\" class=\"s b\">Shrank back to a gris:</text><text x=\"90\" y=\"204\" text-anchor=\"middle\" class=\"s r b\">tamei (healthy flesh)</text>\n<text x=\"270\" y=\"158\" text-anchor=\"middle\" class=\"s b\">Hair gone:</text><text x=\"270\" y=\"172\" text-anchor=\"middle\" class=\"s r b\">tamei (spreading)</text>\n<text x=\"270\" y=\"190\" text-anchor=\"middle\" class=\"s b\">Spreading gone:</text><text x=\"270\" y=\"204\" text-anchor=\"middle\" class=\"s r b\">tamei (white hair)</text>\n<text x=\"180\" y=\"228\" text-anchor=\"middle\" class=\"s m\">He was already declared tamei; one sign left is enough.</text>\n</svg>",
+   "cap": "He was declared tamei because the spot had two signs. If the healthy flesh is covered over by the nega, the spreading still makes it tamei; if the spot shrinks back to a gris, the healthy flesh still makes it tamei (Bartenura). The same is true of white hair and spreading."
+  },
+  {
+   "m": "4:7",
+   "t": "Changes during the quarantine",
+   "svg": "<svg viewBox=\"0 0 360 240\" role=\"img\" aria-label=\"Chart of changes to a quarantined bright spot: gone and back at the end of the week, it is as it was; back after he was declared tahor, it is seen from the start; a change of shade is as it was unless it falls below the four shades; shrank and spread, Rabbi Akiva tamei, Chachamim tahor.\" xmlns=\"http://www.w3.org/2000/svg\">\n<text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Changes during the quarantine (4:7)</text>\n<rect x=\"0\" y=\"24\" width=\"360\" height=\"26\" class=\"cv\"/><text x=\"6\" y=\"41\" class=\"s b\">What happened</text><text x=\"196\" y=\"41\" class=\"s b\">Ruling</text>\n<line x1=\"0\" y1=\"50\" x2=\"360\" y2=\"50\" class=\"dm\"/><text x=\"6\" y=\"66\" class=\"s b\">Spot gone midweek,</text><text x=\"6\" y=\"80\" class=\"s b\">back at end of week</text><text x=\"196\" y=\"66\" class=\"s\">As it was:</text><text x=\"196\" y=\"80\" class=\"s\">2nd quarantine</text><line x1=\"0\" y1=\"92\" x2=\"360\" y2=\"92\" class=\"dm\"/><text x=\"6\" y=\"108\" class=\"s b\">Came back after he</text><text x=\"6\" y=\"122\" class=\"s b\">was declared tahor</text><text x=\"196\" y=\"108\" class=\"s\">Seen again</text><text x=\"196\" y=\"122\" class=\"s\">from the start</text><line x1=\"0\" y1=\"134\" x2=\"360\" y2=\"134\" class=\"dm\"/><text x=\"6\" y=\"150\" class=\"s b\">Bright became dull,</text><text x=\"6\" y=\"164\" class=\"s b\">or dull became bright</text><text x=\"196\" y=\"150\" class=\"s\">As it was, unless</text><text x=\"196\" y=\"164\" class=\"s\">below the 4 shades</text><line x1=\"0\" y1=\"176\" x2=\"360\" y2=\"176\" class=\"dm\"/><text x=\"6\" y=\"192\" class=\"s b\">Shrank, then spread</text><text x=\"6\" y=\"206\" class=\"s b\">(or spread, then shrank)</text><text x=\"196\" y=\"192\" class=\"s r b\">R' Akiva: tamei</text><text x=\"196\" y=\"206\" class=\"s g b\">Chachamim: tahor</text><line x1=\"0\" y1=\"218\" x2=\"360\" y2=\"218\" class=\"dm\"/><line x1=\"188\" y1=\"24\" x2=\"188\" y2=\"218\" class=\"dm\"/>\n<text x=\"180\" y=\"234\" text-anchor=\"middle\" class=\"s m\">Below the four shades: declared tahor at once (Bartenura).</text>\n</svg>",
+   "cap": "A spot that went away and came back by the end of the week, or changed shade, is treated as if it stayed the same, so he is quarantined again. If it comes back after he was declared tahor, the kohen starts over. If it shrank and spread back, Rabbi Akiva says tamei and the Chachamim tahor."
+  },
+  {
+   "m": "4:7",
+   "t": "Shrank, then spread back",
+   "svg": "<svg viewBox=\"0 0 360 214\" role=\"img\" aria-label=\"Three stages: a bright spot the size of a gris is quarantined; at the end of the week it shrank on one side and then spread back only into the place it left. Rabbi Akiva says tamei, the Chachamim say tahor.\" xmlns=\"http://www.w3.org/2000/svg\">\n<text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Shrank, then spread back (4:7)</text>\n<rect x=\"10\" y=\"50\" width=\"90\" height=\"56\" rx=\"6\" class=\"tl\"/><text x=\"55\" y=\"82\" text-anchor=\"middle\" class=\"s\">gris</text><text x=\"55\" y=\"40\" text-anchor=\"middle\" class=\"s b\">1. Quarantined</text>\n<rect x=\"135\" y=\"50\" width=\"90\" height=\"56\" rx=\"6\" class=\"sz\"/><rect x=\"135\" y=\"50\" width=\"56\" height=\"56\" rx=\"6\" class=\"tl\"/><text x=\"163\" y=\"82\" text-anchor=\"middle\" class=\"s\">less</text><text x=\"180\" y=\"40\" text-anchor=\"middle\" class=\"s b\">2. Shrank</text>\n<rect x=\"260\" y=\"50\" width=\"90\" height=\"56\" rx=\"6\" class=\"tl\"/><line x1=\"316\" y1=\"52\" x2=\"316\" y2=\"104\" class=\"dm\"/><text x=\"288\" y=\"82\" text-anchor=\"middle\" class=\"s\">gris</text><text x=\"305\" y=\"40\" text-anchor=\"middle\" class=\"s b\">3. Spread back</text>\n<line x1=\"104\" y1=\"78\" x2=\"128\" y2=\"78\" class=\"ar2\"/><polygon points=\"132,78 125,75 125,81\" class=\"ah2\"/><line x1=\"229\" y1=\"78\" x2=\"253\" y2=\"78\" class=\"ar2\"/><polygon points=\"257,78 250,75 250,81\" class=\"ah2\"/>\n<text x=\"333\" y=\"124\" text-anchor=\"end\" class=\"s m\">spread back only into</text><text x=\"333\" y=\"137\" text-anchor=\"end\" class=\"s m\">the place it left</text>\n<text x=\"90\" y=\"166\" text-anchor=\"middle\" class=\"s r b\">Rabbi Akiva: tamei</text><text x=\"90\" y=\"180\" text-anchor=\"middle\" class=\"s\">it spread</text>\n<text x=\"270\" y=\"166\" text-anchor=\"middle\" class=\"s g b\">Chachamim: tahor</text><text x=\"270\" y=\"180\" text-anchor=\"middle\" class=\"s\">not spreading; as it was</text>\n<text x=\"180\" y=\"206\" text-anchor=\"middle\" class=\"s m\">Chachamim: end of week 1, quarantine again; end of week 2, tahor.</text>\n</svg>",
+   "cap": "The spot shrank and then spread back only into the place it left, so it is the same size as at first. Rabbi Akiva says tamei because it spread; the Chachamim say tahor, since it is as it was (Bartenura)."
+  },
+  {
+   "m": "4:8",
+   "t": "Half a gris spread, half a gris gone",
+   "svg": "<svg viewBox=\"0 0 360 228\" role=\"img\" aria-label=\"A bright spot the size of a gris spread half a gris to the east while half a gris went away on the west, so it is still a gris. Rabbi Akiva says it is seen as a new nega; the Chachamim say tahor.\" xmlns=\"http://www.w3.org/2000/svg\">\n<text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Spread on one side, shrank on the other (4:8)</text>\n<text x=\"20\" y=\"40\" class=\"s m\">west</text><text x=\"340\" y=\"40\" text-anchor=\"end\" class=\"s m\">east</text>\n<rect x=\"100\" y=\"50\" width=\"120\" height=\"60\" rx=\"4\" class=\"sz\"/><text x=\"160\" y=\"44\" text-anchor=\"middle\" class=\"s\">the first spot: a gris</text>\n<rect x=\"100\" y=\"50\" width=\"60\" height=\"60\" class=\"pk\"/><text x=\"130\" y=\"84\" text-anchor=\"middle\" class=\"s g\">gone</text>\n<rect x=\"160\" y=\"50\" width=\"60\" height=\"60\" class=\"tl\"/><rect x=\"220\" y=\"50\" width=\"60\" height=\"60\" class=\"tl\"/><text x=\"250\" y=\"84\" text-anchor=\"middle\" class=\"s r\">spread</text>\n<line x1=\"100\" y1=\"122\" x2=\"160\" y2=\"122\" class=\"dm\"/><text x=\"130\" y=\"136\" text-anchor=\"middle\" class=\"s m\">½ gris</text>\n<line x1=\"220\" y1=\"122\" x2=\"280\" y2=\"122\" class=\"dm\"/><text x=\"250\" y=\"136\" text-anchor=\"middle\" class=\"s m\">½ gris</text>\n<text x=\"190\" y=\"152\" text-anchor=\"middle\" class=\"s\">Now: still only a gris, in a new place</text>\n<text x=\"90\" y=\"178\" text-anchor=\"middle\" class=\"s r b\">Rabbi Akiva:</text><text x=\"90\" y=\"192\" text-anchor=\"middle\" class=\"s\">a new nega: seen from</text><text x=\"90\" y=\"205\" text-anchor=\"middle\" class=\"s\">the start (quarantined)</text>\n<text x=\"270\" y=\"178\" text-anchor=\"middle\" class=\"s g b\">Chachamim: tahor</text><text x=\"270\" y=\"192\" text-anchor=\"middle\" class=\"s\">no bigger than at first,</text><text x=\"270\" y=\"205\" text-anchor=\"middle\" class=\"s\">so it is not spreading</text>\n</svg>",
+   "cap": "The spot grew half a gris on one side and lost half a gris on the other, so it is still only a gris. Rabbi Akiva treats it as a new nega and the kohen quarantines it; the Chachamim say tahor, since spreading must make the nega bigger than it was at first (Bartenura)."
+  }
+ ]
+}

@@ -1,0 +1,249 @@
+{
+ "date": "2026-12-01",
+ "refs": [
+  [
+   "Negaim",
+   4,
+   9
+  ],
+  [
+   "Negaim",
+   4,
+   10
+  ]
+ ],
+ "title": "נגעים פרק ד׳, משניות ט׳–י׳",
+ "summary": "These mishnayos continue the disputes of Rabbi Akiva and the Chachamim about a bright spot that spreads after the kohen released the person as tahor (Bartenura). In Mishna 9, a gris spot spread half a gris and a little more while half a gris of the original spot went away: Rabbi Akiva says tamei, because of the 'little more' left from the spreading; the Chachamim say tahor, since the new part is only half a gris and a little. If it spread a gris and a little more and the whole original spot went away, Rabbi Akiva says tamei, since it grew past its first size; the Chachamim say it is a new nega and is examined from the start. In Mishna 10, if healthy flesh or white hair appeared in the spread part and the original spot went away, Rabbi Akiva says tamei and the Chachamim say it is examined as new: the kohen declares it tamei at once anyway, but for the Chachamim it is a new nega that needs its own korban (Bartenura), and the halacha is like the Chachamim. Last, a half-gris spot joined by another half-gris spot with hairs is only quarantined, because white hairs count only if a full gris of bright spot came before both of them (Bartenura).",
+ "card": [
+  {
+   "m": "4:9",
+   "he": "כַחֲצִי גְרִיס וָעוֹד · וְהָלְכָה לָהּ הָאוֹם",
+   "pts": [
+    "After release: grew ½ gris+, lost ½ gris: R' Akiva tamei, Chachamim tahor",
+    "Grew a gris+, first spot all gone: R' Akiva tamei",
+    "Chachamim: a new nega, examined from the start"
+   ]
+  },
+  {
+   "m": "4:10",
+   "he": "נוֹלְדָה לַפִּסְיוֹן מִחְיָה · שַׂעֲרָה אַחַת",
+   "pts": [
+    "Flesh or white hair in the spread, first spot gone: R' Akiva tamei",
+    "Chachamim: examined anew; its own korban. Halacha like them",
+    "½ gris + new ½ gris, with hairs: only quarantine",
+    "A full gris of spot must come before both hairs"
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "he": "פִּשְׂיוֹן לְאַחַר הַפְּטוּר",
+   "en": "Spreading after release",
+   "x": "Bartenura: these cases are after the kohen released him as tahor. Spreading now makes him tamei, so the question is whether this counts as spreading of the old nega."
+  },
+  {
+   "he": "הָאוֹם",
+   "en": "The original spot",
+   "x": "The first bright spot, before it spread. In these cases part or all of it went away while new skin turned white."
+  },
+  {
+   "he": "תֵּרָאֶה בַתְּחִלָּה",
+   "en": "Examined as a new nega",
+   "x": "The Chachamim treat what is left as a new nega: the kohen starts again and quarantines it, unless it already has a sign of tumah (Bartenura)."
+  },
+  {
+   "he": "קָרְבָּן עַל כָּל נֶגַע",
+   "en": "A korban for each nega",
+   "x": "When a metzora becomes tahor he brings korbanos. For the Chachamim a new nega needs its own korban; for Rabbi Akiva it is the first nega, so one korban (Bartenura on 4:10)."
+  },
+  {
+   "he": "שֶׁתַּקְדִּים בַּהֶרֶת לַשֵּׂעָר",
+   "en": "The spot must come before the hair",
+   "x": "Two white hairs make tamei only if a full gris of bright spot was there before both hairs (Bartenura on 4:10)."
+  }
+ ],
+ "vocab": [
+  {
+   "he": "וּפָשְׂתָה",
+   "en": "and it spread"
+  },
+  {
+   "he": "כַחֲצִי גְרִיס וָעוֹד",
+   "en": "half a gris and a little more"
+  },
+  {
+   "he": "וְהָלַךְ מִן הָאוֹם",
+   "en": "and (some) went away from the original spot"
+  },
+  {
+   "he": "וְהָלְכָה לָהּ הָאוֹם",
+   "en": "and the original spot went away entirely"
+  },
+  {
+   "he": "וַחֲכָמִים מְטַהֲרִין",
+   "en": "and the Chachamim rule it tahor"
+  },
+  {
+   "he": "תֵּרָאֶה בַתְּחִלָּה",
+   "en": "it is examined as at the start (a new nega)"
+  },
+  {
+   "he": "נוֹלְדָה לַפִּסְיוֹן",
+   "en": "there appeared in the spread part"
+  },
+  {
+   "he": "מִחְיָה אוֹ שֵׂעָר לָבָן",
+   "en": "healthy flesh or white hair"
+  },
+  {
+   "he": "וְאֵין בָּהּ כְּלוּם",
+   "en": "and nothing is in it (no white hair)"
+  },
+  {
+   "he": "שַׂעֲרָה אַחַת",
+   "en": "one hair"
+  },
+  {
+   "he": "שְׁתֵּי שְׂעָרוֹת",
+   "en": "two hairs"
+  },
+  {
+   "he": "הֲרֵי זוֹ לְהַסְגִּיר",
+   "en": "this one is to be quarantined"
+  }
+ ],
+ "questions": [
+  {
+   "q": "בַּהֶרֶת כַּגְּרִיס וּפָשְׂתָה כַחֲצִי גְרִיס וָעוֹד, וְהָלַךְ מִן הָאוֹם כַּחֲצִי גְרִיס – מָה הַדִּין?",
+   "a": "רַבִּי עֲקִיבָא מְטַמֵּא, וַחֲכָמִים מְטַהֲרִין.",
+   "qEn": "A gris spot spread half a gris and more, and half a gris of the original went away: what is the ruling?",
+   "aEn": "Rabbi Akiva says tamei; the Chachamim say tahor."
+  },
+  {
+   "q": "מַה טַּעֲמוֹ שֶׁל רַבִּי עֲקִיבָא, וּמַה טַּעַם חֲכָמִים?",
+   "a": "רַבִּי עֲקִיבָא – מִשּׁוּם הַ״וָעוֹד״ שֶׁנִּשְׁתַּיֵּר מִן הַפִּשְׂיוֹן; חֲכָמִים – אֵין כָּאן מִנֶּגַע חָדָשׁ אֶלָּא חֲצִי גְרִיס וָעוֹד (ברטנורא).",
+   "qEn": "What is Rabbi Akiva's reason, and what is the Chachamim's?",
+   "aEn": "Rabbi Akiva: because of the 'little more' left from the spreading. The Chachamim: the new nega is only half a gris and a little (Bartenura)."
+  },
+  {
+   "q": "פָּשְׂתָה כַגְּרִיס וָעוֹד, וְהָלְכָה לָהּ הָאוֹם – מָה הַדִּין?",
+   "a": "רַבִּי עֲקִיבָא מְטַמֵּא, שֶׁפָּשְׂתָה מִשִּׁעוּר רִאשׁוֹן; וַחֲכָמִים אוֹמְרִים: תֵּרָאֶה בַתְּחִלָּה, וְיַסְגִּיר.",
+   "qEn": "It spread a gris and more, and the original spot went away entirely: what is the ruling?",
+   "aEn": "Rabbi Akiva says tamei, since it grew past its first size; the Chachamim say it is examined as new and quarantined."
+  },
+  {
+   "q": "נוֹלְדָה לַפִּסְיוֹן מִחְיָה אוֹ שֵׂעָר לָבָן וְהָלַךְ לָהּ הָאוֹם – הֲרֵי גַּם לַחֲכָמִים הַכֹּהֵן מְטַמֵּא מִיָּד; מַה בֵּינֵיהֶם?",
+   "a": "לַחֲכָמִים זֶה נֶגַע חָדָשׁ וּמֵבִיא קָרְבָּן עַל כָּל אֶחָד; לְרַבִּי עֲקִיבָא כְּנֶגַע רִאשׁוֹן, וּמֵבִיא קָרְבָּן אֶחָד (ברטנורא).",
+   "qEn": "Healthy flesh or white hair appeared in the spread part and the original went away. Even for the Chachamim the kohen declares it tamei at once, so what is the difference?",
+   "aEn": "For the Chachamim it is a new nega, with a korban for each one; for Rabbi Akiva it is the first nega, with one korban (Bartenura)."
+  },
+  {
+   "q": "בַּהֶרֶת כַּחֲצִי גְרִיס וּבָהּ שְׁתֵּי שְׂעָרוֹת, נוֹלְדָה בַהֶרֶת כַּחֲצִי גְרִיס וּבָהּ שַׂעֲרָה אַחַת – לָמָּה אֵינָהּ טְמֵאָה?",
+   "a": "הֲרֵי זוֹ לְהַסְגִּיר, שֶׁצָּרִיךְ שֶׁיַּקְדִּים גְּרִיס שָׁלֵם לִשְׁתֵּי הַשְּׂעָרוֹת (ברטנורא).",
+   "qEn": "A half-gris spot with two hairs, then another half-gris spot with one hair appeared: why is it not tamei?",
+   "aEn": "It is quarantined, because a full gris of spot must come before both hairs (Bartenura)."
+  },
+  {
+   "q": "כְּמִי הֲלָכָה בְּכָל מַחְלְקוֹת רַבִּי עֲקִיבָא וַחֲכָמִים בְּמִשְׁנָיוֹת אֵלּוּ?",
+   "a": "כַּחֲכָמִים (ברטנורא).",
+   "qEn": "In all the disputes of Rabbi Akiva and the Chachamim here, whom does the halacha follow?",
+   "aEn": "The Chachamim (Bartenura)."
+  }
+ ],
+ "tf": [
+  {
+   "en": "When a gris spot grew half a gris and more and lost half a gris, the Chachamim say it is tamei.",
+   "ok": false,
+   "why": "No — the Chachamim say tahor; Rabbi Akiva says tamei (4:9)."
+  },
+  {
+   "en": "When the whole original spot went away and the spread is a gris and more, the Chachamim say it is examined as a new nega.",
+   "ok": true,
+   "why": "True — 'tera'eh batechila' (4:9)."
+  },
+  {
+   "en": "If healthy flesh appeared in the spread part, the Chachamim say there is no need to examine it again.",
+   "ok": false,
+   "why": "No — the Chachamim say it is examined as a new nega (4:10)."
+  },
+  {
+   "en": "A half-gris spot with one hair, then another half-gris spot with one hair, is quarantined.",
+   "ok": true,
+   "why": "True — 'harei zo lehasgir' (4:10)."
+  },
+  {
+   "en": "Half a gris with two hairs, then another half gris with one hair, is tamei, since the spot came before the two hairs.",
+   "ok": false,
+   "why": "No — it is quarantined; a full gris must come before both hairs (4:10, Bartenura)."
+  },
+  {
+   "en": "In these disputes the halacha follows the Chachamim, not Rabbi Akiva.",
+   "ok": true,
+   "why": "True — so says the Bartenura on 4:10."
+  }
+ ],
+ "which": [
+  {
+   "en": "Half a gris of the original spot goes away while it spreads half a gris and more",
+   "m": "4:9"
+  },
+  {
+   "en": "The spot spreads a gris and more, and the whole original spot goes away",
+   "m": "4:9"
+  },
+  {
+   "en": "Healthy flesh or white hair appears in the spread part",
+   "m": "4:10"
+  },
+  {
+   "en": "Two half-gris spots with white hairs are only quarantined",
+   "m": "4:10"
+  }
+ ],
+ "who": [
+  {
+   "en": "Grew half a gris and more, lost half a gris: tamei",
+   "who": "Rabbi Akiva"
+  },
+  {
+   "en": "Grew half a gris and more, lost half a gris: tahor",
+   "who": "the Chachamim"
+  },
+  {
+   "en": "Grew a gris and more, the original spot gone: tamei",
+   "who": "Rabbi Akiva"
+  },
+  {
+   "en": "Grew a gris and more, the original spot gone: examined as a new nega",
+   "who": "the Chachamim"
+  },
+  {
+   "en": "Healthy flesh in the spread, original gone: still the first nega, one korban",
+   "who": "Rabbi Akiva"
+  },
+  {
+   "en": "Healthy flesh in the spread, original gone: a new nega with its own korban",
+   "who": "the Chachamim"
+  }
+ ],
+ "pics": [
+  {
+   "m": "4:9",
+   "t": "Spreading while the first spot shrinks",
+   "svg": "<svg viewBox=\"0 0 360 246\" role=\"img\" aria-label=\"Two cases after release. Case 1: a gris spot grew half a gris and a bit more while half a gris of the first spot went away; Rabbi Akiva tamei, the Chachamim tahor. Case 2: it grew a gris and a bit more and the whole first spot went away; Rabbi Akiva tamei, the Chachamim say it is examined as a new nega.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Case 1: grew ½ gris and more, lost ½ gris</text><rect x=\"60\" y=\"26\" width=\"60\" height=\"44\" class=\"pk\"/><rect x=\"120\" y=\"26\" width=\"60\" height=\"44\" class=\"tl\"/><rect x=\"180\" y=\"26\" width=\"70\" height=\"44\" class=\"tl\"/><rect x=\"60\" y=\"26\" width=\"120\" height=\"44\" class=\"sz\"/><text x=\"90\" y=\"52\" text-anchor=\"middle\" class=\"s g\">gone</text><text x=\"150\" y=\"52\" text-anchor=\"middle\" class=\"s\">left</text><text x=\"215\" y=\"52\" text-anchor=\"middle\" class=\"s r\">spread</text><text x=\"90\" y=\"84\" text-anchor=\"middle\" class=\"s m\">½ gris</text><text x=\"150\" y=\"84\" text-anchor=\"middle\" class=\"s m\">½ gris</text><text x=\"215\" y=\"84\" text-anchor=\"middle\" class=\"s m\">½ gris + more</text><text x=\"10\" y=\"104\" text-anchor=\"start\" class=\"s r b\">Rabbi Akiva: tamei — the “more” is past the first size</text><text x=\"10\" y=\"119\" text-anchor=\"start\" class=\"s g b\">Chachamim: tahor — the new part is only ½ gris + a bit</text><line x1=\"0\" y1=\"132\" x2=\"360\" y2=\"132\" class=\"dm\"/><text x=\"180\" y=\"150\" text-anchor=\"middle\" class=\"b\">Case 2: grew a gris and more, first spot all gone</text><rect x=\"40\" y=\"160\" width=\"120\" height=\"44\" class=\"pk\"/><rect x=\"160\" y=\"160\" width=\"130\" height=\"44\" class=\"tl\"/><rect x=\"40\" y=\"160\" width=\"120\" height=\"44\" class=\"sz\"/><text x=\"100\" y=\"186\" text-anchor=\"middle\" class=\"s g\">first spot: gone</text><text x=\"225\" y=\"186\" text-anchor=\"middle\" class=\"s r\">spread: gris + more</text><text x=\"10\" y=\"224\" text-anchor=\"start\" class=\"s r b\">Rabbi Akiva: tamei — it spread past the first size</text><text x=\"10\" y=\"239\" text-anchor=\"start\" class=\"s b\">Chachamim: a new nega — examined from the start</text></svg>",
+   "cap": "Both cases are after the kohen released him as tahor (Bartenura). In case 1 the spot is a bit bigger than at first: Rabbi Akiva says tamei because of that extra bit; the Chachamim say tahor, since the new part is only half a gris and a bit. In case 2 only the new part is left: Rabbi Akiva says tamei; the Chachamim say it is a new nega, seen from the start and quarantined."
+  },
+  {
+   "m": "4:10",
+   "t": "A sign of tumah in the spread part",
+   "svg": "<svg viewBox=\"0 0 360 214\" role=\"img\" aria-label=\"A gris spot spread a gris; healthy flesh or white hair appeared in the spread part, and the first spot went away. Rabbi Akiva: tamei, as the first nega, one korban. Chachamim: examined as a new nega; the kohen declares it tamei at once, but it needs its own korban.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Healthy flesh or white hair in the spread part</text><rect x=\"50\" y=\"30\" width=\"120\" height=\"56\" class=\"pk\"/><rect x=\"170\" y=\"30\" width=\"130\" height=\"56\" class=\"tl\"/><rect x=\"50\" y=\"30\" width=\"120\" height=\"56\" class=\"sz\"/><circle cx=\"215\" cy=\"58\" r=\"12\" class=\"cv\"/><line x1=\"252\" y1=\"66\" x2=\"255\" y2=\"50\" class=\"ln\"/><line x1=\"260\" y1=\"66\" x2=\"263\" y2=\"50\" class=\"ln\"/><text x=\"110\" y=\"62\" text-anchor=\"middle\" class=\"s g\">first spot: gone</text><text x=\"215\" y=\"82\" text-anchor=\"middle\" class=\"s\">healthy flesh</text><text x=\"258\" y=\"46\" text-anchor=\"middle\" class=\"s\">white hair</text><text x=\"235\" y=\"104\" text-anchor=\"middle\" class=\"s r\">spread: a gris</text><line x1=\"180\" y1=\"128\" x2=\"180\" y2=\"190\" class=\"dm\"/><text x=\"90\" y=\"144\" text-anchor=\"middle\" class=\"s b\">Rabbi Akiva</text><text x=\"90\" y=\"159\" text-anchor=\"middle\" class=\"s r b\">tamei</text><text x=\"90\" y=\"174\" text-anchor=\"middle\" class=\"s\">counts as the first nega:</text><text x=\"90\" y=\"188\" text-anchor=\"middle\" class=\"s\">one korban</text><text x=\"270\" y=\"144\" text-anchor=\"middle\" class=\"s b\">Chachamim</text><text x=\"270\" y=\"159\" text-anchor=\"middle\" class=\"s b\">examined as a new nega</text><text x=\"270\" y=\"174\" text-anchor=\"middle\" class=\"s\">tamei at once anyway, but</text><text x=\"270\" y=\"188\" text-anchor=\"middle\" class=\"s\">its own korban</text><text x=\"180\" y=\"208\" text-anchor=\"middle\" class=\"s m\">The halacha is like the Chachamim (Bartenura).</text></svg>",
+   "cap": "The first spot went away and the spread part, a gris, has healthy flesh or white hair. Everyone agrees he becomes tamei, since these signs make tamei even at the start. The difference: for Rabbi Akiva it is still the first nega (one korban); for the Chachamim it is a new nega with its own korban (Bartenura)."
+  },
+  {
+   "m": "4:10",
+   "t": "Two half-gris spots with hairs",
+   "svg": "<svg viewBox=\"0 0 360 244\" role=\"img\" aria-label=\"Chart of three cases: a half-gris spot, then another half-gris spot appeared beside it. With no hair then one hair, one hair then one hair, or two hairs then one hair, it is quarantined, because a full gris of spot must come before both white hairs.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Two halves of a gris, and white hairs (4:10)</text><rect x=\"0\" y=\"24\" width=\"360\" height=\"24\" class=\"cv\"/><text x=\"6\" y=\"40\" text-anchor=\"start\" class=\"s b\">First: ½ gris</text><text x=\"101\" y=\"40\" text-anchor=\"start\" class=\"s b\">Then: ½ gris</text><text x=\"196\" y=\"40\" text-anchor=\"start\" class=\"s b\">Ruling</text><rect x=\"12\" y=\"60\" width=\"30\" height=\"30\" class=\"tl\"/><text x=\"48\" y=\"80\" text-anchor=\"start\" class=\"s\">no hair</text><rect x=\"107\" y=\"60\" width=\"30\" height=\"30\" class=\"tl\"/><line x1=\"114\" y1=\"83\" x2=\"117\" y2=\"67\" class=\"ln\"/><text x=\"143\" y=\"80\" text-anchor=\"start\" class=\"s\">1 hair</text><text x=\"196\" y=\"66\" text-anchor=\"start\" class=\"s b\">Quarantine</text><text x=\"196\" y=\"81\" text-anchor=\"start\" class=\"s m\">only one hair</text><text x=\"196\" y=\"95\" text-anchor=\"start\" class=\"s m\">in all</text><line x1=\"0\" y1=\"104\" x2=\"360\" y2=\"104\" class=\"dm\"/><rect x=\"12\" y=\"116\" width=\"30\" height=\"30\" class=\"tl\"/><line x1=\"19\" y1=\"139\" x2=\"22\" y2=\"123\" class=\"ln\"/><text x=\"48\" y=\"136\" text-anchor=\"start\" class=\"s\">1 hair</text><rect x=\"107\" y=\"116\" width=\"30\" height=\"30\" class=\"tl\"/><line x1=\"114\" y1=\"139\" x2=\"117\" y2=\"123\" class=\"ln\"/><text x=\"143\" y=\"136\" text-anchor=\"start\" class=\"s\">1 hair</text><text x=\"196\" y=\"122\" text-anchor=\"start\" class=\"s b\">Quarantine</text><text x=\"196\" y=\"137\" text-anchor=\"start\" class=\"s m\">1st hair came before</text><text x=\"196\" y=\"151\" text-anchor=\"start\" class=\"s m\">a full gris of spot</text><line x1=\"0\" y1=\"160\" x2=\"360\" y2=\"160\" class=\"dm\"/><rect x=\"12\" y=\"172\" width=\"30\" height=\"30\" class=\"tl\"/><line x1=\"19\" y1=\"195\" x2=\"22\" y2=\"179\" class=\"ln\"/><line x1=\"27\" y1=\"195\" x2=\"30\" y2=\"179\" class=\"ln\"/><text x=\"48\" y=\"192\" text-anchor=\"start\" class=\"s\">2 hairs</text><rect x=\"107\" y=\"172\" width=\"30\" height=\"30\" class=\"tl\"/><line x1=\"114\" y1=\"195\" x2=\"117\" y2=\"179\" class=\"ln\"/><text x=\"143\" y=\"192\" text-anchor=\"start\" class=\"s\">1 hair</text><text x=\"196\" y=\"178\" text-anchor=\"start\" class=\"s b\">Quarantine</text><text x=\"196\" y=\"193\" text-anchor=\"start\" class=\"s m\">2 hairs came when the</text><text x=\"196\" y=\"207\" text-anchor=\"start\" class=\"s m\">spot was only ½ gris</text><line x1=\"0\" y1=\"216\" x2=\"360\" y2=\"216\" class=\"dm\"/><line x1=\"95\" y1=\"24\" x2=\"95\" y2=\"216\" class=\"dm\"/><line x1=\"190\" y1=\"24\" x2=\"190\" y2=\"216\" class=\"dm\"/><text x=\"180\" y=\"232\" text-anchor=\"middle\" class=\"s m\">White hair counts only if a full gris of spot came first (Bartenura).</text></svg>",
+   "cap": "A half-gris spot, and then another half-gris spot appears next to it. In all three cases he is only quarantined, not declared tamei: the two white hairs count only if a full gris of bright spot was there before both of them (Bartenura)."
+  }
+ ]
+}

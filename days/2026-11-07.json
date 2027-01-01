@@ -1,0 +1,230 @@
+{
+ "date": "2026-11-07",
+ "refs": [
+  [
+   "Ohalos",
+   15,
+   10
+  ],
+  [
+   "Ohalos",
+   16,
+   1
+  ]
+ ],
+ "title": "אהלות טו:י – טז:א",
+ "summary": "Mishna 15:10 asks when a person passes tumah from a meis to keilim (vessels). If he touches the meis or overshadows it, and at the same time touches the keilim, the keilim are tamei (Bartenura: tamei for seven days, because they are connected to him while he is tamei). But if he only overshadows the keilim, they stay tahor, unless his hand is a tefach wide, because then his hand itself is an ohel over the meis and the keilim. Likewise, if there are two houses with half a k'zayis of a meis in each and he puts one hand into each house: if his hands are a tefach wide he brings the tumah (Bartenura: the two halves join and both houses become tamei); if not, the houses stay tahor, though he himself is tamei. Mishna 16:1 teaches that movable things carry tumah if they are as thick as an ox-goad (Bartenura: a tefach around, even if not a tefach wide). Rabbi Tarfon swore that this teaching is a mistake: someone saw a farmer with an ox-goad on his shoulder made tamei when one end overshadowed a grave, and misunderstood the reason. Rabbi Akiva explained it so the Chachamim's words stand: a movable thing brings tumah onto the person carrying it at the thickness of an ox-goad, onto itself at any size, and onto other people and vessels under it only if it is a tefach wide.",
+ "concepts": [
+  {
+   "he": "פּוֹתֵחַ טֶפַח",
+   "en": "An opening (space) of a tefach",
+   "x": "An ohel only carries tumah from one thing to another under it if it is at least a tefach wide. So a person's hand that is a tefach wide works like a roof over the meis and the keilim."
+  },
+  {
+   "he": "חִבּוּרִים",
+   "en": "Connection (touching while tamei)",
+   "x": "Bartenura: while a person is touching or overshadowing a meis, keilim he touches at the same time become tamei for seven days, because they are connected to him while he is in contact with the tumah."
+  },
+  {
+   "he": "כַּחֲצִי זַיִת",
+   "en": "Half a k'zayis",
+   "x": "A k'zayis (olive's size) of a meis is needed to make tamei in an ohel. Two halves join together if one ohel covers both, and Bartenura says a person's hands a tefach wide make such an ohel."
+  },
+  {
+   "he": "כָּעֳבִי הַמַּרְדֵּעַ",
+   "en": "The thickness of an ox-goad",
+   "x": "Bartenura: even if it is not a tefach wide, it is a tefach around (a string of a tefach goes around it). The Chachamim made a decree based on the distance around it because of its thickness."
+  },
+  {
+   "he": "כֵּלִים הַמַּאֲהִילִים עַל הַמֵּת",
+   "en": "Vessels that overshadow a meis",
+   "x": "Bartenura: a vessel that overshadows a meis becomes tamei itself at any size. A tefach is needed only to bring the tumah to things under its other end."
+  }
+ ],
+ "vocab": [
+  {
+   "he": "הַמַּאֲהִיל",
+   "en": "one who overshadows (is over, like a roof)"
+  },
+  {
+   "he": "פָּשַׁט אֶת שְׁתֵּי יָדָיו",
+   "en": "he stretched out both his hands"
+  },
+  {
+   "he": "מֵבִיא אֶת הַטֻּמְאָה",
+   "en": "brings (passes on) the tumah"
+  },
+  {
+   "he": "הַמִּטַּלְטְלִין",
+   "en": "movable things (things that can be carried)"
+  },
+  {
+   "he": "הַמַּרְדֵּעַ",
+   "en": "an ox-goad (a stick used to drive oxen)"
+  },
+  {
+   "he": "אֲקַפַּח אֶת בָּנַי",
+   "en": "may I bury my sons (an oath: 'I swear')"
+  },
+  {
+   "he": "הֲלָכָה מְקֻפַּחַת",
+   "en": "a cut-off (mistaken, distorted) teaching"
+  },
+  {
+   "he": "שֶׁשָּׁמַע הַשּׁוֹמֵעַ וְטָעָה",
+   "en": "someone heard it and made a mistake"
+  },
+  {
+   "he": "הָאִכָּר",
+   "en": "the farmer"
+  },
+  {
+   "he": "עַל כְּתֵפוֹ",
+   "en": "on his shoulder"
+  },
+  {
+   "he": "צִדּוֹ אֶחָד",
+   "en": "one of its ends (sides)"
+  },
+  {
+   "he": "אֲנִי אֲתַקֵּן",
+   "en": "I will fix it (explain it correctly)"
+  }
+ ],
+ "questions": [
+  {
+   "q": "הַנּוֹגֵעַ בְּמֵת אוֹ הַמַּאֲהִיל עַל הַמֵּת, וְנוֹגֵעַ בְּכֵלִים – מַה דִּין הַכֵּלִים?",
+   "a": "טְמֵאִין (ברטנורא: טֻמְאַת שִׁבְעָה, מִטַּעַם חִבּוּרִים).",
+   "qEn": "One who touches a meis, or overshadows a meis, and touches keilim — what is the law of the keilim?",
+   "aEn": "They are tamei (Bartenura: tamei for seven days, because they are connected to him)."
+  },
+  {
+   "q": "הַנּוֹגֵעַ בְּמֵת אוֹ הַמַּאֲהִיל עַל הַמֵּת, וּמַאֲהִיל עַל הַכֵּלִים – מַה דִּינָם? וּמָתַי הֵם טְמֵאִים?",
+   "a": "טְהוֹרִים; אֲבָל אִם יֵשׁ בְּיָדוֹ פּוֹתֵחַ טֶפַח – טְמֵאִין, שֶׁיָּדוֹ אֹהֶל עַל הַמֵּת וְעַל הַכֵּלִים.",
+   "qEn": "One who touches or overshadows a meis and only overshadows keilim — what is their law? When are they tamei?",
+   "aEn": "They are tahor; but if his hand is a tefach wide they are tamei, because his hand is an ohel over the meis and the keilim."
+  },
+  {
+   "q": "שְׁנֵי בָתִּים וּבְכָל אֶחָד כַּחֲצִי זַיִת, וּפָשַׁט יָדוֹ אַחַת לְכָל בַּיִת – מַה הַדִּין?",
+   "a": "אִם יֵשׁ בְּיָדָיו פּוֹתֵחַ טֶפַח – מֵבִיא אֶת הַטֻּמְאָה (וּשְׁנֵי הַבָּתִּים טְמֵאִים); וְאִם לָאו – אֵינוֹ מֵבִיא, אֲבָל הוּא עַצְמוֹ טָמֵא (ברטנורא).",
+   "qEn": "Two houses with half a k'zayis in each, and he puts one hand into each house — what is the law?",
+   "aEn": "If his hands are a tefach wide he brings the tumah (both houses are tamei); if not he does not bring it, though he himself is tamei (Bartenura)."
+  },
+  {
+   "q": "מָה אָמַר רַבִּי טַרְפוֹן עַל הַהֲלָכָה שֶׁהַמִּטַּלְטְלִין מְבִיאִין אֶת הַטֻּמְאָה כָּעֳבִי הַמַּרְדֵּעַ?",
+   "a": "נִשְׁבַּע שֶׁזּוֹ הֲלָכָה מְקֻפַּחַת: רָאוּ אִכָּר שֶׁהַמַּרְדֵּעַ עַל כְּתֵפוֹ וְהֶאֱהִיל צִדּוֹ עַל קֶבֶר, וְטִמְּאוּהוּ מִשּׁוּם כֵּלִים הַמַּאֲהִילִים עַל הַמֵּת, וְהַשּׁוֹמֵעַ טָעָה בַּטַּעַם.",
+   "qEn": "What did Rabbi Tarfon say about the teaching that movable things bring tumah at the thickness of an ox-goad?",
+   "aEn": "He swore it was a mistaken teaching: a farmer's ox-goad overshadowed a grave and he was made tamei because of vessels that overshadow a meis, and the one who heard it misunderstood the reason."
+  },
+  {
+   "q": "לְפִי רַבִּי עֲקִיבָא – בְּאֵיזֶה שִׁעוּר מְבִיאִין הַמִּטַּלְטְלִין אֶת הַטֻּמְאָה עַל הָאָדָם הַנּוֹשְׂאָן, עַל עַצְמָן, וְעַל שְׁאָר אָדָם וְכֵלִים?",
+   "a": "עַל הַנּוֹשְׂאָן – כָּעֳבִי הַמַּרְדֵּעַ; עַל עַצְמָן – בְּכָל שֶׁהֵן; עַל שְׁאָר אָדָם וְכֵלִים – בְּפוֹתֵחַ טֶפַח.",
+   "qEn": "According to Rabbi Akiva, at what size do movable things bring tumah onto the person carrying them, onto themselves, and onto other people and vessels?",
+   "aEn": "Onto the one carrying them — the thickness of an ox-goad; onto themselves — any size; onto other people and vessels — a tefach wide."
+  },
+  {
+   "q": "לָמָּה לֹא גָּזְרוּ עַל שְׁאָר אָדָם וְכֵלִים בָּעֳבִי הַמַּרְדֵּעַ?",
+   "a": "כֵּיוָן שֶׁאֵין לָהֶם טֻמְאָה כְּלָל בְּלִי פּוֹתֵחַ טֶפַח, אֵין שַׁיָּךְ לִגְזֹר עַל הֶקֵּפוֹ מִשּׁוּם עָבְיוֹ (ברטנורא).",
+   "qEn": "Why didn't the Chachamim decree on other people and vessels at the thickness of an ox-goad?",
+   "aEn": "Since they get no tumah at all without a tefach, there is no reason to decree on the distance around it because of its thickness (Bartenura)."
+  }
+ ],
+ "tf": [
+  {
+   "en": "One who overshadows a meis and touches keilim makes the keilim tamei.",
+   "ok": true,
+   "why": "15:10: they are tamei."
+  },
+  {
+   "en": "One who touches a meis and overshadows keilim always makes the keilim tamei, whatever the size of his hand.",
+   "ok": false,
+   "why": "They are tahor unless his hand is a tefach wide (15:10)."
+  },
+  {
+   "en": "If a person puts his hands, less than a tefach wide, into two houses with half a k'zayis in each, both houses become tamei.",
+   "ok": false,
+   "why": "Without a tefach he does not bring the tumah; the houses are tahor (15:10)."
+  },
+  {
+   "en": "Rabbi Tarfon said the ox-goad teaching came from someone who misunderstood a case of a farmer.",
+   "ok": true,
+   "why": "16:1: 'shama hashomea v'taah'."
+  },
+  {
+   "en": "According to Rabbi Akiva, a movable thing brings tumah onto other people under it at the thickness of an ox-goad.",
+   "ok": false,
+   "why": "Onto other people and vessels only if it is a tefach wide (16:1)."
+  },
+  {
+   "en": "According to Rabbi Akiva, a vessel that overshadows a meis becomes tamei itself at any size.",
+   "ok": true,
+   "why": "16:1: 'v'al atzman b'chol shehen'."
+  }
+ ],
+ "which": [
+  {
+   "en": "Half a k'zayis in each of two houses",
+   "m": "15:10"
+  },
+  {
+   "en": "Touching a meis while touching vessels",
+   "m": "15:10"
+  },
+  {
+   "en": "A farmer with an ox-goad on his shoulder",
+   "m": "16:1"
+  },
+  {
+   "en": "Movable things bring tumah onto themselves at any size",
+   "m": "16:1"
+  }
+ ],
+ "who": [
+  {
+   "en": "All movable things bring tumah when they are the thickness of an ox-goad",
+   "who": "the Chachamim"
+  },
+  {
+   "en": "The ox-goad teaching is a mistake; someone misunderstood the case of the farmer",
+   "who": "Rabbi Tarfon"
+  },
+  {
+   "en": "Movable things bring tumah onto the one carrying them at ox-goad thickness, onto themselves at any size, and onto others at a tefach",
+   "who": "Rabbi Akiva"
+  }
+ ],
+ "card": [
+  {
+   "m": "15:10",
+   "he": "הַנּוֹגֵעַ בְּמֵת · שְׁנֵי בָתִּים",
+   "pts": [
+    "Touching or over a meis while touching keilim: keilim tamei",
+    "Only over the keilim: tahor, unless his hand is a tefach wide",
+    "Half a k'zayis in each of two houses, a hand in each: a tefach brings the tumah; less, houses tahor (he is tamei)"
+   ]
+  },
+  {
+   "m": "16:1",
+   "he": "מִטַּלְטְלִין · מַרְדֵּעַ",
+   "pts": [
+    "Movable things bring tumah at the thickness of an ox-goad",
+    "R' Tarfon: a mistake, someone misunderstood the farmer's ox-goad case",
+    "R' Akiva: onto the carrier, ox-goad; onto itself, any size; onto others, a tefach"
+   ]
+  }
+ ],
+ "pics": [
+  {
+   "m": "15:10",
+   "t": "Two hands in two houses",
+   "svg": "<svg viewBox=\"0 0 360 196\" role=\"img\" aria-label=\"A person stretches one hand into each of two houses, each with half an olive of a meis. If his hands are a tefach wide the halves join and both houses are tamei.\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"10\" y1=\"50\" x2=\"10\" y2=\"150\" class=\"ln\"/><rect x=\"6\" y=\"44\" width=\"128\" height=\"6\" rx=\"0\" class=\"rf\"/><line x1=\"130\" y1=\"50\" x2=\"130\" y2=\"112\" class=\"ln\"/><line x1=\"10\" y1=\"150\" x2=\"130\" y2=\"150\" class=\"ln\"/><line x1=\"230\" y1=\"50\" x2=\"230\" y2=\"112\" class=\"ln\"/><rect x=\"226\" y=\"44\" width=\"128\" height=\"6\" rx=\"0\" class=\"rf\"/><line x1=\"350\" y1=\"50\" x2=\"350\" y2=\"150\" class=\"ln\"/><line x1=\"230\" y1=\"150\" x2=\"350\" y2=\"150\" class=\"ln\"/><text x=\"70\" y=\"36\" text-anchor=\"middle\" class=\"b\">House 1</text><text x=\"290\" y=\"36\" text-anchor=\"middle\" class=\"b\">House 2</text><rect x=\"0\" y=\"150\" width=\"360\" height=\"12\" rx=\"0\" class=\"gr\"/><line x1=\"0\" y1=\"150\" x2=\"360\" y2=\"150\" class=\"ln\"/><circle cx=\"100\" cy=\"144\" r=\"4\" class=\"tm\"/><circle cx=\"260\" cy=\"144\" r=\"4\" class=\"tm\"/><text x=\"100\" y=\"134\" text-anchor=\"middle\" class=\"r s\">½ olive</text><text x=\"260\" y=\"134\" text-anchor=\"middle\" class=\"r s\">½ olive</text><circle cx=\"180\" cy=\"106\" r=\"7\" class=\"pp hd\"/><line x1=\"180\" y1=\"113\" x2=\"180\" y2=\"136\" class=\"pp\"/><line x1=\"180\" y1=\"136\" x2=\"173\" y2=\"150\" class=\"pp\"/><line x1=\"180\" y1=\"136\" x2=\"187\" y2=\"150\" class=\"pp\"/><line x1=\"180\" y1=\"122\" x2=\"112\" y2=\"120\" class=\"pp\"/><line x1=\"180\" y1=\"122\" x2=\"248\" y2=\"120\" class=\"pp\"/><rect x=\"106\" y=\"117\" width=\"10\" height=\"6\" rx=\"0\" class=\"oh\"/><rect x=\"244\" y=\"117\" width=\"10\" height=\"6\" rx=\"0\" class=\"oh\"/><text x=\"180\" y=\"172\" text-anchor=\"middle\" class=\"s\">hands a tefach wide: both halves join, both houses tamei</text><text x=\"180\" y=\"188\" text-anchor=\"middle\" class=\"m s\">less than a tefach: houses tahor (he himself is tamei)</text></svg>",
+   "cap": "Each house has only half a k'zayis, not enough by itself. If his hands are a tefach wide, they act as one ohel over both halves and bring the tumah (Bartenura: both houses become tamei). If not, the houses stay tahor, though he is tamei."
+  },
+  {
+   "m": "16:1",
+   "t": "The farmer and his ox-goad (Rabbi Akiva)",
+   "svg": "<svg viewBox=\"0 0 360 196\" role=\"img\" aria-label=\"A farmer carries an ox-goad whose end is over a grave. The goad is tamei at any size; the carrier is tamei if it is ox-goad thick; a vessel under it only if it is a tefach wide.\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"150\" width=\"360\" height=\"12\" rx=\"0\" class=\"gr\"/><line x1=\"0\" y1=\"150\" x2=\"360\" y2=\"150\" class=\"ln\"/><path d=\"M20,150 Q60,118 100,150 Z\" class=\"st\"/><circle cx=\"60\" cy=\"142\" r=\"5\" class=\"tm\"/><text x=\"60\" y=\"176\" text-anchor=\"middle\" class=\"m s\">grave</text><circle cx=\"250\" cy=\"106\" r=\"7\" class=\"pp hd\"/><line x1=\"250\" y1=\"113\" x2=\"250\" y2=\"136\" class=\"pp\"/><line x1=\"250\" y1=\"136\" x2=\"243\" y2=\"150\" class=\"pp\"/><line x1=\"250\" y1=\"136\" x2=\"257\" y2=\"150\" class=\"pp\"/><line x1=\"36\" y1=\"112\" x2=\"262\" y2=\"100\" class=\"gd\"/><path d=\"M143.0,150 L141.0,138 Q141.0,134 145.0,134 L155.0,134 Q159.0,134 159.0,138 L157.0,150 Z\" class=\"vs\"/><text x=\"40\" y=\"82\" text-anchor=\"start\" class=\"r s\">the goad itself:</text><text x=\"40\" y=\"96\" text-anchor=\"start\" class=\"r s\">tamei at any size</text><text x=\"300\" y=\"40\" text-anchor=\"middle\" class=\"r s\">carrier: tamei</text><text x=\"300\" y=\"54\" text-anchor=\"middle\" class=\"r s\">if ox-goad thick</text><text x=\"300\" y=\"68\" text-anchor=\"middle\" class=\"m s\">(a tefach around)</text><text x=\"150\" y=\"176\" text-anchor=\"middle\" class=\"s\">under it:</text><text x=\"150\" y=\"189\" text-anchor=\"middle\" class=\"s\">only if a tefach wide</text></svg>",
+   "cap": "Rabbi Akiva: a movable thing over a meis makes itself tamei at any size; it makes the person carrying it tamei when it is as thick as an ox-goad (a tefach around); and it brings tumah to other people and vessels under it only if it is a tefach wide."
+  }
+ ]
+}

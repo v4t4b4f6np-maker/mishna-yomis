@@ -1,0 +1,237 @@
+{
+ "date": "2026-11-13",
+ "refs": [
+  [
+   "Ohalos",
+   18,
+   2
+  ],
+  [
+   "Ohalos",
+   18,
+   3
+  ]
+ ],
+ "title": "אהלות פרק י״ח, משניות ב׳–ג׳",
+ "summary": "These two mishnayos describe kinds of 'beis haperas' — a field treated as tamei because of a grave. Mishna 2 deals with a field where a grave was plowed up: the bones may be scattered, so the field is tamei only because of a bone the size of a barley grain, which makes tamei by touching and carrying but not by ohel. Trees may be planted there, but only crops that are cut (not pulled up with their roots, which would bring up soil and bone) may be sown; the grain is threshed in the field itself and sifted — two sieves for grain according to Rabbi Meir, while the Chachamim require three sieves for legumes — and the stubble and stalks are burned. Mishna 3 deals with a field where a grave was lost: the whole grave may be anywhere, so the field makes tamei even by ohel. Because of this stricter tumah, no trees may be planted there and even existing trees may not be kept, except for non-fruit-bearing trees, so that people will not get used to going there.",
+ "card": [
+  {
+   "m": "18:2",
+   "he": "הַחוֹרֵשׁ אֶת הַקֶּבֶר · כְּבָרוֹת",
+   "pts": [
+    "Plowed grave field: any tree may be planted; only reaped seed may be sown",
+    "Thresh in the field; sift grain in 2 sieves (R' Meir); legumes 3 (Chachamim)",
+    "Burn the stubble and stalks there",
+    "Tamei by touching and carrying, not by ohel (barley-grain bone)"
+   ]
+  },
+  {
+   "m": "18:3",
+   "he": "שָׂדֶה שֶׁאָבַד קֶבֶר",
+   "pts": [
+    "Lost-grave field: may be sown, but no trees planted",
+    "Existing trees may not stay — except non-fruit (srak) trees",
+    "Tamei by touching, carrying and ohel"
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "he": "בֵּית הַפְּרָס",
+   "en": "Beis haperas",
+   "x": "A field treated as tamei because of a grave in it. The mishna lists three kinds; Bartenura names them: a field where a grave was plowed, a field where a grave was lost, and a field of weeping (mourners)."
+  },
+  {
+   "he": "עֶצֶם כַּשְּׂעֹרָה",
+   "en": "Bone the size of a barley grain",
+   "x": "A small piece of a dead person's bone. It makes tamei by touching and carrying but not by ohel, which is why a plowed-grave field does not make tamei by ohel (Bartenura)."
+  },
+  {
+   "he": "טֻמְאַת אֹהֶל",
+   "en": "Tumah by overshadowing",
+   "x": "Becoming tamei by being under the same roof or cover as a source of tumas meis. A field with a lost grave makes tamei this way, since a whole grave may be under a person."
+  },
+  {
+   "he": "מַגָּע וּמַשָּׂא",
+   "en": "Touching and carrying",
+   "x": "Ways of getting tumah: touching the source, or carrying (moving) it even without touching. Both kinds of field in today's mishnayos make tamei in these ways."
+  },
+  {
+   "he": "הֶכְשֵׁר",
+   "en": "Making food susceptible",
+   "x": "Food can only become tamei after it has been wet by water or similar liquids. Bartenura says the grain from the field stays tahor because it was not made susceptible."
+  }
+ ],
+ "vocab": [
+  {
+   "he": "הַחוֹרֵשׁ",
+   "en": "plowing"
+  },
+  {
+   "he": "נִטַּעַת כָּל נֶטַע",
+   "en": "may be planted with any tree"
+  },
+  {
+   "he": "נִזְרַעַת",
+   "en": "may be sown (with seed)"
+  },
+  {
+   "he": "זֶרַע הַנִּקְצָר",
+   "en": "crop that is cut (harvested by reaping, not uprooted)"
+  },
+  {
+   "he": "עֲקָרוֹ",
+   "en": "he uprooted / harvested it"
+  },
+  {
+   "he": "צוֹבֵר אֶת גָּרְנוֹ",
+   "en": "piles up his threshing heap"
+  },
+  {
+   "he": "כּוֹבְרוֹ",
+   "en": "sifts it"
+  },
+  {
+   "he": "כְבָרוֹת",
+   "en": "sieves"
+  },
+  {
+   "he": "הַקִּטְנִיּוֹת",
+   "en": "legumes (beans, lentils)"
+  },
+  {
+   "he": "הַקַּשׁ",
+   "en": "stubble/straw of grain"
+  },
+  {
+   "he": "הֶעָצָה",
+   "en": "stalks of legumes"
+  },
+  {
+   "he": "אִילַן סְרָק",
+   "en": "a tree that does not bear fruit"
+  },
+  {
+   "he": "אֵין מְקַיְּמִין",
+   "en": "one may not keep (leave standing)"
+  }
+ ],
+ "questions": [
+  {
+   "q": "מָה מֻתָּר לִזְרֹעַ בְּשָׂדֶה שֶׁנֶּחְרַשׁ בָּהּ קֶבֶר?",
+   "a": "רַק זֶרַע הַנִּקְצָר.",
+   "qEn": "What may be sown in a field where a grave was plowed?",
+   "aEn": "Only a crop that is cut (reaped)."
+  },
+  {
+   "q": "לָמָּה אֵין זוֹרְעִין שָׁם זֶרַע הַנֶּעֱקָר?",
+   "a": "שֶׁמָּא יַעֲלֶה עֶצֶם כַּשְּׂעֹרָה עִם הֶעָפָר שֶׁעַל הַשָּׁרָשִׁים.",
+   "qEn": "Why may one not sow a crop that is pulled up by its roots?",
+   "aEn": "A barley-grain-size bone might come up with the soil on the roots (Bartenura)."
+  },
+  {
+   "q": "בְּכַמָּה כְבָרוֹת כּוֹבְרִים קִטְנִיּוֹת לְפִי חֲכָמִים, וְלָמָּה?",
+   "a": "בְּשָׁלֹשׁ, כִּי יֵשׁ בָּהֶן יוֹתֵר עָפָר.",
+   "qEn": "How many sieves do the Chachamim require for legumes, and why?",
+   "aEn": "Three, because legumes have more dirt in them (Bartenura)."
+  },
+  {
+   "q": "הַאִם שָׂדֶה שֶׁנֶּחְרַשׁ בָּהּ קֶבֶר מְטַמְּאָה בְאֹהֶל?",
+   "a": "לֹא, כִּי עֶצֶם כַּשְּׂעֹרָה אֵינוֹ מְטַמֵּא בְאֹהֶל.",
+   "qEn": "Does a field where a grave was plowed make tamei by ohel?",
+   "aEn": "No, because a barley-grain bone does not make tamei by ohel."
+  },
+  {
+   "q": "אֵילוּ אִילָנוֹת מֻתָּר לְקַיֵּם בְּשָׂדֶה שֶׁאָבַד בָּהּ קֶבֶר?",
+   "a": "רַק אִילַן סְרָק שֶׁאֵינוֹ עוֹשֶׂה פֵרוֹת.",
+   "qEn": "Which trees may be kept in a field where a grave was lost?",
+   "aEn": "Only non-fruit-bearing trees."
+  },
+  {
+   "q": "לָמָּה אֵין מְקַיְּמִין שָׁם אִילָנוֹת?",
+   "a": "שֶׁלֹּא לְהַרְגִּיל בְּנֵי אָדָם לְשָׁם, כִּי הִיא מְטַמְּאָה בְאֹהֶל.",
+   "qEn": "Why may trees not be kept there?",
+   "aEn": "So people won't get used to coming there, since it makes tamei by ohel (Bartenura)."
+  }
+ ],
+ "tf": [
+  {
+   "en": "In a field where a grave was plowed, trees may be planted.",
+   "ok": true,
+   "why": "True — it may be planted with any tree (18:2)."
+  },
+  {
+   "en": "Rabbi Meir requires three sieves for all produce from a plowed-grave field.",
+   "ok": false,
+   "why": "Rabbi Meir says two sieves; the Chachamim say three for legumes (18:2)."
+  },
+  {
+   "en": "The grain must be threshed in the field itself.",
+   "ok": true,
+   "why": "True — he piles his threshing heap in the field (18:2)."
+  },
+  {
+   "en": "A field where a grave was lost makes tamei only by touching and carrying.",
+   "ok": false,
+   "why": "It makes tamei by touching, carrying and ohel (18:3)."
+  },
+  {
+   "en": "In a field where a grave was lost, fruit trees already there may stay.",
+   "ok": false,
+   "why": "No trees may stay there except non-fruit trees (18:3)."
+  },
+  {
+   "en": "The stubble and stalks of a plowed-grave field are burned.",
+   "ok": true,
+   "why": "True — in case a barley-grain bone is in them (18:2, Bartenura)."
+  }
+ ],
+ "which": [
+  {
+   "en": "Only crops that are reaped may be sown",
+   "m": "18:2"
+  },
+  {
+   "en": "Non-fruit trees are allowed",
+   "m": "18:3"
+  },
+  {
+   "en": "Legumes are sifted through three sieves",
+   "m": "18:2"
+  },
+  {
+   "en": "The field makes tamei even by ohel",
+   "m": "18:3"
+  }
+ ],
+ "who": [
+  {
+   "en": "All the produce is sifted through two sieves",
+   "who": "Rabbi Meir"
+  },
+  {
+   "en": "Grain through two sieves, legumes through three",
+   "who": "the Chachamim"
+  }
+ ],
+ "pics": [
+  {
+   "m": "18:2",
+   "t": "What may grow in a plowed-grave field",
+   "svg": "<svg viewBox=\"0 0 360 190\" role=\"img\" aria-label=\"In a field where a grave was plowed, trees and crops that are cut are allowed; crops pulled up by the roots are not, since soil with a tiny bone may come up.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Field where a grave was plowed</text><g transform=\"translate(0,-30)\"><rect x=\"0\" y=\"120\" width=\"360\" height=\"12\" rx=\"0\" class=\"gr\"/><line x1=\"0\" y1=\"120\" x2=\"360\" y2=\"120\" class=\"ln\"/><line x1=\"40\" y1=\"120\" x2=\"40\" y2=\"94\" class=\"ln\"/><circle cx=\"40\" cy=\"84\" r=\"14\" class=\"cv\"/><text x=\"40\" y=\"142\" text-anchor=\"middle\" class=\"g s\">trees: allowed</text><line x1=\"120\" y1=\"120\" x2=\"120\" y2=\"104\" class=\"ln\"/><line x1=\"120\" y1=\"92\" x2=\"123\" y2=\"80\" class=\"ln\"/><line x1=\"120\" y1=\"92\" x2=\"117\" y2=\"80\" class=\"ln\"/><line x1=\"130\" y1=\"120\" x2=\"130\" y2=\"104\" class=\"ln\"/><line x1=\"130\" y1=\"92\" x2=\"133\" y2=\"80\" class=\"ln\"/><line x1=\"130\" y1=\"92\" x2=\"127\" y2=\"80\" class=\"ln\"/><line x1=\"140\" y1=\"120\" x2=\"140\" y2=\"104\" class=\"ln\"/><line x1=\"140\" y1=\"92\" x2=\"143\" y2=\"80\" class=\"ln\"/><line x1=\"140\" y1=\"92\" x2=\"137\" y2=\"80\" class=\"ln\"/><line x1=\"150\" y1=\"120\" x2=\"150\" y2=\"104\" class=\"ln\"/><line x1=\"150\" y1=\"92\" x2=\"153\" y2=\"80\" class=\"ln\"/><line x1=\"150\" y1=\"92\" x2=\"147\" y2=\"80\" class=\"ln\"/><line x1=\"112\" y1=\"98\" x2=\"158\" y2=\"98\" class=\"pl\"/><text x=\"166\" y=\"102\" text-anchor=\"start\" class=\"r s\">cut</text><text x=\"135\" y=\"142\" text-anchor=\"middle\" class=\"g s\">cut crop: allowed</text><text x=\"135\" y=\"156\" text-anchor=\"middle\" class=\"g s\">(cut above the ground)</text><line x1=\"250\" y1=\"60\" x2=\"250\" y2=\"92\" class=\"ln\"/><line x1=\"250\" y1=\"72\" x2=\"242\" y2=\"60\" class=\"ln\"/><line x1=\"250\" y1=\"72\" x2=\"258\" y2=\"62\" class=\"ln\"/><ellipse cx=\"250\" cy=\"100\" rx=\"13\" ry=\"9\" class=\"dg\"/><circle cx=\"254\" cy=\"102\" r=\"2.5\" class=\"tm\"/><line x1=\"250\" y1=\"108\" x2=\"246\" y2=\"116\" class=\"ln\"/><line x1=\"250\" y1=\"108\" x2=\"255\" y2=\"117\" class=\"ln\"/><line x1=\"272\" y1=\"108\" x2=\"272\" y2=\"70\" class=\"ar2\"/><polygon points=\"272.0,70.0 269.0,77.0 275.0,77.0\" class=\"ah2\"/><text x=\"250\" y=\"142\" text-anchor=\"middle\" class=\"r s\">pulled up by the roots:</text><text x=\"250\" y=\"156\" text-anchor=\"middle\" class=\"r s\">not allowed</text><text x=\"316\" y=\"96\" text-anchor=\"middle\" class=\"m s\">soil may hold</text><text x=\"316\" y=\"108\" text-anchor=\"middle\" class=\"m s\">a tiny bone</text><rect x=\"4\" y=\"170\" width=\"352\" height=\"44\" rx=\"6\" class=\"vs\"/><text x=\"180\" y=\"188\" text-anchor=\"middle\" class=\"s\">Thresh in the field; sift grain in 2 sieves (legumes: 3,</text><text x=\"180\" y=\"204\" text-anchor=\"middle\" class=\"s\">Chachamim). Burn the stubble and stalks there.</text></g></svg>",
+   "cap": "Trees may be planted, and crops that are cut. Not crops pulled up with their roots, since the soil on the roots may hold a bone the size of a barley grain (Bartenura). The grain is threshed in the field and sifted so no bone goes home with it."
+  },
+  {
+   "m": "18:2–3",
+   "t": "The two fields side by side",
+   "svg": "<svg viewBox=\"0 0 360 218\" role=\"img\" aria-label=\"Comparison: a field where a grave was plowed versus a field where a grave was lost.\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"38\" rx=\"0\" class=\"cv\"/><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Grave</text><text x=\"180\" y=\"31\" text-anchor=\"middle\" class=\"b\">plowed</text><text x=\"300\" y=\"16\" text-anchor=\"middle\" class=\"b\">Grave</text><text x=\"300\" y=\"31\" text-anchor=\"middle\" class=\"b\">lost</text><line x1=\"0\" y1=\"38\" x2=\"360\" y2=\"38\" class=\"dm\"/><text x=\"6\" y=\"58\" text-anchor=\"start\" class=\"b s\">Plant trees?</text><text x=\"180\" y=\"58\" text-anchor=\"middle\" class=\"g s\">Yes</text><text x=\"300\" y=\"58\" text-anchor=\"middle\" class=\"r s\">No — only</text><text x=\"300\" y=\"72\" text-anchor=\"middle\" class=\"r s\">non-fruit trees</text><line x1=\"0\" y1=\"82\" x2=\"360\" y2=\"82\" class=\"dm\"/><text x=\"6\" y=\"102\" text-anchor=\"start\" class=\"b s\">Sow seeds?</text><text x=\"180\" y=\"102\" text-anchor=\"middle\" class=\"r s\">Only crops</text><text x=\"180\" y=\"116\" text-anchor=\"middle\" class=\"r s\">that are cut</text><text x=\"300\" y=\"102\" text-anchor=\"middle\" class=\"g s\">Yes</text><line x1=\"0\" y1=\"126\" x2=\"360\" y2=\"126\" class=\"dm\"/><text x=\"6\" y=\"146\" text-anchor=\"start\" class=\"b s\">Tamei by touch</text><text x=\"6\" y=\"160\" text-anchor=\"start\" class=\"b s\">and carrying?</text><text x=\"180\" y=\"146\" text-anchor=\"middle\" class=\"r s\">Yes</text><text x=\"300\" y=\"146\" text-anchor=\"middle\" class=\"r s\">Yes</text><line x1=\"0\" y1=\"170\" x2=\"360\" y2=\"170\" class=\"dm\"/><text x=\"6\" y=\"190\" text-anchor=\"start\" class=\"b s\">Tamei by ohel?</text><text x=\"180\" y=\"190\" text-anchor=\"middle\" class=\"g s\">No (only a</text><text x=\"180\" y=\"204\" text-anchor=\"middle\" class=\"g s\">barley-size bone)</text><text x=\"300\" y=\"190\" text-anchor=\"middle\" class=\"r s\">Yes (a whole</text><text x=\"300\" y=\"204\" text-anchor=\"middle\" class=\"r s\">grave may be there)</text><line x1=\"0\" y1=\"214\" x2=\"360\" y2=\"214\" class=\"dm\"/><line x1=\"120\" y1=\"0\" x2=\"120\" y2=\"214\" class=\"dm\"/><line x1=\"240\" y1=\"0\" x2=\"240\" y2=\"214\" class=\"dm\"/></svg>",
+   "cap": "A plowed grave only scatters small bones, which make tamei by touching and carrying but not by ohel. In a field where a whole grave was lost, standing anywhere may be over the grave, so it also makes tamei by ohel and is treated more strictly."
+  },
+  {
+   "m": "18:3",
+   "t": "A field where a grave was lost",
+   "svg": "<svg viewBox=\"0 0 360 166\" role=\"img\" aria-label=\"A field where a grave was lost: one standing over the grave is tamei by ohel; fruit trees may not stay, non-fruit trees may.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Field where a grave was lost</text><g transform=\"translate(0,-24)\"><rect x=\"0\" y=\"130\" width=\"360\" height=\"12\" rx=\"0\" class=\"gr\"/><line x1=\"0\" y1=\"130\" x2=\"360\" y2=\"130\" class=\"ln\"/><rect x=\"150\" y=\"146\" width=\"60\" height=\"18\" rx=\"0\" class=\"op2\"/><text x=\"180\" y=\"182\" text-anchor=\"middle\" class=\"r s\">the grave could be anywhere</text><circle cx=\"180\" cy=\"93\" r=\"6\" class=\"pl hd\"/><line x1=\"180\" y1=\"99\" x2=\"180\" y2=\"118\" class=\"pl\"/><line x1=\"180\" y1=\"118\" x2=\"174\" y2=\"130\" class=\"pl\"/><line x1=\"180\" y1=\"118\" x2=\"186\" y2=\"130\" class=\"pl\"/><line x1=\"172\" y1=\"106\" x2=\"188\" y2=\"106\" class=\"pl\"/><text x=\"180\" y=\"80\" text-anchor=\"middle\" class=\"r s\">standing over it = ohel: tamei</text><line x1=\"50\" y1=\"130\" x2=\"50\" y2=\"104\" class=\"ln\"/><circle cx=\"50\" cy=\"94\" r=\"14\" class=\"cv\"/><circle cx=\"45\" cy=\"92\" r=\"3\" class=\"dg\"/><circle cx=\"55\" cy=\"98\" r=\"3\" class=\"dg\"/><circle cx=\"53\" cy=\"88\" r=\"3\" class=\"dg\"/><line x1=\"34\" y1=\"78\" x2=\"66\" y2=\"110\" class=\"stp\"/><line x1=\"34\" y1=\"110\" x2=\"66\" y2=\"78\" class=\"stp\"/><text x=\"50\" y=\"152\" text-anchor=\"middle\" class=\"r s\">fruit tree:</text><text x=\"50\" y=\"166\" text-anchor=\"middle\" class=\"r s\">may not stay</text><line x1=\"310\" y1=\"130\" x2=\"310\" y2=\"104\" class=\"ln\"/><circle cx=\"310\" cy=\"94\" r=\"14\" class=\"cv\"/><text x=\"310\" y=\"152\" text-anchor=\"middle\" class=\"g s\">non-fruit tree:</text><text x=\"310\" y=\"166\" text-anchor=\"middle\" class=\"g s\">allowed</text></g></svg>",
+   "cap": "Since a whole grave is somewhere in the field, it makes tamei by ohel too. So people should not get used to coming there: no trees may be planted or kept, except trees that bear no fruit (Bartenura)."
+  }
+ ]
+}

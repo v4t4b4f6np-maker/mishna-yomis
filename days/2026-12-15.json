@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-15",
+ "refs": [
+  [
+   "Negaim",
+   8,
+   8
+  ],
+  [
+   "Negaim",
+   8,
+   9
+  ]
+ ],
+ "title": "נגעים פרק ח׳, משניות ח׳–ט׳",
+ "summary": "Mishna 8 finishes the rules of white covering the whole body (poreach bechulo). If the white covers all of him at once while he was tahor, he becomes tamei, because it counts as spreading; if it covers all of him while he was tamei, he becomes tahor. A person who became tahor this way after only being shut away (hesger) does not need pri'ah, perimah, shaving or the birds, but one who became tahor after being declared tamei (hechlet) needs all of them. Both the musgar and the muchlat make everything in a house tamei just by walking in. Mishna 9: a man came all white with a lentil of healthy flesh (michya), the white then covered all of him, and then the tips of his limbs showed again. Rabbi Yishmael says it is like the tips showing in a large baheres (Bartenura: like one who came all white, who is shut away), and Rabbi Elazar ben Azarya says it is like the tips showing in a small baheres, so he is tamei.",
+ "card": [
+  {
+   "m": "8:8",
+   "he": "פָּרְחָה כְאַחַת · הֶסְגֵּר · הֶחְלֵט",
+   "pts": [
+    "White covers all at once: from tahara tamei; from tumah tahor",
+    "Tahor after hesger: no pri'ah, perimah, shaving or birds",
+    "Tahor after hechlet: must do all of them",
+    "Musgar and muchlat both make a house tamei by entering"
+   ]
+  },
+  {
+   "m": "8:9",
+   "he": "מִחְיָה כָעֲדָשָׁה · רָאשֵׁי אֵבָרִים",
+   "pts": [
+    "All white with lentil of michya, white covers all, then tips show",
+    "R' Yishmael: like a large baheres (shut away)",
+    "R' Elazar ben Azarya: like a small baheres (tamei)"
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "he": "פָּרְחָה בְכֻלּוֹ",
+   "en": "White covering the whole body",
+   "x": "When the white of the nega covers him from head to foot. If he was tamei it makes him tahor; but if he was tahor and it covers all at once, it makes him tamei like spreading (8:8, Bartenura)."
+  },
+  {
+   "he": "הֶסְגֵּר וְהֶחְלֵט",
+   "en": "Shut away and declared tamei",
+   "x": "Hesger: the kohen shuts the person away for a week to see if a sign appears. Hechlet: the kohen certifies him a definite metzora."
+  },
+  {
+   "he": "פְּרִיעָה וּפְרִימָה",
+   "en": "Pri'ah and perimah",
+   "x": "Bartenura quotes the pasuk: 'his clothes shall be torn (perumim) and his head paru'a.' They apply only while he is muchlat, not while musgar."
+  },
+  {
+   "he": "תִּגְלַחַת וְצִפֳּרִים",
+   "en": "Shaving and the birds",
+   "x": "Part of the purification of a metzora who was muchlat. One who was only musgar does not need them (8:8)."
+  },
+  {
+   "he": "מְטַמְּאִים בְּבִיאָה",
+   "en": "Making tamei by entering",
+   "x": "If a musgar or muchlat comes into a house (ohel), everything in it becomes tamei (Bartenura)."
+  }
+ ],
+ "vocab": [
+  {
+   "he": "כְאַחַת",
+   "en": "all at once"
+  },
+  {
+   "he": "מִתּוֹךְ הַטָּהֳרָה",
+   "en": "coming out of (a state of) tahara"
+  },
+  {
+   "he": "מִתּוֹךְ הֶסְגֵּר",
+   "en": "after being shut away"
+  },
+  {
+   "he": "מִתּוֹךְ הֶחְלֵט",
+   "en": "after being certified tamei"
+  },
+  {
+   "he": "פָּטוּר",
+   "en": "exempt"
+  },
+  {
+   "he": "הַפְּרִיעָה",
+   "en": "leaving the head paru'a (hair loose)"
+  },
+  {
+   "he": "הַפְּרִימָה",
+   "en": "tearing the clothes"
+  },
+  {
+   "he": "הַתִּגְלַחַת",
+   "en": "the shaving"
+  },
+  {
+   "he": "הַצִּפֳּרִים",
+   "en": "the (purification) birds"
+  },
+  {
+   "he": "בְּבִיאָה",
+   "en": "by entering (a house)"
+  },
+  {
+   "he": "מִחְיָה כָעֲדָשָׁה",
+   "en": "healthy flesh the size of a lentil"
+  },
+  {
+   "he": "כַּחֲזִירַת",
+   "en": "like the return (reappearing) of"
+  }
+ ],
+ "questions": [
+  {
+   "q": "פָּרְחָה בְכֻלּוֹ כְּאַחַת מִתּוֹךְ הַטָּהֳרָה – מַה דִּינוֹ?",
+   "a": "טָמֵא, שֶׁזֶּה כְּפִשְׂיוֹן (ברטנורא).",
+   "qEn": "The white covered all of him at once while he was tahor. What is the ruling?",
+   "aEn": "Tamei; it counts as spreading (Bartenura)."
+  },
+  {
+   "q": "פָּרְחָה בְכֻלּוֹ מִתּוֹךְ הַטֻּמְאָה – מַה דִּינוֹ?",
+   "a": "טָהוֹר.",
+   "qEn": "The white covered all of him while he was tamei. What is the ruling?",
+   "aEn": "Tahor."
+  },
+  {
+   "q": "מִמָּה פָּטוּר הַטָּהוֹר מִתּוֹךְ הֶסְגֵּר?",
+   "a": "מִן הַפְּרִיעָה, מִן הַפְּרִימָה, מִן הַתִּגְלַחַת וּמִן הַצִּפֳּרִים.",
+   "qEn": "From what is one who became tahor after hesger exempt?",
+   "aEn": "From pri'ah, perimah, shaving and the birds."
+  },
+  {
+   "q": "מַה דִּין הַטָּהוֹר מִתּוֹךְ הֶחְלֵט?",
+   "a": "חַיָּב בְּכֻלָּן.",
+   "qEn": "What about one who became tahor after hechlet?",
+   "aEn": "He must do all of them."
+  },
+  {
+   "q": "מַה הַדִּין אִם מֻסְגָּר אוֹ מֻחְלָט נִכְנַס לְבַיִת?",
+   "a": "מְטַמְּאִים בְּבִיאָה – כָּל אֲשֶׁר בָּאֹהֶל טָמֵא.",
+   "qEn": "What if a musgar or muchlat enters a house?",
+   "aEn": "Both make tamei by entering: everything in the house is tamei."
+  },
+  {
+   "q": "בָּא כֻלּוֹ לָבָן וּבוֹ מִחְיָה, פָּרְחָה בְכֻלּוֹ וְחָזְרוּ רָאשֵׁי אֵבָרִים – מָה אוֹמְרִים רַבִּי יִשְׁמָעֵאל וְרַבִּי אֶלְעָזָר בֶּן עֲזַרְיָה?",
+   "a": "רַבִּי יִשְׁמָעֵאל: כְּבַהֶרֶת גְּדוֹלָה (יַסְגִּיר). רַבִּי אֶלְעָזָר בֶּן עֲזַרְיָה: כְּבַהֶרֶת קְטַנָּה (טָמֵא).",
+   "qEn": "He came all white with michya, the white covered all, then the tips showed again. What do Rabbi Yishmael and Rabbi Elazar ben Azarya say?",
+   "aEn": "Rabbi Yishmael: like a large baheres (shut away). Rabbi Elazar ben Azarya: like a small baheres (tamei)."
+  }
+ ],
+ "tf": [
+  {
+   "en": "If he was tahor and the white covered all of him at once, he stays tahor.",
+   "ok": false,
+   "why": "From tahara, covering all at once makes him tamei (8:8)."
+  },
+  {
+   "en": "If he was tamei and the white covered all of him, he becomes tahor.",
+   "ok": true,
+   "why": "8:8: 'mitoch hatumah, tahor'."
+  },
+  {
+   "en": "One who became tahor after hesger must bring the birds.",
+   "ok": false,
+   "why": "He is exempt from the birds, shaving, pri'ah and perimah (8:8)."
+  },
+  {
+   "en": "One who became tahor after hechlet must shave and bring the birds.",
+   "ok": true,
+   "why": "8:8: after hechlet he is liable to all of them."
+  },
+  {
+   "en": "Only a muchlat, not a musgar, makes a house tamei by entering.",
+   "ok": false,
+   "why": "Both make tamei by entering (8:8)."
+  },
+  {
+   "en": "Rabbi Elazar ben Azarya compares the case to a small baheres.",
+   "ok": true,
+   "why": "8:9; so he is tamei (Bartenura)."
+  }
+ ],
+ "which": [
+  {
+   "en": "White covering all at once from a state of tahara",
+   "m": "8:8"
+  },
+  {
+   "en": "Exempt from shaving and the birds",
+   "m": "8:8"
+  },
+  {
+   "en": "All white with a lentil of healthy flesh",
+   "m": "8:9"
+  },
+  {
+   "en": "A large baheres or a small baheres?",
+   "m": "8:9"
+  }
+ ],
+ "who": [
+  {
+   "en": "The tips showing again are like the tips showing in a large baheres",
+   "who": "Rabbi Yishmael"
+  },
+  {
+   "en": "The tips showing again are like the tips showing in a small baheres",
+   "who": "Rabbi Elazar ben Azarya"
+  }
+ ],
+ "pics": [
+  {
+   "m": "8:8",
+   "t": "Covered all at once: from tahor or from tamei",
+   "svg": "<svg viewBox=\"0 0 360 216\" role=\"img\" aria-label=\"Chart for 8:8. Left: he was tahor and the white suddenly covered all of him at once: tamei, because it counts as spreading. Right: he was tamei and the white covered all of him: tahor.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">White covers all of him at once (8:8)</text><text x=\"91\" y=\"40\" text-anchor=\"middle\" class=\"s b\">He was tahor</text><text x=\"269\" y=\"40\" text-anchor=\"middle\" class=\"s b\">He was tamei</text><rect x=\"8\" y=\"50\" width=\"166\" height=\"46\" rx=\"4\" class=\"vs\"/><text x=\"91.0\" y=\"69.0\" text-anchor=\"middle\" class=\"s\">white suddenly covers</text><text x=\"91.0\" y=\"85.0\" text-anchor=\"middle\" class=\"s\">all of him at once</text><rect x=\"186\" y=\"50\" width=\"166\" height=\"46\" rx=\"4\" class=\"vs\"/><text x=\"269.0\" y=\"69.0\" text-anchor=\"middle\" class=\"s\">white covers</text><text x=\"269.0\" y=\"85.0\" text-anchor=\"middle\" class=\"s\">all of him</text><line x1=\"91\" y1=\"96\" x2=\"91\" y2=\"114\" class=\"ar2\"/><polygon points=\"91,122 87,114 95,114\" class=\"ah2\"/><line x1=\"269\" y1=\"96\" x2=\"269\" y2=\"114\" class=\"ar2\"/><polygon points=\"269,122 265,114 273,114\" class=\"ah2\"/><rect x=\"8\" y=\"122\" width=\"166\" height=\"46\" rx=\"4\" class=\"tl\"/><text x=\"91.0\" y=\"141.0\" text-anchor=\"middle\" class=\"s b r\">tamei</text><text x=\"91.0\" y=\"157.0\" text-anchor=\"middle\" class=\"s\">(counts as spreading)</text><rect x=\"186\" y=\"122\" width=\"166\" height=\"46\" rx=\"4\" class=\"th\"/><text x=\"269.0\" y=\"141.0\" text-anchor=\"middle\" class=\"s b g\">tahor</text><text x=\"269.0\" y=\"157.0\" text-anchor=\"middle\" class=\"s\">(poreach bechulo)</text><text x=\"180\" y=\"192\" text-anchor=\"middle\" class=\"s m\">Bartenura: from tahara, covering all at once is</text><text x=\"180\" y=\"207\" text-anchor=\"middle\" class=\"s m\">like spreading on part of him, so he is tamei.</text></svg>",
+   "cap": "If he was tahor and the white suddenly covered all of him at once, he becomes tamei, because it counts as spreading (Bartenura). If he was tamei and the white covered all of him, he becomes tahor."
+  },
+  {
+   "m": "8:8",
+   "t": "Tahor after hesger, or after hechlet",
+   "svg": "<svg viewBox=\"0 0 360 224\" role=\"img\" aria-label=\"Table for 8:8. One who became tahor after being shut away (hesger) is exempt from pri'ah, perimah, shaving and the birds. One who became tahor after being declared tamei (hechlet) must do all of them.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">After he becomes tahor (8:8)</text><rect x=\"4\" y=\"26\" width=\"352\" height=\"34\" rx=\"0\" class=\"cv\"/><text x=\"10\" y=\"47\" class=\"s b\">Became tahor:</text><text x=\"200\" y=\"40\" text-anchor=\"middle\" class=\"s b\">after hesger</text><text x=\"200\" y=\"54\" text-anchor=\"middle\" class=\"s\">(shut away)</text><text x=\"303\" y=\"40\" text-anchor=\"middle\" class=\"s b\">after hechlet</text><text x=\"303\" y=\"54\" text-anchor=\"middle\" class=\"s\">(declared tamei)</text><line x1=\"4\" y1=\"60\" x2=\"356\" y2=\"60\" class=\"dm\"/><text x=\"10\" y=\"80\" class=\"s\">Pri'ah: head paru'a</text><text x=\"200\" y=\"80\" text-anchor=\"middle\" class=\"s b g\">exempt</text><text x=\"303\" y=\"80\" text-anchor=\"middle\" class=\"s b\">must do</text><line x1=\"4\" y1=\"90\" x2=\"356\" y2=\"90\" class=\"dm\"/><text x=\"10\" y=\"110\" class=\"s\">Perimah: torn clothes</text><text x=\"200\" y=\"110\" text-anchor=\"middle\" class=\"s b g\">exempt</text><text x=\"303\" y=\"110\" text-anchor=\"middle\" class=\"s b\">must do</text><line x1=\"4\" y1=\"120\" x2=\"356\" y2=\"120\" class=\"dm\"/><text x=\"10\" y=\"140\" class=\"s\">Shaving his hair</text><text x=\"200\" y=\"140\" text-anchor=\"middle\" class=\"s b g\">exempt</text><text x=\"303\" y=\"140\" text-anchor=\"middle\" class=\"s b\">must do</text><line x1=\"4\" y1=\"150\" x2=\"356\" y2=\"150\" class=\"dm\"/><text x=\"10\" y=\"170\" class=\"s\">Bringing the birds</text><text x=\"200\" y=\"170\" text-anchor=\"middle\" class=\"s b g\">exempt</text><text x=\"303\" y=\"170\" text-anchor=\"middle\" class=\"s b\">must do</text><line x1=\"4\" y1=\"180\" x2=\"356\" y2=\"180\" class=\"dm\"/><line x1=\"150\" y1=\"26\" x2=\"150\" y2=\"180\" class=\"dm\"/><line x1=\"250\" y1=\"26\" x2=\"250\" y2=\"180\" class=\"dm\"/><text x=\"180\" y=\"200\" text-anchor=\"middle\" class=\"s m\">Bartenura: pri'ah and perimah are done only while</text><text x=\"180\" y=\"215\" text-anchor=\"middle\" class=\"s m\">he is muchlat; a musgar never does them.</text></svg>",
+   "cap": "One who was only shut away (musgar) and became tahor does none of these. One who had been declared tamei (muchlat) and then became tahor must do all of them."
+  },
+  {
+   "m": "8:8",
+   "t": "Entering a house",
+   "svg": "<svg viewBox=\"0 0 360 188\" role=\"img\" aria-label=\"Side view for 8:8. A metzora who is shut away (musgar) or declared tamei (muchlat) walks into a house, and everything in the house becomes tamei.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Both make tamei by entering (8:8)</text><rect x=\"0\" y=\"150\" width=\"360\" height=\"12\" rx=\"0\" class=\"gr\"/><line x1=\"0\" y1=\"150\" x2=\"360\" y2=\"150\" class=\"ln\"/><rect x=\"96\" y=\"40\" width=\"252\" height=\"8\" rx=\"0\" class=\"rf\"/><line x1=\"100\" y1=\"48\" x2=\"100\" y2=\"106\" class=\"ln\"/><line x1=\"344\" y1=\"48\" x2=\"344\" y2=\"150\" class=\"ln\"/><text x=\"100\" y=\"34\" text-anchor=\"middle\" class=\"s m\">house</text><circle cx=\"112\" cy=\"104\" r=\"6\" class=\"pl hd\"/><line x1=\"112\" y1=\"110\" x2=\"112\" y2=\"132\" class=\"pl\"/><line x1=\"112\" y1=\"132\" x2=\"106\" y2=\"150\" class=\"pl\"/><line x1=\"112\" y1=\"132\" x2=\"118\" y2=\"150\" class=\"pl\"/><line x1=\"104\" y1=\"118\" x2=\"120\" y2=\"118\" class=\"pl\"/><text x=\"40\" y=\"96\" text-anchor=\"middle\" class=\"s r\">musgar or</text><text x=\"40\" y=\"110\" text-anchor=\"middle\" class=\"s r\">muchlat</text><text x=\"40\" y=\"124\" text-anchor=\"middle\" class=\"s r\">walks in</text><path d=\"M192,150 L190,136 Q190,132 194,132 L206,132 Q210,132 210,136 L208,150 Z\" class=\"tl\"/><path d=\"M242,150 L240,136 Q240,132 244,132 L256,132 Q260,132 260,136 L258,150 Z\" class=\"tl\"/><path d=\"M292,150 L290,136 Q290,132 294,132 L306,132 Q310,132 310,136 L308,150 Z\" class=\"tl\"/><line x1=\"124\" y1=\"100\" x2=\"290\" y2=\"100\" class=\"ar\" stroke-dasharray=\"4 3\"/><polygon points=\"298,100 290,96 290,104\" class=\"ah\"/><text x=\"250\" y=\"178\" text-anchor=\"middle\" class=\"s b r\">everything in the house: tamei</text></svg>",
+   "cap": "Both a musgar and a muchlat make tamei by entering: if he comes into a house, everything in the house becomes tamei (Bartenura)."
+  },
+  {
+   "m": "8:9",
+   "t": "Rabbi Yishmael and Rabbi Elazar ben Azarya",
+   "svg": "<svg viewBox=\"0 0 360 256\" role=\"img\" aria-label=\"Flow chart for 8:9. A man came all white with a lentil of healthy flesh; then the white covered all of him and he was tahor; then the tips of the limbs showed again. Rabbi Yishmael: like a large baheres, like one who came all white, so he is shut away. Rabbi Elazar ben Azarya: like a small baheres with healthy flesh, so he is tamei.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">All white with a lentil of healthy flesh (8:9)</text><rect x=\"60\" y=\"28\" width=\"240\" height=\"36\" rx=\"4\" class=\"vs\"/><text x=\"180.0\" y=\"42.0\" text-anchor=\"middle\" class=\"s\">Came all white, with a lentil</text><text x=\"180.0\" y=\"58.0\" text-anchor=\"middle\" class=\"s\">of healthy flesh (michya)</text><line x1=\"180\" y1=\"64\" x2=\"180\" y2=\"74\" class=\"ar2\"/><polygon points=\"180,82 176,74 184,74\" class=\"ah2\"/><rect x=\"60\" y=\"82\" width=\"240\" height=\"36\" rx=\"4\" class=\"th\"/><text x=\"180.0\" y=\"96.0\" text-anchor=\"middle\" class=\"s\">the white covers all of him:</text><text x=\"180.0\" y=\"112.0\" text-anchor=\"middle\" class=\"s b g\">tahor</text><line x1=\"180\" y1=\"118\" x2=\"180\" y2=\"128\" class=\"ar2\"/><polygon points=\"180,136 176,128 184,128\" class=\"ah2\"/><rect x=\"60\" y=\"136\" width=\"240\" height=\"26\" rx=\"4\" class=\"vs\"/><text x=\"180.0\" y=\"153.0\" text-anchor=\"middle\" class=\"s\">then the tips of the limbs show again</text><line x1=\"180\" y1=\"162\" x2=\"180\" y2=\"172\" class=\"ar2\"/><line x1=\"91\" y1=\"172\" x2=\"269\" y2=\"172\" class=\"ar2\"/><line x1=\"91\" y1=\"172\" x2=\"91\" y2=\"178\" class=\"ar2\"/><polygon points=\"91,186 87,178 95,178\" class=\"ah2\"/><line x1=\"269\" y1=\"172\" x2=\"269\" y2=\"178\" class=\"ar2\"/><polygon points=\"269,186 265,178 273,178\" class=\"ah2\"/><rect x=\"8\" y=\"186\" width=\"166\" height=\"62\" rx=\"4\" class=\"vs\"/><text x=\"91.0\" y=\"200.0\" text-anchor=\"middle\" class=\"s b\">Rabbi Yishmael:</text><text x=\"91.0\" y=\"214.0\" text-anchor=\"middle\" class=\"s\">like a LARGE baheres —</text><text x=\"91.0\" y=\"228.0\" text-anchor=\"middle\" class=\"s\">like coming all white:</text><text x=\"91.0\" y=\"242.0\" text-anchor=\"middle\" class=\"s b\">shut him away</text><rect x=\"186\" y=\"186\" width=\"166\" height=\"62\" rx=\"4\" class=\"tl\"/><text x=\"269.0\" y=\"200.0\" text-anchor=\"middle\" class=\"s b\">R' Elazar ben Azarya:</text><text x=\"269.0\" y=\"214.0\" text-anchor=\"middle\" class=\"s\">like a SMALL baheres</text><text x=\"269.0\" y=\"228.0\" text-anchor=\"middle\" class=\"s\">with healthy flesh:</text><text x=\"269.0\" y=\"242.0\" text-anchor=\"middle\" class=\"s b r\">tamei</text></svg>",
+   "cap": "He came all white with a lentil of healthy flesh, the white then covered all of him, and then the tips of his limbs showed again. Rabbi Yishmael: like a large baheres, like one who came all white, who is shut away. Rabbi Elazar ben Azarya: like a small baheres with healthy flesh, so he is tamei (Bartenura)."
+  }
+ ]
+}

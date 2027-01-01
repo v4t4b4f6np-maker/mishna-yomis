@@ -1,0 +1,226 @@
+{
+ "date": "2026-11-26",
+ "refs": [
+  [
+   "Negaim",
+   3,
+   7
+  ],
+  [
+   "Negaim",
+   3,
+   8
+  ]
+ ],
+ "title": "נגעים פרק ג׳, משניות ז׳–ח׳",
+ "summary": "These two mishnayos finish the list of the kinds of negaim with negaim of garments and of houses. Mishna 7: a garment can be isolated for two weeks (thirteen days) and has three signs: a deep green color (yerakrak), a deep red color (adamdam), and spreading. The color counts at the start, at the end of the first or second week, or after it was freed; spreading only from the end of the first week on. Bartenura explains why the color itself is called a sign here: on skin a color alone never makes it definitely tamei, but on a garment, if the green or red stays for two weeks even without spreading, the garment is burned; and if it faded and was freed but then came back, it is burned. Mishna 8: a house has the same three signs but can be isolated for three weeks, which are nineteen days, because the first and last day of the middle week each count twice (Bartenura). The mishna ends with a rule: no nega is isolated for less than one week (like a boil or burn) or more than three weeks (like houses).",
+ "card": [
+  {
+   "m": "3:7",
+   "he": "הַבְּגָדִים · יְרַקְרַק · אֲדַמְדַּם",
+   "pts": [
+    "Garments: 2 weeks (13 days), 3 signs",
+    "Deep green or deep red: at start, end wk 1, wk 2, or after freed",
+    "Spreading: only end of wk 1, wk 2, or after freed",
+    "Color stayed 2 weeks, even unspread: burned (Bartenura)"
+   ]
+  },
+  {
+   "m": "3:8",
+   "he": "הַבָּתִּים · תִּשְׁעָה עָשָׂר יוֹם",
+   "pts": [
+    "Houses: 3 weeks (19 days), same 3 signs",
+    "Color: at start, end of each week, or after freed; spreading not at start",
+    "No nega under 1 week (boil, burn) or over 3 (houses)"
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "he": "נִגְעֵי בְגָדִים",
+   "en": "Negaim of garments",
+   "x": "A nega that appears on cloth or leather. Its signs are a deep green or deep red color and spreading; a garment that is definitely tamei is burned (Bartenura)."
+  },
+  {
+   "he": "נִגְעֵי בָתִּים",
+   "en": "Negaim of houses",
+   "x": "A nega on the stones of a house. It has the same three signs as garments, but can be isolated for up to three weeks."
+  },
+  {
+   "he": "יְרַקְרַק וַאֲדַמְדַּם",
+   "en": "Deep green and deep red",
+   "x": "The two colors of a nega on garments and houses. Bartenura: they are called signs of tumah here because, unlike the colors on skin, they can make it tamei without hair or spreading — on a garment, if the color stays two weeks."
+  },
+  {
+   "he": "לְאַחַר הַפְּטוּר",
+   "en": "After being freed",
+   "x": "For example the nega faded and the kohen freed the garment; if it came back afterwards, the garment is burned (Bartenura)."
+  },
+  {
+   "he": "תִּשְׁעָה עָשָׂר יוֹם",
+   "en": "Nineteen days",
+   "x": "Three weeks of isolation are only 19 days, because the first and the seventh day of the middle week each also count for the week before or after (Bartenura)."
+  }
+ ],
+ "vocab": [
+  {
+   "he": "הַבְּגָדִים",
+   "en": "garments, clothes"
+  },
+  {
+   "he": "הַבָּתִּים",
+   "en": "houses"
+  },
+  {
+   "he": "יְרַקְרַק",
+   "en": "deep green (greenish)"
+  },
+  {
+   "he": "אֲדַמְדַּם",
+   "en": "deep red (reddish)"
+  },
+  {
+   "he": "פִשְׂיוֹן",
+   "en": "spreading"
+  },
+  {
+   "he": "בִּשְׁלשָׁה שָׁבוּעוֹת",
+   "en": "for three weeks"
+  },
+  {
+   "he": "בְּסוֹף שָׁבוּעַ שְׁלִישִׁי",
+   "en": "at the end of the third week"
+  },
+  {
+   "he": "שְׁלֹשָׁה עָשָׂר יוֹם",
+   "en": "thirteen days"
+  },
+  {
+   "he": "תִּשְׁעָה עָשָׂר יוֹם",
+   "en": "nineteen days"
+  },
+  {
+   "he": "פָּחוֹת מִשָּׁבוּעַ אֶחָד",
+   "en": "less than one week"
+  },
+  {
+   "he": "יוֹתֵר עַל שְׁלשָׁה שָׁבוּעוֹת",
+   "en": "more than three weeks"
+  }
+ ],
+ "questions": [
+  {
+   "q": "בְּכַמָּה שָׁבוּעוֹת וּבְאֵלּוּ סִימָנִים מִטַּמְּאִים הַבְּגָדִים?",
+   "a": "בִּשְׁנֵי שָׁבוּעוֹת, וּבִשְׁלֹשָׁה סִימָנִים: יְרַקְרַק, אֲדַמְדַּם וּפִשְׂיוֹן.",
+   "qEn": "For how many weeks and by which signs do garments become tamei?",
+   "aEn": "Two weeks, and three signs: deep green, deep red and spreading."
+  },
+  {
+   "q": "לָמָּה קוֹרֵא לִירַקְרַק וַאֲדַמְדַּם ״סִימָן טֻמְאָה״ בִּבְגָדִים?",
+   "a": "שֶׁאִם עָמַד הַמַּרְאֶה שְׁנֵי שָׁבוּעוֹת, אַף שֶׁלֹּא פָשָׂה, הַבֶּגֶד נִשְׂרָף (ברטנורא).",
+   "qEn": "Why are deep green and deep red called a sign of tumah for garments?",
+   "aEn": "If the color stayed two weeks, even without spreading, the garment is burned (Bartenura)."
+  },
+  {
+   "q": "מַה פֵּרוּשׁ ״לְאַחַר הַפְּטוּר״ בְּבֶגֶד?",
+   "a": "כְּגוֹן שֶׁכֵּהָה הַנֶּגַע וּפְטָרוֹ, וְאִם חָזַר אַחֲרֵי כֵן – שׂוֹרֵף (ברטנורא).",
+   "qEn": "What does 'after being freed' mean for a garment?",
+   "aEn": "For example the nega faded and it was freed; if it came back afterwards, he burns it (Bartenura)."
+  },
+  {
+   "q": "בְּכַמָּה שָׁבוּעוֹת מִטַּמְּאִין הַבָּתִּים, וְכַמָּה יָמִים הֵם?",
+   "a": "בִּשְׁלֹשָׁה שָׁבוּעוֹת, שֶׁהֵן תִּשְׁעָה עָשָׂר יוֹם.",
+   "qEn": "For how many weeks do houses become tamei, and how many days is that?",
+   "aEn": "Three weeks, which are nineteen days."
+  },
+  {
+   "q": "לָמָּה שְׁלֹשָׁה שָׁבוּעוֹת הֵם רַק תִּשְׁעָה עָשָׂר יוֹם?",
+   "a": "שֶׁהָרִאשׁוֹן וְהַשְּׁבִיעִי שֶׁל שָׁבוּעַ אֶמְצָעִי עוֹלִים לִפְנֵיהֶם וּלְאַחֲרֵיהֶם (ברטנורא).",
+   "qEn": "Why are three weeks only nineteen days?",
+   "aEn": "The first and seventh day of the middle week count also for the weeks before and after (Bartenura)."
+  },
+  {
+   "q": "מָה הַפָּחוֹת וְהַיּוֹתֵר שֶׁיֵּשׁ בַּנְּגָעִים?",
+   "a": "אֵין פָּחוֹת מִשָּׁבוּעַ אֶחָד – כְּגוֹן שְׁחִין וּמִכְוָה, וְלֹא יוֹתֵר עַל שְׁלֹשָׁה שָׁבוּעוֹת – כְּגוֹן בָּתִּים (ברטנורא).",
+   "qEn": "What is the least and the most isolation in negaim?",
+   "aEn": "Not less than one week, like a boil or burn; not more than three weeks, like houses (Bartenura)."
+  }
+ ],
+ "tf": [
+  {
+   "en": "Garments can be isolated for three weeks.",
+   "ok": false,
+   "why": "No — garments two weeks (13 days); houses three (3:7, 3:8)."
+  },
+  {
+   "en": "A deep green or deep red color counts on a garment even at the first look.",
+   "ok": true,
+   "why": "True — “batechila” (3:7)."
+  },
+  {
+   "en": "Spreading can make a house tamei at the start.",
+   "ok": false,
+   "why": "No — spreading only from the end of the first week (3:8)."
+  },
+  {
+   "en": "Three weeks of isolation for a house are twenty-one days.",
+   "ok": false,
+   "why": "No — nineteen days (3:8)."
+  },
+  {
+   "en": "No nega is isolated for more than three weeks.",
+   "ok": true,
+   "why": "True — “velo yoser al shelosha shavuos” (3:8)."
+  },
+  {
+   "en": "Houses and garments have the same three signs.",
+   "ok": true,
+   "why": "True — deep green, deep red and spreading (3:7, 3:8)."
+  }
+ ],
+ "which": [
+  {
+   "en": "Two weeks that are thirteen days, for clothing",
+   "m": "3:7"
+  },
+  {
+   "en": "A color that faded and came back after being freed is burned",
+   "m": "3:7"
+  },
+  {
+   "en": "Three weeks that are nineteen days",
+   "m": "3:8"
+  },
+  {
+   "en": "No nega is less than one week or more than three",
+   "m": "3:8"
+  }
+ ],
+ "who": [],
+ "pics": [
+  {
+   "m": "3:7",
+   "t": "Garment: when each sign makes it tamei",
+   "svg": "<svg viewBox=\"0 0 360 200\" role=\"img\" aria-label=\"Chart for a nega on a garment: a greenish or reddish color counts at the start, at the end of the first week, at the end of the second week, and after it was freed; spreading at all of these except the start.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Garment: when each sign makes it tamei</text><rect x=\"0\" y=\"26\" width=\"360\" height=\"36\" class=\"cv\"/><text x=\"136\" y=\"41\" text-anchor=\"middle\" class=\"s b\">At the</text><text x=\"136\" y=\"55\" text-anchor=\"middle\" class=\"s b\">start</text><text x=\"200\" y=\"41\" text-anchor=\"middle\" class=\"s b\">End of</text><text x=\"200\" y=\"55\" text-anchor=\"middle\" class=\"s b\">week 1</text><text x=\"264\" y=\"41\" text-anchor=\"middle\" class=\"s b\">End of</text><text x=\"264\" y=\"55\" text-anchor=\"middle\" class=\"s b\">week 2</text><text x=\"328\" y=\"41\" text-anchor=\"middle\" class=\"s b\">After</text><text x=\"328\" y=\"55\" text-anchor=\"middle\" class=\"s b\">freed</text><line x1=\"0\" y1=\"62\" x2=\"360\" y2=\"62\" class=\"dm\"/><text x=\"6\" y=\"84\" class=\"s b\">Deep green</text><text x=\"6\" y=\"98\" class=\"s b\">or deep red</text><text x=\"136\" y=\"92\" text-anchor=\"middle\" class=\"r s b\">tamei</text><text x=\"200\" y=\"92\" text-anchor=\"middle\" class=\"r s b\">tamei</text><text x=\"264\" y=\"92\" text-anchor=\"middle\" class=\"r s b\">tamei</text><text x=\"328\" y=\"92\" text-anchor=\"middle\" class=\"r s b\">tamei</text><line x1=\"0\" y1=\"110\" x2=\"360\" y2=\"110\" class=\"dm\"/><text x=\"6\" y=\"132\" class=\"s b\">Spreading</text><text x=\"6\" y=\"146\" class=\"s m\">pisyon</text><text x=\"136\" y=\"140\" text-anchor=\"middle\" class=\"m s\">—</text><text x=\"200\" y=\"140\" text-anchor=\"middle\" class=\"r s b\">tamei</text><text x=\"264\" y=\"140\" text-anchor=\"middle\" class=\"r s b\">tamei</text><text x=\"328\" y=\"140\" text-anchor=\"middle\" class=\"r s b\">tamei</text><line x1=\"0\" y1=\"158\" x2=\"360\" y2=\"158\" class=\"dm\"/><line x1=\"104\" y1=\"26\" x2=\"104\" y2=\"158\" class=\"dm\"/><line x1=\"168\" y1=\"26\" x2=\"168\" y2=\"158\" class=\"dm\"/><line x1=\"232\" y1=\"26\" x2=\"232\" y2=\"158\" class=\"dm\"/><line x1=\"296\" y1=\"26\" x2=\"296\" y2=\"158\" class=\"dm\"/><text x=\"180\" y=\"176\" text-anchor=\"middle\" class=\"s m\">Green/red row: deep green or deep red color.</text><text x=\"180\" y=\"190\" text-anchor=\"middle\" class=\"s m\">Two weeks = 13 days. A tamei garment is burned (Bartenura).</text></svg>",
+   "cap": "On a garment, a deep green or deep red color counts at any look: the start, the end of the first or second week, or after it was freed. Spreading counts only from the end of the first week on."
+  },
+  {
+   "m": "3:7",
+   "t": "Why the color is a sign on a garment",
+   "svg": "<svg viewBox=\"0 0 360 200\" role=\"img\" aria-label=\"Two garments side by side. Left: a greenish spot that stayed the same for two weeks: the garment is tamei and burned. Right: a spot that faded and was freed, but came back afterwards: tamei and burned.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"90\" y=\"16\" text-anchor=\"middle\" class=\"b\">Stayed 2 weeks</text><text x=\"270\" y=\"16\" text-anchor=\"middle\" class=\"b\">Faded, then came back</text><path d=\"M40,40 L70,30 L110,30 L140,40 L150,70 L130,74 L128,150 L52,150 L50,74 L30,70 Z\" class=\"vs\"/><ellipse cx=\"90\" cy=\"95\" rx=\"14\" ry=\"10\" class=\"tl\"/><text x=\"90\" y=\"128\" text-anchor=\"middle\" class=\"s m\">same size</text><line x1=\"180\" y1=\"26\" x2=\"180\" y2=\"176\" class=\"dm\"/><path d=\"M220,40 L250,30 L290,30 L320,40 L330,70 L310,74 L308,150 L232,150 L230,74 L210,70 Z\" class=\"vs\"/><ellipse cx=\"270\" cy=\"95\" rx=\"14\" ry=\"10\" class=\"tl\"/><text x=\"270\" y=\"128\" text-anchor=\"middle\" class=\"s m\">came back</text><text x=\"90\" y=\"170\" text-anchor=\"middle\" class=\"s r b\">tamei: burned</text><text x=\"270\" y=\"170\" text-anchor=\"middle\" class=\"s r b\">tamei: burned</text><text x=\"180\" y=\"192\" text-anchor=\"middle\" class=\"s m\">Even without spreading (Bartenura on 3:7).</text></svg>",
+   "cap": "Bartenura: if the green or red stays for two weeks, even without spreading, the garment is burned. And if it faded and was freed but came back afterwards, it is burned too."
+  },
+  {
+   "m": "3:8",
+   "t": "House: when each sign makes it tamei",
+   "svg": "<svg viewBox=\"0 0 360 200\" role=\"img\" aria-label=\"Chart for a nega on a house: a greenish or reddish color counts at the start, at the end of each of the three weeks, and after it was freed; spreading at all of these except the start.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">House: when each sign makes it tamei</text><rect x=\"0\" y=\"26\" width=\"360\" height=\"36\" class=\"cv\"/><text x=\"130\" y=\"41\" text-anchor=\"middle\" class=\"s b\">At the</text><text x=\"130\" y=\"55\" text-anchor=\"middle\" class=\"s b\">start</text><text x=\"181\" y=\"41\" text-anchor=\"middle\" class=\"s b\">End of</text><text x=\"181\" y=\"55\" text-anchor=\"middle\" class=\"s b\">wk 1</text><text x=\"232\" y=\"41\" text-anchor=\"middle\" class=\"s b\">End of</text><text x=\"232\" y=\"55\" text-anchor=\"middle\" class=\"s b\">wk 2</text><text x=\"283\" y=\"41\" text-anchor=\"middle\" class=\"s b\">End of</text><text x=\"283\" y=\"55\" text-anchor=\"middle\" class=\"s b\">wk 3</text><text x=\"334\" y=\"41\" text-anchor=\"middle\" class=\"s b\">After</text><text x=\"334\" y=\"55\" text-anchor=\"middle\" class=\"s b\">freed</text><line x1=\"0\" y1=\"62\" x2=\"360\" y2=\"62\" class=\"dm\"/><text x=\"6\" y=\"84\" class=\"s b\">Deep green</text><text x=\"6\" y=\"98\" class=\"s b\">or deep red</text><text x=\"130\" y=\"92\" text-anchor=\"middle\" class=\"r s b\">tamei</text><text x=\"181\" y=\"92\" text-anchor=\"middle\" class=\"r s b\">tamei</text><text x=\"232\" y=\"92\" text-anchor=\"middle\" class=\"r s b\">tamei</text><text x=\"283\" y=\"92\" text-anchor=\"middle\" class=\"r s b\">tamei</text><text x=\"334\" y=\"92\" text-anchor=\"middle\" class=\"r s b\">tamei</text><line x1=\"0\" y1=\"110\" x2=\"360\" y2=\"110\" class=\"dm\"/><text x=\"6\" y=\"132\" class=\"s b\">Spreading</text><text x=\"6\" y=\"146\" class=\"s m\">pisyon</text><text x=\"130\" y=\"140\" text-anchor=\"middle\" class=\"m s\">—</text><text x=\"181\" y=\"140\" text-anchor=\"middle\" class=\"r s b\">tamei</text><text x=\"232\" y=\"140\" text-anchor=\"middle\" class=\"r s b\">tamei</text><text x=\"283\" y=\"140\" text-anchor=\"middle\" class=\"r s b\">tamei</text><text x=\"334\" y=\"140\" text-anchor=\"middle\" class=\"r s b\">tamei</text><line x1=\"0\" y1=\"158\" x2=\"360\" y2=\"158\" class=\"dm\"/><line x1=\"104\" y1=\"26\" x2=\"104\" y2=\"158\" class=\"dm\"/><line x1=\"155\" y1=\"26\" x2=\"155\" y2=\"158\" class=\"dm\"/><line x1=\"206\" y1=\"26\" x2=\"206\" y2=\"158\" class=\"dm\"/><line x1=\"258\" y1=\"26\" x2=\"258\" y2=\"158\" class=\"dm\"/><line x1=\"309\" y1=\"26\" x2=\"309\" y2=\"158\" class=\"dm\"/><text x=\"180\" y=\"176\" text-anchor=\"middle\" class=\"s m\">Same signs as garments, but up to three weeks.</text><text x=\"180\" y=\"190\" text-anchor=\"middle\" class=\"s m\">Three weeks = 19 days.</text></svg>",
+   "cap": "A house has the same signs as a garment, but can be isolated for three weeks. The color counts at the start, at the end of each week, or after it was freed; spreading not at the start."
+  },
+  {
+   "m": "3:8",
+   "t": "Why three weeks are 19 days",
+   "svg": "<svg viewBox=\"0 0 360 170\" role=\"img\" aria-label=\"Nineteen numbered days; days 7 and 13 are highlighted because each ends one week and begins the next, so three weeks are nineteen days.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Three weeks of isolation = 19 days</text><g transform=\"translate(0,22)\"><rect x=\"8.0\" y=\"40\" width=\"15.4\" height=\"24\" rx=\"3\" class=\"vs\"/><text x=\"15.7\" y=\"56\" text-anchor=\"middle\" class=\"s\">1</text><rect x=\"25.4\" y=\"40\" width=\"15.4\" height=\"24\" rx=\"3\" class=\"vs\"/><text x=\"33.1\" y=\"56\" text-anchor=\"middle\" class=\"s\">2</text><rect x=\"42.8\" y=\"40\" width=\"15.4\" height=\"24\" rx=\"3\" class=\"vs\"/><text x=\"50.5\" y=\"56\" text-anchor=\"middle\" class=\"s\">3</text><rect x=\"60.2\" y=\"40\" width=\"15.4\" height=\"24\" rx=\"3\" class=\"vs\"/><text x=\"67.9\" y=\"56\" text-anchor=\"middle\" class=\"s\">4</text><rect x=\"77.6\" y=\"40\" width=\"15.4\" height=\"24\" rx=\"3\" class=\"vs\"/><text x=\"85.3\" y=\"56\" text-anchor=\"middle\" class=\"s\">5</text><rect x=\"95.0\" y=\"40\" width=\"15.4\" height=\"24\" rx=\"3\" class=\"vs\"/><text x=\"102.7\" y=\"56\" text-anchor=\"middle\" class=\"s\">6</text><rect x=\"112.4\" y=\"40\" width=\"15.4\" height=\"24\" rx=\"3\" class=\"tl\"/><text x=\"120.1\" y=\"56\" text-anchor=\"middle\" class=\"s b\">7</text><rect x=\"129.8\" y=\"40\" width=\"15.4\" height=\"24\" rx=\"3\" class=\"vs\"/><text x=\"137.5\" y=\"56\" text-anchor=\"middle\" class=\"s\">8</text><rect x=\"147.2\" y=\"40\" width=\"15.4\" height=\"24\" rx=\"3\" class=\"vs\"/><text x=\"154.9\" y=\"56\" text-anchor=\"middle\" class=\"s\">9</text><rect x=\"164.6\" y=\"40\" width=\"15.4\" height=\"24\" rx=\"3\" class=\"vs\"/><text x=\"172.3\" y=\"56\" text-anchor=\"middle\" class=\"s\">10</text><rect x=\"182.0\" y=\"40\" width=\"15.4\" height=\"24\" rx=\"3\" class=\"vs\"/><text x=\"189.7\" y=\"56\" text-anchor=\"middle\" class=\"s\">11</text><rect x=\"199.4\" y=\"40\" width=\"15.4\" height=\"24\" rx=\"3\" class=\"vs\"/><text x=\"207.1\" y=\"56\" text-anchor=\"middle\" class=\"s\">12</text><rect x=\"216.8\" y=\"40\" width=\"15.4\" height=\"24\" rx=\"3\" class=\"tl\"/><text x=\"224.5\" y=\"56\" text-anchor=\"middle\" class=\"s b\">13</text><rect x=\"234.2\" y=\"40\" width=\"15.4\" height=\"24\" rx=\"3\" class=\"vs\"/><text x=\"241.9\" y=\"56\" text-anchor=\"middle\" class=\"s\">14</text><rect x=\"251.6\" y=\"40\" width=\"15.4\" height=\"24\" rx=\"3\" class=\"vs\"/><text x=\"259.3\" y=\"56\" text-anchor=\"middle\" class=\"s\">15</text><rect x=\"269.0\" y=\"40\" width=\"15.4\" height=\"24\" rx=\"3\" class=\"vs\"/><text x=\"276.7\" y=\"56\" text-anchor=\"middle\" class=\"s\">16</text><rect x=\"286.4\" y=\"40\" width=\"15.4\" height=\"24\" rx=\"3\" class=\"vs\"/><text x=\"294.1\" y=\"56\" text-anchor=\"middle\" class=\"s\">17</text><rect x=\"303.8\" y=\"40\" width=\"15.4\" height=\"24\" rx=\"3\" class=\"vs\"/><text x=\"311.5\" y=\"56\" text-anchor=\"middle\" class=\"s\">18</text><rect x=\"321.2\" y=\"40\" width=\"15.4\" height=\"24\" rx=\"3\" class=\"vs\"/><text x=\"328.9\" y=\"56\" text-anchor=\"middle\" class=\"s\">19</text><line x1=\"8.0\" y1=\"32\" x2=\"127.8\" y2=\"32\" class=\"ln\"/><line x1=\"8.0\" y1=\"32\" x2=\"8.0\" y2=\"38\" class=\"ln\"/><line x1=\"127.8\" y1=\"32\" x2=\"127.8\" y2=\"38\" class=\"ln\"/><text x=\"67.9\" y=\"26\" text-anchor=\"middle\" class=\"s b\">week 1 (1–7)</text><line x1=\"216.8\" y1=\"32\" x2=\"336.6\" y2=\"32\" class=\"ln\"/><line x1=\"216.8\" y1=\"32\" x2=\"216.8\" y2=\"38\" class=\"ln\"/><line x1=\"336.6\" y1=\"32\" x2=\"336.6\" y2=\"38\" class=\"ln\"/><text x=\"276.7\" y=\"26\" text-anchor=\"middle\" class=\"s b\">week 3 (13–19)</text><line x1=\"112.4\" y1=\"72\" x2=\"232.2\" y2=\"72\" class=\"ln\"/><line x1=\"112.4\" y1=\"72\" x2=\"112.4\" y2=\"66\" class=\"ln\"/><line x1=\"232.2\" y1=\"72\" x2=\"232.2\" y2=\"66\" class=\"ln\"/><text x=\"172.3\" y=\"88\" text-anchor=\"middle\" class=\"s b\">week 2 (7–13)</text><text x=\"180\" y=\"112\" text-anchor=\"middle\" class=\"s r\">Day 1 and day 7 of the middle week each count</text><text x=\"180\" y=\"128\" text-anchor=\"middle\" class=\"s r\">for the week before and after it (Bartenura): 19 days.</text></g></svg>",
+   "cap": "Day 7 ends week 1 and starts week 2; day 13 ends week 2 and starts week 3 (Bartenura). So three weeks of isolation are 19 days."
+  }
+ ]
+}

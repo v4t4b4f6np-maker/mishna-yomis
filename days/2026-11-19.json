@@ -1,0 +1,260 @@
+{
+ "date": "2026-11-19",
+ "refs": [
+  [
+   "Negaim",
+   1,
+   4
+  ],
+  [
+   "Negaim",
+   1,
+   5
+  ]
+ ],
+ "title": "נגעים פרק א׳, משניות ד׳–ה׳",
+ "summary": "Mishna 4 brings three opinions on how many shades of negaim there are: Rabbi Chanina the deputy kohen gadol says 16, Rabbi Dosa ben Harkinas says 36, and Akavya ben Mahalalel says 72 (Bartenura explains the 36 and the 72). Rabbi Chanina then says a kohen should not begin to look at a nega on Sunday, because the end of the first week would fall on Shabbos, and not on Monday, because the end of the second week would fall on Shabbos (the seventh day counts for both weeks), and for houses not on Tuesday, because the third week would end on Shabbos. Rabbi Akiva says one may always look; if the end of the week falls on Shabbos, it is pushed off until after Shabbos, and this can turn out lenient or strict. Bartenura explains that a nega is not looked at on Shabbos since it looks like judging a case on Shabbos, and the halacha is not like Rabbi Akiva. Mishna 5 lists how the delay can be lenient: a sign that would have made him muchlat on Shabbos is gone by after Shabbos — the white hairs fell out, turned black or became short; a boil, burn or bohak came next to them, around them or between them; the healthy flesh (michya) disappeared, changed shape, moved to the side, or scattered; or the spreading went away.",
+ "card": [
+  {
+   "m": "1:4",
+   "he": "מַרְאוֹת נְגָעִים · לְאַחַר הַשַּׁבָּת",
+   "pts": [
+    "Shades: R' Chanina 16; R' Dosa 36; Akavya 72",
+    "R' Chanina: don't begin Sunday, Monday, or Tuesday (houses)",
+    "Reason: the end of week 1, 2, or 3 would be Shabbos",
+    "R' Akiva: always look; push it to after Shabbos (not halacha)"
+   ]
+  },
+  {
+   "m": "1:5",
+   "he": "שֵׂעָר לָבָן · מִחְיָה · פִסְיוֹן",
+   "pts": [
+    "Lenient: a Shabbos sign of tumah is gone after Shabbos",
+    "White hairs fell out, turned black, or became short",
+    "Boil, burn, or bohak touched, surrounded, or split the signs",
+    "Michya gone, changed shape or place; spreading gone"
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "he": "מַרְאוֹת נְגָעִים",
+   "en": "The shades of negaim",
+   "x": "The colors that make a nega tamei. Bartenura counts 36: four plain and four mixed shades in each of four kinds of skin, plus greenish and reddish in clothing and in houses."
+  },
+  {
+   "he": "הֶסְגֵּר",
+   "en": "Hesger (being shut up)",
+   "x": "The kohen isolates the person for a week to see what the nega does. The seventh day counts for both weeks, so two weeks are 13 days, and three weeks for houses are 19 days (Bartenura)."
+  },
+  {
+   "he": "אֵין רוֹאִין נְגָעִים בְּשַׁבָּת",
+   "en": "No viewing negaim on Shabbos",
+   "x": "The kohen does not look at a nega on Shabbos, since it looks like judging a case on Shabbos (Bartenura)."
+  },
+  {
+   "he": "סִימָנֵי טֻמְאָה",
+   "en": "Signs of tumah",
+   "x": "What makes the kohen declare him muchlat: two white hairs long enough to cut with scissors, healthy flesh (michya) the size of a lentil, or spreading."
+  },
+  {
+   "he": "שְׁחִין · מִכְוָה · בֹּהַק",
+   "en": "Boil, burn, and bohak",
+   "x": "A boil, a burn, or a harmless white rash (bohak) that touches, surrounds, divides, or shrinks the signs cancels them; Bartenura: 'living flesh — not the boil, not the bohak'."
+  }
+ ],
+ "vocab": [
+  {
+   "he": "סְגַן הַכֹּהֲנִים",
+   "en": "the deputy of the kohen gadol"
+  },
+  {
+   "he": "חָל לִהְיוֹת בְּשַׁבָּת",
+   "en": "happens to fall on Shabbos"
+  },
+  {
+   "he": "מַעֲבִירִין",
+   "en": "they push it off (to a later day)"
+  },
+  {
+   "he": "לְהָקֵל וּלְהַחְמִיר",
+   "en": "to be lenient and to be strict"
+  },
+  {
+   "he": "וְהִשְׁחִירוּ",
+   "en": "and they turned black"
+  },
+  {
+   "he": "וְהִקְצִירוּ",
+   "en": "and they became short"
+  },
+  {
+   "he": "נִסְמַךְ הַשְּׁחִין",
+   "en": "a boil came right next to it"
+  },
+  {
+   "he": "הִקִּיף",
+   "en": "surrounded"
+  },
+  {
+   "he": "חִלְּקָן",
+   "en": "divided them (came in between)"
+  },
+  {
+   "he": "הַבֹּהַק",
+   "en": "a harmless white rash (not a nega)"
+  },
+  {
+   "he": "מְבֻצֶּרֶת",
+   "en": "enclosed in the middle (like a fortress)"
+  },
+  {
+   "he": "מְכֻנֶּסֶת וְנִתְפַּזְּרָה",
+   "en": "gathered in one place, then scattered"
+  },
+  {
+   "he": "הָאוֹם",
+   "en": "the original spot of the nega"
+  },
+  {
+   "he": "כַגְּרִיס",
+   "en": "the size of a split bean"
+  }
+ ],
+ "questions": [
+  {
+   "q": "כַּמָּה מַרְאוֹת נְגָעִים יֵשׁ לְפִי רַבִּי דוֹסָא בֶּן הַרְכִּינַס, וְכַמָּה לְפִי עֲקַבְיָא בֶן מַהֲלַלְאֵל?",
+   "a": "לְרַבִּי דוֹסָא – שְׁלֹשִׁים וְשִׁשָּׁה; לַעֲקַבְיָא – שִׁבְעִים וּשְׁנַיִם.",
+   "qEn": "How many shades of negaim are there according to Rabbi Dosa ben Harkinas, and according to Akavya ben Mahalalel?",
+   "aEn": "Rabbi Dosa: 36; Akavya: 72."
+  },
+  {
+   "q": "לָמָּה אֵין רוֹאִים אֶת הַנְּגָעִים בַּתְּחִלָּה לְאַחַר הַשַּׁבָּת, לְפִי רַבִּי חֲנִינָא?",
+   "a": "שֶׁשָּׁבוּעַ שֶׁלּוֹ חָל לִהְיוֹת בְּשַׁבָּת.",
+   "qEn": "According to Rabbi Chanina, why is a nega not first looked at on Sunday?",
+   "aEn": "Because the end of its week would fall on Shabbos."
+  },
+  {
+   "q": "לָמָּה לֹא בַּשֵּׁנִי, וְלָמָּה לֹא בַּשְּׁלִישִׁי לַבָּתִּים?",
+   "a": "בַּשֵּׁנִי – שָׁבוּעַ שֵׁנִי חָל בְּשַׁבָּת; בַּשְּׁלִישִׁי – שָׁבוּעַ שְׁלִישִׁי שֶׁל בָּתִּים חָל בְּשַׁבָּת.",
+   "qEn": "Why not on Monday, and why not on Tuesday for houses?",
+   "aEn": "On Monday the second week would end on Shabbos; on Tuesday the third week of a house would end on Shabbos."
+  },
+  {
+   "q": "מָה אוֹמֵר רַבִּי עֲקִיבָא, וּכְמִי הֲלָכָה?",
+   "a": "לְעוֹלָם רוֹאִים, וְאִם חָל בְּשַׁבָּת מַעֲבִירִין לְאַחַר הַשַּׁבָּת; וְאֵין הֲלָכָה כְּרַבִּי עֲקִיבָא (ברטנורא).",
+   "qEn": "What does Rabbi Akiva say, and whom does the halacha follow?",
+   "aEn": "One may always look; if the day falls on Shabbos it is pushed off until after Shabbos. The halacha is not like Rabbi Akiva (Bartenura)."
+  },
+  {
+   "q": "לָמָּה אֵין רוֹאִים נֶגַע בְּשַׁבָּת?",
+   "a": "מִפְּנֵי שֶׁנִּרְאֶה כְּדָן אֶת הַדִּין בְּשַׁבָּת (ברטנורא).",
+   "qEn": "Why is a nega not looked at on Shabbos?",
+   "aEn": "Because it looks like judging a case on Shabbos (Bartenura)."
+  },
+  {
+   "q": "תֵּן שְׁתֵּי דֻגְמָאוֹת שֶׁל ״לְהָקֵל״ בִּשְׂעָרוֹת לְבָנוֹת.",
+   "a": "הָיוּ לְבָנוֹת וְהִשְׁחִירוּ; אֲרֻכּוֹת וְהִקְצִירוּ (אוֹ שֶׁהָלַךְ לוֹ שֵׂעָר לָבָן).",
+   "qEn": "Give two examples of the leniency with white hairs.",
+   "aEn": "They were white and turned black; they were long and became short (or a white hair fell out)."
+  }
+ ],
+ "tf": [
+  {
+   "en": "Rabbi Dosa ben Harkinas says there are 72 shades of negaim.",
+   "ok": false,
+   "why": "He says 36; Akavya ben Mahalalel says 72 (1:4)."
+  },
+  {
+   "en": "Rabbi Chanina says a nega should not first be viewed on Monday, since the second week would end on Shabbos.",
+   "ok": true,
+   "why": "True (1:4)."
+  },
+  {
+   "en": "The rule about Tuesday applies to negaim of people.",
+   "ok": false,
+   "why": "Only to houses, which have a third week (1:4)."
+  },
+  {
+   "en": "Rabbi Akiva says that if the day falls on Shabbos, the kohen looks after Shabbos.",
+   "ok": true,
+   "why": "True — 'ma'avirin le'achar haShabbos' (1:4)."
+  },
+  {
+   "en": "White hairs that turned black after Shabbos still make him muchlat.",
+   "ok": false,
+   "why": "It is a leniency: they are no longer a sign (1:5)."
+  },
+  {
+   "en": "If a boil came between the two white hairs after Shabbos, it is lenient.",
+   "ok": true,
+   "why": "True — 'chilkan hashechin' (1:5)."
+  }
+ ],
+ "which": [
+  {
+   "en": "Akavya ben Mahalalel counts 72 shades",
+   "m": "1:4"
+  },
+  {
+   "en": "Do not begin on a Tuesday for houses",
+   "m": "1:4"
+  },
+  {
+   "en": "Long white hairs became short after Shabbos",
+   "m": "1:5"
+  },
+  {
+   "en": "The healthy flesh was square and became round",
+   "m": "1:5"
+  }
+ ],
+ "who": [
+  {
+   "en": "There are 16 shades of negaim",
+   "who": "Rabbi Chanina Segan HaKohanim"
+  },
+  {
+   "en": "There are 36 shades of negaim",
+   "who": "Rabbi Dosa ben Harkinas"
+  },
+  {
+   "en": "There are 72 shades of negaim",
+   "who": "Akavya ben Mahalalel"
+  },
+  {
+   "en": "Do not begin to look at negaim on Sunday, Monday, or (houses) Tuesday",
+   "who": "Rabbi Chanina Segan HaKohanim"
+  },
+  {
+   "en": "Always look; if it falls on Shabbos, push it off until after Shabbos",
+   "who": "Rabbi Akiva"
+  }
+ ],
+ "pics": [
+  {
+   "m": "1:4",
+   "t": "Why not begin on Sunday, Monday, or Tuesday",
+   "svg": "<svg viewBox=\"0 0 360 258\" role=\"img\" aria-label=\"Chart: starting to view a nega on Sunday, Monday, or Tuesday for houses, the end of the first, second or third week falls on Shabbos\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">When would the end of a week fall on Shabbos?</text><text x=\"114.0\" y=\"40\" text-anchor=\"middle\" class=\"b s\">Sun</text><text x=\"150.0\" y=\"40\" text-anchor=\"middle\" class=\"b s\">Mon</text><text x=\"186.0\" y=\"40\" text-anchor=\"middle\" class=\"b s\">Tue</text><text x=\"222.0\" y=\"40\" text-anchor=\"middle\" class=\"b s\">Wed</text><text x=\"258.0\" y=\"40\" text-anchor=\"middle\" class=\"b s\">Thu</text><text x=\"294.0\" y=\"40\" text-anchor=\"middle\" class=\"b s\">Fri</text><text x=\"330.0\" y=\"40\" text-anchor=\"middle\" class=\"r b s\">Shab</text><line x1=\"0\" y1=\"48\" x2=\"360\" y2=\"48\" class=\"dm\"/><text x=\"6\" y=\"72\" text-anchor=\"start\" class=\"b s\">Start Sunday</text><rect x=\"99\" y=\"60\" width=\"30\" height=\"18\" rx=\"3\" class=\"th\"/><rect x=\"135\" y=\"60\" width=\"30\" height=\"18\" rx=\"3\" class=\"vs\"/><rect x=\"171\" y=\"60\" width=\"30\" height=\"18\" rx=\"3\" class=\"vs\"/><rect x=\"207\" y=\"60\" width=\"30\" height=\"18\" rx=\"3\" class=\"vs\"/><rect x=\"243\" y=\"60\" width=\"30\" height=\"18\" rx=\"3\" class=\"vs\"/><rect x=\"279\" y=\"60\" width=\"30\" height=\"18\" rx=\"3\" class=\"vs\"/><rect x=\"315\" y=\"60\" width=\"30\" height=\"18\" rx=\"3\" class=\"tl\"/><text x=\"114.0\" y=\"73\" text-anchor=\"middle\" class=\"s\">1</text><text x=\"330.0\" y=\"73\" text-anchor=\"middle\" class=\"s\">7</text><text x=\"222.0\" y=\"92\" text-anchor=\"middle\" class=\"r s\">day 7 is Shabbos = end of week 1</text><text x=\"6\" y=\"120\" text-anchor=\"start\" class=\"b s\">Start Monday</text><rect x=\"99\" y=\"108\" width=\"30\" height=\"18\" rx=\"3\" class=\"vs\"/><rect x=\"135\" y=\"108\" width=\"30\" height=\"18\" rx=\"3\" class=\"th\"/><rect x=\"171\" y=\"108\" width=\"30\" height=\"18\" rx=\"3\" class=\"vs\"/><rect x=\"207\" y=\"108\" width=\"30\" height=\"18\" rx=\"3\" class=\"vs\"/><rect x=\"243\" y=\"108\" width=\"30\" height=\"18\" rx=\"3\" class=\"vs\"/><rect x=\"279\" y=\"108\" width=\"30\" height=\"18\" rx=\"3\" class=\"vs\"/><rect x=\"315\" y=\"108\" width=\"30\" height=\"18\" rx=\"3\" class=\"tl\"/><text x=\"150.0\" y=\"121\" text-anchor=\"middle\" class=\"s\">1</text><text x=\"330.0\" y=\"121\" text-anchor=\"middle\" class=\"s\">13</text><text x=\"222.0\" y=\"140\" text-anchor=\"middle\" class=\"r s\">day 13 is Shabbos = end of week 2</text><text x=\"6\" y=\"168\" text-anchor=\"start\" class=\"b s\">Start Tuesday</text><rect x=\"99\" y=\"156\" width=\"30\" height=\"18\" rx=\"3\" class=\"vs\"/><rect x=\"135\" y=\"156\" width=\"30\" height=\"18\" rx=\"3\" class=\"vs\"/><rect x=\"171\" y=\"156\" width=\"30\" height=\"18\" rx=\"3\" class=\"th\"/><rect x=\"207\" y=\"156\" width=\"30\" height=\"18\" rx=\"3\" class=\"vs\"/><rect x=\"243\" y=\"156\" width=\"30\" height=\"18\" rx=\"3\" class=\"vs\"/><rect x=\"279\" y=\"156\" width=\"30\" height=\"18\" rx=\"3\" class=\"vs\"/><rect x=\"315\" y=\"156\" width=\"30\" height=\"18\" rx=\"3\" class=\"tl\"/><text x=\"186.0\" y=\"169\" text-anchor=\"middle\" class=\"s\">1</text><text x=\"330.0\" y=\"169\" text-anchor=\"middle\" class=\"s\">19</text><text x=\"222.0\" y=\"188\" text-anchor=\"middle\" class=\"r s\">day 19 is Shabbos = end of week 3 (houses)</text><line x1=\"0\" y1=\"200\" x2=\"360\" y2=\"200\" class=\"dm\"/><text x=\"180\" y=\"218\" text-anchor=\"middle\" class=\"s\">R' Chanina: so don't begin on these days.</text><text x=\"180\" y=\"234\" text-anchor=\"middle\" class=\"s\">R' Akiva: begin any day; if the end falls on Shabbos,</text><text x=\"180\" y=\"248\" text-anchor=\"middle\" class=\"s\">look after Shabbos. (Halacha not like R' Akiva.)</text></svg>",
+   "cap": "The seventh day of a week counts for the next week too, so two weeks are 13 days and three weeks (houses) are 19 days. Starting on Sunday, Monday, or Tuesday puts the end of a week on Shabbos, when a kohen does not look at negaim. Rabbi Akiva says to look any day and push the end off to after Shabbos."
+  },
+  {
+   "m": "1:4",
+   "t": "Counting the shades",
+   "svg": "<svg viewBox=\"0 0 360 288\" role=\"img\" aria-label=\"Chart: Rabbi Chanina 16 shades, Rabbi Dosa 36, Akavya 72, with Bartenura's count of the 36\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">How many shades of negaim?</text><rect x=\"4\" y=\"28\" width=\"108\" height=\"46\" rx=\"6\" class=\"vs\"/><text x=\"58\" y=\"46\" text-anchor=\"middle\" class=\"b s\">R' Chanina</text><text x=\"58\" y=\"64\" text-anchor=\"middle\" class=\"b\">16</text><rect x=\"126\" y=\"28\" width=\"108\" height=\"46\" rx=\"6\" class=\"vs\"/><text x=\"180\" y=\"46\" text-anchor=\"middle\" class=\"b s\">R' Dosa</text><text x=\"180\" y=\"64\" text-anchor=\"middle\" class=\"b\">36</text><rect x=\"248\" y=\"28\" width=\"108\" height=\"46\" rx=\"6\" class=\"vs\"/><text x=\"302\" y=\"46\" text-anchor=\"middle\" class=\"b s\">Akavya</text><text x=\"302\" y=\"64\" text-anchor=\"middle\" class=\"b\">72</text><text x=\"180\" y=\"96\" text-anchor=\"middle\" class=\"b s\">Bartenura counts R' Dosa's 36:</text><line x1=\"0\" y1=\"104\" x2=\"360\" y2=\"104\" class=\"dm\"/><text x=\"8\" y=\"119\" text-anchor=\"start\" class=\"s\">Skin of the body</text><text x=\"352\" y=\"119\" text-anchor=\"end\" class=\"s\">4 plain + 4 mixed = 8</text><line x1=\"0\" y1=\"125\" x2=\"360\" y2=\"125\" class=\"dm\"/><text x=\"8\" y=\"140\" text-anchor=\"start\" class=\"s\">Boil and burn</text><text x=\"352\" y=\"140\" text-anchor=\"end\" class=\"s\">8</text><line x1=\"0\" y1=\"146\" x2=\"360\" y2=\"146\" class=\"dm\"/><text x=\"8\" y=\"161\" text-anchor=\"start\" class=\"s\">Nesek (scalp or beard)</text><text x=\"352\" y=\"161\" text-anchor=\"end\" class=\"s\">8</text><line x1=\"0\" y1=\"167\" x2=\"360\" y2=\"167\" class=\"dm\"/><text x=\"8\" y=\"182\" text-anchor=\"start\" class=\"s\">Bald spot in back or front</text><text x=\"352\" y=\"182\" text-anchor=\"end\" class=\"s\">8</text><line x1=\"0\" y1=\"188\" x2=\"360\" y2=\"188\" class=\"dm\"/><text x=\"8\" y=\"203\" text-anchor=\"start\" class=\"s\">Clothing: greenish, reddish</text><text x=\"352\" y=\"203\" text-anchor=\"end\" class=\"s\">2</text><line x1=\"0\" y1=\"209\" x2=\"360\" y2=\"209\" class=\"dm\"/><text x=\"8\" y=\"224\" text-anchor=\"start\" class=\"s\">Houses: greenish, reddish</text><text x=\"352\" y=\"224\" text-anchor=\"end\" class=\"s\">2</text><line x1=\"0\" y1=\"230\" x2=\"360\" y2=\"230\" class=\"dm\"/><text x=\"352\" y=\"245\" text-anchor=\"end\" class=\"b s\">Total 36</text><text x=\"180\" y=\"266\" text-anchor=\"middle\" class=\"m s\">Akavya's 72 = these 36 at the first viewing,</text><text x=\"180\" y=\"280\" text-anchor=\"middle\" class=\"m s\">and 36 again at the end of a week (Rambam).</text></svg>",
+   "cap": "Rabbi Chanina says 16 shades, Rabbi Dosa 36, and Akavya 72. Bartenura explains the 36 as eight shades in each of four kinds of skin, plus two in clothes and two in houses; the 72 are these 36 at the first viewing and again at the end of a week."
+  },
+  {
+   "m": "1:5",
+   "t": "White hairs that changed after Shabbos",
+   "svg": "<svg viewBox=\"0 0 360 186\" role=\"img\" aria-label=\"Comparison: two long white hairs on Shabbos would make him muchlat; if by Sunday one fell out, they turned black, or became short, it is no longer a sign\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Two white hairs: Shabbos, then Sunday</text><text x=\"60\" y=\"40\" text-anchor=\"middle\" class=\"b s\">On Shabbos</text><ellipse cx=\"60\" cy=\"82\" rx=\"44\" ry=\"30\" class=\"vs\"/><line x1=\"52\" y1=\"94\" x2=\"56\" y2=\"68\" class=\"ln\"/><line x1=\"68\" y1=\"94\" x2=\"72\" y2=\"68\" class=\"ln\"/><text x=\"60\" y=\"128\" text-anchor=\"middle\" class=\"s\">2 long white hairs</text><text x=\"60\" y=\"142\" text-anchor=\"middle\" class=\"r s\">= muchlat</text><line x1=\"116\" y1=\"82\" x2=\"128\" y2=\"82\" class=\"ar2\"/><polygon points=\"134,82 127,79 127,85\" class=\"ah2\"/><text x=\"186\" y=\"40\" text-anchor=\"middle\" class=\"b s\">Sunday</text><ellipse cx=\"186\" cy=\"82\" rx=\"28\" ry=\"24\" class=\"vs\"/><line x1=\"178\" y1=\"94\" x2=\"182\" y2=\"68\" class=\"ln\"/><text x=\"186\" y=\"124\" text-anchor=\"middle\" class=\"s\">one fell</text><text x=\"186\" y=\"137\" text-anchor=\"middle\" class=\"s\">out</text><text x=\"186\" y=\"152\" text-anchor=\"middle\" class=\"g s\">not a sign</text><text x=\"250\" y=\"40\" text-anchor=\"middle\" class=\"b s\">Sunday</text><ellipse cx=\"250\" cy=\"82\" rx=\"28\" ry=\"24\" class=\"vs\"/><line x1=\"242\" y1=\"94\" x2=\"246\" y2=\"68\" class=\"op\"/><line x1=\"258\" y1=\"94\" x2=\"262\" y2=\"68\" class=\"op\"/><text x=\"250\" y=\"124\" text-anchor=\"middle\" class=\"s\">turned</text><text x=\"250\" y=\"137\" text-anchor=\"middle\" class=\"s\">black</text><text x=\"250\" y=\"152\" text-anchor=\"middle\" class=\"g s\">not a sign</text><text x=\"314\" y=\"40\" text-anchor=\"middle\" class=\"b s\">Sunday</text><ellipse cx=\"314\" cy=\"82\" rx=\"28\" ry=\"24\" class=\"vs\"/><line x1=\"306\" y1=\"94\" x2=\"307\" y2=\"84\" class=\"ln\"/><line x1=\"322\" y1=\"94\" x2=\"323\" y2=\"84\" class=\"ln\"/><text x=\"314\" y=\"124\" text-anchor=\"middle\" class=\"s\">became</text><text x=\"314\" y=\"137\" text-anchor=\"middle\" class=\"s\">short</text><text x=\"314\" y=\"152\" text-anchor=\"middle\" class=\"g s\">not a sign</text><text x=\"180\" y=\"176\" text-anchor=\"middle\" class=\"m s\">Waiting until after Shabbos helped him: lenient.</text></svg>",
+   "cap": "On Shabbos two long white hairs would have made him definitely tamei. If by after Shabbos one fell out, they turned black, or they became short, they are no longer a sign — so waiting helped him."
+  },
+  {
+   "m": "1:5",
+   "t": "Other lenient changes",
+   "svg": "<svg viewBox=\"0 0 360 264\" role=\"img\" aria-label=\"Chart: signs of tumah seen on Shabbos and how they changed after Shabbos, making it lenient\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Changes after Shabbos that are lenient</text><text x=\"92\" y=\"40\" text-anchor=\"middle\" class=\"b s\">On Shabbos (tamei sign)</text><text x=\"270\" y=\"40\" text-anchor=\"middle\" class=\"b s\">After Shabbos</text><line x1=\"0\" y1=\"48\" x2=\"360\" y2=\"48\" class=\"dm\"/><text x=\"92\" y=\"63\" text-anchor=\"middle\" class=\"r s\">White hairs</text><text x=\"270\" y=\"63\" text-anchor=\"middle\" class=\"g s\">gone, black, or short</text><line x1=\"0\" y1=\"70\" x2=\"360\" y2=\"70\" class=\"dm\"/><text x=\"92\" y=\"85\" text-anchor=\"middle\" class=\"r s\">Healthy flesh (michya)</text><text x=\"270\" y=\"85\" text-anchor=\"middle\" class=\"g s\">gone</text><line x1=\"0\" y1=\"92\" x2=\"360\" y2=\"92\" class=\"dm\"/><text x=\"92\" y=\"107\" text-anchor=\"middle\" class=\"r s\">Michya square</text><text x=\"270\" y=\"107\" text-anchor=\"middle\" class=\"g s\">round or long</text><line x1=\"0\" y1=\"114\" x2=\"360\" y2=\"114\" class=\"dm\"/><text x=\"92\" y=\"129\" text-anchor=\"middle\" class=\"r s\">Michya in the middle</text><text x=\"270\" y=\"129\" text-anchor=\"middle\" class=\"g s\">moved to the side</text><line x1=\"0\" y1=\"136\" x2=\"360\" y2=\"136\" class=\"dm\"/><text x=\"92\" y=\"151\" text-anchor=\"middle\" class=\"r s\">Michya together</text><text x=\"270\" y=\"151\" text-anchor=\"middle\" class=\"g s\">scattered</text><line x1=\"0\" y1=\"158\" x2=\"360\" y2=\"158\" class=\"dm\"/><text x=\"92\" y=\"173\" text-anchor=\"middle\" class=\"r s\">Spreading</text><text x=\"270\" y=\"173\" text-anchor=\"middle\" class=\"g s\">gone</text><line x1=\"0\" y1=\"180\" x2=\"360\" y2=\"180\" class=\"dm\"/><text x=\"92\" y=\"195\" text-anchor=\"middle\" class=\"r s\">Original spot (aum)</text><text x=\"270\" y=\"195\" text-anchor=\"middle\" class=\"g s\">gone, or shrank under a gris</text><line x1=\"0\" y1=\"202\" x2=\"360\" y2=\"202\" class=\"dm\"/><text x=\"92\" y=\"217\" text-anchor=\"middle\" class=\"r s\">Nothing next to the signs</text><text x=\"270\" y=\"217\" text-anchor=\"middle\" class=\"g s\">boil, burn or bohak came</text><line x1=\"0\" y1=\"224\" x2=\"360\" y2=\"224\" class=\"dm\"/><line x1=\"184\" y1=\"30\" x2=\"184\" y2=\"224\" class=\"dm\"/><text x=\"180\" y=\"242\" text-anchor=\"middle\" class=\"m s\">A boil, burn or bohak cancels the sign when it touches,</text><text x=\"180\" y=\"256\" text-anchor=\"middle\" class=\"m s\">surrounds, divides or shrinks it.</text></svg>",
+   "cap": "Each sign of tumah seen on Shabbos may be gone by the time the kohen looks after Shabbos: the healthy flesh or the spreading went away or changed, or a boil, burn, or bohak came and cancelled the sign."
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+[
+ {
+  "date": "2027-01-01",
+  "ref": "Negaim 12:7",
+  "he": "נגעים י״ב:ז׳",
+  "src": "video/2027-01-01.mp4",
+  "poster": "video/2027-01-01.jpg",
+  "note": "An animated walk through the mishna, following the Bartenura. Under two minutes, no sound."
+ },
+ {
+  "date": "2027-01-01",
+  "ref": "Negaim 13:1",
+  "he": "נגעים י״ג:א׳",
+  "src": "video/2027-01-01-2.mp4",
+  "poster": "video/2027-01-01-2.jpg",
+  "note": "An animated walk through the mishna, following the Bartenura. About two minutes, no sound."
+ },
+ {
+  "date": "2026-12-31",
+  "ref": "Negaim 12:5",
+  "he": "נגעים י״ב:ה׳",
+  "src": "video/2026-12-31.mp4",
+  "poster": "video/2026-12-31.jpg",
+  "note": "An animated walk through the mishna, following the Bartenura. About two minutes, no sound."
+ },
+ {
+  "date": "2026-12-31",
+  "ref": "Negaim 12:6",
+  "he": "נגעים י״ב:ו׳",
+  "src": "video/2026-12-31-2.mp4",
+  "poster": "video/2026-12-31-2.jpg",
+  "note": "An animated walk through the mishna, following the Bartenura. About two and a half minutes, no sound."
+ },
+ {
+  "date": "2026-12-30",
+  "ref": "Negaim 12:3",
+  "he": "נגעים י״ב:ג׳",
+  "src": "video/2026-12-30.mp4",
+  "poster": "video/2026-12-30.jpg",
+  "note": "An animated walk through the mishna, following the Bartenura. About two minutes, no sound."
+ }
+]

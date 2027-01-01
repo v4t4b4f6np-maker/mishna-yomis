@@ -1,0 +1,235 @@
+{
+ "date": "2027-01-01",
+ "refs": [
+  [
+   "Negaim",
+   12,
+   7
+  ],
+  [
+   "Negaim",
+   13,
+   1
+  ]
+ ],
+ "title": "נגעים פרק י״ב משנה ז׳ – פרק י״ג משנה א׳",
+ "summary": "Mishna 12:7 finishes the steps for a house nega. After the stones with the nega were replaced and the house plastered, the kohen isolates it again; if at the end of that week the nega came back, the whole house is torn down, and its stones, wood and all its earth are carried outside the city to an unclean place. A spreading next to the original nega counts at any size, a spreading far from it must be at least a gris (a split bean), and a nega that returns in a house must be two grisin, the same as a house nega needs at first (Bartenura). Mishna 13:1 lists ten cases: if the nega became faint or disappeared after the first week, the spot is scraped and the house is tahor; after the second week, it is scraped and the owner must bring the birds. If it spread in the first week, or stayed the same in the first and spread in the second, or stayed the same in both weeks, the stones are removed, the wall scraped and plastered, and another week given: if it returns the house is torn down, and if not, birds are brought. A nega that appears before the purification with the birds makes the house be torn down; one that appears after it is examined as a brand new nega.",
+ "tr": [
+  "When the week is over, the kohen comes back and looks. If the nega has come back, the house is torn down: its stones, its wood and all its earth are taken outside the city to a tamei place. A spread right next to the nega counts at any size at all. A spread farther away counts when it is the size of a gris (a split bean). A nega that comes back in a house must be the size of two gris.",
+  "There are ten cases of houses. If the nega faded by the end of the first week, or went away, he scrapes the spot and the house is tahor. If it faded by the end of the second week, or went away, he scrapes the spot and the house needs the birds. If it spread in the first week, he pulls out the stones, scrapes, plasters and gives it a week. If it came back, the house is torn down. If it did not come back, it needs the birds. If it stayed the same the first week and spread in the second, he pulls out the stones, scrapes, plasters and gives it a week. If it came back, the house is torn down. If it did not, it needs the birds. If it stayed the same both weeks, he pulls out the stones, scrapes, plasters and gives it a week. If it came back, the house is torn down. If it did not, it needs the birds. If a nega appears before he has made the house tahor with the birds, the house is torn down. If a nega appears after he has made it tahor with the birds, it is inspected as a new nega."
+ ],
+ "card": [
+  {
+   "m": "12:7",
+   "he": "וְנָתַץ אֶת הַבַּיִת · כַּגְּרִיס · כִּשְׁנֵי גְרִיסִין",
+   "pts": [
+    "A week after plastering, if the nega came back, the whole house is torn down and taken outside the city.",
+    "Spreading next to the nega counts at any size. Farther away, it must be as big as a gris.",
+    "A nega that comes back in a house counts only if it is as big as two gris."
+   ]
+  },
+  {
+   "m": "13:1",
+   "he": "עֲשָׂרָה בָתִּים · קוֹלְפוֹ · טָעוּן צִפֳּרִים",
+   "pts": [
+    "Faded or gone after the first week: scrape that spot, and the house is tahor.",
+    "Faded or gone after the second week: scrape that spot, and the house also needs the birds.",
+    "Spread, or unchanged for two weeks: remove the stones, scrape, plaster and wait a week.",
+    "Then, if it came back, tear the house down. If it didn't, bring the birds.",
+    "A nega seen before the birds: tear it down. After the birds: treat it as a brand-new nega."
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "he": "נְתִיצָה",
+   "en": "Tearing down the house",
+   "x": "If the nega returns after the stones were replaced and the house plastered, the whole house is torn down and all its stones, wood and earth go outside the city to an unclean place."
+  },
+  {
+   "he": "פִּשְׂיוֹן",
+   "en": "Spreading",
+   "x": "The nega growing larger. A spreading touching the nega counts at any size; one that is apart from it must be a gris."
+  },
+  {
+   "he": "גְּרִיס",
+   "en": "Gris (split bean)",
+   "x": "The size measure for negaim. A house nega needs two grisin to make it tamei at first, so a returning nega also needs two (Bartenura)."
+  },
+  {
+   "he": "קְלִיפָה",
+   "en": "Scraping (the spot)",
+   "x": "When the nega became faint or went away, only the place of the nega is scraped off (Bartenura), and the stones are not removed."
+  },
+  {
+   "he": "טָהֳרַת צִפֳּרִים",
+   "en": "Purification with birds",
+   "x": "The ceremony with two birds that makes a house tahor after its nega was dealt with. A nega seen before it counts as returning; after it, it is a new nega."
+  }
+ ],
+ "vocab": [
+  {
+   "he": "וְנָתַץ",
+   "en": "and he shall tear down"
+  },
+  {
+   "he": "עֵצָיו",
+   "en": "its wooden beams"
+  },
+  {
+   "he": "עֲפַר הַבָּיִת",
+   "en": "the earth (mortar, plaster) of the house"
+  },
+  {
+   "he": "מָקוֹם טָמֵא",
+   "en": "an unclean place"
+  },
+  {
+   "he": "הַפִּסְיוֹן הַסָּמוּךְ",
+   "en": "the spreading that is next to (the nega)"
+  },
+  {
+   "he": "כַּגְּרִיס",
+   "en": "the size of a split bean"
+  },
+  {
+   "he": "הַכֵּהֶה",
+   "en": "that became faint (dimmer)"
+  },
+  {
+   "he": "וְהַהוֹלֵךְ לוֹ",
+   "en": "and that went away (disappeared)"
+  },
+  {
+   "he": "קוֹלְפוֹ",
+   "en": "he scrapes it off"
+  },
+  {
+   "he": "טָעוּן צִפֳּרִים",
+   "en": "requires (the purification with) birds"
+  },
+  {
+   "he": "חוֹלֵץ וְקוֹצֶה וְטָח",
+   "en": "pulls out (stones), scrapes, and plasters"
+  },
+  {
+   "he": "עָמַד",
+   "en": "stayed the same"
+  }
+ ],
+ "questions": [
+  {
+   "q": "מָה עוֹשִׂים אִם חָזַר הַנֶּגַע אַחֲרֵי הַטִּיחָה?",
+   "a": "נוֹתֵץ אֶת הַבַּיִת, אֲבָנָיו וְעֵצָיו וְכָל עֲפָרוֹ, וּמוֹצִיא חוּץ לָעִיר לְמָקוֹם טָמֵא.",
+   "qEn": "What is done if the nega returned after the plastering?",
+   "aEn": "The house is torn down, its stones, wood and all its earth, and taken outside the city to an unclean place."
+  },
+  {
+   "q": "כַּמָּה צָרִיךְ פִּשְׂיוֹן הַסָּמוּךְ וְהָרָחוֹק?",
+   "a": "הַסָּמוּךְ – כָּל שֶׁהוּא; הָרָחוֹק – כַּגְּרִיס.",
+   "qEn": "How big must a spreading be, next to the nega and far from it?",
+   "aEn": "Next to it: any size; far from it: the size of a gris."
+  },
+  {
+   "q": "לָמָּה הַחוֹזֵר בַּבָּתִּים צָרִיךְ שְׁנֵי גְרִיסִין?",
+   "a": "שֶׁחוֹזֵר כְּמוֹ שֶׁהָיָה, וְנֶגַע הַבָּתִּים בַּתְּחִלָּה מְטַמֵּא רַק בִּשְׁנֵי גְרִיסִין (ברטנורא).",
+   "qEn": "Why must a nega returning in a house be two grisin?",
+   "aEn": "It returns as it was, and a house nega at first makes tamei only at two grisin (Bartenura)."
+  },
+  {
+   "q": "מָה הַדִּין בְּנֶגַע שֶׁכָּהָה אוֹ הָלַךְ לוֹ בְּסוֹף שָׁבוּעַ רִאשׁוֹן, וּבְסוֹף שָׁבוּעַ שֵׁנִי?",
+   "a": "בָּרִאשׁוֹן – קוֹלְפוֹ וְהוּא טָהוֹר; בַּשֵּׁנִי – קוֹלְפוֹ וְטָעוּן צִפֳּרִים.",
+   "qEn": "What is the law if the nega became faint or disappeared at the end of the first week, and at the end of the second?",
+   "aEn": "First week: scrape it and the house is tahor; second week: scrape it and birds are needed."
+  },
+  {
+   "q": "מָה דִּין עָמַד בָּזֶה וּבָזֶה?",
+   "a": "חוֹלֵץ וְקוֹצֶה וְטָח וְנוֹתֵן לוֹ שָׁבוּעַ; חָזַר – יִנָּתֵץ, לֹא חָזַר – טָעוּן צִפֳּרִים. דִּינוֹ כְּפוֹשֶׂה (ברטנורא).",
+   "qEn": "What is the law if it stayed the same in both weeks?",
+   "aEn": "Remove stones, scrape, plaster and give a week; returned – torn down, not – birds. It is like spreading (Bartenura)."
+  },
+  {
+   "q": "נִרְאָה נֶגַע קֹדֶם טָהֳרַת הַצִּפֳּרִים אוֹ אַחֲרֶיהָ – מָה הַדִּין?",
+   "a": "קֹדֶם – יִנָּתֵץ, שֶׁהוּא כְּחוֹזֵר; אַחַר – יֵרָאֶה בַּתְּחִלָּה, כְּנֶגַע חָדָשׁ.",
+   "qEn": "A nega appeared before or after the purification with birds – what is the law?",
+   "aEn": "Before: the house is torn down, as a returning nega; after: it is examined from the start, as a new nega."
+  }
+ ],
+ "tf": [
+  {
+   "en": "When the house is torn down, only the stones with the nega go to an unclean place.",
+   "ok": false,
+   "why": "False: its stones, wood and all its earth are taken out (12:7)."
+  },
+  {
+   "en": "A spreading next to the original nega counts at any size.",
+   "ok": true,
+   "why": "True: next to it, any amount; far from it, a gris (12:7)."
+  },
+  {
+   "en": "A nega that returns in a house needs only one gris.",
+   "ok": false,
+   "why": "False: it needs two grisin (12:7)."
+  },
+  {
+   "en": "If the nega faded after the first week, the spot is scraped and the house is tahor.",
+   "ok": true,
+   "why": "True: no birds are needed (13:1)."
+  },
+  {
+   "en": "If the nega stayed the same in both weeks, the house is tahor without anything done.",
+   "ok": false,
+   "why": "False: stones removed, scraped, plastered, another week (13:1)."
+  },
+  {
+   "en": "A nega seen after the purification with birds is examined as a new nega.",
+   "ok": true,
+   "why": "True: before the birds, the house is torn down (13:1)."
+  }
+ ],
+ "which": [
+  {
+   "en": "Stones, wood and earth go out of the city to an unclean place",
+   "m": "12:7"
+  },
+  {
+   "en": "A far-off spreading must be the size of a gris",
+   "m": "12:7"
+  },
+  {
+   "en": "Faint after the second week: scrape it and bring birds",
+   "m": "13:1"
+  },
+  {
+   "en": "A nega that appears after the birds is looked at from the start",
+   "m": "13:1"
+  }
+ ],
+ "who": [],
+ "pics": [
+  {
+   "m": "12:7",
+   "t": "The nega returned: tear the house down",
+   "svg": "<svg viewBox=\"0 0 360 236\" role=\"img\" aria-label=\"Side view. At the end of the week after the stones were replaced and the house plastered, the kohen looks again. The nega came back on the new plaster. The house is torn down, and its stones, its wood and all its earth are carried outside the city to an unclean place.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">The nega came back: tear the house down (12:7)</text><rect x=\"0\" y=\"180\" width=\"360\" height=\"22\" class=\"gr\"/><line x1=\"0\" y1=\"180\" x2=\"360\" y2=\"180\" class=\"ln\"/><rect x=\"20\" y=\"74\" width=\"140\" height=\"106\" class=\"vs\"/><rect x=\"14\" y=\"66\" width=\"152\" height=\"9\" class=\"rf\"/><rect x=\"40\" y=\"96\" width=\"14\" height=\"12\" class=\"tm\"/><text x=\"60\" y=\"94\" text-anchor=\"start\" class=\"s r\">returned</text><text x=\"60\" y=\"108\" text-anchor=\"start\" class=\"s r\">on new plaster</text><line x1=\"40\" y1=\"120\" x2=\"140\" y2=\"170\" class=\"stp\"/><line x1=\"40\" y1=\"170\" x2=\"140\" y2=\"120\" class=\"stp\"/><text x=\"90\" y=\"56\" text-anchor=\"middle\" class=\"s b r\">house is tamei</text><line x1=\"168\" y1=\"150\" x2=\"218\" y2=\"150\" class=\"ar\"/><polygon points=\"226,150 217,145 217,155\" class=\"ah\"/><text x=\"196\" y=\"138\" text-anchor=\"middle\" class=\"s\">carried out</text><line x1=\"234\" y1=\"40\" x2=\"234\" y2=\"180\" class=\"pt\"/><text x=\"300\" y=\"44\" text-anchor=\"middle\" class=\"s m\">outside the city</text><path d=\"M296 180 Q322 140 352 180 Z\" class=\"st\"/><rect x=\"266\" y=\"160\" width=\"22\" height=\"14\" class=\"cv\"/><rect x=\"290\" y=\"164\" width=\"18\" height=\"10\" class=\"cv\"/><rect x=\"276\" y=\"148\" width=\"20\" height=\"12\" class=\"cv\"/><line x1=\"312\" y1=\"176\" x2=\"346\" y2=\"166\" class=\"ln\"/><line x1=\"314\" y1=\"170\" x2=\"344\" y2=\"160\" class=\"ln\"/><text x=\"300\" y=\"96\" text-anchor=\"middle\" class=\"s\">stones · wood</text><text x=\"300\" y=\"110\" text-anchor=\"middle\" class=\"s\">· all its earth</text><text x=\"300\" y=\"124\" text-anchor=\"middle\" class=\"s b r\">to an unclean place</text><text x=\"180\" y=\"218\" text-anchor=\"middle\" class=\"s m\">Bartenura: after plastering he isolates it again;</text><text x=\"180\" y=\"232\" text-anchor=\"middle\" class=\"s m\">if at the end of that week it returned, he tears it down.</text></svg>",
+   "cap": "After the stones were replaced and the house plastered, the kohen isolates it again (Bartenura). If at the end of that week the nega has returned, the house is tamei: it is torn down, and its stones, wood and all its earth are carried outside the city to an unclean place."
+  },
+  {
+   "m": "12:7",
+   "t": "Sizes of spreading and returning",
+   "svg": "<svg viewBox=\"0 0 360 214\" role=\"img\" aria-label=\"Chart of sizes in a house nega: a spreading next to the nega counts at any size; a spreading far from it must be a split bean; a nega that returns in a house must be two split beans.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">How big must it be? (12:7)</text><rect x=\"10\" y=\"28\" width=\"340\" height=\"44\" rx=\"4\" class=\"vs\"/><text x=\"20\" y=\"46\" text-anchor=\"start\" class=\"s b\">Spread next to the nega</text><text x=\"20\" y=\"62\" text-anchor=\"start\" class=\"s m\">touching the first nega</text><rect x=\"250\" y=\"40\" width=\"22\" height=\"20\" class=\"tm\"/><circle cx=\"276\" cy=\"50\" r=\"2\" class=\"tm\"/><text x=\"340\" y=\"55\" text-anchor=\"end\" class=\"s b r\">any size</text><rect x=\"10\" y=\"78\" width=\"340\" height=\"44\" rx=\"4\" class=\"vs\"/><text x=\"20\" y=\"96\" text-anchor=\"start\" class=\"s b\">Spread far from the nega</text><text x=\"20\" y=\"112\" text-anchor=\"start\" class=\"s m\">not touching it</text><rect x=\"230\" y=\"90\" width=\"22\" height=\"20\" class=\"tm\"/><circle cx=\"280\" cy=\"100\" r=\"6\" class=\"tm\"/><text x=\"340\" y=\"105\" text-anchor=\"end\" class=\"s b r\">1 gris</text><rect x=\"10\" y=\"128\" width=\"340\" height=\"44\" rx=\"4\" class=\"vs\"/><text x=\"20\" y=\"146\" text-anchor=\"start\" class=\"s b\">Nega that returns in a house</text><text x=\"20\" y=\"162\" text-anchor=\"start\" class=\"s m\">after the new plaster</text><circle cx=\"240\" cy=\"150\" r=\"6\" class=\"tm\"/><circle cx=\"256\" cy=\"150\" r=\"6\" class=\"tm\"/><text x=\"340\" y=\"155\" text-anchor=\"end\" class=\"s b r\">2 grisin</text><text x=\"180\" y=\"192\" text-anchor=\"middle\" class=\"s m\">gris = a split bean. Bartenura: a house nega at first</text><text x=\"180\" y=\"206\" text-anchor=\"middle\" class=\"s m\">needs two grisin, so a returning one needs two too.</text></svg>",
+   "cap": "A spreading touching the first nega counts at any size; one apart from it must be a gris (a split bean). A nega that returns in a house must be two grisin, because a house nega needs two grisin to make it tamei at first (Bartenura)."
+  },
+  {
+   "m": "13:1",
+   "t": "The ten cases",
+   "svg": "<svg viewBox=\"0 0 360 246\" role=\"img\" aria-label=\"Chart of the ten cases of a house nega. Faint or gone after the first week: scrape the spot, tahor. Faint or gone after the second week: scrape the spot and bring birds. Spread in the first week, or unchanged in the first week and spread in the second, or unchanged in both weeks: remove the stones, scrape, plaster and wait a week; if it returns tear the house down, if not bring birds.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">The ten cases of a house nega (13:1)</text><rect x=\"6\" y=\"28\" width=\"348\" height=\"34\" rx=\"4\" class=\"vs\"/><text x=\"14\" y=\"43\" text-anchor=\"start\" class=\"s b\">1–2</text><text x=\"50\" y=\"43\" text-anchor=\"start\" class=\"s\">Faint or gone after week 1</text><text x=\"50\" y=\"57\" text-anchor=\"start\" class=\"s m\">scrape spot</text><text x=\"346\" y=\"50\" text-anchor=\"end\" class=\"s b g\">tahor</text><rect x=\"6\" y=\"66\" width=\"348\" height=\"34\" rx=\"4\" class=\"vs\"/><text x=\"14\" y=\"81\" text-anchor=\"start\" class=\"s b\">3–4</text><text x=\"50\" y=\"81\" text-anchor=\"start\" class=\"s\">Faint or gone after week 2</text><text x=\"50\" y=\"95\" text-anchor=\"start\" class=\"s m\">scrape spot</text><text x=\"346\" y=\"88\" text-anchor=\"end\" class=\"s b g\">+ birds</text><rect x=\"6\" y=\"104\" width=\"348\" height=\"34\" rx=\"4\" class=\"vs\"/><text x=\"14\" y=\"119\" text-anchor=\"start\" class=\"s b\">5–6</text><text x=\"50\" y=\"119\" text-anchor=\"start\" class=\"s\">Spread in week 1</text><text x=\"50\" y=\"133\" text-anchor=\"start\" class=\"s m\">remove, plaster, 1 week</text><text x=\"346\" y=\"119\" text-anchor=\"end\" class=\"s b r\">returned: tear down</text><text x=\"346\" y=\"133\" text-anchor=\"end\" class=\"s b g\">not: birds</text><rect x=\"6\" y=\"142\" width=\"348\" height=\"34\" rx=\"4\" class=\"vs\"/><text x=\"14\" y=\"157\" text-anchor=\"start\" class=\"s b\">7–8</text><text x=\"50\" y=\"157\" text-anchor=\"start\" class=\"s\">Same week 1, spread week 2</text><text x=\"50\" y=\"171\" text-anchor=\"start\" class=\"s m\">remove, plaster, 1 week</text><text x=\"346\" y=\"157\" text-anchor=\"end\" class=\"s b r\">returned: tear down</text><text x=\"346\" y=\"171\" text-anchor=\"end\" class=\"s b g\">not: birds</text><rect x=\"6\" y=\"180\" width=\"348\" height=\"34\" rx=\"4\" class=\"vs\"/><text x=\"14\" y=\"195\" text-anchor=\"start\" class=\"s b\">9–10</text><text x=\"50\" y=\"195\" text-anchor=\"start\" class=\"s\">Same in both weeks</text><text x=\"50\" y=\"209\" text-anchor=\"start\" class=\"s m\">remove, plaster, 1 week</text><text x=\"346\" y=\"195\" text-anchor=\"end\" class=\"s b r\">returned: tear down</text><text x=\"346\" y=\"209\" text-anchor=\"end\" class=\"s b g\">not: birds</text><text x=\"180\" y=\"236\" text-anchor=\"middle\" class=\"s m\">Each line is two cases (Bartenura counts them).</text></svg>",
+   "cap": "Faint or gone after the first week: scrape only the spot and the house is tahor. After the second week: scrape and bring birds. If it spread, or stayed the same after two weeks, remove the stones, scrape, plaster and wait a week: if it returns the house is torn down, and if not, birds are brought."
+  },
+  {
+   "m": "13:1",
+   "t": "Before or after the birds",
+   "svg": "<svg viewBox=\"0 0 360 200\" role=\"img\" aria-label=\"Two panels. Left: a nega appears before the house was purified with the birds: tear the house down. Right: a nega appears after the purification with birds: it is examined as a new nega from the beginning.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">A new nega: before or after the birds? (13:1)</text><line x1=\"180\" y1=\"28\" x2=\"180\" y2=\"196\" class=\"pt\"/><text x=\"90\" y=\"40\" text-anchor=\"middle\" class=\"s b\">Before the birds</text><text x=\"270\" y=\"40\" text-anchor=\"middle\" class=\"s b\">After the birds</text><rect x=\"40\" y=\"62\" width=\"100\" height=\"70\" class=\"vs\"/><rect x=\"34\" y=\"54\" width=\"112\" height=\"9\" class=\"rf\"/><rect x=\"58\" y=\"84\" width=\"12\" height=\"10\" class=\"tm\"/><rect x=\"220\" y=\"62\" width=\"100\" height=\"70\" class=\"vs\"/><rect x=\"214\" y=\"54\" width=\"112\" height=\"9\" class=\"rf\"/><rect x=\"238\" y=\"84\" width=\"12\" height=\"10\" class=\"tm\"/><text x=\"290\" y=\"108\" text-anchor=\"middle\" class=\"s g\">already</text><text x=\"290\" y=\"122\" text-anchor=\"middle\" class=\"s g\">tahor</text><text x=\"90\" y=\"154\" text-anchor=\"middle\" class=\"s b r\">tear the house down</text><text x=\"90\" y=\"170\" text-anchor=\"middle\" class=\"s m\">counts as the nega</text><text x=\"90\" y=\"184\" text-anchor=\"middle\" class=\"s m\">returning</text><text x=\"270\" y=\"154\" text-anchor=\"middle\" class=\"s b\">look at it from the start</text><text x=\"270\" y=\"170\" text-anchor=\"middle\" class=\"s m\">a new nega:</text><text x=\"270\" y=\"184\" text-anchor=\"middle\" class=\"s m\">isolate it again</text></svg>",
+   "cap": "If a nega appears before the house was made tahor with the birds, it counts as the nega returning and the house is torn down. If it appears after the birds, it is a new nega and is examined from the beginning (Bartenura: he isolates it)."
+  }
+ ]
+}

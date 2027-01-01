@@ -1,0 +1,227 @@
+{
+ "date": "2026-11-24",
+ "refs": [
+  [
+   "Negaim",
+   3,
+   3
+  ],
+  [
+   "Negaim",
+   3,
+   4
+  ]
+ ],
+ "title": "נגעים פרק ג׳, משניות ג׳–ד׳",
+ "summary": "These two mishnayos give the rules for a nega on ordinary skin and on a boil or burn. A nega on the skin (in one of the four shades) can be isolated for up to two weeks, and has three signs that make it tamei: white hair, healthy flesh inside it (michya), and spreading (pisyon). White hair and michya make it tamei right at the start, at the end of the first week, at the end of the second week, or even after the kohen freed it; spreading makes it tamei only at the end of the first or second week or after it was freed, since it can only be seen after time passes. The two weeks are only 13 days, because the seventh day counts for both weeks (Bartenura). A boil (shechin) or burn (michvah) is isolated for only one week, seven days, and has only two signs: white hair (at the start, at the end of the week, or after being freed) and spreading (at the end of the week or after being freed). If after that week it has not spread and no white hair grew, the kohen frees it (Bartenura).",
+ "card": [
+  {
+   "m": "3:3",
+   "he": "עוֹר הַבָּשָׂר · שְׁלשָׁה סִימָנִין",
+   "pts": [
+    "Skin nega: up to 2 weeks of isolation, 3 signs",
+    "White hair / michya: tamei at start, end of wk 1, wk 2, or after freed",
+    "Spreading: only end of wk 1, wk 2, or after freed — not at start",
+    "Two weeks = 13 days: day 7 counts for both"
+   ]
+  },
+  {
+   "m": "3:4",
+   "he": "הַשְּׁחִין וְהַמִּכְוָה",
+   "pts": [
+    "Boil or burn: only 1 week (7 days), 2 signs",
+    "White hair: at start, end of week, or after freed",
+    "Spreading: end of week or after freed",
+    "No michya sign; unchanged after a week — freed"
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "he": "שֵׂעָר לָבָן",
+   "en": "White hair",
+   "x": "Hair in the nega that turned white. It is a sign of tumah and can make the nega tamei even the first time the kohen sees it."
+  },
+  {
+   "he": "מִחְיָה",
+   "en": "Michya (healthy flesh)",
+   "x": "A patch of healthy, normal-colored flesh inside the nega. On the skin it is a sign of tumah, but it is not one of the signs of a boil or burn."
+  },
+  {
+   "he": "פִּסְיוֹן",
+   "en": "Pisyon (spreading)",
+   "x": "The nega grew larger than it was. It can only be seen by comparing with an earlier look, so it is never a sign at the very start (Bartenura)."
+  },
+  {
+   "he": "הֶסְגֵּר",
+   "en": "Hesger (isolation)",
+   "x": "The kohen shuts the person away for a week to see whether a sign appears. A skin nega can have two such weeks; a boil or burn only one (Bartenura)."
+  },
+  {
+   "he": "לְאַחַר הַפְּטוּר",
+   "en": "After being freed",
+   "x": "Even after the kohen declared it tahor at the end of the isolation, if a sign appears later (e.g. it spreads) he declares him tamei again (Bartenura)."
+  }
+ ],
+ "vocab": [
+  {
+   "he": "עוֹר הַבָּשָׂר",
+   "en": "the skin of the flesh (ordinary skin)"
+  },
+  {
+   "he": "שְׁנֵי שָׁבוּעוֹת",
+   "en": "two weeks"
+  },
+  {
+   "he": "סִימָנִין",
+   "en": "signs"
+  },
+  {
+   "he": "שֵׂעָר לָבָן",
+   "en": "white hair"
+  },
+  {
+   "he": "מִחְיָה",
+   "en": "healthy (living) flesh inside the nega"
+  },
+  {
+   "he": "פִסְיוֹן",
+   "en": "spreading"
+  },
+  {
+   "he": "בַּתְּחִלָּה",
+   "en": "at the beginning (the first look)"
+  },
+  {
+   "he": "לְאַחַר הַפְּטוּר",
+   "en": "after it was declared free (tahor)"
+  },
+  {
+   "he": "הַשְּׁחִין",
+   "en": "a boil; an inflamed sore"
+  },
+  {
+   "he": "הַמִּכְוָה",
+   "en": "a burn"
+  },
+  {
+   "he": "שְׁלשָׁה עָשָׂר יוֹם",
+   "en": "thirteen days"
+  }
+ ],
+ "questions": [
+  {
+   "q": "בְּכַמָּה סִימָנִים מִטַּמֵּא עוֹר הַבָּשָׂר, וּמָה הֵם?",
+   "a": "בִּשְׁלֹשָׁה: שֵׂעָר לָבָן, מִחְיָה וּפִסְיוֹן.",
+   "qEn": "By how many signs does a skin nega become tamei, and what are they?",
+   "aEn": "Three: white hair, healthy flesh (michya) and spreading."
+  },
+  {
+   "q": "לָמָּה אֵין פִּסְיוֹן מְטַמֵּא בַּתְּחִלָּה?",
+   "a": "כִּי בַּתְּחִלָּה עֲדַיִן לֹא הָיָה הֶסְגֵּר, וְאֵין לְמַה לְּהַשְׁווֹת; הוּא מְטַמֵּא רַק בְּסוֹף שָׁבוּעַ אוֹ לְאַחַר הַפְּטוּר (ברטנורא).",
+   "qEn": "Why does spreading not make it tamei at the start?",
+   "aEn": "At the start there was no isolation yet, nothing to compare to; it makes tamei only at the end of a week or after being freed (Bartenura)."
+  },
+  {
+   "q": "לָמָּה שְׁנֵי שָׁבוּעוֹת הֵם רַק שְׁלֹשָׁה עָשָׂר יוֹם?",
+   "a": "שֶׁיּוֹם שְׁבִיעִי שֶׁל שָׁבוּעַ רִאשׁוֹן עוֹלֶה לְכָאן וּלְכָאן (ברטנורא).",
+   "qEn": "Why are two weeks only thirteen days?",
+   "aEn": "The seventh day of the first week counts for both weeks (Bartenura)."
+  },
+  {
+   "q": "מַה הַדִּין אִם פָּשָׂה הַנֶּגַע אַחֲרֵי שֶׁפְּטָרוֹ הַכֹּהֵן?",
+   "a": "חוֹזֵר וְחוֹלְטוֹ – טָמֵא (ברטנורא).",
+   "qEn": "What if the nega spread after the kohen freed it?",
+   "aEn": "He declares him definitely tamei again (Bartenura)."
+  },
+  {
+   "q": "כַּמָּה שָׁבוּעוֹת וְכַמָּה סִימָנִים לַשְּׁחִין וְלַמִּכְוָה?",
+   "a": "שָׁבוּעַ אֶחָד, וּשְׁנֵי סִימָנִים: שֵׂעָר לָבָן וּפִסְיוֹן.",
+   "qEn": "How many weeks and how many signs for a boil or burn?",
+   "aEn": "One week, and two signs: white hair and spreading."
+  },
+  {
+   "q": "שְׁחִין שֶׁלֹּא פָשָׂה וְלֹא נוֹלַד בּוֹ שֵׂעָר לָבָן בְּסוֹף הַשָּׁבוּעַ – מַה דִּינוֹ?",
+   "a": "פּוֹטְרוֹ – טָהוֹר (ברטנורא).",
+   "qEn": "A boil that did not spread and grew no white hair by the end of the week: what is its law?",
+   "aEn": "The kohen frees it: tahor (Bartenura)."
+  }
+ ],
+ "tf": [
+  {
+   "en": "A skin nega can become tamei by white hair the very first time the kohen sees it.",
+   "ok": true,
+   "why": "True — white hair and michya make tamei “batechila” (3:3)."
+  },
+  {
+   "en": "Spreading can make a skin nega tamei at the first look.",
+   "ok": false,
+   "why": "No — spreading only at the end of a week or after being freed (3:3)."
+  },
+  {
+   "en": "The two weeks of isolation for a skin nega are fourteen days.",
+   "ok": false,
+   "why": "No — thirteen days; day 7 counts for both weeks (3:3)."
+  },
+  {
+   "en": "Healthy flesh (michya) is a sign of tumah for a boil or a burn.",
+   "ok": false,
+   "why": "No — a boil or burn has only white hair and spreading (3:4)."
+  },
+  {
+   "en": "A burn is isolated for only one week.",
+   "ok": true,
+   "why": "True — “mitam'in beshavua echad” (3:4)."
+  },
+  {
+   "en": "A nega that spreads after the kohen freed it becomes tamei.",
+   "ok": true,
+   "why": "True — “le'achar hapetur” (3:3, 3:4)."
+  }
+ ],
+ "which": [
+  {
+   "en": "Three signs, including healthy flesh",
+   "m": "3:3"
+  },
+  {
+   "en": "Two weeks that are thirteen days",
+   "m": "3:3"
+  },
+  {
+   "en": "A boil or a burn",
+   "m": "3:4"
+  },
+  {
+   "en": "One week, which is seven days",
+   "m": "3:4"
+  }
+ ],
+ "who": [],
+ "pics": [
+  {
+   "m": "3:3",
+   "t": "Skin nega: three signs and when they count",
+   "svg": "<svg viewBox=\"0 0 360 254\" role=\"img\" aria-label=\"Chart for a nega on the skin: white hair and healthy flesh make it tamei at the start, at the end of the first week, at the end of the second week, and after it was freed; spreading makes it tamei at all of these except the start.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Skin nega: when each sign makes it tamei</text><rect x=\"0\" y=\"26\" width=\"360\" height=\"36\" rx=\"0\" class=\"cv\"/><text x=\"129\" y=\"41\" text-anchor=\"middle\" class=\"s b\">At the</text><text x=\"129\" y=\"55\" text-anchor=\"middle\" class=\"s b\">start</text><text x=\"195\" y=\"41\" text-anchor=\"middle\" class=\"s b\">End of</text><text x=\"195\" y=\"55\" text-anchor=\"middle\" class=\"s b\">week 1</text><text x=\"261\" y=\"41\" text-anchor=\"middle\" class=\"s b\">End of</text><text x=\"261\" y=\"55\" text-anchor=\"middle\" class=\"s b\">week 2</text><text x=\"327\" y=\"41\" text-anchor=\"middle\" class=\"s b\">After</text><text x=\"327\" y=\"55\" text-anchor=\"middle\" class=\"s b\">freed</text><line x1=\"0\" y1=\"62\" x2=\"360\" y2=\"62\" class=\"dm\"/><text x=\"6\" y=\"84\" text-anchor=\"start\" class=\"s b\">White hair</text><text x=\"6\" y=\"98\" text-anchor=\"start\" class=\"s m\">se'ar lavan</text><text x=\"129\" y=\"92\" text-anchor=\"middle\" class=\"r s b\">tamei</text><text x=\"195\" y=\"92\" text-anchor=\"middle\" class=\"r s b\">tamei</text><text x=\"261\" y=\"92\" text-anchor=\"middle\" class=\"r s b\">tamei</text><text x=\"327\" y=\"92\" text-anchor=\"middle\" class=\"r s b\">tamei</text><line x1=\"0\" y1=\"110\" x2=\"360\" y2=\"110\" class=\"dm\"/><text x=\"6\" y=\"132\" text-anchor=\"start\" class=\"s b\">Healthy flesh</text><text x=\"6\" y=\"146\" text-anchor=\"start\" class=\"s m\">michya</text><text x=\"129\" y=\"140\" text-anchor=\"middle\" class=\"r s b\">tamei</text><text x=\"195\" y=\"140\" text-anchor=\"middle\" class=\"r s b\">tamei</text><text x=\"261\" y=\"140\" text-anchor=\"middle\" class=\"r s b\">tamei</text><text x=\"327\" y=\"140\" text-anchor=\"middle\" class=\"r s b\">tamei</text><line x1=\"0\" y1=\"158\" x2=\"360\" y2=\"158\" class=\"dm\"/><text x=\"6\" y=\"180\" text-anchor=\"start\" class=\"s b\">Spreading</text><text x=\"6\" y=\"194\" text-anchor=\"start\" class=\"s m\">pisyon</text><text x=\"129\" y=\"188\" text-anchor=\"middle\" class=\"m s\">—</text><text x=\"195\" y=\"188\" text-anchor=\"middle\" class=\"r s b\">tamei</text><text x=\"261\" y=\"188\" text-anchor=\"middle\" class=\"r s b\">tamei</text><text x=\"327\" y=\"188\" text-anchor=\"middle\" class=\"r s b\">tamei</text><line x1=\"0\" y1=\"206\" x2=\"360\" y2=\"206\" class=\"dm\"/><line x1=\"96\" y1=\"26\" x2=\"96\" y2=\"206\" class=\"dm\"/><line x1=\"162\" y1=\"26\" x2=\"162\" y2=\"206\" class=\"dm\"/><line x1=\"228\" y1=\"26\" x2=\"228\" y2=\"206\" class=\"dm\"/><line x1=\"294\" y1=\"26\" x2=\"294\" y2=\"206\" class=\"dm\"/><text x=\"180\" y=\"224\" text-anchor=\"middle\" class=\"s m\">“Start” = first time he comes, before any isolation.</text><text x=\"180\" y=\"238\" text-anchor=\"middle\" class=\"s m\">Spreading counts only from the end of week 1 (Bartenura).</text></svg>",
+   "cap": "On ordinary skin, white hair or healthy flesh (michya) makes the nega tamei at any look: the start, the end of the first or second week, or even after it was freed. Spreading counts only from the end of the first week on, since at the start there is nothing to compare it to."
+  },
+  {
+   "m": "3:3",
+   "t": "Why two weeks are 13 days",
+   "svg": "<svg viewBox=\"0 0 360 166\" role=\"img\" aria-label=\"Thirteen numbered days; day 7 is highlighted because it ends the first week and also begins the second, so two weeks are thirteen days.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Two weeks of isolation = 13 days</text><g transform=\"translate(0,22)\"><rect x=\"8\" y=\"40\" width=\"24\" height=\"26\" rx=\"4\" class=\"vs\"/><text x=\"20\" y=\"57\" text-anchor=\"middle\" class=\"s\">1</text><rect x=\"34\" y=\"40\" width=\"24\" height=\"26\" rx=\"4\" class=\"vs\"/><text x=\"46\" y=\"57\" text-anchor=\"middle\" class=\"s\">2</text><rect x=\"60\" y=\"40\" width=\"24\" height=\"26\" rx=\"4\" class=\"vs\"/><text x=\"72\" y=\"57\" text-anchor=\"middle\" class=\"s\">3</text><rect x=\"86\" y=\"40\" width=\"24\" height=\"26\" rx=\"4\" class=\"vs\"/><text x=\"98\" y=\"57\" text-anchor=\"middle\" class=\"s\">4</text><rect x=\"112\" y=\"40\" width=\"24\" height=\"26\" rx=\"4\" class=\"vs\"/><text x=\"124\" y=\"57\" text-anchor=\"middle\" class=\"s\">5</text><rect x=\"138\" y=\"40\" width=\"24\" height=\"26\" rx=\"4\" class=\"vs\"/><text x=\"150\" y=\"57\" text-anchor=\"middle\" class=\"s\">6</text><rect x=\"164\" y=\"40\" width=\"24\" height=\"26\" rx=\"4\" class=\"tl\"/><text x=\"176\" y=\"57\" text-anchor=\"middle\" class=\"s b\">7</text><rect x=\"190\" y=\"40\" width=\"24\" height=\"26\" rx=\"4\" class=\"vs\"/><text x=\"202\" y=\"57\" text-anchor=\"middle\" class=\"s\">8</text><rect x=\"216\" y=\"40\" width=\"24\" height=\"26\" rx=\"4\" class=\"vs\"/><text x=\"228\" y=\"57\" text-anchor=\"middle\" class=\"s\">9</text><rect x=\"242\" y=\"40\" width=\"24\" height=\"26\" rx=\"4\" class=\"vs\"/><text x=\"254\" y=\"57\" text-anchor=\"middle\" class=\"s\">10</text><rect x=\"268\" y=\"40\" width=\"24\" height=\"26\" rx=\"4\" class=\"vs\"/><text x=\"280\" y=\"57\" text-anchor=\"middle\" class=\"s\">11</text><rect x=\"294\" y=\"40\" width=\"24\" height=\"26\" rx=\"4\" class=\"vs\"/><text x=\"306\" y=\"57\" text-anchor=\"middle\" class=\"s\">12</text><rect x=\"320\" y=\"40\" width=\"24\" height=\"26\" rx=\"4\" class=\"vs\"/><text x=\"332\" y=\"57\" text-anchor=\"middle\" class=\"s\">13</text><line x1=\"8\" y1=\"32\" x2=\"188\" y2=\"32\" class=\"ln\"/><line x1=\"8\" y1=\"32\" x2=\"8\" y2=\"38\" class=\"ln\"/><line x1=\"188\" y1=\"32\" x2=\"188\" y2=\"38\" class=\"ln\"/><text x=\"98\" y=\"26\" text-anchor=\"middle\" class=\"s b\">week 1 (days 1–7)</text><line x1=\"164\" y1=\"76\" x2=\"344\" y2=\"76\" class=\"ln\"/><line x1=\"164\" y1=\"76\" x2=\"164\" y2=\"70\" class=\"ln\"/><line x1=\"344\" y1=\"76\" x2=\"344\" y2=\"70\" class=\"ln\"/><text x=\"254\" y=\"92\" text-anchor=\"middle\" class=\"s b\">week 2 (days 7–13)</text><text x=\"180\" y=\"116\" text-anchor=\"middle\" class=\"s r\">Day 7 counts for both weeks (Bartenura),</text><text x=\"180\" y=\"132\" text-anchor=\"middle\" class=\"s r\">so two weeks of isolation are only 13 days.</text></g></svg>",
+   "cap": "The seventh day ends the first week of isolation and also counts as the first day of the second week (Bartenura). So the longest isolation for a skin nega is 13 days."
+  },
+  {
+   "m": "3:4",
+   "t": "Boil or burn: one week, two signs",
+   "svg": "<svg viewBox=\"0 0 360 206\" role=\"img\" aria-label=\"Chart for a boil or a burn: white hair makes it tamei at the start, at the end of the week, and after it was freed; spreading at the end of the week and after it was freed.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Boil or burn: one week, two signs</text><rect x=\"0\" y=\"26\" width=\"360\" height=\"36\" rx=\"0\" class=\"cv\"/><text x=\"140\" y=\"41\" text-anchor=\"middle\" class=\"s b\">At the</text><text x=\"140\" y=\"55\" text-anchor=\"middle\" class=\"s b\">start</text><text x=\"228\" y=\"41\" text-anchor=\"middle\" class=\"s b\">End of</text><text x=\"228\" y=\"55\" text-anchor=\"middle\" class=\"s b\">the week</text><text x=\"316\" y=\"41\" text-anchor=\"middle\" class=\"s b\">After</text><text x=\"316\" y=\"55\" text-anchor=\"middle\" class=\"s b\">freed</text><line x1=\"0\" y1=\"62\" x2=\"360\" y2=\"62\" class=\"dm\"/><text x=\"6\" y=\"84\" text-anchor=\"start\" class=\"s b\">White hair</text><text x=\"6\" y=\"98\" text-anchor=\"start\" class=\"s m\">se'ar lavan</text><text x=\"140\" y=\"92\" text-anchor=\"middle\" class=\"r s b\">tamei</text><text x=\"228\" y=\"92\" text-anchor=\"middle\" class=\"r s b\">tamei</text><text x=\"316\" y=\"92\" text-anchor=\"middle\" class=\"r s b\">tamei</text><line x1=\"0\" y1=\"110\" x2=\"360\" y2=\"110\" class=\"dm\"/><text x=\"6\" y=\"132\" text-anchor=\"start\" class=\"s b\">Spreading</text><text x=\"6\" y=\"146\" text-anchor=\"start\" class=\"s m\">pisyon</text><text x=\"140\" y=\"140\" text-anchor=\"middle\" class=\"m s\">—</text><text x=\"228\" y=\"140\" text-anchor=\"middle\" class=\"r s b\">tamei</text><text x=\"316\" y=\"140\" text-anchor=\"middle\" class=\"r s b\">tamei</text><line x1=\"0\" y1=\"158\" x2=\"360\" y2=\"158\" class=\"dm\"/><line x1=\"96\" y1=\"26\" x2=\"96\" y2=\"158\" class=\"dm\"/><line x1=\"184\" y1=\"26\" x2=\"184\" y2=\"158\" class=\"dm\"/><line x1=\"272\" y1=\"26\" x2=\"272\" y2=\"158\" class=\"dm\"/><text x=\"180\" y=\"176\" text-anchor=\"middle\" class=\"s m\">Healthy flesh (michya) is not a sign here.</text><text x=\"180\" y=\"190\" text-anchor=\"middle\" class=\"s m\">No spreading or white hair after one week: freed (Bartenura).</text></svg>",
+   "cap": "A boil or burn is isolated only one week. White hair makes it tamei at the start, at the end of the week, or after it was freed; spreading at the end of the week or after it was freed. If neither appeared after the week, the kohen frees it (Bartenura)."
+  },
+  {
+   "m": "3:4",
+   "t": "Skin vs. boil or burn",
+   "svg": "<svg viewBox=\"0 0 360 180\" role=\"img\" aria-label=\"Comparison table: a skin nega has two weeks and three signs, a boil or burn has one week and two signs; healthy flesh is a sign only on the skin.\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"32\" rx=\"0\" class=\"cv\"/><text x=\"180\" y=\"20\" text-anchor=\"middle\" class=\"b s\">Skin nega</text><text x=\"300\" y=\"20\" text-anchor=\"middle\" class=\"b s\">Boil / burn</text><line x1=\"0\" y1=\"32\" x2=\"360\" y2=\"32\" class=\"dm\"/><text x=\"6\" y=\"56\" text-anchor=\"start\" class=\"s b\">Weeks of isolation</text><text x=\"180\" y=\"56\" text-anchor=\"middle\" class=\"s\">2 weeks (13 days)</text><text x=\"300\" y=\"56\" text-anchor=\"middle\" class=\"s\">1 week (7 days)</text><line x1=\"0\" y1=\"72\" x2=\"360\" y2=\"72\" class=\"dm\"/><text x=\"6\" y=\"96\" text-anchor=\"start\" class=\"s b\">Number of signs</text><text x=\"180\" y=\"96\" text-anchor=\"middle\" class=\"s\">3 signs</text><text x=\"300\" y=\"96\" text-anchor=\"middle\" class=\"s\">2 signs</text><line x1=\"0\" y1=\"112\" x2=\"360\" y2=\"112\" class=\"dm\"/><text x=\"6\" y=\"136\" text-anchor=\"start\" class=\"s b\">Healthy flesh?</text><text x=\"180\" y=\"136\" text-anchor=\"middle\" class=\"s\">yes, a sign</text><text x=\"300\" y=\"136\" text-anchor=\"middle\" class=\"s\">not a sign</text><line x1=\"0\" y1=\"152\" x2=\"360\" y2=\"152\" class=\"dm\"/><line x1=\"120\" y1=\"0\" x2=\"120\" y2=\"152\" class=\"dm\"/><line x1=\"240\" y1=\"0\" x2=\"240\" y2=\"152\" class=\"dm\"/><text x=\"180\" y=\"170\" text-anchor=\"middle\" class=\"s r\">Both: white hair and spreading make it tamei.</text></svg>",
+   "cap": "Side by side: a skin nega has two weeks and three signs; a boil or burn has one week and two signs, with no healthy-flesh sign."
+  }
+ ]
+}

@@ -1,0 +1,241 @@
+{
+ "date": "2026-12-03",
+ "refs": [
+  [
+   "Negaim",
+   5,
+   2
+  ],
+  [
+   "Negaim",
+   5,
+   3
+  ]
+ ],
+ "title": "נגעים פרק ה׳, משניות ב׳–ג׳",
+ "summary": "Mishna 2: a man was declared definitely tamei because of one sign of tumah (white hair, healthy flesh, or spreading). That sign went away, and then a sign came back: the same kind (new white hair in place of the old) or a different kind (healthy flesh, or the spot spread). He stays tamei just as he was, because there is still a sign of tumah, even though it is not the sign he was declared tamei with (Bartenura). This is so whether he was declared tamei at the start, at the end of the first or second week, or after he had been released. For a man declared tamei because of spreading, the mishna does not list healthy flesh coming back, since that flesh might shrink the spot to less than a gris and he could be tahor (Bartenura). Mishna 3 is about 'se'ar pekudah', 'deposited hair': a bright spot with white hair went away, leaving the hair, and then the spot came back. Akavya ben Mahalalel says tamei; the Chachamim say tahor, because the Torah says the spot itself must turn the hair white, not another spot (Bartenura). Rabbi Akiva agreed this case is tahor, but said 'deposited hair' is a gris spot with two hairs where half a gris went away, leaving the hair, and came back; the Chachamim told him his words do not stand either, and the halacha is like the Chachamim.",
+ "card": [
+  {
+   "m": "5:2",
+   "he": "הֶחְלִיטוֹ · הָלַךְ וְחָזַר",
+   "pts": [
+    "Declared tamei by white hair; it left, other white hair came: still tamei",
+    "Same if flesh or spreading came instead: any sign keeps him tamei",
+    "At the start, week 1, week 2, or after release: as he was",
+    "Same for one declared by flesh or by spreading"
+   ]
+  },
+  {
+   "m": "5:3",
+   "he": "שְׂעַר פְּקֻדָּה",
+   "pts": [
+    "Spot left, its white hair stayed, spot returned: Akavya tamei",
+    "Chachamim tahor: the spot itself must turn the hair white",
+    "R' Akiva: half a gris left and returned is tamei; rejected. Halacha tahor"
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "he": "הֶחְלֵט",
+   "en": "Declared definitely tamei",
+   "x": "When a sign of tumah is found, the kohen declares the man a certain metzora. Mishna 2 asks what happens if that sign later goes away and another sign comes."
+  },
+  {
+   "he": "סִימָנֵי טֻמְאָה",
+   "en": "Signs of tumah",
+   "x": "In a bright spot the signs are white hair, healthy flesh (michya), and spreading (pisyon). In Mishna 2 any of them keeps him tamei, even if it is not the sign he was declared with (Bartenura)."
+  },
+  {
+   "he": "לְאַחַר הַפְּטוּר",
+   "en": "After release",
+   "x": "When the spot stayed the same for two weeks of quarantine, the kohen released him as tahor. If a sign comes after that, he is declared tamei (Bartenura)."
+  },
+  {
+   "he": "שְׂעַר פְּקֻדָּה",
+   "en": "Deposited hair",
+   "x": "From 'pikadon', a deposit: the spot 'deposited' its white hair in the skin and went away (Bartenura)."
+  },
+  {
+   "he": "וְהִיא הָפְכָה",
+   "en": "“And it turned (the hair white)”",
+   "x": "The verse teaches that the spot itself must turn the hair white, not another spot. So for the Chachamim a spot that came back does not count the old hair (Bartenura)."
+  }
+ ],
+ "vocab": [
+  {
+   "he": "הֶחְלִיטוֹ",
+   "en": "he (the kohen) declared him definitely tamei"
+  },
+  {
+   "he": "הָלַךְ שֵׂעָר לָבָן",
+   "en": "the white hair went away"
+  },
+  {
+   "he": "וְחָזַר שֵׂעָר לָבָן",
+   "en": "and white hair came back (other hair in its place)"
+  },
+  {
+   "he": "מִחְיָה",
+   "en": "healthy (raw) flesh inside the spot"
+  },
+  {
+   "he": "פִּשְׂיוֹן",
+   "en": "spreading of the spot"
+  },
+  {
+   "he": "בְּסוֹף שָׁבוּעַ רִאשׁוֹן",
+   "en": "at the end of the first week"
+  },
+  {
+   "he": "לְאַחַר הַפְּטוּר",
+   "en": "after he was released"
+  },
+  {
+   "he": "הֲרֵי הִיא כְמוֹ שֶׁהָיְתָה",
+   "en": "it is as it was (he stays tamei)"
+  },
+  {
+   "he": "שְׂעַר פְּקֻדָּה",
+   "en": "deposited hair"
+  },
+  {
+   "he": "וְהִנִּיחָה",
+   "en": "and it left behind"
+  },
+  {
+   "he": "מוֹדֶה אֲנִי",
+   "en": "I agree"
+  },
+  {
+   "he": "כְּשֵׁם שֶׁבִּטְּלוּ",
+   "en": "just as they cancelled (rejected)"
+  },
+  {
+   "he": "אֵינָן מְקֻיָּמִין",
+   "en": "do not stand (are not upheld)"
+  }
+ ],
+ "questions": [
+  {
+   "q": "הֶחְלִיטוֹ בְשֵׂעָר לָבָן, הָלַךְ שֵׂעָר לָבָן וְחָזַר שֵׂעָר לָבָן – מָה הַדִּין?",
+   "a": "הֲרֵי הִיא כְמוֹ שֶׁהָיְתָה – נִשְׁאַר בְּטֻמְאָתוֹ.",
+   "qEn": "He was declared tamei because of white hair; the white hair went away and other white hair came. What is the ruling?",
+   "aEn": "He is as he was: he stays tamei."
+  },
+  {
+   "q": "וְאִם לֹא חָזַר שֵׂעָר לָבָן, אֶלָּא נוֹלְדָה מִחְיָה אוֹ פָּשָׂה הַנֶּגַע?",
+   "a": "גַּם כֵּן טָמֵא, שֶׁיֵּשׁ בּוֹ סִימַן טֻמְאָה, אַף עַל פִּי שֶׁאֵינוֹ אוֹתוֹ סִימָן (ברטנורא).",
+   "qEn": "And if white hair did not come back, but healthy flesh appeared or the spot spread?",
+   "aEn": "He is still tamei, since there is a sign of tumah, even though it is not the same sign (Bartenura)."
+  },
+  {
+   "q": "הֶחְלִיטוֹ בְפִשְׂיוֹן וְהָלַךְ הַפִּשְׂיוֹן – לָמָּה לֹא נֶאֱמַר ״וְכֵן בְּמִחְיָה״?",
+   "a": "שֶׁפְּעָמִים יִהְיֶה טָהוֹר, כְּגוֹן שֶׁהַמִּחְיָה מִעֲטָה הַנֶּגַע מִכַּגְּרִיס (ברטנורא).",
+   "qEn": "He was declared tamei for spreading and the spreading went away: why does the mishna not say 'and so with healthy flesh'?",
+   "aEn": "Because sometimes he would be tahor, for example if the flesh made the spot smaller than a gris (Bartenura)."
+  },
+  {
+   "q": "מַהוּ שְׂעַר פְּקֻדָּה לְפִי עֲקַבְיָא, וּמַה דִּינוֹ?",
+   "a": "בַּהֶרֶת וּבָהּ שֵׂעָר לָבָן, הָלְכָה הַבַּהֶרֶת וְהִנִּיחָה אֶת הַשֵּׂעָר וְחָזְרָה; עֲקַבְיָא מְטַמֵּא, וַחֲכָמִים מְטַהֲרִין.",
+   "qEn": "What is deposited hair according to Akavya, and what is its ruling?",
+   "aEn": "A spot with white hair went away, leaving the hair, and came back. Akavya says tamei; the Chachamim say tahor."
+  },
+  {
+   "q": "מַה טַּעַם חֲכָמִים שֶׁמְּטַהֲרִין?",
+   "a": "דִּכְתִיב ״וְהִיא הָפְכָה״ – שֶׁהֲפָכַתּוּ הִיא וְלֹא חֲבֶרְתָּהּ (ברטנורא).",
+   "qEn": "What is the Chachamim's reason for tahor?",
+   "aEn": "The verse says 'and it turned': this spot must have turned the hair white, not another one (Bartenura)."
+  },
+  {
+   "q": "מָה אָמַר רַבִּי עֲקִיבָא, וּמֶה עָנוּ לוֹ?",
+   "a": "מוֹדֶה בָּזֶה שֶׁהוּא טָהוֹר; שְׂעַר פְּקֻדָּה הוּא גְּרִיס וּבוֹ שְׁתֵּי שְׂעָרוֹת שֶׁהָלַךְ מִמֶּנּוּ חֲצִי גְרִיס וְחָזַר. אָמְרוּ לוֹ: אַף דְּבָרֶיךָ אֵינָן מְקֻיָּמִין, וַהֲלָכָה כַּחֲכָמִים.",
+   "qEn": "What did Rabbi Akiva say, and what did they answer him?",
+   "aEn": "He agreed Akavya's case is tahor; deposited hair is a gris spot with two hairs that lost half a gris and it came back. They said: your words do not stand either. The halacha follows the Chachamim."
+  }
+ ],
+ "tf": [
+  {
+   "en": "If the white hair he was declared tamei with goes away, he becomes tahor even if other white hair comes.",
+   "ok": false,
+   "why": "No — he stays tamei as he was (5:2)."
+  },
+  {
+   "en": "Declared tamei for white hair, then the hair left and the spot spread: he stays tamei.",
+   "ok": true,
+   "why": "True — any sign of tumah keeps him tamei (5:2)."
+  },
+  {
+   "en": "Mishna 5:2 applies only when he was declared tamei at the very start.",
+   "ok": false,
+   "why": "No — also at the end of week 1, week 2, or after release (5:2)."
+  },
+  {
+   "en": "Akavya ben Mahalalel says deposited hair is tamei.",
+   "ok": true,
+   "why": "True — the Chachamim say tahor (5:3)."
+  },
+  {
+   "en": "Rabbi Akiva agreed with Akavya that a spot that left its hair and came back is tamei.",
+   "ok": false,
+   "why": "No — Rabbi Akiva said he agrees that case is tahor (5:3)."
+  },
+  {
+   "en": "The halacha in 5:3 follows the Chachamim: tahor.",
+   "ok": true,
+   "why": "True — so says the Bartenura on 5:3."
+  }
+ ],
+ "which": [
+  {
+   "en": "The white hair went away and other white hair came back",
+   "m": "5:2"
+  },
+  {
+   "en": "At the start, at the end of week 1 or 2, or after release, he is as he was",
+   "m": "5:2"
+  },
+  {
+   "en": "A spot left its white hair behind and then came back",
+   "m": "5:3"
+  },
+  {
+   "en": "“Just as they rejected Akavya's words, yours do not stand either”",
+   "m": "5:3"
+  }
+ ],
+ "who": [
+  {
+   "en": "Deposited hair (a spot left its hair and came back) is tamei",
+   "who": "Akavya ben Mahalalel"
+  },
+  {
+   "en": "Deposited hair is tahor: the spot itself must turn the hair white",
+   "who": "the Chachamim"
+  },
+  {
+   "en": "Agrees the spot that went away entirely is tahor, but half a gris going away and returning is tamei",
+   "who": "Rabbi Akiva"
+  }
+ ],
+ "pics": [
+  {
+   "m": "5:2",
+   "t": "One sign left, another came",
+   "svg": "<svg viewBox=\"0 0 360 224\" role=\"img\" aria-label=\"A man was declared tamei because of white hair. The white hair went away, and then other white hair came back, or healthy flesh, or the spot spread. He stays tamei as he was, because there is still a sign of tumah.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Declared tamei, the sign left, another came (5:2)</text><text x=\"60\" y=\"40\" text-anchor=\"middle\" class=\"s b\">1. Declared tamei</text><rect x=\"30\" y=\"52\" width=\"60\" height=\"44\" rx=\"4\" class=\"tl\"/><line x1=\"52\" y1=\"88\" x2=\"55\" y2=\"72\" class=\"ln\"/><line x1=\"62\" y1=\"88\" x2=\"65\" y2=\"72\" class=\"ln\"/><text x=\"60\" y=\"112\" text-anchor=\"middle\" class=\"s\">white hair</text><line x1=\"100\" y1=\"74\" x2=\"122\" y2=\"74\" class=\"ar2\"/><polygon points=\"126,74 119,71 119,77\" class=\"ah2\"/><text x=\"180\" y=\"40\" text-anchor=\"middle\" class=\"s b\">2. The hair went away</text><rect x=\"150\" y=\"52\" width=\"60\" height=\"44\" rx=\"4\" class=\"tl\"/><text x=\"180\" y=\"112\" text-anchor=\"middle\" class=\"s m\">no sign now</text><line x1=\"220\" y1=\"74\" x2=\"242\" y2=\"74\" class=\"ar2\"/><polygon points=\"246,74 239,71 239,77\" class=\"ah2\"/><text x=\"300\" y=\"40\" text-anchor=\"middle\" class=\"s b\">3. A sign came back</text><rect x=\"270\" y=\"52\" width=\"60\" height=\"44\" rx=\"4\" class=\"tl\"/><line x1=\"287\" y1=\"88\" x2=\"290\" y2=\"72\" class=\"ln\"/><line x1=\"297\" y1=\"88\" x2=\"300\" y2=\"72\" class=\"ln\"/><circle cx=\"317\" cy=\"74\" r=\"7\" class=\"cv\"/><text x=\"300\" y=\"112\" text-anchor=\"middle\" class=\"s\">new white hair,</text><text x=\"300\" y=\"125\" text-anchor=\"middle\" class=\"s\">or healthy flesh,</text><text x=\"300\" y=\"138\" text-anchor=\"middle\" class=\"s\">or it spread</text><line x1=\"0\" y1=\"150\" x2=\"360\" y2=\"150\" class=\"dm\"/><text x=\"180\" y=\"172\" text-anchor=\"middle\" class=\"r b\">Stays tamei, as he was (kmo shehaysa)</text><text x=\"180\" y=\"192\" text-anchor=\"middle\" class=\"s\">Any sign of tumah counts, even not the same one</text><text x=\"180\" y=\"210\" text-anchor=\"middle\" class=\"s m\">that he was declared tamei with (Bartenura).</text></svg>",
+   "cap": "He was declared tamei because of white hair. The hair went away, and then a sign of tumah came back: other white hair, healthy flesh, or the spot spread. He stays tamei as he was, since there is a sign of tumah even if it is not the same one (Bartenura)."
+  },
+  {
+   "m": "5:2",
+   "t": "The three signs and the times",
+   "svg": "<svg viewBox=\"0 0 360 230\" role=\"img\" aria-label=\"Chart: declared tamei for white hair, healthy flesh or spreading; the sign went away and another sign came back; at each of the listed times he stays tamei. For spreading the mishna does not list healthy flesh or the start.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Which signs, and when? (5:2)</text><rect x=\"0\" y=\"24\" width=\"360\" height=\"24\" class=\"cv\"/><text x=\"6\" y=\"40\" text-anchor=\"start\" class=\"s b\">Declared for</text><text x=\"110\" y=\"40\" text-anchor=\"start\" class=\"s b\">Came back</text><text x=\"212\" y=\"40\" text-anchor=\"start\" class=\"s b\">When</text><text x=\"6\" y=\"68\" text-anchor=\"start\" class=\"s b\">White hair</text><text x=\"110\" y=\"64\" text-anchor=\"start\" class=\"s\">hair, flesh,</text><text x=\"110\" y=\"78\" text-anchor=\"start\" class=\"s\">or spreading</text><text x=\"212\" y=\"64\" text-anchor=\"start\" class=\"s\">start, week 1,</text><text x=\"212\" y=\"78\" text-anchor=\"start\" class=\"s\">week 2, after</text><line x1=\"0\" y1=\"88\" x2=\"360\" y2=\"88\" class=\"dm\"/><text x=\"6\" y=\"110\" text-anchor=\"start\" class=\"s b\">Healthy flesh</text><text x=\"110\" y=\"106\" text-anchor=\"start\" class=\"s\">flesh, hair,</text><text x=\"110\" y=\"120\" text-anchor=\"start\" class=\"s\">or spreading</text><text x=\"212\" y=\"106\" text-anchor=\"start\" class=\"s\">start, week 1,</text><text x=\"212\" y=\"120\" text-anchor=\"start\" class=\"s\">week 2, after</text><line x1=\"0\" y1=\"130\" x2=\"360\" y2=\"130\" class=\"dm\"/><text x=\"6\" y=\"152\" text-anchor=\"start\" class=\"s b\">Spreading</text><text x=\"110\" y=\"148\" text-anchor=\"start\" class=\"s\">spreading</text><text x=\"110\" y=\"162\" text-anchor=\"start\" class=\"s\">or hair</text><text x=\"212\" y=\"148\" text-anchor=\"start\" class=\"s\">week 1, week 2,</text><text x=\"212\" y=\"162\" text-anchor=\"start\" class=\"s\">after release</text><line x1=\"0\" y1=\"172\" x2=\"360\" y2=\"172\" class=\"dm\"/><line x1=\"104\" y1=\"24\" x2=\"104\" y2=\"172\" class=\"dm\"/><line x1=\"206\" y1=\"24\" x2=\"206\" y2=\"172\" class=\"dm\"/><text x=\"180\" y=\"190\" text-anchor=\"middle\" class=\"r b\">In every row: he stays tamei, as he was.</text><text x=\"180\" y=\"207\" text-anchor=\"middle\" class=\"s m\">For spreading, flesh is not listed: it could shrink</text><text x=\"180\" y=\"222\" text-anchor=\"middle\" class=\"s m\">the spot below a gris (Bartenura).</text></svg>",
+   "cap": "Whether he was declared tamei for white hair, healthy flesh or spreading, and whether it happened at the start, at the end of week 1 or 2, or after release, if the sign went away and a sign came back, he is as he was. For spreading the mishna does not list healthy flesh, because that flesh could make the spot smaller than a gris (Bartenura)."
+  },
+  {
+   "m": "5:3",
+   "t": "Deposited hair",
+   "svg": "<svg viewBox=\"0 0 360 240\" role=\"img\" aria-label=\"Two cases of deposited hair. Top: a bright spot with white hair went away, leaving the hair, then came back; Akavya ben Mahalalel tamei, the Chachamim tahor, and Rabbi Akiva agrees it is tahor. Bottom: a gris spot with two hairs lost half a gris, leaving the hair where the spot was, then came back; Rabbi Akiva would say tamei, but the Chachamim say his words do not stand.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Se’ar pekudah: “deposited hair” (5:3)</text><text x=\"6\" y=\"36\" text-anchor=\"start\" class=\"s b\">Akavya’s case</text><rect x=\"20\" y=\"44\" width=\"56\" height=\"40\" rx=\"4\" class=\"tl\"/><line x1=\"40\" y1=\"77\" x2=\"43\" y2=\"61\" class=\"ln\"/><line x1=\"50\" y1=\"77\" x2=\"53\" y2=\"61\" class=\"ln\"/><text x=\"48\" y=\"98\" text-anchor=\"middle\" class=\"s\">spot + hair</text><line x1=\"84\" y1=\"64\" x2=\"104\" y2=\"64\" class=\"ar2\"/><polygon points=\"108,64 101,61 101,67\" class=\"ah2\"/><rect x=\"116\" y=\"44\" width=\"56\" height=\"40\" rx=\"4\" class=\"pk\"/><line x1=\"136\" y1=\"77\" x2=\"139\" y2=\"61\" class=\"ln\"/><line x1=\"146\" y1=\"77\" x2=\"149\" y2=\"61\" class=\"ln\"/><text x=\"144\" y=\"98\" text-anchor=\"middle\" class=\"s\">spot gone, hair left</text><line x1=\"180\" y1=\"64\" x2=\"200\" y2=\"64\" class=\"ar2\"/><polygon points=\"204,64 197,61 197,67\" class=\"ah2\"/><rect x=\"212\" y=\"44\" width=\"56\" height=\"40\" rx=\"4\" class=\"tl\"/><line x1=\"232\" y1=\"77\" x2=\"235\" y2=\"61\" class=\"ln\"/><line x1=\"242\" y1=\"77\" x2=\"245\" y2=\"61\" class=\"ln\"/><text x=\"240\" y=\"98\" text-anchor=\"middle\" class=\"s\">spot back</text><text x=\"280\" y=\"52\" text-anchor=\"start\" class=\"s r b\">Akavya: tamei</text><text x=\"280\" y=\"67\" text-anchor=\"start\" class=\"s g b\">Chachamim:</text><text x=\"280\" y=\"81\" text-anchor=\"start\" class=\"s g b\">tahor</text><line x1=\"0\" y1=\"110\" x2=\"360\" y2=\"110\" class=\"dm\"/><text x=\"6\" y=\"128\" text-anchor=\"start\" class=\"s b\">Rabbi Akiva’s case</text><rect x=\"20\" y=\"136\" width=\"56\" height=\"40\" rx=\"4\" class=\"tl\"/><line x1=\"40\" y1=\"169\" x2=\"43\" y2=\"153\" class=\"ln\"/><line x1=\"50\" y1=\"169\" x2=\"53\" y2=\"153\" class=\"ln\"/><text x=\"48\" y=\"190\" text-anchor=\"middle\" class=\"s\">gris + 2 hairs</text><line x1=\"84\" y1=\"156\" x2=\"104\" y2=\"156\" class=\"ar2\"/><polygon points=\"108,156 101,153 101,159\" class=\"ah2\"/><rect x=\"116\" y=\"136\" width=\"28\" height=\"40\" rx=\"4\" class=\"pk\"/><rect x=\"144\" y=\"136\" width=\"28\" height=\"40\" rx=\"4\" class=\"tl\"/><line x1=\"124\" y1=\"169\" x2=\"127\" y2=\"153\" class=\"ln\"/><line x1=\"132\" y1=\"169\" x2=\"135\" y2=\"153\" class=\"ln\"/><text x=\"144\" y=\"190\" text-anchor=\"middle\" class=\"s\">½ gris gone, hair left</text><line x1=\"180\" y1=\"156\" x2=\"200\" y2=\"156\" class=\"ar2\"/><polygon points=\"204,156 197,153 197,159\" class=\"ah2\"/><rect x=\"212\" y=\"136\" width=\"56\" height=\"40\" rx=\"4\" class=\"tl\"/><line x1=\"232\" y1=\"169\" x2=\"235\" y2=\"153\" class=\"ln\"/><line x1=\"242\" y1=\"169\" x2=\"245\" y2=\"153\" class=\"ln\"/><text x=\"240\" y=\"190\" text-anchor=\"middle\" class=\"s\">came back</text><text x=\"280\" y=\"144\" text-anchor=\"start\" class=\"s r b\">R’ Akiva:</text><text x=\"280\" y=\"158\" text-anchor=\"start\" class=\"s r b\">tamei</text><text x=\"280\" y=\"173\" text-anchor=\"start\" class=\"s g b\">Chachamim:</text><text x=\"280\" y=\"187\" text-anchor=\"start\" class=\"s g b\">tahor</text><text x=\"180\" y=\"212\" text-anchor=\"middle\" class=\"s\">R’ Akiva agrees Akavya’s case is tahor. They told him:</text><text x=\"180\" y=\"228\" text-anchor=\"middle\" class=\"s m\">“Your words do not stand either.” Halacha: tahor.</text></svg>",
+   "cap": "Top: a spot with white hair went away, leaving the hair, and came back. Akavya says tamei; the Chachamim say tahor, because the spot itself must turn the hair white. Bottom: Rabbi Akiva's case, a gris with two hairs that lost half a gris and it came back. He said tamei, but the Chachamim rejected this too; the halacha is tahor."
+  }
+ ]
+}

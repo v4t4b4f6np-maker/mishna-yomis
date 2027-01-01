@@ -1,0 +1,244 @@
+{
+ "date": "2026-12-22",
+ "refs": [
+  [
+   "Negaim",
+   10,
+   9
+  ],
+  [
+   "Negaim",
+   10,
+   10
+  ]
+ ],
+ "title": "נגעים פרק י׳, משניות ט׳–י׳",
+ "summary": "Mishna 9: if a person had a nesek the size of a gris and it then spread over his whole head, he is tahor (Bartenura: just as a baheres that covers the whole body is tahor; but one who came in with a bald head from the start is not tahor). Rabbi Yehuda says the head and the beard do not hold each other back, so once the whole head is bald he is tahor even if the beard is not; Rabbi Shimon says they do hold each other back, and proves it by a kal vachomer from the skin of the face and of the body. The head and the beard do not combine to make up a gris, and a nesek spreading from one into the other does not count as spreading; the beard runs from the jaw joint down to the Adam's apple, and Bartenura says a string from ear to ear divides head from beard. Mishna 10: karachas (baldness at the back of the head) and gabachas (baldness at the front) are bald places where hair can never grow again — from eating or smearing neshem, or a wound that scarred. They become tamei over two weeks by two signs, michya (healthy flesh) or spreading, but not by white hair (Bartenura). Karachas runs from the crown back to the first bone of the neck, gabachas from the crown forward to the hairline; they do not combine or spread into each other, though Rabbi Yehuda says they combine if there is no hair between them (the halacha is not like him).",
+ "card": [
+  {
+   "m": "10:9",
+   "he": "נִתַּק כָּל רֹאשׁוֹ · הָרֹאשׁ וְהַזָּקָן",
+   "pts": [
+    "Gris-size nesek spread over the whole head: tahor",
+    "R' Yehuda: head and beard don't hold each other back; R' Shimon: they do",
+    "Head and beard don't combine; spreading from one to the other doesn't count",
+    "Beard: from the jaw joint down to the Adam's apple"
+   ]
+  },
+  {
+   "m": "10:10",
+   "he": "קָרַחַת · גַּבַּחַת",
+   "pts": [
+    "Karachas/gabachas: tamei in 2 weeks, by michya or spreading (not white hair)",
+    "Baldness from neshem (eaten or smeared) or a wound that can't grow hair",
+    "Karachas: crown back to the neck; gabachas: crown forward to the hairline",
+    "Don't combine or spread to each other; R' Yehuda: combine if no hair between"
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "he": "נֶתֶק",
+   "en": "Nesek (scall)",
+   "x": "A nega in the hair of the head or beard, where the hair has fallen out. Unlike karachas, the place of a nesek can grow hair again (Bartenura)."
+  },
+  {
+   "he": "פְּרִיחָה",
+   "en": "Spreading over everything",
+   "x": "When a nega spreads over the whole area it makes him tahor. Bartenura learns this for the head from the pasuk 'he is bald, he is tahor', and for the beard from the word 've'ish'."
+  },
+  {
+   "he": "מְעַכְּבִין זֶה אֶת זֶה",
+   "en": "Holding each other back",
+   "x": "Whether one area must also be covered before the 'spread over everything' makes him tahor. Rabbi Yehuda: the head does not need the beard; Rabbi Shimon: it does."
+  },
+  {
+   "he": "קָרַחַת וְגַבַּחַת",
+   "en": "Karachas and gabachas",
+   "x": "Bald places on the head where hair will never grow again: karachas from the crown backward, gabachas from the crown forward. A nega there is judged like skin, not like a nesek."
+  },
+  {
+   "he": "מִחְיָה",
+   "en": "Michya (quick flesh)",
+   "x": "A patch of healthy-looking flesh inside the nega. In karachas and gabachas it is a sign of tumah, as is spreading; white hair is not a sign there (Bartenura)."
+  }
+ ],
+ "vocab": [
+  {
+   "he": "וְנִתַּק כָּל רֹאשׁוֹ",
+   "en": "and his whole head became a nesek (went bald)"
+  },
+  {
+   "he": "אֵין מְעַכְּבִין זֶה אֶת זֶה",
+   "en": "they do not hold each other back"
+  },
+  {
+   "he": "וְדִין הוּא",
+   "en": "it is logical (a kal vachomer argument)"
+  },
+  {
+   "he": "מַפְסִיק בֵּינֵיהֶם",
+   "en": "separates between them"
+  },
+  {
+   "he": "אֵין מִצְטָרְפִין",
+   "en": "they do not combine (to make up the size)"
+  },
+  {
+   "he": "וְאֵין פּוֹשִׂין מִזֶּה לָזֶה",
+   "en": "and spreading from one to the other does not count"
+  },
+  {
+   "he": "הַפֶּרֶק שֶׁל לֶחִי",
+   "en": "the joint of the jaw"
+  },
+  {
+   "he": "פִּקָּה שֶׁל גַּרְגָּרֶת",
+   "en": "the Adam's apple (knob of the throat)"
+  },
+  {
+   "he": "נֶשֶׁם",
+   "en": "a drug that stops hair from growing"
+  },
+  {
+   "he": "סָךְ",
+   "en": "smeared on"
+  },
+  {
+   "he": "הַקָּדְקֹד הַשּׁוֹפֵעַ",
+   "en": "the crown of the head, sloping down"
+  },
+  {
+   "he": "פִּקָּה שֶׁל צַוָּאר",
+   "en": "the first bone of the neck (Bartenura)"
+  }
+ ],
+ "questions": [
+  {
+   "q": "מִי שֶׁהָיָה בוֹ נֶתֶק כַּגְּרִיס וְנִתַּק כָּל רֹאשׁוֹ – מַה דִּינוֹ?",
+   "a": "טָהוֹר, שֶׁהַפְּרִיחָה מְטַהֶרֶת.",
+   "qEn": "Someone had a nesek the size of a gris and his whole head became bald: what is the ruling?",
+   "aEn": "He is tahor, because spreading over everything makes tahor."
+  },
+  {
+   "q": "נִתַּק כָּל הָרֹאשׁ וְלֹא הַזָּקָן – מַה דִּינוֹ לְרַבִּי יְהוּדָה וּלְרַבִּי שִׁמְעוֹן?",
+   "a": "לְרַבִּי יְהוּדָה טָהוֹר, שֶׁאֵין מְעַכְּבִין; לְרַבִּי שִׁמְעוֹן מְעַכְּבִין זֶה אֶת זֶה.",
+   "qEn": "The whole head became bald but not the beard: what is the ruling according to Rabbi Yehuda and Rabbi Shimon?",
+   "aEn": "Rabbi Yehuda: tahor, they don't hold each other back. Rabbi Shimon: they do hold each other back."
+  },
+  {
+   "q": "מָה הַקַּל וָחֹמֶר שֶׁל רַבִּי שִׁמְעוֹן?",
+   "a": "עוֹר הַפָּנִים וְעוֹר הַבָּשָׂר, שֶׁיֵּשׁ דָּבָר מַפְסִיק בֵּינֵיהֶם, מְעַכְּבִין – הָרֹאשׁ וְהַזָּקָן שֶׁאֵין דָּבָר מַפְסִיק, לֹא כָּל שֶׁכֵּן?",
+   "qEn": "What is Rabbi Shimon's kal vachomer?",
+   "aEn": "The skin of the face and of the body hold each other back though something separates them; the head and beard, with nothing between them, surely do."
+  },
+  {
+   "q": "חֲצִי גְרִיס בָּרֹאשׁ וַחֲצִי גְרִיס בַּזָּקָן – מַה דִּינָם?",
+   "a": "אֵין מִצְטָרְפִין (ברטנורא).",
+   "qEn": "Half a gris on the head and half a gris on the beard: what is the ruling?",
+   "aEn": "They do not combine (Bartenura)."
+  },
+  {
+   "q": "אֵיזוֹ הִיא קָרַחַת?",
+   "a": "אָכַל נֶשֶׁם, סָךְ נֶשֶׁם, אוֹ מַכָּה שֶׁאֵינָהּ רְאוּיָה לְגַדֵּל שֵׂעָר.",
+   "qEn": "What counts as karachas (baldness)?",
+   "aEn": "If he ate neshem, smeared on neshem, or had a wound that can no longer grow hair."
+  },
+  {
+   "q": "בַּמֶּה מִטַּמְּאוֹת הַקָּרַחַת וְהַגַּבַּחַת?",
+   "a": "בִּשְׁנֵי שָׁבוּעוֹת, בְּמִחְיָה וּבְפִסְיוֹן, וְלֹא בְּשֵׂעָר לָבָן (ברטנורא).",
+   "qEn": "How do karachas and gabachas become tamei?",
+   "aEn": "Within two weeks, by michya or by spreading, but not by white hair (Bartenura)."
+  }
+ ],
+ "tf": [
+  {
+   "en": "A gris-size nesek that spreads over the whole head makes him tahor.",
+   "ok": true,
+   "why": "True: 'nitak kol rosho, tahor' (10:9)."
+  },
+  {
+   "en": "Someone who comes in with his whole head bald from the start is tahor.",
+   "ok": false,
+   "why": "Not tahor, like a baheres covering everything from the start (10:9, Bartenura)."
+  },
+  {
+   "en": "Half a gris on the head and half a gris on the beard combine to make a nega.",
+   "ok": false,
+   "why": "Head and beard do not combine (10:9)."
+  },
+  {
+   "en": "Karachas and gabachas can become tamei through white hair.",
+   "ok": false,
+   "why": "Only by michya or spreading, not white hair (10:10, Bartenura)."
+  },
+  {
+   "en": "Gabachas runs from the crown sloping forward to the hairline.",
+   "ok": true,
+   "why": "True (10:10)."
+  },
+  {
+   "en": "Rabbi Yehuda says karachas and gabachas combine if no hair is between them.",
+   "ok": true,
+   "why": "True, but the halacha is not like him (10:10, Bartenura)."
+  }
+ ],
+ "which": [
+  {
+   "en": "Where the beard begins and ends",
+   "m": "10:9"
+  },
+  {
+   "en": "Do the head and beard hold each other back?",
+   "m": "10:9"
+  },
+  {
+   "en": "Baldness from eating or smearing neshem",
+   "m": "10:10"
+  },
+  {
+   "en": "Baldness at the back of the head versus the front",
+   "m": "10:10"
+  }
+ ],
+ "who": [
+  {
+   "en": "The head and the beard do not hold each other back",
+   "who": "Rabbi Yehuda"
+  },
+  {
+   "en": "The head and the beard hold each other back, by kal vachomer from face and body skin",
+   "who": "Rabbi Shimon"
+  },
+  {
+   "en": "Karachas and gabachas combine if there is no hair between them",
+   "who": "Rabbi Yehuda"
+  }
+ ],
+ "pics": [
+  {
+   "m": "10:9",
+   "t": "Head and beard",
+   "svg": "<svg viewBox=\"0 0 360 232\" role=\"img\" aria-label=\"Front view of a head for 10:9. A string from ear to ear divides the head above from the beard below; the beard runs from the jaw joint down to the Adam's apple. Head and beard do not combine and spreading from one to the other does not count.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Where the head ends and the beard begins (10:9)</text><rect x=\"84\" y=\"166\" width=\"32\" height=\"44\" class=\"vs\"/><ellipse cx=\"100\" cy=\"112\" rx=\"55\" ry=\"70\" class=\"cv\"/><path d=\"M45,112 A55,70 0 0 0 155,112 Z\" class=\"st\"/><ellipse cx=\"100\" cy=\"118\" rx=\"28\" ry=\"30\" class=\"vs\"/><ellipse cx=\"44\" cy=\"112\" rx=\"6\" ry=\"12\" class=\"vs\"/><ellipse cx=\"156\" cy=\"112\" rx=\"6\" ry=\"12\" class=\"vs\"/><line x1=\"22\" y1=\"112\" x2=\"178\" y2=\"112\" class=\"ar2\" stroke-dasharray=\"5 3\"/><circle cx=\"100\" cy=\"198\" r=\"3.5\" class=\"rf\"/><text x=\"100\" y=\"66\" text-anchor=\"middle\" class=\"b\">HEAD</text><text x=\"100\" y=\"172\" text-anchor=\"middle\" class=\"b s\">BEARD</text><text x=\"100\" y=\"124\" text-anchor=\"middle\" class=\"s m\">face</text><text x=\"100\" y=\"226\" text-anchor=\"middle\" class=\"s m\">pika: Adam's apple</text><text x=\"196\" y=\"44\" text-anchor=\"start\" class=\"s\">Bartenura: stretch a string</text><text x=\"196\" y=\"58\" text-anchor=\"start\" class=\"s\">from ear to ear.</text><text x=\"196\" y=\"74\" text-anchor=\"start\" class=\"s\">Above the string = head;</text><text x=\"196\" y=\"88\" text-anchor=\"start\" class=\"s\">below it = beard.</text><text x=\"196\" y=\"110\" text-anchor=\"start\" class=\"s\">Beard: from the jaw joint</text><text x=\"196\" y=\"124\" text-anchor=\"start\" class=\"s\">down to the Adam's apple.</text><line x1=\"190\" y1=\"140\" x2=\"356\" y2=\"140\" class=\"dm\"/><text x=\"196\" y=\"160\" text-anchor=\"start\" class=\"s\">½ gris on head + ½ gris on</text><text x=\"196\" y=\"174\" text-anchor=\"start\" class=\"s r\">beard: do not combine</text><text x=\"196\" y=\"196\" text-anchor=\"start\" class=\"s\">Nesek spreading from head</text><text x=\"196\" y=\"210\" text-anchor=\"start\" class=\"s r\">into beard: doesn't count</text></svg>",
+   "cap": "A string from ear to ear divides the head (above) from the beard (below); the beard runs from the jaw joint down to the Adam's apple. The two are separate: half a gris on each does not combine, and a nesek on the head that spreads into the beard is not counted as spreading (Bartenura)."
+  },
+  {
+   "m": "10:9",
+   "t": "Must the beard go bald too?",
+   "svg": "<svg viewBox=\"0 0 360 218\" role=\"img\" aria-label=\"Chart for 10:9: a nesek the size of a gris spread over the whole head, but the beard still has hair. Rabbi Yehuda says he is tahor, since head and beard do not hold each other back. Rabbi Shimon says the beard holds it back, so he is not tahor until the beard too is bald.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Whole head bald, beard still has hair (10:9)</text><ellipse cx=\"70\" cy=\"76\" rx=\"34\" ry=\"44\" class=\"vs\"/><path d=\"M36,76 A34,44 0 0 0 104,76 Z\" class=\"st\"/><ellipse cx=\"70\" cy=\"80\" rx=\"17\" ry=\"19\" class=\"vs\"/><line x1=\"30\" y1=\"76\" x2=\"110\" y2=\"76\" class=\"dm\" stroke-dasharray=\"4 3\"/><text x=\"70\" y=\"138\" text-anchor=\"middle\" class=\"s m\">whole head: nesek</text><text x=\"70\" y=\"152\" text-anchor=\"middle\" class=\"s m\">beard: still hair</text><rect x=\"146\" y=\"28\" width=\"210\" height=\"58\" rx=\"8\" class=\"vs\"/><text x=\"251\" y=\"46\" text-anchor=\"middle\" class=\"s b\">Rabbi Yehuda</text><text x=\"251\" y=\"62\" text-anchor=\"middle\" class=\"s\">Head and beard don't hold each</text><text x=\"251\" y=\"76\" text-anchor=\"middle\" class=\"s g\">other back: tahor</text><rect x=\"146\" y=\"94\" width=\"210\" height=\"58\" rx=\"8\" class=\"vs\"/><text x=\"251\" y=\"112\" text-anchor=\"middle\" class=\"s b\">Rabbi Shimon</text><text x=\"251\" y=\"128\" text-anchor=\"middle\" class=\"s\">They hold each other back: not</text><text x=\"251\" y=\"142\" text-anchor=\"middle\" class=\"s r\">tahor until the beard is bald too</text><line x1=\"4\" y1=\"162\" x2=\"356\" y2=\"162\" class=\"dm\"/><text x=\"180\" y=\"182\" text-anchor=\"middle\" class=\"s\">R' Shimon's proof: face skin and body skin hold each other back</text><text x=\"180\" y=\"198\" text-anchor=\"middle\" class=\"s\">though hair separates them; head and beard touch, so surely they do.</text></svg>",
+   "cap": "A nesek the size of a gris spread over the whole head. Rabbi Yehuda says he is tahor even though the beard still has hair. Rabbi Shimon says the head and beard hold each other back, proving it from the skin of the face and of the body."
+  },
+  {
+   "m": "10:10",
+   "t": "Karachas and gabachas on the head",
+   "svg": "<svg viewBox=\"0 0 360 226\" role=\"img\" aria-label=\"Side view of a head facing right for 10:10. From the crown sloping back to the first bone of the neck is karachas; from the crown sloping forward to the hairline is gabachas. They do not combine or spread into each other.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Karachas (back) and gabachas (front) (10:10)</text><rect x=\"92\" y=\"150\" width=\"38\" height=\"56\" class=\"vs\"/><circle cx=\"120\" cy=\"112\" r=\"62\" class=\"vs\"/><path d=\"M120,112 L120,50 A62,62 0 0 0 72,151 Z\" class=\"dg\"/><path d=\"M120,112 L120,50 A62,62 0 0 1 172,78 Z\" class=\"cv\"/><path d=\"M181,108 L192,122 L181,126\" class=\"ln\"/><ellipse cx=\"116\" cy=\"118\" rx=\"7\" ry=\"11\" class=\"vs\"/><circle cx=\"120\" cy=\"50\" r=\"3.5\" class=\"rf\"/><text x=\"120\" y=\"40\" text-anchor=\"middle\" class=\"s b\">crown (kodkod)</text><text x=\"4\" y=\"58\" text-anchor=\"start\" class=\"s b\">KARACHAS</text><text x=\"4\" y=\"72\" text-anchor=\"start\" class=\"s\">crown back</text><text x=\"4\" y=\"86\" text-anchor=\"start\" class=\"s\">to the neck</text><circle cx=\"72\" cy=\"151\" r=\"3.5\" class=\"rf\"/><text x=\"4\" y=\"176\" text-anchor=\"start\" class=\"s m\">first neck bone</text><text x=\"232\" y=\"58\" text-anchor=\"start\" class=\"s b\">GABACHAS</text><text x=\"232\" y=\"72\" text-anchor=\"start\" class=\"s\">crown forward</text><text x=\"232\" y=\"86\" text-anchor=\"start\" class=\"s\">to the hairline</text><circle cx=\"172\" cy=\"78\" r=\"3.5\" class=\"rf\"/><line x1=\"228\" y1=\"70\" x2=\"178\" y2=\"74\" class=\"ln\"/><rect x=\"200\" y=\"112\" width=\"156\" height=\"94\" rx=\"8\" class=\"vs\"/><text x=\"278\" y=\"130\" text-anchor=\"middle\" class=\"s r\">Do not combine</text><text x=\"278\" y=\"144\" text-anchor=\"middle\" class=\"s\">Spreading from one to the</text><text x=\"278\" y=\"158\" text-anchor=\"middle\" class=\"s r\">other does not count</text><text x=\"278\" y=\"178\" text-anchor=\"middle\" class=\"s\">R' Yehuda: they combine if</text><text x=\"278\" y=\"192\" text-anchor=\"middle\" class=\"s\">no hair is between them</text><text x=\"180\" y=\"222\" text-anchor=\"middle\" class=\"s m\">Halacha is not like Rabbi Yehuda (Bartenura).</text></svg>",
+   "cap": "From the crown sloping back to the first bone of the neck is karachas; from the crown sloping forward to the hairline is gabachas. They do not combine or spread into each other; Rabbi Yehuda says they combine when no hair is between them, but the halacha is not like him."
+  },
+  {
+   "m": "10:10",
+   "t": "The rules of karachas",
+   "svg": "<svg viewBox=\"0 0 360 212\" role=\"img\" aria-label=\"Chart for 10:10: what makes a karachas (eating neshem, smearing neshem, a wound that cannot grow hair), how it becomes tamei (two weeks, by healthy flesh or spreading, not by white hair), and how it differs from a nesek (hair does not grow back).\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Karachas and gabachas: the rules (10:10)</text><rect x=\"4\" y=\"28\" width=\"172\" height=\"88\" rx=\"8\" class=\"vs\"/><text x=\"90.0\" y=\"46\" text-anchor=\"middle\" class=\"s b\">What makes the baldness?</text><text x=\"90.0\" y=\"60\" text-anchor=\"middle\" class=\"s\">ate neshem (a drug)</text><text x=\"90.0\" y=\"74\" text-anchor=\"middle\" class=\"s\">smeared on neshem</text><text x=\"90.0\" y=\"88\" text-anchor=\"middle\" class=\"s\">a wound that can't</text><text x=\"90.0\" y=\"102\" text-anchor=\"middle\" class=\"s\">grow hair (a scar)</text><rect x=\"184\" y=\"28\" width=\"172\" height=\"88\" rx=\"8\" class=\"vs\"/><text x=\"270.0\" y=\"46\" text-anchor=\"middle\" class=\"s b\">How it becomes tamei</text><text x=\"270.0\" y=\"60\" text-anchor=\"middle\" class=\"s\">up to 2 weeks' quarantine</text><text x=\"270.0\" y=\"74\" text-anchor=\"middle\" class=\"s r\">quick flesh (michya): tamei</text><text x=\"270.0\" y=\"88\" text-anchor=\"middle\" class=\"s r\">spreading: tamei</text><text x=\"270.0\" y=\"102\" text-anchor=\"middle\" class=\"s g\">white hair: no sign</text><rect x=\"4\" y=\"124\" width=\"352\" height=\"62\" rx=\"8\" class=\"vs\"/><text x=\"180.0\" y=\"142\" text-anchor=\"middle\" class=\"s b\">Not like a nesek</text><text x=\"180.0\" y=\"156\" text-anchor=\"middle\" class=\"s\">A nesek can grow hair again;</text><text x=\"180.0\" y=\"170\" text-anchor=\"middle\" class=\"s\">karachas and gabachas never grow hair again (Bartenura).</text><text x=\"180\" y=\"204\" text-anchor=\"middle\" class=\"s m\">Two weeks, like a nega on the skin of the body (Bartenura).</text></svg>",
+   "cap": "Baldness that can never grow hair again — from neshem or a scarred wound — is karachas or gabachas. A nega there becomes tamei within two weeks, by michya or spreading, but not by white hair."
+  }
+ ]
+}

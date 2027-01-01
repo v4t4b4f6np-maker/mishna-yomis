@@ -1,0 +1,247 @@
+{
+ "date": "2026-12-24",
+ "refs": [
+  [
+   "Negaim",
+   11,
+   3
+  ],
+  [
+   "Negaim",
+   11,
+   4
+  ]
+ ],
+ "title": "נגעים פרק י״א, משניות ג׳–ד׳",
+ "summary": "Mishna 3 asks whether colored things can get negaim. Rabbi Meir: colored hides and garments cannot (Bartenura: even if colored by nature), but houses can, whether colored or not. Rabbi Yehuda says hides are like houses, so even colored hides can get negaim, and Rabbi Shimon says things colored by nature can get negaim but things dyed by people cannot. Bartenura rules that colored garments never get negaim, while for hides the halacha is like Rabbi Shimon. Mishna 4: if only the warp or only the woof of a garment is colored, it all depends on what shows — Bartenura: in ordinary garments the woof shows, in pillows and covers the warp. A garment becomes tamei with an intense green or an intense red; if a green nega spread as red, or a red one spread as green, it is tamei. If the nega changed color, whether it spread or not, it is treated as if it had not changed (Bartenura: if it spread it is burned, if not it is shut up a second week); Rabbi Yehuda says it is inspected as a new nega, and the halacha is not like him.",
+ "card": [
+  {
+   "m": "11:3",
+   "he": "עוֹרוֹת וּבְגָדִים צְבוּעִים · הַבָּתִּים",
+   "pts": [
+    "R' Meir: colored hides and garments — no negaim; houses, colored or not — yes",
+    "R' Yehuda: hides are like houses (colored hides can get negaim)",
+    "R' Shimon: colored by nature — yes; dyed by people — no",
+    "Halacha: colored garments never; hides like R' Shimon"
+   ]
+  },
+  {
+   "m": "11:4",
+   "he": "שִׁתְיוֹ צָבוּעַ · יְרַקְרַק · אֲדַמְדַּם",
+   "pts": [
+    "Warp or woof colored: follow what shows",
+    "Tamei with intense green or intense red; green spread red: tamei",
+    "Changed color, spread or not: as if unchanged; R' Yehuda: like new"
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "he": "צְבוּעִים",
+   "en": "Colored",
+   "x": "Garments and hides with color. Bartenura: wool and linen must be white like linen in its natural state, so colored garments cannot get negaim."
+  },
+  {
+   "he": "בִּידֵי שָׁמַיִם / בִּידֵי אָדָם",
+   "en": "By nature / by people",
+   "x": "'By Heaven' means the color it grew with; 'by people' means dyed. Rabbi Shimon splits the law between them."
+  },
+  {
+   "he": "שְׁתִי וָעֵרֶב",
+   "en": "Warp and woof",
+   "x": "The warp is the threads running lengthwise, the woof the threads woven across. Bartenura: in ordinary garments the woof shows; in pillows and covers the warp shows."
+  },
+  {
+   "he": "יְרַקְרַק · אֲדַמְדַּם",
+   "en": "Intense green · intense red",
+   "x": "The colors of a garment nega. Bartenura: deep green like a peacock's wing or palm branches; deep red like fine scarlet."
+  },
+  {
+   "he": "הֶסְגֵּר וּשְׂרֵפָה",
+   "en": "Shutting up and burning",
+   "x": "A garment nega is shut up a week; if it spread, the garment is burned, and if not, it is shut up a second week (Bartenura)."
+  }
+ ],
+ "vocab": [
+  {
+   "he": "הָעוֹרוֹת",
+   "en": "the hides, leather"
+  },
+  {
+   "he": "הַצְּבוּעִים",
+   "en": "the colored, dyed ones"
+  },
+  {
+   "he": "הַבָּתִּים",
+   "en": "the houses"
+  },
+  {
+   "he": "בִּידֵי שָׁמַיִם",
+   "en": "by Heaven (colored naturally)"
+  },
+  {
+   "he": "וּבִידֵי אָדָם",
+   "en": "and by people (dyed by hand)"
+  },
+  {
+   "he": "שֶׁשִּׁתְיוֹ",
+   "en": "whose warp (lengthwise threads)"
+  },
+  {
+   "he": "וְעֶרְבּוֹ",
+   "en": "and its woof (cross threads)"
+  },
+  {
+   "he": "הַכֹּל הוֹלֵךְ אַחַר הַנִּרְאֶה",
+   "en": "everything follows what is seen"
+  },
+  {
+   "he": "בִּירַקְרַק שֶׁבַּיְרֻקִּים",
+   "en": "with the greenest of greens"
+  },
+  {
+   "he": "וּבַאֲדַמְדַּם שֶׁבָּאֲדֻמִּים",
+   "en": "and with the reddest of reds"
+  },
+  {
+   "he": "וּפָשָׂה",
+   "en": "and it spread"
+  },
+  {
+   "he": "נִשְׁתַּנָּה",
+   "en": "it changed (its color)"
+  }
+ ],
+ "questions": [
+  {
+   "q": "לְדִבְרֵי רַבִּי מֵאִיר, עוֹרוֹת וּבְגָדִים צְבוּעִים מִטַּמְּאִין בַּנְּגָעִים?",
+   "a": "לֹא; אֲבָל הַבָּתִּים, בֵּין צְבוּעִים בֵּין שֶׁאֵינָן צְבוּעִים, מִטַּמְּאִין.",
+   "qEn": "According to Rabbi Meir, do colored hides and garments get negaim?",
+   "aEn": "No; but houses, colored or not, do."
+  },
+  {
+   "q": "מָה אוֹמֵר רַבִּי שִׁמְעוֹן?",
+   "a": "הַצְּבוּעִים בִּידֵי שָׁמַיִם מִטַּמְּאִין, וּבִידֵי אָדָם אֵינָן מִטַּמְּאִין.",
+   "qEn": "What does Rabbi Shimon say?",
+   "aEn": "Those colored by nature can become tamei; those dyed by people cannot."
+  },
+  {
+   "q": "מַה הַהֲלָכָה לְפִי הָרַ״ב?",
+   "a": "בְּגָדִים צְבוּעִים אֵינָם מִטַּמְּאִין אֲפִלּוּ בִידֵי שָׁמַיִם; וּבָעוֹרוֹת הֲלָכָה כְּרַבִּי שִׁמְעוֹן.",
+   "qEn": "What is the halacha according to Bartenura?",
+   "aEn": "Colored garments never become tamei, even colored by nature; for hides the halacha is like Rabbi Shimon."
+  },
+  {
+   "q": "בֶּגֶד שֶׁשִּׁתְיוֹ צָבוּעַ וְעֶרְבּוֹ לָבָן – אַחַר מָה הוֹלְכִים?",
+   "a": "אַחַר הַנִּרְאֶה; בִּסְתָם בְּגָדִים הָעֵרֶב נִרְאֶה, וּבְכָרִים וּכְסָתוֹת הַשְּׁתִי (ברטנורא).",
+   "qEn": "A garment with colored warp and white woof: what do we follow?",
+   "aEn": "What shows; in ordinary garments the woof shows, in pillows and covers the warp (Bartenura)."
+  },
+  {
+   "q": "הָיָה יְרַקְרַק וּפָשָׂה אֲדַמְדַּם – מַה דִּינוֹ?",
+   "a": "טָמֵא.",
+   "qEn": "It was intense green and spread as intense red: what is the ruling?",
+   "aEn": "Tamei."
+  },
+  {
+   "q": "נִשְׁתַּנָּה וְלֹא פָשָׂה – מַה דִּינוֹ, וּמָה אוֹמֵר רַבִּי יְהוּדָה?",
+   "a": "כְּאִלּוּ לֹא נִשְׁתַּנָּה, וּמַסְגִּירוֹ שָׁבוּעַ שֵׁנִי (ברטנורא); רַבִּי יְהוּדָה: יֵרָאֶה בַתְּחִלָּה.",
+   "qEn": "It changed color and did not spread: what is the ruling, and what does Rabbi Yehuda say?",
+   "aEn": "As if it had not changed, so it is shut up a second week (Bartenura); Rabbi Yehuda: it is inspected as new."
+  }
+ ],
+ "tf": [
+  {
+   "en": "Rabbi Meir holds that colored houses cannot get negaim.",
+   "ok": false,
+   "why": "False: houses, colored or not, can get negaim (11:3)."
+  },
+  {
+   "en": "Rabbi Yehuda says hides are like houses.",
+   "ok": true,
+   "why": "True: so even colored hides can get negaim (11:3)."
+  },
+  {
+   "en": "Rabbi Shimon says things dyed by people can get negaim but naturally colored things cannot.",
+   "ok": false,
+   "why": "False: it is the reverse — naturally colored can, dyed cannot (11:3)."
+  },
+  {
+   "en": "When only the warp or only the woof is colored, everything follows what is visible.",
+   "ok": true,
+   "why": "True: 'all follows what is seen' (11:4)."
+  },
+  {
+   "en": "A green nega that spread as red is tahor, since the spreading is a different color.",
+   "ok": false,
+   "why": "False: it is tamei (11:4)."
+  },
+  {
+   "en": "If a nega changed color, it is treated as if it had not changed.",
+   "ok": true,
+   "why": "True, whether it spread or not; Rabbi Yehuda disagrees (11:4)."
+  }
+ ],
+ "which": [
+  {
+   "en": "Houses can get negaim whether they are colored or not.",
+   "m": "11:3"
+  },
+  {
+   "en": "Things colored by nature become tamei; things dyed by people do not.",
+   "m": "11:3"
+  },
+  {
+   "en": "Colored warp, white woof: follow what shows.",
+   "m": "11:4"
+  },
+  {
+   "en": "Garments become tamei with the greenest green or the reddest red.",
+   "m": "11:4"
+  }
+ ],
+ "who": [
+  {
+   "en": "Colored hides and garments cannot get negaim; houses can, colored or not.",
+   "who": "Rabbi Meir"
+  },
+  {
+   "en": "Hides are like houses.",
+   "who": "Rabbi Yehuda"
+  },
+  {
+   "en": "Things colored by nature can get negaim; things dyed by people cannot.",
+   "who": "Rabbi Shimon"
+  },
+  {
+   "en": "A nega that changed color is inspected as if it first appeared.",
+   "who": "Rabbi Yehuda"
+  }
+ ],
+ "pics": [
+  {
+   "m": "11:3",
+   "t": "Three opinions on colored things",
+   "svg": "<svg viewBox=\"0 0 360 200\" role=\"img\" aria-label=\"Chart for 11:3: the opinions of Rabbi Meir, Rabbi Yehuda and Rabbi Shimon about colored hides, garments and houses.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Colored things and negaim (11:3)</text><rect x=\"4\" y=\"28\" width=\"112\" height=\"140\" rx=\"8\" class=\"vs\"/><text x=\"60.0\" y=\"46\" text-anchor=\"middle\" class=\"s b\">Rabbi Meir</text><text x=\"60.0\" y=\"66\" text-anchor=\"middle\" class=\"s\">Colored hides</text><text x=\"60.0\" y=\"80\" text-anchor=\"middle\" class=\"s\"> and garments:</text><text x=\"60.0\" y=\"94\" text-anchor=\"middle\" class=\"s b g\">no negaim</text><text x=\"60.0\" y=\"108\" text-anchor=\"middle\" class=\"s\">Houses, colored</text><text x=\"60.0\" y=\"122\" text-anchor=\"middle\" class=\"s\">or not:</text><text x=\"60.0\" y=\"136\" text-anchor=\"middle\" class=\"s b r\">can get negaim</text><rect x=\"124\" y=\"28\" width=\"112\" height=\"140\" rx=\"8\" class=\"vs\"/><text x=\"180.0\" y=\"46\" text-anchor=\"middle\" class=\"s b\">Rabbi Yehuda</text><text x=\"180.0\" y=\"66\" text-anchor=\"middle\" class=\"s\">Hides are</text><text x=\"180.0\" y=\"80\" text-anchor=\"middle\" class=\"s\">like houses:</text><text x=\"180.0\" y=\"94\" text-anchor=\"middle\" class=\"s\">even colored</text><text x=\"180.0\" y=\"108\" text-anchor=\"middle\" class=\"s\">hides</text><text x=\"180.0\" y=\"122\" text-anchor=\"middle\" class=\"s b r\">can get negaim</text><rect x=\"244\" y=\"28\" width=\"112\" height=\"140\" rx=\"8\" class=\"vs\"/><text x=\"300.0\" y=\"46\" text-anchor=\"middle\" class=\"s b\">Rabbi Shimon</text><text x=\"300.0\" y=\"66\" text-anchor=\"middle\" class=\"s\">Colored by nature</text><text x=\"300.0\" y=\"80\" text-anchor=\"middle\" class=\"s m\">(by Heaven):</text><text x=\"300.0\" y=\"94\" text-anchor=\"middle\" class=\"s b r\">can get negaim</text><text x=\"300.0\" y=\"108\" text-anchor=\"middle\" class=\"s\">Dyed by people:</text><text x=\"300.0\" y=\"122\" text-anchor=\"middle\" class=\"s b g\">no negaim</text><text x=\"180\" y=\"190\" text-anchor=\"middle\" class=\"s m\">Bartenura: Rabbi Meir means even colored by nature.</text></svg>",
+   "cap": "Rabbi Meir: colored hides and garments cannot get negaim, but houses can, colored or not. Rabbi Yehuda: hides are like houses. Rabbi Shimon: colored by nature, yes; dyed by people, no."
+  },
+  {
+   "m": "11:3",
+   "t": "The halacha, as Bartenura rules",
+   "svg": "<svg viewBox=\"0 0 360 190\" role=\"img\" aria-label=\"Chart of the halacha for 11:3 by Bartenura: colored garments never get negaim; hides colored by nature can; hides dyed by people cannot.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">The halacha (Bartenura on 11:3)</text><rect x=\"4\" y=\"28\" width=\"112\" height=\"120\" rx=\"8\" class=\"vs\"/><text x=\"60.0\" y=\"46\" text-anchor=\"middle\" class=\"s b\">Colored garment</text><text x=\"60.0\" y=\"66\" text-anchor=\"middle\" class=\"s\">natural color</text><text x=\"60.0\" y=\"80\" text-anchor=\"middle\" class=\"s\">or dyed:</text><text x=\"60.0\" y=\"94\" text-anchor=\"middle\" class=\"s b g\">no negaim</text><text x=\"60.0\" y=\"108\" text-anchor=\"middle\" class=\"s m\">wool and linen</text><text x=\"60.0\" y=\"122\" text-anchor=\"middle\" class=\"s m\">must be white</text><rect x=\"124\" y=\"28\" width=\"112\" height=\"120\" rx=\"8\" class=\"vs\"/><text x=\"180.0\" y=\"46\" text-anchor=\"middle\" class=\"s b\">Hide colored</text><text x=\"180.0\" y=\"66\" text-anchor=\"middle\" class=\"s\">by nature</text><text x=\"180.0\" y=\"80\" text-anchor=\"middle\" class=\"s m\">(by Heaven):</text><text x=\"180.0\" y=\"94\" text-anchor=\"middle\" class=\"s b r\">can get negaim</text><rect x=\"244\" y=\"28\" width=\"112\" height=\"120\" rx=\"8\" class=\"vs\"/><text x=\"300.0\" y=\"46\" text-anchor=\"middle\" class=\"s b\">Hide dyed</text><text x=\"300.0\" y=\"66\" text-anchor=\"middle\" class=\"s\">by people:</text><text x=\"300.0\" y=\"80\" text-anchor=\"middle\" class=\"s b g\">no negaim</text><text x=\"180\" y=\"168\" text-anchor=\"middle\" class=\"s m\">For hides the halacha is like Rabbi Shimon.</text></svg>",
+   "cap": "Bartenura: colored garments never get negaim, even if colored by nature, since wool and linen must be white. Hides follow Rabbi Shimon: naturally colored hides can get negaim, dyed hides cannot."
+  },
+  {
+   "m": "11:4",
+   "t": "Warp colored, woof white",
+   "svg": "<svg viewBox=\"0 0 360 230\" role=\"img\" aria-label=\"Two panels for 11:4: cloth with colored warp (up and down threads) and white woof (across threads). In an ordinary garment the woof shows, so it is judged white and can get negaim; in pillows and covers the warp shows, so it is judged colored and cannot.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Colored warp, white woof (11:4)</text><rect x=\"40\" y=\"40\" width=\"8\" height=\"100\" class=\"dg\"/><rect x=\"58\" y=\"40\" width=\"8\" height=\"100\" class=\"dg\"/><rect x=\"76\" y=\"40\" width=\"8\" height=\"100\" class=\"dg\"/><rect x=\"94\" y=\"40\" width=\"8\" height=\"100\" class=\"dg\"/><rect x=\"112\" y=\"40\" width=\"8\" height=\"100\" class=\"dg\"/><rect x=\"130\" y=\"40\" width=\"8\" height=\"100\" class=\"dg\"/><rect x=\"30\" y=\"48\" width=\"120\" height=\"8\" class=\"vs\"/><rect x=\"30\" y=\"66\" width=\"120\" height=\"8\" class=\"vs\"/><rect x=\"30\" y=\"84\" width=\"120\" height=\"8\" class=\"vs\"/><rect x=\"30\" y=\"102\" width=\"120\" height=\"8\" class=\"vs\"/><rect x=\"30\" y=\"120\" width=\"120\" height=\"8\" class=\"vs\"/><rect x=\"210\" y=\"48\" width=\"120\" height=\"8\" class=\"vs\"/><rect x=\"210\" y=\"66\" width=\"120\" height=\"8\" class=\"vs\"/><rect x=\"210\" y=\"84\" width=\"120\" height=\"8\" class=\"vs\"/><rect x=\"210\" y=\"102\" width=\"120\" height=\"8\" class=\"vs\"/><rect x=\"210\" y=\"120\" width=\"120\" height=\"8\" class=\"vs\"/><rect x=\"220\" y=\"40\" width=\"8\" height=\"100\" class=\"dg\"/><rect x=\"238\" y=\"40\" width=\"8\" height=\"100\" class=\"dg\"/><rect x=\"256\" y=\"40\" width=\"8\" height=\"100\" class=\"dg\"/><rect x=\"274\" y=\"40\" width=\"8\" height=\"100\" class=\"dg\"/><rect x=\"292\" y=\"40\" width=\"8\" height=\"100\" class=\"dg\"/><rect x=\"310\" y=\"40\" width=\"8\" height=\"100\" class=\"dg\"/><line x1=\"180\" y1=\"32\" x2=\"180\" y2=\"196\" class=\"dm\"/><text x=\"90\" y=\"160\" text-anchor=\"middle\" class=\"s b\">Ordinary garment</text><text x=\"90\" y=\"176\" text-anchor=\"middle\" class=\"s\">woof shows: white</text><text x=\"90\" y=\"192\" text-anchor=\"middle\" class=\"s b r\">can get negaim</text><text x=\"270\" y=\"160\" text-anchor=\"middle\" class=\"s b\">Pillow or cover</text><text x=\"270\" y=\"176\" text-anchor=\"middle\" class=\"s\">warp shows: colored</text><text x=\"270\" y=\"192\" text-anchor=\"middle\" class=\"s b g\">no negaim</text><text x=\"180\" y=\"218\" text-anchor=\"middle\" class=\"s m\">Amber = colored warp (up-down); white = woof (across).</text></svg>",
+   "cap": "A colored garment cannot get negaim, so when only one set of threads is colored we follow what shows. Bartenura: in ordinary garments the woof shows; in pillows and covers the warp shows."
+  },
+  {
+   "m": "11:4",
+   "t": "When the nega changes color",
+   "svg": "<svg viewBox=\"0 0 360 214\" role=\"img\" aria-label=\"Chart for 11:4: a garment nega that was intense green; after a week red spread beside it: tamei. It changed to red and spread: as if it did not change, it is burned. It changed and did not spread: as if it did not change, shut up a second week. Rabbi Yehuda says it is inspected as a new nega.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Green and red on a garment (11:4)</text><text x=\"96\" y=\"38\" class=\"s m\">start</text><text x=\"172\" y=\"38\" class=\"s m\">after a week</text><text x=\"4\" y=\"62\" class=\"s b\">Spread</text><rect x=\"96\" y=\"48\" width=\"40\" height=\"22\" class=\"vs\"/><text x=\"116\" y=\"63\" text-anchor=\"middle\" class=\"s\">green</text><line x1=\"142\" y1=\"59\" x2=\"160\" y2=\"59\" class=\"ar2\"/><polygon points=\"166,59 159,56 159,62\" class=\"ah2\"/><text x=\"172\" y=\"63\" class=\"s\">red spread beside it</text><text x=\"356\" y=\"63\" text-anchor=\"end\" class=\"s b r\">tamei</text><text x=\"4\" y=\"98\" class=\"s b\">Changed +</text><rect x=\"96\" y=\"84\" width=\"40\" height=\"22\" class=\"vs\"/><text x=\"116\" y=\"99\" text-anchor=\"middle\" class=\"s\">green</text><line x1=\"142\" y1=\"95\" x2=\"160\" y2=\"95\" class=\"ar2\"/><polygon points=\"166,95 159,92 159,98\" class=\"ah2\"/><text x=\"172\" y=\"99\" class=\"s\">turned red, spread</text><text x=\"356\" y=\"99\" text-anchor=\"end\" class=\"s b r\">burned</text><text x=\"4\" y=\"134\" class=\"s b\">Changed</text><rect x=\"96\" y=\"120\" width=\"40\" height=\"22\" class=\"vs\"/><text x=\"116\" y=\"135\" text-anchor=\"middle\" class=\"s\">green</text><line x1=\"142\" y1=\"131\" x2=\"160\" y2=\"131\" class=\"ar2\"/><polygon points=\"166,131 159,128 159,134\" class=\"ah2\"/><text x=\"172\" y=\"135\" class=\"s\">turned red, no spread</text><text x=\"356\" y=\"135\" text-anchor=\"end\" class=\"s b m\">2nd week</text><text x=\"180\" y=\"166\" text-anchor=\"middle\" class=\"s\">Change of color = as if it did not change (Bartenura).</text><text x=\"180\" y=\"184\" text-anchor=\"middle\" class=\"s\">Rabbi Yehuda: inspect it as a new nega.</text><text x=\"180\" y=\"202\" text-anchor=\"middle\" class=\"s m\">Halacha is not like Rabbi Yehuda (Bartenura).</text></svg>",
+   "cap": "Green that spread as red (or red as green) is tamei. A nega that changed color is treated as if it had not changed: if it spread the garment is burned, if not it is shut up a second week (Bartenura). Rabbi Yehuda: it is inspected as a new nega."
+  }
+ ]
+}

@@ -1,0 +1,238 @@
+{
+ "date": "2026-11-18",
+ "refs": [
+  [
+   "Negaim",
+   1,
+   2
+  ],
+  [
+   "Negaim",
+   1,
+   3
+  ]
+ ],
+ "title": "נגעים פרק א׳, משניות ב׳–ג׳",
+ "summary": "Mishna 2 describes 'pasuch' — a nega whose white is mixed with some red. Rabbi Yishmael says the reddish mix in the snow-white shade (baheres) looks like wine mixed into snow, mostly white with a little red, while in the lime-white shade it looks like blood mixed into milk, with more red. Rabbi Akiva says that in both it looks like wine mixed with water, only that in the snow-white shade it is bright and in the lime-white shade it is duller; the halacha follows Rabbi Akiva. Mishna 3 teaches that these white shades combine with each other for all the kohen's rulings: to shut the person up (isolate him) for another week when the nega stays the same at the end of the first week, to declare him tahor when it stays the same at the end of the second week, and to declare him definitely tamei (muchlat). He becomes muchlat if white hair or healthy flesh appears — at the start, at the end of either week, or even after he was declared tahor — or if the nega spreads at the end of either week or after he was declared tahor. If his skin turns completely white after he was declared tahor, he is muchlat; but if it turns completely white while he is shut up or after he was declared tamei, he is set free and tahor.",
+ "card": [
+  {
+   "m": "1:2",
+   "he": "פָּתוּךְ",
+   "pts": [
+    "Pasuch: white of a nega mixed with some red",
+    "R' Yishmael: snow — wine in snow; lime — blood in milk",
+    "R' Akiva: both like wine in water; snow bright, lime duller",
+    "Halacha like Rabbi Akiva"
+   ]
+  },
+  {
+   "m": "1:3",
+   "he": "לְהַסְגִּיר · לִפְטֹר · לְהַחְלִיט",
+   "pts": [
+    "Shades combine to shut up, set free, or make muchlat",
+    "Stays same: week 1 shut up again; week 2 declared tahor",
+    "White hair, healthy flesh or spreading: muchlat, even after tahor",
+    "All white: after tahor → tamei; after tamei or shut up → tahor"
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "he": "פָּתוּךְ",
+   "en": "Pasuch (mixed shade)",
+   "x": "A nega whose white is mixed with some red. Bartenura brings from Toras Kohanim that a reddish-white nega is also tamei, and this applies to se'es and its secondary shade too."
+  },
+  {
+   "he": "הֶסְגֵּר",
+   "en": "Hesger (being shut up)",
+   "x": "The kohen isolates the person for seven days to see whether the nega changes. If it stays the same at the end of the first week, he is shut up for a second week."
+  },
+  {
+   "he": "הֶחְלֵט",
+   "en": "Hechlet (definitely tamei)",
+   "x": "The kohen declares the person a confirmed metzora, because of a clear sign: white hair, healthy flesh inside the nega, or spreading."
+  },
+  {
+   "he": "פְּטוּר",
+   "en": "Petur (set free)",
+   "x": "The kohen declares the person tahor, as when the nega stayed the same size and shade through the end of the second week."
+  },
+  {
+   "he": "מִצְטָרְפִין",
+   "en": "Combining shades",
+   "x": "Different shades can join to make up a nega. Bartenura: a secondary shade joins only with its own main shade and two secondaries do not join; the Rambam says all four join."
+  }
+ ],
+ "vocab": [
+  {
+   "he": "הַפָּתוּךְ",
+   "en": "the mixed (white with some red)"
+  },
+  {
+   "he": "כְּיַיִן הַמָּזוּג בְּשֶׁלֶג",
+   "en": "like wine mixed into snow"
+  },
+  {
+   "he": "כְּדָם הַמָּזוּג בְּחָלָב",
+   "en": "like blood mixed into milk"
+  },
+  {
+   "he": "אֲדַמְדַּם",
+   "en": "reddish"
+  },
+  {
+   "he": "עַזָּה",
+   "en": "bright, strong"
+  },
+  {
+   "he": "דֵּהָה",
+   "en": "duller, faded"
+  },
+  {
+   "he": "מִצְטָרְפִין",
+   "en": "combine, join together"
+  },
+  {
+   "he": "לְהַסְגִּיר",
+   "en": "to shut up (isolate for a week)"
+  },
+  {
+   "he": "לִפְטֹר",
+   "en": "to set free (declare tahor)"
+  },
+  {
+   "he": "לְהַחְלִיט",
+   "en": "to declare definitely tamei"
+  },
+  {
+   "he": "מִחְיָה",
+   "en": "healthy (living) flesh inside the nega"
+  },
+  {
+   "he": "פִשְׂיוֹן",
+   "en": "spreading of the nega"
+  },
+  {
+   "he": "הַהוֹפֵךְ כֻּלּוֹ לָבָן",
+   "en": "one whose skin turns all white"
+  }
+ ],
+ "questions": [
+  {
+   "q": "לְפִי רַבִּי יִשְׁמָעֵאל, לְמָה דּוֹמֶה הַפָּתוּךְ שֶׁבַּשֶּׁלֶג, וּלְמָה הַפָּתוּךְ שֶׁבַּסִּיד?",
+   "a": "שֶׁבַּשֶּׁלֶג – כְּיַיִן הַמָּזוּג בְּשֶׁלֶג; שֶׁבַּסִּיד – כְּדָם הַמָּזוּג בְּחָלָב.",
+   "qEn": "According to Rabbi Yishmael, what does the mixed shade look like in the snow-white, and in the lime-white?",
+   "aEn": "In snow-white: like wine mixed into snow; in lime-white: like blood mixed into milk."
+  },
+  {
+   "q": "מָה אוֹמֵר רַבִּי עֲקִיבָא, וּכְמִי הֲלָכָה?",
+   "a": "אֲדַמְדַּם שֶׁבָּזֶה וְשֶׁבָּזֶה כְּיַיִן הַמָּזוּג בְּמַיִם, שֶׁל שֶׁלֶג עַזָּה וְשֶׁל סִיד דֵּהָה; וַהֲלָכָה כְּרַבִּי עֲקִיבָא.",
+   "qEn": "What does Rabbi Akiva say, and whom does the halacha follow?",
+   "aEn": "The reddish in both is like wine mixed with water — bright in snow-white, duller in lime-white. The halacha follows Rabbi Akiva."
+  },
+  {
+   "q": "מָה עוֹשִׂים לְנֶגַע שֶׁעָמַד בְּסוֹף שָׁבוּעַ רִאשׁוֹן, וּמָה בְּסוֹף שָׁבוּעַ שֵׁנִי?",
+   "a": "בְּסוֹף שָׁבוּעַ רִאשׁוֹן מַסְגִּירִין אוֹתוֹ שֵׁנִית; בְּסוֹף שָׁבוּעַ שֵׁנִי פּוֹטְרִין אוֹתוֹ.",
+   "qEn": "What is done with a nega that stayed the same at the end of the first week, and at the end of the second week?",
+   "aEn": "After the first week he is shut up again; after the second week he is declared tahor."
+  },
+  {
+   "q": "מָתַי מַחְלִיטִין מִשּׁוּם שֵׂעָר לָבָן אוֹ מִחְיָה?",
+   "a": "בַּתְּחִלָּה, בְּסוֹף שָׁבוּעַ רִאשׁוֹן, בְּסוֹף שָׁבוּעַ שֵׁנִי, וּלְאַחַר הַפְּטוּר.",
+   "qEn": "When does white hair or healthy flesh make him muchlat?",
+   "aEn": "At the start, at the end of the first week, at the end of the second week, and after he was declared tahor."
+  },
+  {
+   "q": "לָמָּה פִשְׂיוֹן אֵינוֹ מַחְלִיט בַּתְּחִלָּה?",
+   "a": "שֶׁפִּשְׂיוֹן אֵינוֹ מְטַמֵּא עַד שֶׁהִסְגִּירוֹ (ברטנורא).",
+   "qEn": "Why does spreading not make him muchlat at the start?",
+   "aEn": "Spreading only makes tamei after he was shut up (Bartenura)."
+  },
+  {
+   "q": "הַהוֹפֵךְ כֻּלּוֹ לָבָן – מָה דִּינוֹ?",
+   "a": "מִתּוֹךְ הַפְּטוּר – מַחְלִיטִין אוֹתוֹ; מִתּוֹךְ הֶחְלֵט אוֹ הֶסְגֵּר – פּוֹטְרִין אוֹתוֹ.",
+   "qEn": "What is the law of one whose skin turns all white?",
+   "aEn": "After being declared tahor, he becomes muchlat; after being declared tamei or while shut up, he is set free."
+  }
+ ],
+ "tf": [
+  {
+   "en": "Rabbi Yishmael says the mixed shade in lime-white is like blood mixed into milk.",
+   "ok": true,
+   "why": "True (1:2)."
+  },
+  {
+   "en": "Rabbi Akiva says the red in the snow-white shade is duller than in the lime-white.",
+   "ok": false,
+   "why": "It is bright in snow-white and duller in lime-white (1:2)."
+  },
+  {
+   "en": "The halacha follows Rabbi Yishmael.",
+   "ok": false,
+   "why": "The halacha follows Rabbi Akiva (Bartenura on 1:2)."
+  },
+  {
+   "en": "A nega that stays the same at the end of the second week is declared tahor.",
+   "ok": true,
+   "why": "True — 'lifter es ha'omed besof shavua sheni' (1:3)."
+  },
+  {
+   "en": "Spreading makes a person muchlat even at the very first viewing.",
+   "ok": false,
+   "why": "Spreading counts only at the end of week one, week two, or after petur (1:3)."
+  },
+  {
+   "en": "Skin that turns all white while he is shut up makes him tahor.",
+   "ok": true,
+   "why": "True — he is set free (1:3)."
+  }
+ ],
+ "which": [
+  {
+   "en": "Wine mixed into snow",
+   "m": "1:2"
+  },
+  {
+   "en": "Bright in snow-white, duller in lime-white",
+   "m": "1:2"
+  },
+  {
+   "en": "Shut up again at the end of the first week",
+   "m": "1:3"
+  },
+  {
+   "en": "Turning all white after being declared tahor",
+   "m": "1:3"
+  }
+ ],
+ "who": [
+  {
+   "en": "The mixed shade in snow-white is like wine in snow; in lime-white like blood in milk",
+   "who": "Rabbi Yishmael"
+  },
+  {
+   "en": "The reddish in both is like wine mixed with water; bright in snow-white, duller in lime",
+   "who": "Rabbi Akiva"
+  }
+ ],
+ "pics": [
+  {
+   "m": "1:2",
+   "t": "The mixed shade: two opinions",
+   "svg": "<svg viewBox=\"0 0 360 192\" role=\"img\" aria-label=\"Chart: how Rabbi Yishmael and Rabbi Akiva describe the reddish mixture in the snow-white and lime-white shades\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Pasuch: white mixed with some red</text><text x=\"150\" y=\"40\" text-anchor=\"middle\" class=\"b s\">Rabbi Yishmael</text><text x=\"285\" y=\"40\" text-anchor=\"middle\" class=\"b s\">Rabbi Akiva</text><line x1=\"0\" y1=\"48\" x2=\"360\" y2=\"48\" class=\"dm\"/><text x=\"6\" y=\"68\" text-anchor=\"start\" class=\"b s\">Snow-white</text><text x=\"6\" y=\"82\" text-anchor=\"start\" class=\"m s\">(baheres)</text><rect x=\"88\" y=\"56\" width=\"124\" height=\"40\" rx=\"6\" class=\"vs\"/><text x=\"150\" y=\"72\" text-anchor=\"middle\" class=\"s\">wine mixed into snow</text><text x=\"150\" y=\"87\" text-anchor=\"middle\" class=\"m s\">mostly white, little red</text><rect x=\"222\" y=\"56\" width=\"134\" height=\"40\" rx=\"6\" class=\"vs\"/><text x=\"289\" y=\"72\" text-anchor=\"middle\" class=\"s\">wine mixed with water</text><text x=\"289\" y=\"87\" text-anchor=\"middle\" class=\"m s\">the red is bright</text><text x=\"6\" y=\"120\" text-anchor=\"start\" class=\"b s\">Lime-white</text><text x=\"6\" y=\"134\" text-anchor=\"start\" class=\"m s\">(its secondary)</text><rect x=\"88\" y=\"108\" width=\"124\" height=\"40\" rx=\"6\" class=\"vs\"/><text x=\"150\" y=\"124\" text-anchor=\"middle\" class=\"s\">blood mixed into milk</text><text x=\"150\" y=\"139\" text-anchor=\"middle\" class=\"m s\">more red in it</text><rect x=\"222\" y=\"108\" width=\"134\" height=\"40\" rx=\"6\" class=\"vs\"/><text x=\"289\" y=\"124\" text-anchor=\"middle\" class=\"s\">wine mixed with water</text><text x=\"289\" y=\"139\" text-anchor=\"middle\" class=\"m s\">the red is duller</text><line x1=\"0\" y1=\"160\" x2=\"360\" y2=\"160\" class=\"dm\"/><text x=\"180\" y=\"180\" text-anchor=\"middle\" class=\"g s\">Halacha like Rabbi Akiva (Bartenura)</text></svg>",
+   "cap": "A pasuch nega is white with some red mixed in. Rabbi Yishmael compares the two white shades to different mixtures; Rabbi Akiva says both look like wine mixed with water, brighter in the snow-white and duller in the lime-white. The halacha follows Rabbi Akiva."
+  },
+  {
+   "m": "1:3",
+   "t": "The kohen's three rulings over time",
+   "svg": "<svg viewBox=\"0 0 360 226\" role=\"img\" aria-label=\"Chart: for a nega that stays the same, has white hair or healthy flesh, or spreads, what the kohen does at first, at the end of week one, at the end of week two, and after declaring it tahor\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">What the kohen does, and when</text><text x=\"115\" y=\"36\" text-anchor=\"middle\" class=\"b s\">At first</text><text x=\"175\" y=\"36\" text-anchor=\"middle\" class=\"b s\">End of</text><text x=\"175\" y=\"49\" text-anchor=\"middle\" class=\"b s\">week 1</text><text x=\"235\" y=\"36\" text-anchor=\"middle\" class=\"b s\">End of</text><text x=\"235\" y=\"49\" text-anchor=\"middle\" class=\"b s\">week 2</text><text x=\"310\" y=\"36\" text-anchor=\"middle\" class=\"b s\">After declared</text><text x=\"310\" y=\"49\" text-anchor=\"middle\" class=\"b s\">tahor</text><line x1=\"0\" y1=\"56\" x2=\"360\" y2=\"56\" class=\"dm\"/><text x=\"6\" y=\"80\" text-anchor=\"start\" class=\"b s\">Stays the</text><text x=\"6\" y=\"94\" text-anchor=\"start\" class=\"b s\">same</text><text x=\"115\" y=\"80\" text-anchor=\"middle\" class=\"m s\">shut up</text><text x=\"115\" y=\"94\" text-anchor=\"middle\" class=\"m s\">7 days</text><text x=\"175\" y=\"80\" text-anchor=\"middle\" class=\"m s\">shut up</text><text x=\"175\" y=\"94\" text-anchor=\"middle\" class=\"m s\">again</text><text x=\"235\" y=\"80\" text-anchor=\"middle\" class=\"g s\">declare</text><text x=\"235\" y=\"94\" text-anchor=\"middle\" class=\"g s\">tahor</text><text x=\"310\" y=\"80\" text-anchor=\"middle\" class=\"m s\">—</text><line x1=\"0\" y1=\"106\" x2=\"360\" y2=\"106\" class=\"dm\"/><text x=\"6\" y=\"126\" text-anchor=\"start\" class=\"b s\">White hair or</text><text x=\"6\" y=\"140\" text-anchor=\"start\" class=\"b s\">healthy flesh</text><text x=\"115\" y=\"126\" text-anchor=\"middle\" class=\"r s\">tamei</text><text x=\"115\" y=\"140\" text-anchor=\"middle\" class=\"r s\">(muchlat)</text><text x=\"175\" y=\"126\" text-anchor=\"middle\" class=\"r s\">tamei</text><text x=\"175\" y=\"140\" text-anchor=\"middle\" class=\"r s\">(muchlat)</text><text x=\"235\" y=\"126\" text-anchor=\"middle\" class=\"r s\">tamei</text><text x=\"235\" y=\"140\" text-anchor=\"middle\" class=\"r s\">(muchlat)</text><text x=\"310\" y=\"126\" text-anchor=\"middle\" class=\"r s\">tamei</text><text x=\"310\" y=\"140\" text-anchor=\"middle\" class=\"r s\">(muchlat)</text><line x1=\"0\" y1=\"152\" x2=\"360\" y2=\"152\" class=\"dm\"/><text x=\"6\" y=\"172\" text-anchor=\"start\" class=\"b s\">Spreading</text><text x=\"115\" y=\"172\" text-anchor=\"middle\" class=\"m s\">not a sign</text><text x=\"115\" y=\"186\" text-anchor=\"middle\" class=\"m s\">yet</text><text x=\"175\" y=\"172\" text-anchor=\"middle\" class=\"r s\">tamei</text><text x=\"175\" y=\"186\" text-anchor=\"middle\" class=\"r s\">(muchlat)</text><text x=\"235\" y=\"172\" text-anchor=\"middle\" class=\"r s\">tamei</text><text x=\"235\" y=\"186\" text-anchor=\"middle\" class=\"r s\">(muchlat)</text><text x=\"310\" y=\"172\" text-anchor=\"middle\" class=\"r s\">tamei</text><text x=\"310\" y=\"186\" text-anchor=\"middle\" class=\"r s\">(muchlat)</text><line x1=\"0\" y1=\"198\" x2=\"360\" y2=\"198\" class=\"dm\"/><line x1=\"85\" y1=\"24\" x2=\"85\" y2=\"198\" class=\"dm\"/><line x1=\"145\" y1=\"24\" x2=\"145\" y2=\"198\" class=\"dm\"/><line x1=\"205\" y1=\"24\" x2=\"205\" y2=\"198\" class=\"dm\"/><line x1=\"265\" y1=\"24\" x2=\"265\" y2=\"198\" class=\"dm\"/><text x=\"180\" y=\"216\" text-anchor=\"middle\" class=\"m s\">Shut up = isolated 7 days to see what happens</text></svg>",
+   "cap": "A nega that stays the same is shut up again after the first week and declared tahor after the second. White hair or healthy flesh makes him muchlat at any time, even after he was declared tahor. Spreading counts only from the end of the first week on (Bartenura)."
+  },
+  {
+   "m": "1:3",
+   "t": "Skin that turns all white",
+   "svg": "<svg viewBox=\"0 0 360 196\" role=\"img\" aria-label=\"Two panels: skin that turns all white after being declared tahor becomes tamei; skin that turns all white while shut up or after being declared tamei becomes tahor\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Skin turns all white</text><text x=\"90\" y=\"40\" text-anchor=\"middle\" class=\"b s\">After declared tahor</text><text x=\"270\" y=\"40\" text-anchor=\"middle\" class=\"b s\">While shut up, or</text><text x=\"270\" y=\"53\" text-anchor=\"middle\" class=\"b s\">after declared tamei</text><circle cx=\"45\" cy=\"70\" r=\"7\" class=\"th\"/><rect x=\"36\" y=\"79\" width=\"18\" height=\"30\" rx=\"4\" class=\"th\"/><text x=\"45\" y=\"128\" text-anchor=\"middle\" class=\"g s\">was tahor</text><line x1=\"66\" y1=\"95\" x2=\"108\" y2=\"95\" class=\"ar2\"/><polygon points=\"114,95 107,92 107,98\" class=\"ah2\"/><circle cx=\"135\" cy=\"70\" r=\"7\" class=\"tl\"/><rect x=\"126\" y=\"79\" width=\"18\" height=\"30\" rx=\"4\" class=\"tl\"/><text x=\"135\" y=\"128\" text-anchor=\"middle\" class=\"r s\">now tamei</text><text x=\"135\" y=\"141\" text-anchor=\"middle\" class=\"r s\">(muchlat)</text><line x1=\"180\" y1=\"30\" x2=\"180\" y2=\"150\" class=\"dm\"/><circle cx=\"225\" cy=\"70\" r=\"7\" class=\"tl\"/><rect x=\"216\" y=\"79\" width=\"18\" height=\"30\" rx=\"4\" class=\"tl\"/><text x=\"225\" y=\"128\" text-anchor=\"middle\" class=\"r s\">was tamei /</text><text x=\"225\" y=\"141\" text-anchor=\"middle\" class=\"r s\">shut up</text><line x1=\"246\" y1=\"95\" x2=\"288\" y2=\"95\" class=\"ar2\"/><polygon points=\"294,95 287,92 287,98\" class=\"ah2\"/><circle cx=\"315\" cy=\"70\" r=\"7\" class=\"th\"/><rect x=\"306\" y=\"79\" width=\"18\" height=\"30\" rx=\"4\" class=\"th\"/><text x=\"315\" y=\"128\" text-anchor=\"middle\" class=\"g s\">now tahor</text><text x=\"315\" y=\"141\" text-anchor=\"middle\" class=\"g s\">(set free)</text><text x=\"180\" y=\"172\" text-anchor=\"middle\" class=\"m s\">Turning all white makes tahor into tamei</text><text x=\"180\" y=\"186\" text-anchor=\"middle\" class=\"m s\">and tamei into tahor (Bartenura)</text></svg>",
+   "cap": "If the skin turns all white after the person was declared tahor, he becomes definitely tamei. If it turns all white while he is shut up or after he was declared tamei, he is set free and tahor, because turning all white makes tahor into tamei and tamei into tahor (Bartenura)."
+  }
+ ]
+}

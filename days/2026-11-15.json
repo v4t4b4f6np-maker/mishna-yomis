@@ -1,0 +1,235 @@
+{
+ "date": "2026-11-15",
+ "refs": [
+  [
+   "Ohalos",
+   18,
+   6
+  ],
+  [
+   "Ohalos",
+   18,
+   7
+  ]
+ ],
+ "title": "אהלות פרק י״ח, משניות ו׳–ז׳",
+ "summary": "Mishna 6 is about walking through a beis haperas — Bartenura explains it is a field where a grave was plowed, so tiny bones the size of a barley grain may be in the soil. If he walks on stones that cannot be moved, or rides on a person or animal that is strong, he stays tahor. But if he walks on stones that shift under him, or rides on a weak person or animal, he is tamei, because the moving stone or the sagging carrier moves a bone and it is as if he moved it himself. Someone traveling in the land of the nations (outside Eretz Yisrael) over mountains and rocks is tamei, even though people are not buried there, because the soil of the nations rolls there; but on the sea and the strand (up to where the sea reaches in a storm) he is tahor. Mishna 7: a field bought in Syria next to Eretz Yisrael is tahor if he can reach it without crossing tamei land, and tamei if not; either way it must give maaser and keep shemitta. Non-Jews' dwellings are tamei, because they may bury miscarriages in them; a dwelling lived in for forty days needs checking, unless a Jewish slave or woman watched over it.",
+ "card": [
+  {
+   "m": "18:6",
+   "he": "אֲבָנִים · אֶרֶץ הָעַמִּים · שׁוּנִית",
+   "pts": [
+    "Beis haperas on fixed stones or a strong carrier: tahor",
+    "On stones that shift or a weak carrier: tamei (moves the bone)",
+    "Land of nations, mountains and rocks: tamei",
+    "Sea and strand (where the stormy sea reaches): tahor"
+   ]
+  },
+  {
+   "m": "18:7",
+   "he": "שָׂדֶה בְסוּרְיָא · מְדוֹרוֹת הַגּוֹיִם",
+   "pts": [
+    "Field in Syria by Eretz Yisrael: tahor if reached in tahara, else tamei",
+    "Either way: maaser and shemitta apply",
+    "Non-Jews' dwellings tamei; 40 days there needs checking",
+    "Watched by a Jewish slave or woman: no check needed"
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "he": "בֵּית הַפְּרָס",
+   "en": "Beis haperas",
+   "x": "A field treated as tamei because of a grave. Here Bartenura says it is a field where a grave was plowed, so small bones may be scattered in it."
+  },
+  {
+   "he": "הֶסֵּט",
+   "en": "Moving (hesset)",
+   "x": "Moving a source of tumah, even without touching it, makes one tamei. Stepping on a loose stone that shifts a barley-size bone counts as moving the bone (Bartenura)."
+  },
+  {
+   "he": "אֶרֶץ הָעַמִּים",
+   "en": "Land of the nations",
+   "x": "Land outside Eretz Yisrael. The Rabbis decreed its soil tamei, and also its air; the sea and strand are free of the soil decree, since no one is buried there (Bartenura)."
+  },
+  {
+   "he": "סוּרְיָא",
+   "en": "Syria",
+   "x": "Aram Naharayim and Aram Tzova, conquered by David. Its soil is tamei like outside the land, but maaser and shemitta apply as in Eretz Yisrael (Bartenura)."
+  },
+  {
+   "he": "מְדוֹרוֹת הַגּוֹיִם",
+   "en": "Non-Jews' dwellings",
+   "x": "Houses of non-Jews in Eretz Yisrael are tamei because they would bury miscarriages in them. After forty days — the time a fetus takes form — the house must be checked."
+  }
+ ],
+ "vocab": [
+  {
+   "he": "הַמְהַלֵּךְ",
+   "en": "one who walks"
+  },
+  {
+   "he": "לַהֲסִיטָן",
+   "en": "to move them (shift them)"
+  },
+  {
+   "he": "שֶׁכֹּחָן יָפֶה",
+   "en": "whose strength is good (strong)"
+  },
+  {
+   "he": "שֶׁכֹּחָן רָע",
+   "en": "whose strength is poor (weak)"
+  },
+  {
+   "he": "בַּסְּלָעִים",
+   "en": "on the rocks / crags"
+  },
+  {
+   "he": "הַשּׁוּנִית",
+   "en": "the strand; the shore land the sea covers"
+  },
+  {
+   "he": "בְזַעְפּוֹ",
+   "en": "in its storm (when it rages)"
+  },
+  {
+   "he": "הַקּוֹנֶה",
+   "en": "one who buys"
+  },
+  {
+   "he": "בְּטָהֳרָה",
+   "en": "in purity (without becoming tamei)"
+  },
+  {
+   "he": "מְדוֹרוֹת",
+   "en": "dwellings"
+  },
+  {
+   "he": "יִשְׁהֶא",
+   "en": "he stays (lives there)"
+  },
+  {
+   "he": "בְּדִיקָה",
+   "en": "checking (for buried remains)"
+  },
+  {
+   "he": "מְשַׁמְּרִים",
+   "en": "watching over (guarding)"
+  }
+ ],
+ "questions": [
+  {
+   "q": "הַמְהַלֵּךְ בְּבֵית הַפְּרָס עַל אֲבָנִים שֶׁהוּא יָכוֹל לַהֲסִיטָן – מַה דִּינוֹ, וְלָמָּה?",
+   "a": "טָמֵא, שֶׁהָאֶבֶן זָזָה וּמְסִיטָה עֶצֶם כַּשְּׂעֹרָה, וַהֲרֵי הוּא כְּמֵסִיט.",
+   "qEn": "One walks in a beis haperas on stones that can be moved. What is his status, and why?",
+   "aEn": "Tamei: the stone shifts and moves a barley-size bone, so it is as if he moved it (Bartenura)."
+  },
+  {
+   "q": "מָה הַדִּין בְּרוֹכֵב עַל אָדָם אוֹ בְּהֵמָה שֶׁכֹּחָן יָפֶה?",
+   "a": "טָהוֹר.",
+   "qEn": "What if he rides on a person or animal that is strong?",
+   "aEn": "He is tahor."
+  },
+  {
+   "q": "הַמְהַלֵּךְ בְּאֶרֶץ הָעַמִּים בֶּהָרִים וּבַסְּלָעִים – לָמָּה טָמֵא, אַף שֶׁאֵין קוֹבְרִין שָׁם?",
+   "a": "מִפְּנֵי עֲפַר אֶרֶץ הָעַמִּים שֶׁמִּתְגַּלְגֵּל שָׁם.",
+   "qEn": "Why is one who walks on mountains and rocks in the land of the nations tamei, though no one is buried there?",
+   "aEn": "Because the soil of the land of the nations rolls there (Bartenura)."
+  },
+  {
+   "q": "אֵיזוֹהִי הַשּׁוּנִית?",
+   "a": "כָּל מָקוֹם שֶׁהַיָּם עוֹלֶה בְזַעְפּוֹ.",
+   "qEn": "What is the 'shunis' (strand)?",
+   "aEn": "Any place the sea reaches when it storms."
+  },
+  {
+   "q": "הַקּוֹנֶה שָׂדֶה בְסוּרְיָא סְמוּכָה לְאֶרֶץ יִשְׂרָאֵל – מָתַי הִיא טְהוֹרָה?",
+   "a": "אִם יָכוֹל לְהִכָּנֵס לָהּ בְּטָהֳרָה, שֶׁאֵין אֶרֶץ הָעַמִּים מַפְסִיק בֵּינָהּ לְאֶרֶץ יִשְׂרָאֵל.",
+   "qEn": "One buys a field in Syria next to Eretz Yisrael. When is it tahor?",
+   "aEn": "If he can enter it in tahara — no land of the nations separates it from Eretz Yisrael."
+  },
+  {
+   "q": "מְדוֹרוֹת הַגּוֹיִם – לָמָּה טְמֵאִין, וְכַמָּה זְמַן יִשְׁהֶא וִיהֵא צָרִיךְ בְּדִיקָה?",
+   "a": "שֶׁקּוֹבְרִין נִפְלֵיהֶן בְּבָתֵּיהֶן; אַרְבָּעִים יוֹם.",
+   "qEn": "Why are non-Jews' dwellings tamei, and how long must one live there for it to need checking?",
+   "aEn": "Because they bury their miscarriages in their houses (Bartenura); forty days."
+  }
+ ],
+ "tf": [
+  {
+   "en": "Walking in a beis haperas on stones that cannot be moved leaves one tahor.",
+   "ok": true,
+   "why": "True — fixed stones do not move a bone (18:6)."
+  },
+  {
+   "en": "Riding on a weak animal through a beis haperas leaves the rider tahor.",
+   "ok": false,
+   "why": "Tamei — a weak carrier counts as if he moved the bone (18:6)."
+  },
+  {
+   "en": "Traveling on the sea in the land of the nations makes one tamei.",
+   "ok": false,
+   "why": "The sea and the strand are tahor (18:6)."
+  },
+  {
+   "en": "A field in Syria that cannot be reached in tahara is exempt from maaser and shemitta.",
+   "ok": false,
+   "why": "It is tamei, but still must give maaser and keep shemitta (18:7)."
+  },
+  {
+   "en": "A non-Jew's dwelling needs checking after forty days, even if no woman lived with him.",
+   "ok": true,
+   "why": "True — 'af al pi she'ein imo isha' (18:7)."
+  },
+  {
+   "en": "If a Jewish slave or woman watched the dwelling, it does not need checking.",
+   "ok": true,
+   "why": "True — they watched that nothing was buried there (18:7)."
+  }
+ ],
+ "which": [
+  {
+   "en": "Riding on a strong or weak person or animal",
+   "m": "18:6"
+  },
+  {
+   "en": "Any place the sea reaches in a storm",
+   "m": "18:6"
+  },
+  {
+   "en": "A field bought in Syria near Eretz Yisrael",
+   "m": "18:7"
+  },
+  {
+   "en": "Forty days before a house needs checking",
+   "m": "18:7"
+  }
+ ],
+ "who": [],
+ "pics": [
+  {
+   "m": "18:6",
+   "t": "Walking on stones in a plowed-grave field",
+   "svg": "<svg viewBox=\"0 0 360 206\" role=\"img\" aria-label=\"Walking in a plowed-grave field: on a stone that cannot be moved he stays tahor; on a stone that shifts, it moves a tiny bone, so he is tamei.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"90\" y=\"18\" text-anchor=\"middle\" class=\"b\">Stone that can't be moved</text><text x=\"270\" y=\"18\" text-anchor=\"middle\" class=\"b\">Stone that can be moved</text><rect x=\"0\" y=\"120\" width=\"170\" height=\"40\" class=\"gr\"/><line x1=\"0\" y1=\"120\" x2=\"170\" y2=\"120\" class=\"ln\"/><rect x=\"190\" y=\"120\" width=\"170\" height=\"40\" class=\"gr\"/><line x1=\"190\" y1=\"120\" x2=\"360\" y2=\"120\" class=\"ln\"/><rect x=\"40\" y=\"102\" width=\"100\" height=\"26\" rx=\"8\" class=\"rk\"/><circle cx=\"90\" cy=\"68\" r=\"6\" class=\"pp hd\"/><line x1=\"90\" y1=\"74\" x2=\"90\" y2=\"90\" class=\"pp\"/><line x1=\"90\" y1=\"90\" x2=\"84\" y2=\"102\" class=\"pp\"/><line x1=\"90\" y1=\"90\" x2=\"96\" y2=\"102\" class=\"pp\"/><line x1=\"82\" y1=\"82\" x2=\"98\" y2=\"82\" class=\"pp\"/><circle cx=\"112\" cy=\"136\" r=\"3.5\" class=\"tm\"/><text x=\"90\" y=\"176\" text-anchor=\"middle\" class=\"g s\">stone stays put: tahor</text><g transform=\"rotate(-10 262 112)\"><rect x=\"236\" y=\"104\" width=\"52\" height=\"16\" rx=\"6\" class=\"rk\"/></g><circle cx=\"262\" cy=\"70\" r=\"6\" class=\"pp hd\"/><line x1=\"262\" y1=\"76\" x2=\"262\" y2=\"92\" class=\"pp\"/><line x1=\"262\" y1=\"92\" x2=\"256\" y2=\"104\" class=\"pp\"/><line x1=\"262\" y1=\"92\" x2=\"268\" y2=\"104\" class=\"pp\"/><line x1=\"254\" y1=\"84\" x2=\"270\" y2=\"84\" class=\"pp\"/><circle cx=\"268\" cy=\"132\" r=\"3.5\" class=\"tm\"/><line x1=\"274\" y1=\"132\" x2=\"312\" y2=\"132\" class=\"ar\" stroke-dasharray=\"4 3\"/><polygon points=\"318,132 311,128.5 311,135.5\" class=\"ah\"/><text x=\"300\" y=\"150\" text-anchor=\"middle\" class=\"r s\">stone shifts the bone</text><text x=\"270\" y=\"176\" text-anchor=\"middle\" class=\"r s\">he moved the bone: tamei</text><text x=\"112\" y=\"154\" text-anchor=\"middle\" class=\"m s\">tiny bone</text><text x=\"180\" y=\"198\" text-anchor=\"middle\" class=\"m s\">Same for riding: a strong person or animal: tahor; a weak one: tamei</text></svg>",
+   "cap": "A stone fixed in the ground does not move, so he stays tahor. A loose stone shifts under him and moves a bone the size of a barley grain, so it is as if he moved the bone: he is tamei. Riding on a strong person or animal is like the fixed stone; on a weak one, like the loose stone (Bartenura)."
+  },
+  {
+   "m": "18:6",
+   "t": "Mountains versus the sea",
+   "svg": "<svg viewBox=\"0 0 360 200\" role=\"img\" aria-label=\"Mountains and rocks in the land of the nations make one tamei; the sea and the strand, up to where the sea reaches in a storm, are tahor.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Traveling outside Eretz Yisrael</text><polygon points=\"10,150 60,60 95,110 125,70 175,150\" class=\"cv\"/><rect x=\"0\" y=\"150\" width=\"360\" height=\"12\" class=\"gr\"/><line x1=\"0\" y1=\"150\" x2=\"200\" y2=\"150\" class=\"ln\"/><circle cx=\"92\" cy=\"76\" r=\"6\" class=\"pl hd\"/><line x1=\"92\" y1=\"82\" x2=\"92\" y2=\"98\" class=\"pl\"/><line x1=\"92\" y1=\"98\" x2=\"86\" y2=\"110\" class=\"pl\"/><line x1=\"92\" y1=\"98\" x2=\"98\" y2=\"110\" class=\"pl\"/><line x1=\"84\" y1=\"90\" x2=\"100\" y2=\"90\" class=\"pl\"/><text x=\"92\" y=\"178\" text-anchor=\"middle\" class=\"r s\">mountains and rocks: tamei</text><text x=\"92\" y=\"192\" text-anchor=\"middle\" class=\"m s\">(nations' soil rolls there)</text><polygon points=\"200,150 300,132 360,132 360,162 200,162\" class=\"st\"/><rect x=\"300\" y=\"132\" width=\"60\" height=\"30\" class=\"wt\"/><line x1=\"230\" y1=\"144\" x2=\"300\" y2=\"132\" class=\"dm\" stroke-dasharray=\"4 3\"/><text x=\"332\" y=\"124\" text-anchor=\"middle\" class=\"s\">sea</text><text x=\"245\" y=\"124\" text-anchor=\"middle\" class=\"s\">strand</text><text x=\"262\" y=\"82\" text-anchor=\"middle\" class=\"m s\">up to where the sea</text><text x=\"262\" y=\"95\" text-anchor=\"middle\" class=\"m s\">reaches in a storm</text><text x=\"280\" y=\"178\" text-anchor=\"middle\" class=\"g s\">sea and strand: tahor</text><text x=\"280\" y=\"192\" text-anchor=\"middle\" class=\"m s\">(no one is buried there)</text></svg>",
+   "cap": "In the land of the nations, mountains and rocks make one tamei, because the nations' soil rolls there. The sea, and the strand up to where the stormy sea reaches, are tahor from the soil's tumah, since no one is buried there (Bartenura)."
+  },
+  {
+   "m": "18:7",
+   "t": "A field in Syria",
+   "svg": "<svg viewBox=\"0 0 360 208\" role=\"img\" aria-label=\"Plan from above: a field in Syria touching Eretz Yisrael is tahor; if a strip of the land of the nations separates them, the field is tamei. Maaser and shemitta apply either way.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Buying a field in Syria, next to Eretz Yisrael</text><rect x=\"10\" y=\"30\" width=\"110\" height=\"44\" class=\"fd\"/><rect x=\"10\" y=\"30\" width=\"110\" height=\"44\" class=\"sz\"/><text x=\"65\" y=\"56\" text-anchor=\"middle\" class=\"s\">Eretz Yisrael</text><rect x=\"120\" y=\"30\" width=\"110\" height=\"44\" class=\"th\"/><text x=\"175\" y=\"50\" text-anchor=\"middle\" class=\"s b\">his field</text><text x=\"175\" y=\"64\" text-anchor=\"middle\" class=\"s\">(Syria)</text><text x=\"345\" y=\"56\" text-anchor=\"end\" class=\"g s b\">tahor</text><text x=\"180\" y=\"92\" text-anchor=\"middle\" class=\"m s\">He can get there without passing tamei land</text><rect x=\"10\" y=\"104\" width=\"110\" height=\"44\" class=\"fd\"/><rect x=\"10\" y=\"104\" width=\"110\" height=\"44\" class=\"sz\"/><text x=\"65\" y=\"130\" text-anchor=\"middle\" class=\"s\">Eretz Yisrael</text><rect x=\"120\" y=\"104\" width=\"50\" height=\"44\" class=\"tl\"/><text x=\"145\" y=\"124\" text-anchor=\"middle\" class=\"r s\">land of</text><text x=\"145\" y=\"138\" text-anchor=\"middle\" class=\"r s\">nations</text><rect x=\"170\" y=\"104\" width=\"110\" height=\"44\" class=\"tl\"/><text x=\"225\" y=\"124\" text-anchor=\"middle\" class=\"s b\">his field</text><text x=\"225\" y=\"138\" text-anchor=\"middle\" class=\"s\">(Syria)</text><text x=\"345\" y=\"130\" text-anchor=\"end\" class=\"r s b\">tamei</text><text x=\"180\" y=\"166\" text-anchor=\"middle\" class=\"m s\">Tamei land (even a tefach) is in the way</text><rect x=\"10\" y=\"176\" width=\"340\" height=\"24\" rx=\"6\" class=\"vs\"/><text x=\"180\" y=\"192\" text-anchor=\"middle\" class=\"s b\">Either way: maaser and shemitta apply</text></svg>",
+   "cap": "If nothing tamei lies between Eretz Yisrael and his field, he can walk there in tahara and the field is tahor. If even a tefach of the land of the nations or a cemetery separates them, the field's soil is tamei (Bartenura). Either way maaser and shemitta apply."
+  },
+  {
+   "m": "18:7",
+   "t": "A non-Jew's dwelling",
+   "svg": "<svg viewBox=\"0 0 360 170\" role=\"img\" aria-label=\"A non-Jew's dwelling lived in for 40 days is tamei and must be checked; if a Jewish slave or woman watched it, no check is needed.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">A non-Jew's dwelling (in Eretz Yisrael)</text><polygon points=\"20,70 70,36 120,70\" class=\"oh\"/><rect x=\"28\" y=\"70\" width=\"84\" height=\"56\" class=\"vs\"/><circle cx=\"70\" cy=\"112\" r=\"6\" class=\"tm\"/><text x=\"70\" y=\"144\" text-anchor=\"middle\" class=\"m s\">may hide a buried</text><text x=\"70\" y=\"158\" text-anchor=\"middle\" class=\"m s\">miscarriage</text><rect x=\"140\" y=\"34\" width=\"210\" height=\"58\" rx=\"6\" class=\"tl\"/><text x=\"245\" y=\"54\" text-anchor=\"middle\" class=\"s b\">Lived in for 40 days:</text><text x=\"245\" y=\"70\" text-anchor=\"middle\" class=\"r s\">tamei — must be checked</text><text x=\"245\" y=\"84\" text-anchor=\"middle\" class=\"s\">(even if no woman lived with him)</text><rect x=\"140\" y=\"102\" width=\"210\" height=\"58\" rx=\"6\" class=\"th\"/><text x=\"245\" y=\"122\" text-anchor=\"middle\" class=\"s b\">Watched by a Jewish slave</text><text x=\"245\" y=\"136\" text-anchor=\"middle\" class=\"s b\">or Jewish woman:</text><text x=\"245\" y=\"151\" text-anchor=\"middle\" class=\"g s\">no check needed</text></svg>",
+   "cap": "Non-Jews' houses are tamei because they would bury miscarriages there. If he lived there forty days, it must be checked, even without a woman living with him. If a Jewish slave or Jewish woman watched the house, it needs no checking."
+  }
+ ]
+}

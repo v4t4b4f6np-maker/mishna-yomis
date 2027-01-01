@@ -1,0 +1,238 @@
+{
+ "date": "2026-12-21",
+ "refs": [
+  [
+   "Negaim",
+   10,
+   7
+  ],
+  [
+   "Negaim",
+   10,
+   8
+  ]
+ ],
+ "title": "נגעים פרק י׳, משניות ז׳–ח׳",
+ "summary": "Mishna 7 continues the case of two nesakim (bald patches of a nega in the hair), this time one inside the other: a nesek in the middle, a ring of hair around it, and another ring of nesek outside the hair. If the ring of hair breaks open in one place, the inner nesek is tamei (the hair beside it is not enclosed inside it), while the outer one stays tahor, since black hairs are enclosed inside it (Bartenura). If it breaks open in two places, he is tahor, because the two nesakim become one with black hairs enclosed inside it; each gap must be the space of two hairs. If the gap in one place is as big as a gris, he is also tahor — unlike yesterday's side-by-side case, here the two become one nesek and the hairs left are enclosed. Mishna 8: a nesek with yellow hair is tamei; if black hair grows in it, he is tahor, and he stays tahor even if the black hair later goes away. Rabbi Shimon ben Yehuda in the name of Rabbi Shimon says any nesek that was tahor even for a moment can never be tamei again; Rabbi Shimon says only the yellow hair that was once made tahor can never make tamei again. Bartenura rules like the first Tanna.",
+ "card": [
+  {
+   "m": "10:7",
+   "he": "זֶה לִפְנִים מִזֶּה · נִפְרַץ",
+   "pts": [
+    "Nesek, ring of hair, outer ring of nesek: one inside the other",
+    "Hair ring breaks in one place: inner tamei, outer tahor (Bartenura)",
+    "Breaks in two places, each two hairs wide: tahor",
+    "One gap as big as a gris: tahor — they become one nesek"
+   ]
+  },
+  {
+   "m": "10:8",
+   "he": "שֵׂעָר צָהֹב · שֵׂעָר שָׁחֹר",
+   "pts": [
+    "Nesek with yellow hair: tamei; then black hair grew: tahor",
+    "Black hair went away again: still tahor",
+    "R' Shimon ben Yehuda: a nesek once tahor is never tamei again",
+    "R' Shimon: yellow hair once tahor never makes tamei again"
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "he": "נֶתֶק",
+   "en": "Nesek (scall)",
+   "x": "A nega in a place of hair, the head or beard, where the hair has fallen out and left a bald patch. Its signs of tumah are thin yellow hair and spreading."
+  },
+  {
+   "he": "שֵׂעָר צָהֹב",
+   "en": "Yellow hair",
+   "x": "Thin yellow hair in a nesek is a sign of tumah. Bartenura: it makes tamei at the start, at the end of the first or second week, or after release."
+  },
+  {
+   "he": "שֵׂעָר שָׁחֹר",
+   "en": "Black hair",
+   "x": "Black hair growing in a nesek is a sign of taharah and makes him tahor (10:8)."
+  },
+  {
+   "he": "שֵׂעָר מְבֻצָּר",
+   "en": "Enclosed hair",
+   "x": "Hair surrounded on all sides by the nesek. Black hairs only save when they are enclosed inside the nesek; that is why the inner nesek in 10:7 is tamei when there is one small gap (Bartenura)."
+  },
+  {
+   "he": "כַּגְּרִיס",
+   "en": "The size of a gris",
+   "x": "The size of a split bean, the smallest size of a nega. In 10:7 a gap this big joins the two nesakim into one (Bartenura)."
+  }
+ ],
+ "vocab": [
+  {
+   "he": "נְתָקִין",
+   "en": "scalls; bald patches of a nega"
+  },
+  {
+   "he": "זֶה לִפְנִים מִזֶּה",
+   "en": "one inside the other"
+  },
+  {
+   "he": "שִׁיטָה שֶׁל שֵׂעָר",
+   "en": "a line (row) of hair"
+  },
+  {
+   "he": "מַפְסֶקֶת בֵּינֵיהֶן",
+   "en": "separates between them"
+  },
+  {
+   "he": "נִפְרַץ",
+   "en": "it broke open; a gap opened"
+  },
+  {
+   "he": "הַפִּרְצָה",
+   "en": "the gap"
+  },
+  {
+   "he": "מְקוֹם שְׁתֵּי שְׂעָרוֹת",
+   "en": "the space of two hairs"
+  },
+  {
+   "he": "כַּגְּרִיס",
+   "en": "the size of a split bean"
+  },
+  {
+   "he": "צָהֹב",
+   "en": "yellow"
+  },
+  {
+   "he": "נוֹלַד לוֹ",
+   "en": "grew in it (lit. was born to it)"
+  },
+  {
+   "he": "שֶׁהָלַךְ לוֹ",
+   "en": "that went away"
+  },
+  {
+   "he": "שָׁעָה אַחַת",
+   "en": "one moment; even a short time"
+  },
+  {
+   "he": "לְעוֹלָם",
+   "en": "ever again; forever"
+  }
+ ],
+ "questions": [
+  {
+   "q": "שְׁנֵי נְתָקִין זֶה לִפְנִים מִזֶּה וְנִפְרַץ מִמָּקוֹם אֶחָד – מַה דִּינָם?",
+   "a": "הַפְּנִימִי טָמֵא, וְהַחִיצוֹן טָהוֹר (ברטנורא).",
+   "qEn": "Two nesakim one inside the other, and the hair broke open in one place: what is the ruling?",
+   "aEn": "The inner one is tamei and the outer one is tahor (Bartenura)."
+  },
+  {
+   "q": "לָמָּה הַפְּנִימִי טָמֵא?",
+   "a": "שֶׁהַשֵּׂעָר הַשָּׁחֹר בְּצִדּוֹ וְאֵינוֹ מְבֻצָּר לְתוֹכוֹ.",
+   "qEn": "Why is the inner one tamei?",
+   "aEn": "The black hair is beside it but not enclosed inside it (Bartenura)."
+  },
+  {
+   "q": "נִפְרַץ מִשְּׁנֵי מְקוֹמוֹת – מַה דִּינוֹ, וְכַמָּה תְּהֵא הַפִּרְצָה?",
+   "a": "טָהוֹר; מְקוֹם שְׁתֵּי שְׂעָרוֹת.",
+   "qEn": "It broke open in two places: what is the ruling, and how big must the gap be?",
+   "aEn": "Tahor; the space of two hairs."
+  },
+  {
+   "q": "נִפְרַץ מִמָּקוֹם אֶחָד כַּגְּרִיס – מַה דִּינוֹ וּמַדּוּעַ?",
+   "a": "טָהוֹר, שֶׁנַּעֲשׂוּ שְׁנֵי הַנְּתָקִים אֶחָד וְהַשְּׂעָרוֹת הַנִּשְׁאָרוֹת מְבֻצָּרוֹת (ברטנורא).",
+   "qEn": "It broke open in one place as big as a gris: what is the ruling and why?",
+   "aEn": "Tahor, because the two nesakim became one and the hairs left are enclosed (Bartenura)."
+  },
+  {
+   "q": "נֶתֶק וּבוֹ שֵׂעָר צָהֹב, וְנוֹלַד לוֹ שֵׂעָר שָׁחֹר וְאַחַר כָּךְ הָלַךְ – מַה דִּינוֹ?",
+   "a": "טָהוֹר.",
+   "qEn": "A nesek with yellow hair; black hair grew and then went away: what is the ruling?",
+   "aEn": "He is tahor."
+  },
+  {
+   "q": "מַה בֵּין רַבִּי שִׁמְעוֹן בֶּן יְהוּדָה מִשּׁוּם רַבִּי שִׁמְעוֹן לְרַבִּי שִׁמְעוֹן?",
+   "a": "לְרַבִּי שִׁמְעוֹן בֶּן יְהוּדָה – כָּל נֶתֶק שֶׁטָּהַר שָׁעָה אַחַת אֵין לוֹ טֻמְאָה לְעוֹלָם; לְרַבִּי שִׁמְעוֹן – רַק שֵׂעָר צָהֹב שֶׁטָּהַר.",
+   "qEn": "What is the difference between Rabbi Shimon ben Yehuda (quoting Rabbi Shimon) and Rabbi Shimon?",
+   "aEn": "R' Shimon ben Yehuda: any nesek that was once tahor can never be tamei again. R' Shimon: only the yellow hair that was made tahor."
+  }
+ ],
+ "tf": [
+  {
+   "en": "In 10:7, if the ring of hair breaks open in one place, both nesakim are tamei.",
+   "ok": false,
+   "why": "Only the inner one is tamei; the outer is tahor (10:7, Bartenura)."
+  },
+  {
+   "en": "If the ring breaks open in two places, he is tahor.",
+   "ok": true,
+   "why": "10:7: 'mishnei mekomos, tahor'."
+  },
+  {
+   "en": "Each gap must be at least the size of a gris.",
+   "ok": false,
+   "why": "The space of two hairs is enough (10:7)."
+  },
+  {
+   "en": "A single gap as big as a gris makes him tahor.",
+   "ok": true,
+   "why": "10:7: the two nesakim become one."
+  },
+  {
+   "en": "If the black hair goes away, the yellow hair makes him tamei again.",
+   "ok": false,
+   "why": "He stays tahor (10:8)."
+  },
+  {
+   "en": "Rabbi Shimon says yellow hair that was once made tahor never makes tamei again.",
+   "ok": true,
+   "why": "10:8, Rabbi Shimon's opinion."
+  }
+ ],
+ "which": [
+  {
+   "en": "A nesek inside a ring of hair inside another nesek",
+   "m": "10:7"
+  },
+  {
+   "en": "A gap the size of a gris in one place: tahor",
+   "m": "10:7"
+  },
+  {
+   "en": "Black hair grew in a nesek that had yellow hair",
+   "m": "10:8"
+  },
+  {
+   "en": "Once tahor, never tamei again",
+   "m": "10:8"
+  }
+ ],
+ "who": [
+  {
+   "en": "Any nesek that was tahor even for a moment can never be tamei again",
+   "who": "Rabbi Shimon ben Yehuda (in the name of Rabbi Shimon)"
+  },
+  {
+   "en": "Any yellow hair that was tahor even for a moment can never make tamei again",
+   "who": "Rabbi Shimon"
+  }
+ ],
+ "pics": [
+  {
+   "m": "10:7",
+   "t": "One nesek inside another",
+   "svg": "<svg viewBox=\"0 0 360 228\" role=\"img\" aria-label=\"View from above of 10:7: a nesek, a ring of hair around it, and a second ring of nesek outside. Left: a small gap in one place, the inner nesek is tamei and the outer is tahor. Middle: gaps in two places, tahor. Right: one gap as wide as a gris, tahor.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Nesek inside nesek, hair between (10:7)</text><circle cx=\"60\" cy=\"98\" r=\"50\" class=\"vs\"/><circle cx=\"60\" cy=\"98\" r=\"36\" class=\"cv\"/><circle cx=\"60\" cy=\"98\" r=\"24\" class=\"vs\"/><g transform=\"translate(60.0,68.0) rotate(0)\"><rect x=\"-3.5\" y=\"-8\" width=\"7\" height=\"16\" class=\"vs\"/></g><text x=\"60\" y=\"102\" text-anchor=\"middle\" class=\"s m\">inner</text><circle cx=\"180\" cy=\"98\" r=\"50\" class=\"vs\"/><circle cx=\"180\" cy=\"98\" r=\"36\" class=\"cv\"/><circle cx=\"180\" cy=\"98\" r=\"24\" class=\"vs\"/><g transform=\"translate(180.0,68.0) rotate(0)\"><rect x=\"-3.5\" y=\"-8\" width=\"7\" height=\"16\" class=\"vs\"/></g><g transform=\"translate(180.0,128.0) rotate(-180)\"><rect x=\"-3.5\" y=\"-8\" width=\"7\" height=\"16\" class=\"vs\"/></g><text x=\"180\" y=\"102\" text-anchor=\"middle\" class=\"s m\">inner</text><circle cx=\"300\" cy=\"98\" r=\"50\" class=\"vs\"/><circle cx=\"300\" cy=\"98\" r=\"36\" class=\"cv\"/><circle cx=\"300\" cy=\"98\" r=\"24\" class=\"vs\"/><g transform=\"translate(300.0,68.0) rotate(0)\"><rect x=\"-11.0\" y=\"-8\" width=\"22\" height=\"16\" class=\"vs\"/></g><text x=\"300\" y=\"102\" text-anchor=\"middle\" class=\"s m\">inner</text><text x=\"60\" y=\"40\" text-anchor=\"middle\" class=\"s m\">gap</text><text x=\"180\" y=\"40\" text-anchor=\"middle\" class=\"s m\">gap</text><text x=\"180\" y=\"166\" text-anchor=\"middle\" class=\"s m\">gap</text><text x=\"300\" y=\"40\" text-anchor=\"middle\" class=\"s m\">gris-wide gap</text><text x=\"60\" y=\"170\" text-anchor=\"middle\" class=\"s b\">Gap in 1 place</text><text x=\"60\" y=\"186\" text-anchor=\"middle\" class=\"s r\">inner: tamei</text><text x=\"60\" y=\"201\" text-anchor=\"middle\" class=\"s g\">outer: tahor</text><text x=\"180\" y=\"186\" text-anchor=\"middle\" class=\"s b\">Gaps in 2 places</text><text x=\"180\" y=\"201\" text-anchor=\"middle\" class=\"s g\">tahor</text><text x=\"300\" y=\"170\" text-anchor=\"middle\" class=\"s b\">1 gap, size of a gris</text><text x=\"300\" y=\"186\" text-anchor=\"middle\" class=\"s g\">tahor</text><text x=\"180\" y=\"222\" text-anchor=\"middle\" class=\"s m\">White = nesek (bald). Gray = hair. Each gap: 2 hairs wide.</text></svg>",
+   "cap": "Seen from above: a nesek in the middle, a ring of hair, and a ring of nesek outside it. A small gap in one place makes the inner nesek tamei, but the outer one is tahor, since black hairs are enclosed in it (Bartenura). Gaps in two places, or one gap as big as a gris, join them into one nesek with the hairs enclosed: tahor."
+  },
+  {
+   "m": "10:8",
+   "t": "Yellow hair, then black hair",
+   "svg": "<svg viewBox=\"0 0 360 170\" role=\"img\" aria-label=\"Timeline for 10:8: a nesek with yellow hair is tamei; black hair grows and he is tahor; the black hair goes away and he is still tahor.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Yellow hair, then black hair (10:8)</text><rect x=\"8\" y=\"32\" width=\"104\" height=\"96\" rx=\"8\" class=\"vs\"/><text x=\"60\" y=\"54\" text-anchor=\"middle\" class=\"s b\">Nesek with</text><text x=\"60\" y=\"70\" text-anchor=\"middle\" class=\"s b\">yellow hair</text><circle cx=\"60\" cy=\"96\" r=\"12\" class=\"cv\"/><text x=\"60\" y=\"122\" text-anchor=\"middle\" class=\"b r\">tamei</text><rect x=\"128\" y=\"32\" width=\"104\" height=\"96\" rx=\"8\" class=\"vs\"/><text x=\"180\" y=\"54\" text-anchor=\"middle\" class=\"s b\">Black hair</text><text x=\"180\" y=\"70\" text-anchor=\"middle\" class=\"s b\">grew in it</text><circle cx=\"180\" cy=\"96\" r=\"12\" class=\"cv\"/><text x=\"180\" y=\"122\" text-anchor=\"middle\" class=\"b g\">tahor</text><rect x=\"248\" y=\"32\" width=\"104\" height=\"96\" rx=\"8\" class=\"vs\"/><text x=\"300\" y=\"54\" text-anchor=\"middle\" class=\"s b\">The black hair</text><text x=\"300\" y=\"70\" text-anchor=\"middle\" class=\"s b\">went away</text><circle cx=\"300\" cy=\"96\" r=\"12\" class=\"cv\"/><text x=\"300\" y=\"122\" text-anchor=\"middle\" class=\"b g\">still tahor</text><line x1=\"114\" y1=\"80\" x2=\"124\" y2=\"80\" class=\"ar2\"/><polygon points=\"128,80 122,77 122,83\" class=\"ah2\"/><line x1=\"234\" y1=\"80\" x2=\"244\" y2=\"80\" class=\"ar2\"/><polygon points=\"248,80 242,77 242,83\" class=\"ah2\"/><line x1=\"56\" y1=\"90\" x2=\"56\" y2=\"102\" class=\"ln\"/><line x1=\"60\" y1=\"90\" x2=\"60\" y2=\"102\" class=\"ln\"/><line x1=\"64\" y1=\"90\" x2=\"64\" y2=\"102\" class=\"ln\"/><line x1=\"176\" y1=\"90\" x2=\"176\" y2=\"102\" class=\"pp\"/><line x1=\"184\" y1=\"90\" x2=\"184\" y2=\"102\" class=\"pp\"/><text x=\"180\" y=\"150\" text-anchor=\"middle\" class=\"s\">Once the yellow hair was made tahor, it does not make him</text><text x=\"180\" y=\"165\" text-anchor=\"middle\" class=\"s\">tamei again, even after the black hair is gone (Bartenura).</text></svg>",
+   "cap": "A nesek with yellow hair is tamei. When black hair grows in it, he becomes tahor, and he stays tahor even if the black hair later goes away."
+  },
+  {
+   "m": "10:8",
+   "t": "The two opinions in Rabbi Shimon's name",
+   "svg": "<svg viewBox=\"0 0 360 196\" role=\"img\" aria-label=\"Chart of the two opinions in 10:8 in the name of Rabbi Shimon: Rabbi Shimon ben Yehuda says any nesek once tahor is never tamei again; Rabbi Shimon says any yellow hair once tahor is never tamei again.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Once tahor, always tahor? (10:8)</text><rect x=\"4\" y=\"28\" width=\"172\" height=\"140\" rx=\"8\" class=\"vs\"/><text x=\"90\" y=\"48\" text-anchor=\"middle\" class=\"s b\">R' Shimon ben Yehuda</text><text x=\"90\" y=\"62\" text-anchor=\"middle\" class=\"s m\">(quoting R' Shimon)</text><text x=\"90\" y=\"84\" text-anchor=\"middle\" class=\"s\">The whole NESEK that</text><text x=\"90\" y=\"100\" text-anchor=\"middle\" class=\"s\">was once tahor can</text><text x=\"90\" y=\"116\" text-anchor=\"middle\" class=\"s\">never be tamei again —</text><text x=\"90\" y=\"132\" text-anchor=\"middle\" class=\"s\">even if it spreads or new</text><text x=\"90\" y=\"148\" text-anchor=\"middle\" class=\"s\">yellow hair grows.</text><rect x=\"184\" y=\"28\" width=\"172\" height=\"140\" rx=\"8\" class=\"vs\"/><text x=\"270\" y=\"48\" text-anchor=\"middle\" class=\"s b\">Rabbi Shimon</text><text x=\"270\" y=\"84\" text-anchor=\"middle\" class=\"s\">Only the YELLOW HAIR</text><text x=\"270\" y=\"100\" text-anchor=\"middle\" class=\"s\">that was once tahor can</text><text x=\"270\" y=\"116\" text-anchor=\"middle\" class=\"s\">never make tamei again.</text><text x=\"270\" y=\"132\" text-anchor=\"middle\" class=\"s\">New yellow hair or</text><text x=\"270\" y=\"148\" text-anchor=\"middle\" class=\"s\">spreading later: tamei.</text><text x=\"180\" y=\"188\" text-anchor=\"middle\" class=\"s m\">Halacha follows the first Tanna (Bartenura).</text></svg>",
+   "cap": "Rabbi Shimon ben Yehuda, quoting Rabbi Shimon, says the whole nesek can never be tamei again once it was tahor. Rabbi Shimon himself says only the old yellow hair loses its power; a new sign later makes it tamei (Bartenura). The halacha follows the first Tanna."
+  }
+ ]
+}

@@ -1,0 +1,240 @@
+{
+ "date": "2026-11-29",
+ "refs": [
+  [
+   "Negaim",
+   4,
+   5
+  ],
+  [
+   "Negaim",
+   4,
+   6
+  ]
+ ],
+ "title": "נגעים פרק ד׳, משניות ה׳–ו׳",
+ "summary": "Mishna 5 is about a thin strip (a 'thread') of nega coming out of a bright spot the size of a gris. If the strip is two hairs wide, it counts as part of the nega for white hair and for spreading: white hair in the strip, or spreading next to it at the end of the week, makes the person tamei (Bartenura). But healthy flesh (michya) in the strip does not count, because michya must be in the middle of the nega, like a fort in the middle of a city. A strip two hairs wide that joins two bright spots also makes them one nega; if it is thinner, they are two separate negaim (Bartenura: each is judged alone, and he brings two korbanos when he becomes tahor). Mishna 6 is about a spot with both healthy flesh and white hair in it: if one sign goes away, the other still makes it tamei. Rabbi Shimon says that when the healthy flesh goes away it is tahor, because the bright spot did not turn the hair white (it was white before the spot reached it, Bartenura); he agrees it is tamei if the place of the white hair was a gris. The halacha is not like Rabbi Shimon (Bartenura).",
+ "card": [
+  {
+   "m": "4:5",
+   "he": "חוּט יוֹצֵא · מְצָרְפָן",
+   "pts": [
+    "Strip 2 hairs wide from a gris spot: counts for white hair and spreading",
+    "Not for michya: it must be in the middle of the nega",
+    "Strip 2 hairs wide joins two spots into one nega",
+    "Thinner strip: two separate negaim"
+   ]
+  },
+  {
+   "m": "4:6",
+   "he": "מִחְיָה · שֵׂעָר לָבָן · הָלְכָה",
+   "pts": [
+    "Spot with michya and white hair: flesh gone, tamei by the white hair",
+    "White hair gone: tamei by the michya",
+    "R' Shimon: flesh gone = tahor; the spot didn't turn the hair",
+    "He agrees: tamei if the hair's place was a gris"
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "he": "גְּרִיס",
+   "en": "Gris (a split bean)",
+   "x": "The smallest size of a nega that can make tamei. Bartenura: it equals nine lentils, and healthy flesh is at least one lentil."
+  },
+  {
+   "he": "חוּט",
+   "en": "A strip (thread)",
+   "x": "A thin strip of nega coming out of the bright spot. If it is two hairs wide it counts as part of the nega for white hair and spreading (4:5)."
+  },
+  {
+   "he": "מִחְיָה",
+   "en": "Michya (healthy flesh)",
+   "x": "A patch of healthy flesh inside the nega. Bartenura: it must be surrounded in the middle of the nega, like a fort in the middle of a city, so it does not count in a strip."
+  },
+  {
+   "he": "צֵרוּף",
+   "en": "Joining two negaim",
+   "x": "Two spots joined by a strip two hairs wide are judged as one nega: if one spreads or grows white hair, both are declared tamei (Bartenura)."
+  },
+  {
+   "he": "הָפְכַתּוּ",
+   "en": "The spot turned the hair",
+   "x": "White hair is a sign only if the nega turned it white. Rabbi Shimon says here the hair was white before the spot (of a gris) reached it, so it does not count (Bartenura)."
+  }
+ ],
+ "vocab": [
+  {
+   "he": "כַּגְּרִיס",
+   "en": "the size of a split bean (gris)"
+  },
+  {
+   "he": "חוּט יוֹצֵא מִמֶּנָּה",
+   "en": "a strip (thread) comes out of it"
+  },
+  {
+   "he": "רֹחַב שְׁתֵּי שְׂעָרוֹת",
+   "en": "the width of two hairs"
+  },
+  {
+   "he": "זוֹקְקָהּ",
+   "en": "makes it subject to (counts it for)"
+  },
+  {
+   "he": "מְצָרְפָן",
+   "en": "joins them together"
+  },
+  {
+   "he": "מִחְיָה כָעֲדָשָׁה",
+   "en": "healthy flesh the size of a lentil"
+  },
+  {
+   "he": "הָלְכָה הַמִּחְיָה",
+   "en": "the healthy flesh went away (the nega covered it)"
+  },
+  {
+   "he": "הָלַךְ שֵׂעָר לָבָן",
+   "en": "the white hair went away (fell out or turned black)"
+  },
+  {
+   "he": "מְטַהֵר",
+   "en": "rules it tahor"
+  },
+  {
+   "he": "שֶׁלֹּא הֲפָכַתּוּ",
+   "en": "since it did not turn it (white)"
+  },
+  {
+   "he": "הִיא וּמִחְיָתָהּ",
+   "en": "it together with its healthy flesh"
+  },
+  {
+   "he": "וּמוֹדֶה",
+   "en": "and he agrees"
+  }
+ ],
+ "questions": [
+  {
+   "q": "בַּהֶרֶת כַּגְּרִיס וְחוּט יוֹצֵא מִמֶּנָּה, רֹחַב שְׁתֵּי שְׂעָרוֹת – לְמָה הַחוּט זוֹקְקָהּ?",
+   "a": "לְשֵׂעָר לָבָן וּלְפִסְיוֹן, אֲבָל לֹא לְמִחְיָה.",
+   "qEn": "A gris-size bright spot with a strip two hairs wide coming out: for which signs does the strip count?",
+   "aEn": "For white hair and spreading, but not for healthy flesh."
+  },
+  {
+   "q": "לָמָּה אֵין מִחְיָה שֶׁבַּחוּט מְטַמְּאָה?",
+   "a": "שֶׁהַמִּחְיָה צְרִיכָה לִהְיוֹת בְּאֶמְצַע הַנֶּגַע כְּמִבְצָר בְּאֶמְצַע הָעִיר (ברטנורא).",
+   "qEn": "Why does healthy flesh in the strip not make tamei?",
+   "aEn": "Healthy flesh must be in the middle of the nega, like a fort in the middle of a city (Bartenura)."
+  },
+  {
+   "q": "שְׁתֵּי בֶהָרוֹת וְחוּט בֵּינֵיהֶן – מָתַי הַחוּט מְצָרְפָן?",
+   "a": "אִם יֵשׁ בּוֹ רֹחַב שְׁתֵּי שְׂעָרוֹת.",
+   "qEn": "Two bright spots with a strip between them: when does the strip join them?",
+   "aEn": "If it is two hairs wide."
+  },
+  {
+   "q": "מָה הַנַּפְקָא מִנָּה אִם הֵן שְׁנֵי נְגָעִים?",
+   "a": "כָּל אַחַת נִדּוֹנֶת לְעַצְמָהּ, וּכְשֶׁמִּטַּהֵר מֵבִיא שְׁנֵי קָרְבָּנוֹת (ברטנורא).",
+   "qEn": "What difference does it make if they are two negaim?",
+   "aEn": "Each is judged alone, and when he becomes tahor he brings two korbanos (Bartenura)."
+  },
+  {
+   "q": "בַּהֶרֶת כַּגְּרִיס וּבָהּ מִחְיָה וְשֵׂעָר לָבָן בְּתוֹךְ הַמִּחְיָה – הָלְכָה הַמִּחְיָה, מָה הַדִּין?",
+   "a": "טְמֵאָה מִפְּנֵי שֵׂעָר לָבָן; רַבִּי שִׁמְעוֹן מְטַהֵר.",
+   "qEn": "A gris-size spot with healthy flesh, and white hair inside the flesh: if the flesh went away, what is the ruling?",
+   "aEn": "Tamei because of the white hair; Rabbi Shimon says tahor."
+  },
+  {
+   "q": "מָה טַעֲמוֹ שֶׁל רַבִּי שִׁמְעוֹן, וּבַמֶּה הוּא מוֹדֶה?",
+   "a": "שֶׁלֹּא הֲפָכַתּוּ בַהֶרֶת כַּגְּרִיס; וּמוֹדֶה שֶׁאִם יֵשׁ בִּמְקוֹם שֵׂעָר לָבָן כַּגְּרִיס – טָמֵא.",
+   "qEn": "What is Rabbi Shimon's reason, and in what does he agree?",
+   "aEn": "A gris-size spot did not turn the hair white; he agrees it is tamei if the place of the white hair was a gris."
+  }
+ ],
+ "tf": [
+  {
+   "en": "Healthy flesh in a strip two hairs wide makes the nega tamei.",
+   "ok": false,
+   "why": "No — the strip counts for white hair and spreading, not for healthy flesh (4:5)."
+  },
+  {
+   "en": "White hair in a strip two hairs wide makes the person tamei.",
+   "ok": true,
+   "why": "True — the strip counts for white hair (4:5, Bartenura)."
+  },
+  {
+   "en": "Any strip, however thin, joins two bright spots into one nega.",
+   "ok": false,
+   "why": "No — only a strip two hairs wide joins them (4:5)."
+  },
+  {
+   "en": "If the white hair falls out but the healthy flesh is still there, the spot is tamei.",
+   "ok": true,
+   "why": "True — tamei because of the healthy flesh (4:6)."
+  },
+  {
+   "en": "Rabbi Shimon says it is tahor when the white hair goes away.",
+   "ok": false,
+   "why": "No — Rabbi Shimon disagrees only when the healthy flesh goes away (4:6, Bartenura)."
+  },
+  {
+   "en": "The halacha is not like Rabbi Shimon.",
+   "ok": true,
+   "why": "True — so says the Bartenura on 4:6."
+  }
+ ],
+ "which": [
+  {
+   "en": "A strip coming out of a spot counts for white hair and spreading",
+   "m": "4:5"
+  },
+  {
+   "en": "Two spots are joined by a strip two hairs wide",
+   "m": "4:5"
+  },
+  {
+   "en": "White hair inside the healthy flesh, and then the flesh goes away",
+   "m": "4:6"
+  },
+  {
+   "en": "A spot that together with its healthy flesh is a gris",
+   "m": "4:6"
+  }
+ ],
+ "who": [
+  {
+   "en": "When the healthy flesh goes away, it is tamei because of the white hair",
+   "who": "the Chachamim"
+  },
+  {
+   "en": "When the healthy flesh goes away it is tahor, since the spot did not turn the hair white",
+   "who": "Rabbi Shimon"
+  }
+ ],
+ "pics": [
+  {
+   "m": "4:5",
+   "t": "A strip coming out of the spot",
+   "svg": "<svg viewBox=\"0 0 360 230\" role=\"img\" aria-label=\"Left: a bright spot the size of a gris with a strip two hairs wide coming out of it; white hair or spreading at the strip counts, healthy flesh in the strip does not. Right: a strip less than two hairs wide; it is not part of the nega.\" xmlns=\"http://www.w3.org/2000/svg\">\n<text x=\"90\" y=\"16\" text-anchor=\"middle\" class=\"b\">Strip 2 hairs wide</text><text x=\"270\" y=\"16\" text-anchor=\"middle\" class=\"b\">Strip thinner</text>\n<rect x=\"4\" y=\"26\" width=\"172\" height=\"120\" rx=\"8\" class=\"vs\"/><rect x=\"184\" y=\"26\" width=\"172\" height=\"120\" rx=\"8\" class=\"vs\"/>\n<ellipse cx=\"60\" cy=\"86\" rx=\"40\" ry=\"30\" class=\"tl\"/><rect x=\"98\" y=\"80\" width=\"62\" height=\"12\" class=\"tl\"/>\n<line x1=\"124\" y1=\"90\" x2=\"127\" y2=\"76\" class=\"ln\"/><line x1=\"130\" y1=\"90\" x2=\"133\" y2=\"76\" class=\"ln\"/>\n<text x=\"130\" y=\"68\" text-anchor=\"middle\" class=\"s\">white hair</text>\n<text x=\"60\" y=\"90\" text-anchor=\"middle\" class=\"s m\">gris</text>\n<ellipse cx=\"240\" cy=\"86\" rx=\"40\" ry=\"30\" class=\"tl\"/><rect x=\"278\" y=\"84\" width=\"62\" height=\"4\" class=\"tl\"/>\n<line x1=\"306\" y1=\"86\" x2=\"309\" y2=\"72\" class=\"ln\"/><line x1=\"312\" y1=\"86\" x2=\"315\" y2=\"72\" class=\"ln\"/>\n<text x=\"310\" y=\"64\" text-anchor=\"middle\" class=\"s\">white hair</text>\n<text x=\"240\" y=\"90\" text-anchor=\"middle\" class=\"s m\">gris</text>\n<text x=\"90\" y=\"164\" text-anchor=\"middle\" class=\"s r b\">White hair in it: tamei</text>\n<text x=\"90\" y=\"179\" text-anchor=\"middle\" class=\"s r b\">Spreading beside it: tamei</text>\n<text x=\"90\" y=\"194\" text-anchor=\"middle\" class=\"s g b\">Healthy flesh in it: no</text>\n<text x=\"270\" y=\"164\" text-anchor=\"middle\" class=\"s g b\">White hair in it: no</text>\n<text x=\"270\" y=\"179\" text-anchor=\"middle\" class=\"s m\">Spreading beside it counts only</text>\n<text x=\"270\" y=\"194\" text-anchor=\"middle\" class=\"s m\">like far spreading (a gris)</text>\n<text x=\"180\" y=\"220\" text-anchor=\"middle\" class=\"s m\">Healthy flesh must be in the middle of the nega, like a fort in a city.</text>\n</svg>",
+   "cap": "A strip two hairs wide counts as part of the nega: white hair in it, or spreading beside it at the end of the week, makes him tamei. Healthy flesh in the strip does not count, since it must be in the middle of the nega. A thinner strip is not part of the nega (Bartenura)."
+  },
+  {
+   "m": "4:5",
+   "t": "Two spots joined by a strip",
+   "svg": "<svg viewBox=\"0 0 360 200\" role=\"img\" aria-label=\"Top: two bright spots joined by a strip two hairs wide count as one nega. Bottom: joined by a thinner strip they are two separate negaim.\" xmlns=\"http://www.w3.org/2000/svg\">\n<text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Two bright spots with a strip between them</text>\n<ellipse cx=\"50\" cy=\"56\" rx=\"30\" ry=\"22\" class=\"tl\"/><rect x=\"78\" y=\"50\" width=\"54\" height=\"12\" class=\"tl\"/><ellipse cx=\"160\" cy=\"56\" rx=\"30\" ry=\"22\" class=\"tl\"/>\n<text x=\"200\" y=\"48\" text-anchor=\"start\" class=\"s b\">2 hairs wide:</text>\n<text x=\"200\" y=\"62\" text-anchor=\"start\" class=\"s r b\">joined: one nega</text>\n<text x=\"200\" y=\"76\" text-anchor=\"start\" class=\"s m\">if one spreads or grows</text>\n<text x=\"200\" y=\"89\" text-anchor=\"start\" class=\"s m\">white hair, both are tamei</text>\n<line x1=\"0\" y1=\"104\" x2=\"360\" y2=\"104\" class=\"dm\"/>\n<ellipse cx=\"50\" cy=\"146\" rx=\"30\" ry=\"22\" class=\"tl\"/><rect x=\"78\" y=\"144\" width=\"54\" height=\"4\" class=\"tl\"/><ellipse cx=\"160\" cy=\"146\" rx=\"30\" ry=\"22\" class=\"tl\"/>\n<text x=\"200\" y=\"134\" text-anchor=\"start\" class=\"s b\">Thinner:</text>\n<text x=\"200\" y=\"148\" text-anchor=\"start\" class=\"s g b\">not joined: two negaim</text>\n<text x=\"200\" y=\"162\" text-anchor=\"start\" class=\"s m\">each judged alone: one can be</text>\n<text x=\"200\" y=\"175\" text-anchor=\"start\" class=\"s m\">tamei, the other still isolated</text>\n<text x=\"180\" y=\"196\" text-anchor=\"middle\" class=\"s m\">Two negaim → two korbanos when he becomes tahor (Bartenura).</text>\n</svg>",
+   "cap": "A strip two hairs wide joins two bright spots into one nega. A thinner strip leaves them two negaim, each judged by itself (Bartenura)."
+  },
+  {
+   "m": "4:6",
+   "t": "Healthy flesh and white hair in one spot",
+   "svg": "<svg viewBox=\"0 0 360 236\" role=\"img\" aria-label=\"Left: a bright spot the size of a gris, with healthy flesh the size of a lentil in it and white hair inside the healthy flesh. Right: a smaller bright spot which together with its healthy flesh is a gris, with the white hair in the bright spot.\" xmlns=\"http://www.w3.org/2000/svg\">\n<text x=\"90\" y=\"16\" text-anchor=\"middle\" class=\"b\">Case 1</text><text x=\"270\" y=\"16\" text-anchor=\"middle\" class=\"b\">Case 2</text>\n<text x=\"90\" y=\"30\" text-anchor=\"middle\" class=\"s m\">hair inside the flesh</text><text x=\"270\" y=\"30\" text-anchor=\"middle\" class=\"s m\">hair inside the spot</text>\n<rect x=\"4\" y=\"38\" width=\"172\" height=\"110\" rx=\"8\" class=\"vs\"/><rect x=\"184\" y=\"38\" width=\"172\" height=\"110\" rx=\"8\" class=\"vs\"/>\n<ellipse cx=\"90\" cy=\"92\" rx=\"56\" ry=\"40\" class=\"tl\"/><circle cx=\"90\" cy=\"92\" r=\"13\" class=\"cv\"/>\n<line x1=\"86\" y1=\"99\" x2=\"88\" y2=\"86\" class=\"ln\"/><line x1=\"93\" y1=\"99\" x2=\"95\" y2=\"86\" class=\"ln\"/>\n<text x=\"90\" y=\"125\" text-anchor=\"middle\" class=\"s\">spot = gris</text>\n<text x=\"146\" y=\"58\" text-anchor=\"middle\" class=\"s\">flesh</text><line x1=\"138\" y1=\"62\" x2=\"103\" y2=\"86\" class=\"dm\"/>\n<ellipse cx=\"270\" cy=\"92\" rx=\"46\" ry=\"33\" class=\"tl\"/><circle cx=\"270\" cy=\"92\" r=\"13\" class=\"cv\"/>\n<line x1=\"240\" y1=\"96\" x2=\"242\" y2=\"83\" class=\"ln\"/><line x1=\"247\" y1=\"96\" x2=\"249\" y2=\"83\" class=\"ln\"/>\n<text x=\"270\" y=\"140\" text-anchor=\"middle\" class=\"s\">spot + flesh = gris</text>\n<text x=\"326\" y=\"58\" text-anchor=\"middle\" class=\"s\">flesh</text><line x1=\"318\" y1=\"62\" x2=\"283\" y2=\"86\" class=\"dm\"/>\n<text x=\"216\" y=\"58\" text-anchor=\"middle\" class=\"s\">hair</text><line x1=\"220\" y1=\"62\" x2=\"240\" y2=\"84\" class=\"dm\"/>\n<text x=\"90\" y=\"168\" text-anchor=\"middle\" class=\"s b\">Flesh disappears:</text>\n<text x=\"90\" y=\"182\" text-anchor=\"middle\" class=\"s r b\">tamei (white hair)</text>\n<text x=\"270\" y=\"168\" text-anchor=\"middle\" class=\"s b\">Flesh disappears:</text>\n<text x=\"270\" y=\"182\" text-anchor=\"middle\" class=\"s r b\">tamei (white hair)</text>\n<text x=\"90\" y=\"198\" text-anchor=\"middle\" class=\"s b\">Hair disappears:</text>\n<text x=\"90\" y=\"212\" text-anchor=\"middle\" class=\"s r b\">tamei (healthy flesh)</text>\n<text x=\"270\" y=\"198\" text-anchor=\"middle\" class=\"s b\">Hair disappears:</text>\n<text x=\"270\" y=\"212\" text-anchor=\"middle\" class=\"s r b\">tamei (healthy flesh)</text>\n<text x=\"180\" y=\"232\" text-anchor=\"middle\" class=\"s m\">Gris = 9 lentils; healthy flesh = 1 lentil (Bartenura).</text>\n</svg>",
+   "cap": "In both cases the spot has two signs of tumah. If one goes away, the other still makes it tamei. In case 1 the hair is inside the healthy flesh; in case 2 it is in the bright spot, which with its healthy flesh is a gris."
+  },
+  {
+   "m": "4:6",
+   "t": "Rabbi Shimon's opinion",
+   "svg": "<svg viewBox=\"0 0 360 214\" role=\"img\" aria-label=\"Chart: when the healthy flesh disappears, the Tanna Kamma says tamei because of the white hair; Rabbi Shimon says tahor, since the bright spot did not turn the hair white. He agrees it is tamei if the place of the white hair was itself a gris.\" xmlns=\"http://www.w3.org/2000/svg\">\n<text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">The healthy flesh disappeared (4:6)</text>\n<rect x=\"0\" y=\"26\" width=\"360\" height=\"26\" class=\"cv\"/>\n<text x=\"6\" y=\"43\" text-anchor=\"start\" class=\"s b\">Opinion</text><text x=\"160\" y=\"43\" text-anchor=\"start\" class=\"s b\">Ruling and reason</text>\n<line x1=\"0\" y1=\"52\" x2=\"360\" y2=\"52\" class=\"dm\"/>\n<text x=\"6\" y=\"72\" text-anchor=\"start\" class=\"s b\">First Tanna</text>\n<text x=\"160\" y=\"72\" text-anchor=\"start\" class=\"s r b\">Tamei</text>\n<text x=\"160\" y=\"86\" text-anchor=\"start\" class=\"s\">because of the white hair</text>\n<line x1=\"0\" y1=\"96\" x2=\"360\" y2=\"96\" class=\"dm\"/>\n<text x=\"6\" y=\"116\" text-anchor=\"start\" class=\"s b\">Rabbi Shimon</text>\n<text x=\"160\" y=\"116\" text-anchor=\"start\" class=\"s g b\">Tahor</text>\n<text x=\"160\" y=\"130\" text-anchor=\"start\" class=\"s\">the spot did not turn the hair</text>\n<text x=\"160\" y=\"143\" text-anchor=\"start\" class=\"s\">white; it was white before</text>\n<line x1=\"0\" y1=\"153\" x2=\"360\" y2=\"153\" class=\"dm\"/>\n<text x=\"6\" y=\"173\" text-anchor=\"start\" class=\"s b\">Rabbi Shimon agrees</text>\n<text x=\"160\" y=\"173\" text-anchor=\"start\" class=\"s r b\">Tamei</text>\n<text x=\"160\" y=\"187\" text-anchor=\"start\" class=\"s\">if the hair's place was a gris</text>\n<line x1=\"0\" y1=\"196\" x2=\"360\" y2=\"196\" class=\"dm\"/><line x1=\"152\" y1=\"26\" x2=\"152\" y2=\"196\" class=\"dm\"/>\n<text x=\"180\" y=\"211\" text-anchor=\"middle\" class=\"s m\">The halacha is not like Rabbi Shimon (Bartenura).</text>\n</svg>",
+   "cap": "Rabbi Shimon argues only when the healthy flesh goes away: the hair was already white before the bright spot (of a gris) reached it, so the spot did not turn it, and it does not count. He agrees it is tamei if the place of the white hair was itself a gris."
+  }
+ ]
+}

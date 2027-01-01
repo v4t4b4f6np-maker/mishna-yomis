@@ -1,0 +1,263 @@
+{
+ "date": "2026-12-30",
+ "refs": [
+  [
+   "Negaim",
+   12,
+   3
+  ],
+  [
+   "Negaim",
+   12,
+   4
+  ]
+ ],
+ "title": "נגעים פרק י״ב, משניות ג׳–ד׳",
+ "summary": "These two mishnayos finish describing which houses can become tamei with negaim. Mishna 3 asks how many stones the house must have. Rabbi Yishmael says four, because he holds a nega the size of two split beans (grisin) counts even on one stone, so one stone in each of the four walls is enough; Rabbi Akiva says eight, because the nega must be spread over two stones, so each wall needs two stones (Bartenura: the halacha follows Rabbi Akiva). Rabbi Elazar son of Rabbi Shimon says the nega must be on two stones in two walls at a corner, two beans long and one bean wide. Mishna 4 gives the minimum wood (enough to put under the lintel; Rabbi Yehuda: enough for a support called a “sandal” behind the lintel) and earth (enough to fill between the stones). Walls of an animal trough and partition walls of gardens and orchards are not tamei with negaim, and neither are houses in Jerusalem or outside Eretz Yisrael.",
+ "tr": [
+  "How many stones must the house have? Rabbi Yishmael says four. Rabbi Akiva says eight. This follows from what each holds about the nega itself. Rabbi Yishmael would say: the nega must be the size of two gris, whether it is on two stones or on one. Rabbi Akiva says: it must cover two gris across two stones. One stone is not enough. Rabbi Elazar son of Rabbi Shimon says: it must be the size of two gris on two stones, on two walls that meet in a corner, two gris long and one gris wide.",
+  "How much wood must the house have? Enough to put under the lintel. Rabbi Yehuda says: enough to make the guard piece that goes behind the lintel. How much earth? Enough to fill the gap between two rows of stones. The walls of an animal's feeding trough and the walls of a partition cannot become tamei with negaim. Houses in Yerushalayim and outside Eretz Yisrael cannot become tamei with negaim."
+ ],
+ "card": [
+  {
+   "m": "12:3",
+   "he": "כַּמָּה אֲבָנִים · שְׁנֵי גְרִיסִין · בַּזָּוִית",
+   "pts": [
+    "A nega on a house must be as big as two gris (split beans). The dispute is how many stones it needs.",
+    "R' Yishmael: four stones, one in each wall, because the nega can be on a single stone.",
+    "R' Akiva: eight stones, two in each wall, because the nega must be on two stones (halacha).",
+    "R' Elazar b'Rabbi Shimon: on two stones in two different walls, where they meet at a corner."
+   ]
+  },
+  {
+   "m": "12:4",
+   "he": "שְׁקוֹף · עָפָר · אֵבוּס · יְרוּשָׁלַיִם",
+   "pts": [
+    "Wood needed in each wall: enough to go under the lintel. R' Yehuda: enough for the board behind it.",
+    "Earth needed: enough to fill the space between one stone and the next.",
+    "Never tamei: walls of a trough or garden partition, houses in Yerushalayim or outside Eretz Yisrael."
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "he": "גְּרִיס",
+   "en": "Split bean (the nega size)",
+   "x": "The smallest nega is the size of a split bean (gris). Bartenura: the Torah repeats “the nega” (וְהִנֵּה הַנֶּגַע), teaching that a house nega must be as big as two beans."
+  },
+  {
+   "he": "אֲבָנִים בַּבַּיִת",
+   "en": "Stones in the house",
+   "x": "A house is tamei only if built of stones. Rabbi Yishmael needs one stone per wall (4); Rabbi Akiva needs two per wall (8), since the nega must sit on two stones."
+  },
+  {
+   "he": "קִיר שֶׁהוּא כְּקִירוֹת",
+   "en": "A wall that is like walls",
+   "x": "Bartenura's reason for Rabbi Elazar son of Rabbi Shimon: the Torah says both “wall” and “walls”, meaning a corner, and each of the two walls needs one bean of nega."
+  },
+  {
+   "he": "שְׁקוֹף",
+   "en": "Lintel",
+   "x": "Bartenura: the place over which the door looks down, the top of a doorway or a window; usually wood is put under it."
+  },
+  {
+   "he": "אֶרֶץ אֲחֻזַּתְכֶם",
+   "en": "The land of your possession",
+   "x": "Bartenura: house negaim are only in “the land of your possession”, so not outside Eretz Yisrael, and not in Jerusalem, which was not divided among the tribes."
+  }
+ ],
+ "vocab": [
+  {
+   "he": "גְרִיסִין",
+   "en": "split beans (a measure of size)"
+  },
+  {
+   "he": "כְּתָלִים",
+   "en": "walls"
+  },
+  {
+   "he": "בַּזָּוִית",
+   "en": "in the corner"
+  },
+  {
+   "he": "אָרְכּוֹ",
+   "en": "its length"
+  },
+  {
+   "he": "וְרָחְבּוֹ",
+   "en": "and its width"
+  },
+  {
+   "he": "הַשְּׁקוֹף",
+   "en": "the lintel (beam over a door or window)"
+  },
+  {
+   "he": "סַנְדָּל",
+   "en": "a “sandal”: a wooden support behind the lintel that protects it"
+  },
+  {
+   "he": "פַּצִּים",
+   "en": "cracks, gaps (between the stones)"
+  },
+  {
+   "he": "הָאֵבוּס",
+   "en": "the animal trough, feeding place"
+  },
+  {
+   "he": "הַמְּחִצָּה",
+   "en": "the partition (fence wall of gardens and orchards)"
+  },
+  {
+   "he": "וְחוּצָה לָאָרֶץ",
+   "en": "and outside Eretz Yisrael"
+  }
+ ],
+ "questions": [
+  {
+   "q": "כַּמָּה אֲבָנִים צְרִיכוֹת לִהְיוֹת בַּבַּיִת לְדַעַת רַבִּי יִשְׁמָעֵאל וּלְדַעַת רַבִּי עֲקִיבָא?",
+   "a": "רַבִּי יִשְׁמָעֵאל: אַרְבַּע. רַבִּי עֲקִיבָא: שְׁמֹנֶה.",
+   "qEn": "How many stones must the house have according to Rabbi Yishmael and according to Rabbi Akiva?",
+   "aEn": "Rabbi Yishmael: four. Rabbi Akiva: eight."
+  },
+  {
+   "q": "מַה טַּעֲמוֹ שֶׁל רַבִּי עֲקִיבָא שֶׁצָּרִיךְ שְׁמֹנֶה?",
+   "a": "הַנֶּגַע צָרִיךְ לְהֵרָאוֹת כִּשְׁנֵי גְרִיסִין עַל שְׁתֵּי אֲבָנִים, וְלָכֵן לְכָל כֹּתֶל שְׁתֵּי אֲבָנִים.",
+   "qEn": "Why does Rabbi Akiva require eight stones?",
+   "aEn": "The nega must appear as two split beans on two stones, so each of the four walls needs two stones."
+  },
+  {
+   "q": "מָה אוֹמֵר רַבִּי אֶלְעָזָר בְּרַבִּי שִׁמְעוֹן?",
+   "a": "שֶׁהַנֶּגַע צָרִיךְ לִהְיוֹת עַל שְׁתֵּי אֲבָנִים בִּשְׁנֵי כְתָלִים בַּזָּוִית, אָרְכּוֹ כִּשְׁנֵי גְרִיסִין וְרָחְבּוֹ כַּגְּרִיס.",
+   "qEn": "What does Rabbi Elazar son of Rabbi Shimon say?",
+   "aEn": "The nega must be on two stones in two walls at a corner, two beans long and one bean wide."
+  },
+  {
+   "q": "כַּמָּה עֵצִים צְרִיכִים לִהְיוֹת בַּבַּיִת?",
+   "a": "כְּדֵי לִתֵּן תַּחַת הַשְּׁקוֹף; רַבִּי יְהוּדָה: כְּדֵי לַעֲשׂוֹת סַנְדָּל לַאֲחוֹרֵי הַשְּׁקוֹף.",
+   "qEn": "How much wood must the house have?",
+   "aEn": "Enough to put under the lintel; Rabbi Yehuda: enough to make a “sandal” behind the lintel."
+  },
+  {
+   "q": "הַאִם קִירוֹת הָאֵבוּס וְקִירוֹת הַמְּחִצָּה מִטַּמְּאִין בַּנְּגָעִים? לָמָּה?",
+   "a": "לֹא, שֶׁנֶּאֱמַר ״בְּקִירֹת הַבַּיִת״ (ברטנורא).",
+   "qEn": "Can the walls of an animal trough or a partition become tamei with negaim? Why?",
+   "aEn": "No, because the Torah says “in the walls of the house” (Bartenura)."
+  },
+  {
+   "q": "לָמָּה בַּיִת בִּירוּשָׁלַיִם אֵינוֹ מִטַּמֵּא בַּנְּגָעִים?",
+   "a": "כִּי כָּתוּב ״אֶרֶץ אֲחֻזַּתְכֶם״, וִירוּשָׁלַיִם לֹא נִתְחַלְּקָה לַשְּׁבָטִים (ברטנורא).",
+   "qEn": "Why can a house in Jerusalem not become tamei with negaim?",
+   "aEn": "The Torah says “the land of your possession”, and Jerusalem was not divided among the tribes (Bartenura)."
+  }
+ ],
+ "tf": [
+  {
+   "en": "Rabbi Yishmael holds a nega of two split beans on one stone can make the house tamei.",
+   "ok": true,
+   "why": "True: “on two stones or on one stone” (12:3)."
+  },
+  {
+   "en": "Rabbi Akiva says a house needs only four stones.",
+   "ok": false,
+   "why": "False: Rabbi Akiva says eight; Rabbi Yishmael says four (12:3)."
+  },
+  {
+   "en": "Rabbi Elazar son of Rabbi Shimon requires the nega to be on two walls at a corner.",
+   "ok": true,
+   "why": "True: on two stones, in two walls, in the corner (12:3)."
+  },
+  {
+   "en": "The walls of a cattle trough can become tamei with negaim.",
+   "ok": false,
+   "why": "False: walls of a trough and of a partition are not tamei (12:4)."
+  },
+  {
+   "en": "A house in Jerusalem can become tamei with negaim, since it is in Eretz Yisrael.",
+   "ok": false,
+   "why": "False: Jerusalem and outside the land are not tamei with negaim (12:4)."
+  },
+  {
+   "en": "The earth needed in the wall is enough to put between the stones.",
+   "ok": true,
+   "why": "True: “enough to put between one gap and the next” (12:4)."
+  }
+ ],
+ "which": [
+  {
+   "en": "Four stones or eight stones?",
+   "m": "12:3"
+  },
+  {
+   "en": "A nega two beans long and one bean wide in a corner",
+   "m": "12:3"
+  },
+  {
+   "en": "Enough wood to put under the lintel",
+   "m": "12:4"
+  },
+  {
+   "en": "Houses outside Eretz Yisrael are not tamei with negaim",
+   "m": "12:4"
+  }
+ ],
+ "who": [
+  {
+   "en": "The house needs four stones",
+   "who": "Rabbi Yishmael"
+  },
+  {
+   "en": "The house needs eight stones",
+   "who": "Rabbi Akiva"
+  },
+  {
+   "en": "The nega must be on two stones in two walls at a corner",
+   "who": "Rabbi Elazar son of Rabbi Shimon"
+  },
+  {
+   "en": "Wood enough to make a “sandal” behind the lintel",
+   "who": "Rabbi Yehuda"
+  }
+ ],
+ "pics": [
+  {
+   "m": "12:3",
+   "t": "Four stones or eight",
+   "svg": "<svg viewBox=\"0 0 360 230\" role=\"img\" aria-label=\"Plan from above of a house. Rabbi Yishmael: at least four stones, one in each wall. Rabbi Akiva: at least eight stones, two in each wall.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">How many stones must the house have? (12:3)</text><g transform=\"translate(10,0)\"><text x=\"80\" y=\"36\" text-anchor=\"middle\" class=\"b\">Rabbi Yishmael</text><rect x=\"30\" y=\"50\" width=\"100\" height=\"100\" class=\"vs\"/><rect x=\"71.0\" y=\"44\" width=\"18\" height=\"12\" class=\"cv\"/><rect x=\"71.0\" y=\"144\" width=\"18\" height=\"12\" class=\"cv\"/><rect x=\"24\" y=\"91.0\" width=\"12\" height=\"18\" class=\"cv\"/><rect x=\"124\" y=\"91.0\" width=\"12\" height=\"18\" class=\"cv\"/><text x=\"80\" y=\"104\" text-anchor=\"middle\" class=\"s m\">house</text><text x=\"80\" y=\"176\" text-anchor=\"middle\" class=\"s b\">4 stones</text><text x=\"80\" y=\"192\" text-anchor=\"middle\" class=\"s m\">one stone in each wall</text></g><g transform=\"translate(190,0)\"><text x=\"80\" y=\"36\" text-anchor=\"middle\" class=\"b\">Rabbi Akiva</text><rect x=\"30\" y=\"50\" width=\"100\" height=\"100\" class=\"vs\"/><rect x=\"51.0\" y=\"44\" width=\"18\" height=\"12\" class=\"cv\"/><rect x=\"51.0\" y=\"144\" width=\"18\" height=\"12\" class=\"cv\"/><rect x=\"24\" y=\"71.0\" width=\"12\" height=\"18\" class=\"cv\"/><rect x=\"124\" y=\"71.0\" width=\"12\" height=\"18\" class=\"cv\"/><rect x=\"91.0\" y=\"44\" width=\"18\" height=\"12\" class=\"cv\"/><rect x=\"91.0\" y=\"144\" width=\"18\" height=\"12\" class=\"cv\"/><rect x=\"24\" y=\"111.0\" width=\"12\" height=\"18\" class=\"cv\"/><rect x=\"124\" y=\"111.0\" width=\"12\" height=\"18\" class=\"cv\"/><text x=\"80\" y=\"104\" text-anchor=\"middle\" class=\"s m\">house</text><text x=\"80\" y=\"176\" text-anchor=\"middle\" class=\"s b\">8 stones</text><text x=\"80\" y=\"192\" text-anchor=\"middle\" class=\"s m\">two stones in each wall</text></g><text x=\"180\" y=\"214\" text-anchor=\"middle\" class=\"s m\">Gray boxes = stones. Halacha like Rabbi Akiva (Bartenura).</text></svg>",
+   "cap": "Rabbi Yishmael needs at least one stone in each wall, four in all, since for him a nega can be on one stone. Rabbi Akiva needs two stones in each wall, eight in all, since the nega must spread over two stones. The halacha follows Rabbi Akiva."
+  },
+  {
+   "m": "12:3",
+   "t": "Where the nega must be",
+   "svg": "<svg viewBox=\"0 0 360 240\" role=\"img\" aria-label=\"Three walls seen from the front. A nega the size of two split beans on one stone: tamei for Rabbi Yishmael, tahor for Rabbi Akiva. The same nega spread over two stones: tamei for both. Rabbi Elazar son of Rabbi Shimon: it must be on two stones in two walls at a corner, one bean on each wall.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Where must the nega appear? (12:3)</text><text x=\"60\" y=\"38\" text-anchor=\"middle\" class=\"s b\">On one stone</text><rect x=\"6\" y=\"50\" width=\"34\" height=\"20\" class=\"cv\"/><rect x=\"42\" y=\"50\" width=\"34\" height=\"20\" class=\"cv\"/><rect x=\"78\" y=\"50\" width=\"34\" height=\"20\" class=\"cv\"/><rect x=\"6\" y=\"72\" width=\"34\" height=\"20\" class=\"cv\"/><rect x=\"42\" y=\"72\" width=\"34\" height=\"20\" class=\"cv\"/><rect x=\"78\" y=\"72\" width=\"34\" height=\"20\" class=\"cv\"/><rect x=\"45\" y=\"55\" width=\"12\" height=\"6\" class=\"tm\"/><rect x=\"57\" y=\"55\" width=\"12\" height=\"6\" class=\"tm\"/><text x=\"60\" y=\"114\" text-anchor=\"middle\" class=\"s\">R. Yishmael:</text><text x=\"60\" y=\"128\" text-anchor=\"middle\" class=\"s r\">tamei</text><text x=\"60\" y=\"146\" text-anchor=\"middle\" class=\"s\">R. Akiva:</text><text x=\"60\" y=\"160\" text-anchor=\"middle\" class=\"s g\">tahor</text><text x=\"180\" y=\"38\" text-anchor=\"middle\" class=\"s b\">On two stones</text><rect x=\"126\" y=\"50\" width=\"34\" height=\"20\" class=\"cv\"/><rect x=\"162\" y=\"50\" width=\"34\" height=\"20\" class=\"cv\"/><rect x=\"198\" y=\"50\" width=\"34\" height=\"20\" class=\"cv\"/><rect x=\"126\" y=\"72\" width=\"34\" height=\"20\" class=\"cv\"/><rect x=\"162\" y=\"72\" width=\"34\" height=\"20\" class=\"cv\"/><rect x=\"198\" y=\"72\" width=\"34\" height=\"20\" class=\"cv\"/><rect x=\"148\" y=\"55\" width=\"12\" height=\"6\" class=\"tm\"/><rect x=\"162\" y=\"55\" width=\"12\" height=\"6\" class=\"tm\"/><text x=\"180\" y=\"114\" text-anchor=\"middle\" class=\"s\">R. Yishmael:</text><text x=\"180\" y=\"128\" text-anchor=\"middle\" class=\"s r\">tamei</text><text x=\"180\" y=\"146\" text-anchor=\"middle\" class=\"s\">R. Akiva:</text><text x=\"180\" y=\"160\" text-anchor=\"middle\" class=\"s r\">tamei</text><text x=\"300\" y=\"38\" text-anchor=\"middle\" class=\"s b\">Corner, two walls</text><polygon points=\"250,58 296,50 296,96 250,104\" class=\"cv\"/><polygon points=\"296,50 346,58 346,104 296,96\" class=\"cv\"/><line x1=\"296\" y1=\"50\" x2=\"296\" y2=\"96\" class=\"ln\"/><polygon points=\"284,66 296,64 296,70 284,72\" class=\"tm\"/><polygon points=\"296,64 308,66 308,72 296,70\" class=\"tm\"/><text x=\"300\" y=\"114\" text-anchor=\"middle\" class=\"s\">R. Elazar son of</text><text x=\"300\" y=\"128\" text-anchor=\"middle\" class=\"s\">R. Shimon: needed</text><text x=\"300\" y=\"146\" text-anchor=\"middle\" class=\"s m\">2 beans long,</text><text x=\"300\" y=\"160\" text-anchor=\"middle\" class=\"s m\">1 bean wide</text><rect x=\"10\" y=\"176\" width=\"340\" height=\"52\" rx=\"6\" class=\"vs\"/><text x=\"180\" y=\"194\" text-anchor=\"middle\" class=\"s\">Pink = the nega, as big as two split beans.</text><text x=\"180\" y=\"210\" text-anchor=\"middle\" class=\"s\">Each pink square = one bean. Bartenura: halacha</text><text x=\"180\" y=\"224\" text-anchor=\"middle\" class=\"s\">like Rabbi Akiva.</text></svg>",
+   "cap": "A nega the size of two split beans on one stone is tamei for Rabbi Yishmael but not for Rabbi Akiva; on two stones it is tamei for both. Rabbi Elazar son of Rabbi Shimon needs it on two walls at a corner, one bean on each wall."
+  },
+  {
+   "m": "12:4",
+   "t": "Wood and earth in the wall",
+   "svg": "<svg viewBox=\"0 0 360 240\" role=\"img\" aria-label=\"Front view of a stone wall with a doorway. Wood: enough to put under the lintel; Rabbi Yehuda: enough for a sandal behind the lintel. Earth: enough to put between the stones.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Wood and earth in the wall (12:4)</text><rect x=\"12\" y=\"62\" width=\"320\" height=\"120\" class=\"dg\"/><rect x=\"13\" y=\"63\" width=\"36\" height=\"20\" class=\"cv\"/><rect x=\"53\" y=\"63\" width=\"36\" height=\"20\" class=\"cv\"/><rect x=\"93\" y=\"63\" width=\"36\" height=\"20\" class=\"cv\"/><rect x=\"133\" y=\"63\" width=\"36\" height=\"20\" class=\"cv\"/><rect x=\"173\" y=\"63\" width=\"36\" height=\"20\" class=\"cv\"/><rect x=\"213\" y=\"63\" width=\"36\" height=\"20\" class=\"cv\"/><rect x=\"253\" y=\"63\" width=\"36\" height=\"20\" class=\"cv\"/><rect x=\"293\" y=\"63\" width=\"36\" height=\"20\" class=\"cv\"/><rect x=\"13\" y=\"87\" width=\"16\" height=\"20\" class=\"cv\"/><rect x=\"33\" y=\"87\" width=\"36\" height=\"20\" class=\"cv\"/><rect x=\"73\" y=\"87\" width=\"36\" height=\"20\" class=\"cv\"/><rect x=\"233\" y=\"87\" width=\"36\" height=\"20\" class=\"cv\"/><rect x=\"273\" y=\"87\" width=\"36\" height=\"20\" class=\"cv\"/><rect x=\"313\" y=\"87\" width=\"18\" height=\"20\" class=\"cv\"/><rect x=\"13\" y=\"111\" width=\"36\" height=\"20\" class=\"cv\"/><rect x=\"53\" y=\"111\" width=\"36\" height=\"20\" class=\"cv\"/><rect x=\"93\" y=\"111\" width=\"36\" height=\"20\" class=\"cv\"/><rect x=\"253\" y=\"111\" width=\"36\" height=\"20\" class=\"cv\"/><rect x=\"293\" y=\"111\" width=\"36\" height=\"20\" class=\"cv\"/><rect x=\"13\" y=\"135\" width=\"16\" height=\"20\" class=\"cv\"/><rect x=\"33\" y=\"135\" width=\"36\" height=\"20\" class=\"cv\"/><rect x=\"73\" y=\"135\" width=\"36\" height=\"20\" class=\"cv\"/><rect x=\"233\" y=\"135\" width=\"36\" height=\"20\" class=\"cv\"/><rect x=\"273\" y=\"135\" width=\"36\" height=\"20\" class=\"cv\"/><rect x=\"313\" y=\"135\" width=\"18\" height=\"20\" class=\"cv\"/><rect x=\"13\" y=\"159\" width=\"36\" height=\"20\" class=\"cv\"/><rect x=\"53\" y=\"159\" width=\"36\" height=\"20\" class=\"cv\"/><rect x=\"93\" y=\"159\" width=\"36\" height=\"20\" class=\"cv\"/><rect x=\"253\" y=\"159\" width=\"36\" height=\"20\" class=\"cv\"/><rect x=\"293\" y=\"159\" width=\"36\" height=\"20\" class=\"cv\"/><rect x=\"134\" y=\"80\" width=\"92\" height=\"8\" class=\"rf\"/><rect x=\"142\" y=\"88\" width=\"76\" height=\"94\" class=\"vs\"/><text x=\"180\" y=\"140\" text-anchor=\"middle\" class=\"s m\">doorway</text><rect x=\"0\" y=\"182\" width=\"360\" height=\"8\" class=\"gr\"/><line x1=\"0\" y1=\"182\" x2=\"360\" y2=\"182\" class=\"ln\"/><text x=\"250\" y=\"40\" class=\"s b\">wood under the lintel</text><line x1=\"248\" y1=\"44\" x2=\"222\" y2=\"78\" class=\"ar2\"/><polygon points=\"222,78 223,70 229,74\" class=\"ah2\"/><text x=\"16\" y=\"40\" class=\"s b\">earth between the stones</text><line x1=\"60\" y1=\"44\" x2=\"51\" y2=\"84\" class=\"ar2\"/><polygon points=\"51,84 48,77 55,78\" class=\"ah2\"/><text x=\"180\" y=\"210\" text-anchor=\"middle\" class=\"s\">Chachamim: wood enough to go under the lintel.</text><text x=\"180\" y=\"226\" text-anchor=\"middle\" class=\"s\">R. Yehuda: enough for a “sandal” behind the lintel.</text></svg>",
+   "cap": "The house must have enough wood to put under the lintel of a door or window (Rabbi Yehuda: enough for a support behind the lintel), and enough earth to fill between the stones."
+  },
+  {
+   "m": "12:4",
+   "t": "Walls and houses that are never tamei",
+   "svg": "<svg viewBox=\"0 0 360 200\" role=\"img\" aria-label=\"Chart of four kinds of walls or houses that cannot become tamei with negaim: walls of an animal trough, partition walls of gardens and orchards, a house in Jerusalem, and a house outside Eretz Yisrael.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Never tamei with negaim (12:4)</text><rect x=\"8\" y=\"28\" width=\"168\" height=\"74\" rx=\"6\" class=\"vs\"/><text x=\"92\" y=\"48\" text-anchor=\"middle\" class=\"s b\">Walls of a trough</text><text x=\"92\" y=\"64\" text-anchor=\"middle\" class=\"s m\">for animals</text><text x=\"92\" y=\"80\" text-anchor=\"middle\" class=\"s g\">tahor</text><text x=\"92\" y=\"94\" text-anchor=\"middle\" class=\"s m\">not “walls of the house”</text><rect x=\"184\" y=\"28\" width=\"168\" height=\"74\" rx=\"6\" class=\"vs\"/><text x=\"268\" y=\"48\" text-anchor=\"middle\" class=\"s b\">Partition walls</text><text x=\"268\" y=\"64\" text-anchor=\"middle\" class=\"s m\">of gardens, orchards</text><text x=\"268\" y=\"80\" text-anchor=\"middle\" class=\"s g\">tahor</text><text x=\"268\" y=\"94\" text-anchor=\"middle\" class=\"s m\">not “walls of the house”</text><rect x=\"8\" y=\"110\" width=\"168\" height=\"74\" rx=\"6\" class=\"vs\"/><text x=\"92\" y=\"130\" text-anchor=\"middle\" class=\"s b\">A house in</text><text x=\"92\" y=\"146\" text-anchor=\"middle\" class=\"s m\">Jerusalem</text><text x=\"92\" y=\"162\" text-anchor=\"middle\" class=\"s g\">tahor</text><text x=\"92\" y=\"176\" text-anchor=\"middle\" class=\"s m\">not given to a tribe</text><rect x=\"184\" y=\"110\" width=\"168\" height=\"74\" rx=\"6\" class=\"vs\"/><text x=\"268\" y=\"130\" text-anchor=\"middle\" class=\"s b\">A house outside</text><text x=\"268\" y=\"146\" text-anchor=\"middle\" class=\"s m\">Eretz Yisrael</text><text x=\"268\" y=\"162\" text-anchor=\"middle\" class=\"s g\">tahor</text><text x=\"268\" y=\"176\" text-anchor=\"middle\" class=\"s m\">not “land of your possession”</text><text x=\"180\" y=\"196\" text-anchor=\"middle\" class=\"s m\">Reasons from Bartenura.</text></svg>",
+   "cap": "Walls of an animal trough and partition walls of gardens and orchards are not “walls of the house”. Houses in Jerusalem and outside Eretz Yisrael are not tamei with negaim either."
+  }
+ ],
+ "comic": {
+  "he": [
+   "img/comics/2026-12-30-1.jpg",
+   "img/comics/2026-12-30-2.jpg",
+   "img/comics/2026-12-30-3.jpg",
+   "img/comics/2026-12-30-4.jpg",
+   "img/comics/2026-12-30-5.jpg"
+  ],
+  "en": [
+   "img/comics/2026-12-30-en-1.jpg",
+   "img/comics/2026-12-30-en-2.jpg",
+   "img/comics/2026-12-30-en-3.jpg",
+   "img/comics/2026-12-30-en-4.jpg",
+   "img/comics/2026-12-30-en-5.jpg"
+  ]
+ }
+}

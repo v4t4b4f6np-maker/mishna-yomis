@@ -1,0 +1,248 @@
+{
+ "date": "2026-11-17",
+ "refs": [
+  [
+   "Ohalos",
+   18,
+   10
+  ],
+  [
+   "Negaim",
+   1,
+   1
+  ]
+ ],
+ "title": "אהלות י״ח י׳ – נגעים א׳ א׳",
+ "summary": "Today we finish Maseches Ohalos and begin Maseches Negaim. The last mishna of Ohalos lists ten places that are not treated as a 'gentile dwelling': the earlier mishna said gentile dwellings are tamei because they bury their nefalim (miscarriages) in their homes, but these ten places are not homes of that kind. They are Arabs' tents, watchmen's huts, tzerifin, burganin (field huts for fruit), alkatiyos (summer shade roofs), a gatehouse, the open part of a courtyard, a bathhouse, the place where arrows are stored, and the place where soldiers camp; Bartenura explains that places that are not permanent are not used for burial. The first mishna of Negaim teaches that the appearances of tzaraas are two, baheres and se'es, which are really four, since each has a secondary shade. Baheres is bright white like snow, and its secondary shade is like the lime of the Beis HaMikdash. Rabbi Meir says se'es is like the membrane of an egg and its secondary is like white wool; the Chachamim say se'es is like white wool and its secondary is like the egg membrane, and the halacha follows the Chachamim.",
+ "card": [
+  {
+   "m": "18:10",
+   "he": "עֲשָׂרָה מְקוֹמוֹת · מְדוֹר גּוֹיִם",
+   "pts": [
+    "Ten places are not treated as a gentile dwelling (not presumed tamei)",
+    "Arabs' tents, watchmen's huts, tzerifin, burganin, alkatiyos",
+    "Gatehouse, open courtyard, bathhouse, armory, legions' camp",
+    "Reason: not fixed homes, so no burying there (Bartenura)"
+   ]
+  },
+  {
+   "m": "1:1",
+   "he": "בַּהֶרֶת · שְׂאֵת",
+   "pts": [
+    "Two signs (baheres, se'es) that are four",
+    "Baheres like snow; its secondary like Temple lime",
+    "Se'es: R' Meir egg membrane (wool second); Chachamim wool (egg second)",
+    "Halacha like the Chachamim"
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "he": "מְדוֹר גּוֹיִם",
+   "en": "A gentile dwelling",
+   "x": "A home where gentiles lived in Eretz Yisrael is treated as tamei, because they would bury their nefalim (miscarriages) in their homes (Bartenura, 18:7)."
+  },
+  {
+   "he": "דִּירָה קְבוּעָה",
+   "en": "A fixed home",
+   "x": "Bartenura explains that places like Arabs' tents and tzerifin are not permanent, so people do not bury there and they are not presumed tamei."
+  },
+  {
+   "he": "מַרְאוֹת נְגָעִים",
+   "en": "Appearances of tzaraas",
+   "x": "The white shades of skin that can be a nega. Two are written in the Torah, baheres and se'es, and each has a secondary shade (toldah), making four."
+  },
+  {
+   "he": "אָב וְתוֹלָדָה",
+   "en": "Main shade and secondary shade",
+   "x": "Each of the two main shades has a dimmer secondary shade. Bartenura learns the secondary shades from the word 'sapachas', meaning 'attached'."
+  },
+  {
+   "he": "צֵרוּף",
+   "en": "Combining",
+   "x": "Two shades can join to make up the size of a nega. Per Bartenura, two main shades join, and a main shade joins with its own secondary, but two secondary shades do not."
+  }
+ ],
+ "vocab": [
+  {
+   "he": "מְדוֹר",
+   "en": "dwelling place"
+  },
+  {
+   "he": "אָהֳלֵי הָעַרְבִיִּים",
+   "en": "tents of the Arabs (nomads)"
+  },
+  {
+   "he": "הַצְּרִיפִין",
+   "en": "huts whose walls lean together, with no roof"
+  },
+  {
+   "he": "הַבֻּרְגָּנִין",
+   "en": "field huts for keeping fruit out of the rain"
+  },
+  {
+   "he": "הָאַלְקְטִיּוֹת",
+   "en": "summer shelters: a roof on four pillars"
+  },
+  {
+   "he": "בֵּית שַׁעַר",
+   "en": "gatehouse"
+  },
+  {
+   "he": "וַאֲוִירָהּ שֶׁל חָצֵר",
+   "en": "the open (unroofed) space of a courtyard"
+  },
+  {
+   "he": "הַמֶּרְחָץ",
+   "en": "the bathhouse"
+  },
+  {
+   "he": "מְקוֹם הַחִצִּים",
+   "en": "the place where arrows are stored (armory)"
+  },
+  {
+   "he": "הַלִּגְיוֹנוֹת",
+   "en": "legions (army troops)"
+  },
+  {
+   "he": "בַּהֶרֶת עַזָּה כַשֶּׁלֶג",
+   "en": "a bright spot, white like snow"
+  },
+  {
+   "he": "כְּסִיד הַהֵיכָל",
+   "en": "like the lime (whitewash) of the Heichal"
+  },
+  {
+   "he": "כִּקְרוּם בֵּיצָה",
+   "en": "like the membrane of an egg"
+  },
+  {
+   "he": "כְּצֶמֶר לָבָן",
+   "en": "like white wool"
+  }
+ ],
+ "questions": [
+  {
+   "q": "מָה הַטַּעַם שֶׁמְּדוֹרוֹת הַגּוֹיִם טְמֵאִים?",
+   "a": "שֶׁקּוֹבְרִין נִפְלֵיהֶן בְּבָתֵּיהֶן (ברטנורא, משנה ז).",
+   "qEn": "Why are gentile dwellings tamei?",
+   "aEn": "Because they bury their nefalim in their homes (Bartenura on 18:7)."
+  },
+  {
+   "q": "לָמָּה אָהֳלֵי הָעַרְבִיִּים אֵין בָּהֶם מִשּׁוּם מְדוֹר גּוֹיִם?",
+   "a": "שֶׁאֵינָן קְבוּעִים, וְלֹא קוֹבְרִים בָּהֶם; אִי נַמִּי, כֵּיוָן שֶׁנּוֹסְעִים לֹא רָצוּ לְהַחֲזִיק טֻמְאָה.",
+   "qEn": "Why are Arabs' tents not treated as a gentile dwelling?",
+   "aEn": "They are not fixed, so no one buries there; or, since they travel, the Chachamim did not want to presume tumah."
+  },
+  {
+   "q": "מַהוּ צְרִיף, וּמַהִי אַלְקְטִית?",
+   "a": "צְרִיף – דִּירָה בְּלֹא גַּג שֶׁהַדְּפָנוֹת נוֹגְעוֹת בְּרָאשֵׁיהֶן; אַלְקְטִית – גַּג עַל אַרְבָּעָה עַמּוּדִים לְהִתְקָרֵר בַּקַּיִץ.",
+   "qEn": "What is a tzerif, and what is an alkatiya?",
+   "aEn": "A tzerif is a hut with no roof whose walls touch at the top; an alkatiya is a roof on four pillars for cooling off in summer."
+  },
+  {
+   "q": "מַרְאוֹת נְגָעִים כַּמָּה הֵן?",
+   "a": "שְׁנַיִם שֶׁהֵן אַרְבָּעָה.",
+   "qEn": "How many appearances of negaim are there?",
+   "aEn": "Two that are four."
+  },
+  {
+   "q": "מַהוּ מַרְאֵה הַבַּהֶרֶת וּמַהִי שְׁנִיָּה לָהּ?",
+   "a": "עַזָּה כַשֶּׁלֶג, וּשְׁנִיָּה לָהּ כְּסִיד הַהֵיכָל.",
+   "qEn": "What does baheres look like, and what is its secondary shade?",
+   "aEn": "Bright white like snow; its secondary is like the lime of the Heichal."
+  },
+  {
+   "q": "בְּמַה נֶחְלְקוּ רַבִּי מֵאִיר וַחֲכָמִים?",
+   "a": "לר\"מ שְׂאֵת כִּקְרוּם בֵּיצָה וּשְׁנִיָּה לָהּ כְּצֶמֶר לָבָן; לַחֲכָמִים שְׂאֵת כְּצֶמֶר לָבָן וּשְׁנִיָּה לָהּ כִּקְרוּם בֵּיצָה. וַהֲלָכָה כַּחֲכָמִים.",
+   "qEn": "What do Rabbi Meir and the Chachamim disagree about?",
+   "aEn": "R' Meir: se'es is like egg membrane and its secondary like white wool; Chachamim: se'es is like white wool and its secondary like egg membrane. The halacha follows the Chachamim."
+  }
+ ],
+ "tf": [
+  {
+   "en": "An Arabs' tent is treated as a gentile dwelling and is tamei.",
+   "ok": false,
+   "why": "It is one of the ten places that are not (Ohalos 18:10)."
+  },
+  {
+   "en": "A bathhouse is one of the ten places listed.",
+   "ok": true,
+   "why": "Yes, 'hamerchatz' is in the list (Ohalos 18:10)."
+  },
+  {
+   "en": "An alkatiya is a closed winter house.",
+   "ok": false,
+   "why": "It is a roof on four pillars for cooling off in summer (Bartenura, 18:10)."
+  },
+  {
+   "en": "The appearances of negaim are two that are four.",
+   "ok": true,
+   "why": "The opening words of Negaim 1:1."
+  },
+  {
+   "en": "The secondary shade of baheres is like white wool.",
+   "ok": false,
+   "why": "It is like the lime of the Heichal (Negaim 1:1)."
+  },
+  {
+   "en": "According to the Chachamim, se'es is like white wool.",
+   "ok": true,
+   "why": "Negaim 1:1; the halacha follows them."
+  }
+ ],
+ "which": [
+  {
+   "en": "The place where the king's troops camp",
+   "m": "18:10"
+  },
+  {
+   "en": "Huts of the fruit watchmen",
+   "m": "18:10"
+  },
+  {
+   "en": "A shade as white as the lime of the Heichal",
+   "m": "1:1"
+  },
+  {
+   "en": "Two that are really four",
+   "m": "1:1"
+  }
+ ],
+ "who": [
+  {
+   "en": "Se'es is like the membrane of an egg; its secondary like white wool",
+   "who": "Rabbi Meir"
+  },
+  {
+   "en": "Se'es is like white wool; its secondary like the membrane of an egg",
+   "who": "the Chachamim"
+  }
+ ],
+ "pics": [
+  {
+   "m": "18:10",
+   "t": "The ten places",
+   "svg": "<svg viewBox=\"0 0 360 240\" role=\"img\" aria-label=\"Chart of the ten places that are not treated as gentile dwellings\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Ten places NOT treated as a gentile dwelling</text><text x=\"180\" y=\"32\" text-anchor=\"middle\" class=\"g s\">(not presumed tamei from buried nefalim)</text><rect x=\"6\" y=\"44\" width=\"170\" height=\"32\" rx=\"6\" class=\"th\"/><text x=\"91\" y=\"58\" text-anchor=\"middle\" class=\"b s\">Arabs' tents</text><text x=\"91\" y=\"71\" text-anchor=\"middle\" class=\"m s\">move from place to place</text><rect x=\"184\" y=\"44\" width=\"170\" height=\"32\" rx=\"6\" class=\"th\"/><text x=\"269\" y=\"58\" text-anchor=\"middle\" class=\"b s\">Watchmen's huts</text><text x=\"269\" y=\"71\" text-anchor=\"middle\" class=\"m s\">sukkos of fruit guards</text><rect x=\"6\" y=\"82\" width=\"170\" height=\"32\" rx=\"6\" class=\"th\"/><text x=\"91\" y=\"96\" text-anchor=\"middle\" class=\"b s\">Tzerifin</text><text x=\"91\" y=\"109\" text-anchor=\"middle\" class=\"m s\">huts with no roof</text><rect x=\"184\" y=\"82\" width=\"170\" height=\"32\" rx=\"6\" class=\"th\"/><text x=\"269\" y=\"96\" text-anchor=\"middle\" class=\"b s\">Burganin</text><text x=\"269\" y=\"109\" text-anchor=\"middle\" class=\"m s\">field huts for fruit</text><rect x=\"6\" y=\"120\" width=\"170\" height=\"32\" rx=\"6\" class=\"th\"/><text x=\"91\" y=\"134\" text-anchor=\"middle\" class=\"b s\">Alkatiyos</text><text x=\"91\" y=\"147\" text-anchor=\"middle\" class=\"m s\">summer shade roofs</text><rect x=\"184\" y=\"120\" width=\"170\" height=\"32\" rx=\"6\" class=\"th\"/><text x=\"269\" y=\"140\" text-anchor=\"middle\" class=\"b s\">A gatehouse</text><rect x=\"6\" y=\"158\" width=\"170\" height=\"32\" rx=\"6\" class=\"th\"/><text x=\"91\" y=\"172\" text-anchor=\"middle\" class=\"b s\">Open courtyard</text><text x=\"91\" y=\"185\" text-anchor=\"middle\" class=\"m s\">the courtyard's air</text><rect x=\"184\" y=\"158\" width=\"170\" height=\"32\" rx=\"6\" class=\"th\"/><text x=\"269\" y=\"178\" text-anchor=\"middle\" class=\"b s\">A bathhouse</text><rect x=\"6\" y=\"196\" width=\"170\" height=\"32\" rx=\"6\" class=\"th\"/><text x=\"91\" y=\"210\" text-anchor=\"middle\" class=\"b s\">Armory</text><text x=\"91\" y=\"223\" text-anchor=\"middle\" class=\"m s\">where arrows are kept</text><rect x=\"184\" y=\"196\" width=\"170\" height=\"32\" rx=\"6\" class=\"th\"/><text x=\"269\" y=\"210\" text-anchor=\"middle\" class=\"b s\">Legions' camp</text><text x=\"269\" y=\"223\" text-anchor=\"middle\" class=\"m s\">where the king's troops camp</text></svg>",
+   "cap": "The earlier mishna said gentile dwellings are tamei because they bury nefalim there. These ten places are not treated that way, so they are not presumed tamei."
+  },
+  {
+   "m": "18:10",
+   "t": "Three of the shelters",
+   "svg": "<svg viewBox=\"0 0 360 222\" role=\"img\" aria-label=\"Three temporary shelters: an Arab tent, a tzerif whose walls touch at the top, and an alkatiya, a roof on four pillars\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Not fixed homes: no one buries there</text><rect x=\"0\" y=\"150\" width=\"360\" height=\"10\" rx=\"0\" class=\"gr\"/><line x1=\"0\" y1=\"150\" x2=\"360\" y2=\"150\" class=\"ln\"/><path d=\"M15,150 L60,80 L105,150 Z\" class=\"oh\"/><line x1=\"60\" y1=\"80\" x2=\"60\" y2=\"68\" class=\"ln\"/><text x=\"60\" y=\"176\" text-anchor=\"middle\" class=\"b s\">Arabs' tent</text><text x=\"60\" y=\"189\" text-anchor=\"middle\" class=\"m s\">not fixed in place</text><line x1=\"140\" y1=\"150\" x2=\"180\" y2=\"75\" class=\"pt\"/><line x1=\"220\" y1=\"150\" x2=\"180\" y2=\"75\" class=\"pt\"/><text x=\"180\" y=\"68\" text-anchor=\"middle\" class=\"m s\">walls touch at the top</text><text x=\"180\" y=\"176\" text-anchor=\"middle\" class=\"b s\">Tzerif</text><text x=\"180\" y=\"189\" text-anchor=\"middle\" class=\"m s\">no roof</text><line x1=\"255\" y1=\"150\" x2=\"255\" y2=\"90\" class=\"ln\"/><line x1=\"275\" y1=\"150\" x2=\"275\" y2=\"90\" class=\"ln\"/><line x1=\"325\" y1=\"150\" x2=\"325\" y2=\"90\" class=\"ln\"/><line x1=\"345\" y1=\"150\" x2=\"345\" y2=\"90\" class=\"ln\"/><rect x=\"247\" y=\"82\" width=\"106\" height=\"8\" rx=\"0\" class=\"oh\"/><text x=\"300\" y=\"74\" text-anchor=\"middle\" class=\"m s\">wind from every side</text><text x=\"300\" y=\"176\" text-anchor=\"middle\" class=\"b s\">Alkatiya</text><text x=\"300\" y=\"189\" text-anchor=\"middle\" class=\"m s\">roof on 4 pillars</text><text x=\"180\" y=\"212\" text-anchor=\"middle\" class=\"g s\">Tahor: these are not treated as a gentile dwelling</text></svg>",
+   "cap": "Bartenura: Arabs' tents are not fixed in one place; a tzerif has no roof, its walls lean together and touch at the top; an alkatiya is a roof on four pillars where the wind blows from every side. Places that are not fixed homes are not used for burial."
+  },
+  {
+   "m": "1:1",
+   "t": "Four shades, two opinions",
+   "svg": "<svg viewBox=\"0 0 360 214\" role=\"img\" aria-label=\"The four shades from whitest to dimmest, and how Rabbi Meir and the Chachamim divide them between baheres and se'es\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">The four white shades of a nega</text><rect x=\"3\" y=\"26\" width=\"86\" height=\"30\" rx=\"6\" class=\"vs\"/><text x=\"46\" y=\"45\" text-anchor=\"middle\" class=\"s\">Snow</text><text x=\"46\" y=\"70\" text-anchor=\"middle\" class=\"m s\">whitest</text><rect x=\"92\" y=\"26\" width=\"86\" height=\"30\" rx=\"6\" class=\"vs\"/><text x=\"135\" y=\"45\" text-anchor=\"middle\" class=\"s\">White wool</text><rect x=\"181\" y=\"26\" width=\"86\" height=\"30\" rx=\"6\" class=\"vs\"/><text x=\"224\" y=\"45\" text-anchor=\"middle\" class=\"s\">Temple lime</text><rect x=\"270\" y=\"26\" width=\"86\" height=\"30\" rx=\"6\" class=\"vs\"/><text x=\"313\" y=\"45\" text-anchor=\"middle\" class=\"s\">Egg membrane</text><text x=\"313\" y=\"70\" text-anchor=\"middle\" class=\"m s\">dimmest</text><line x1=\"76\" y1=\"66\" x2=\"282\" y2=\"66\" class=\"ar2\"/><polygon points=\"282,66 275,63 275,69\" class=\"ah2\"/><line x1=\"0\" y1=\"84\" x2=\"360\" y2=\"84\" class=\"dm\"/><text x=\"150\" y=\"100\" text-anchor=\"middle\" class=\"b\">Baheres</text><text x=\"285\" y=\"100\" text-anchor=\"middle\" class=\"b\">Se'es</text><text x=\"150\" y=\"114\" text-anchor=\"middle\" class=\"m s\">(main / secondary)</text><text x=\"285\" y=\"114\" text-anchor=\"middle\" class=\"m s\">(main / secondary)</text><line x1=\"0\" y1=\"122\" x2=\"360\" y2=\"122\" class=\"dm\"/><text x=\"6\" y=\"142\" text-anchor=\"start\" class=\"b s\">R' Meir</text><text x=\"150\" y=\"142\" text-anchor=\"middle\" class=\"s\">Snow / Temple lime</text><text x=\"285\" y=\"142\" text-anchor=\"middle\" class=\"s\">Egg membrane / Wool</text><line x1=\"0\" y1=\"154\" x2=\"360\" y2=\"154\" class=\"dm\"/><text x=\"6\" y=\"174\" text-anchor=\"start\" class=\"b s\">Chachamim</text><text x=\"150\" y=\"174\" text-anchor=\"middle\" class=\"s\">Snow / Temple lime</text><text x=\"285\" y=\"174\" text-anchor=\"middle\" class=\"s\">White wool / Egg membr.</text><line x1=\"0\" y1=\"186\" x2=\"360\" y2=\"186\" class=\"dm\"/><text x=\"180\" y=\"204\" text-anchor=\"middle\" class=\"g s\">Halacha like the Chachamim (Bartenura)</text></svg>",
+   "cap": "From whitest to dimmest: snow, white wool, the lime of the Heichal, egg membrane. Both agree baheres is snow with Temple lime second. Rabbi Meir says se'es is egg membrane with wool second; the Chachamim say se'es is wool with egg membrane second. The halacha follows the Chachamim."
+  },
+  {
+   "m": "1:1",
+   "t": "Which shades join together",
+   "svg": "<svg viewBox=\"0 0 360 222\" role=\"img\" aria-label=\"Chart of which shades combine according to the Chachamim, per Bartenura\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Which shades join to make the size? (Chachamim)</text><rect x=\"4\" y=\"28\" width=\"352\" height=\"28\" rx=\"6\" class=\"th\"/><text x=\"14\" y=\"46\" text-anchor=\"start\" class=\"s\">Two main ones: snow + wool</text><text x=\"346\" y=\"46\" text-anchor=\"end\" class=\"g b s\">join</text><rect x=\"4\" y=\"62\" width=\"352\" height=\"28\" rx=\"6\" class=\"th\"/><text x=\"14\" y=\"80\" text-anchor=\"start\" class=\"s\">Main + its own secondary: snow + lime</text><text x=\"346\" y=\"80\" text-anchor=\"end\" class=\"g b s\">join</text><rect x=\"4\" y=\"96\" width=\"352\" height=\"28\" rx=\"6\" class=\"th\"/><text x=\"14\" y=\"114\" text-anchor=\"start\" class=\"s\">Main + its own secondary: wool + egg</text><text x=\"346\" y=\"114\" text-anchor=\"end\" class=\"g b s\">join</text><rect x=\"4\" y=\"130\" width=\"352\" height=\"28\" rx=\"6\" class=\"tl\"/><text x=\"14\" y=\"148\" text-anchor=\"start\" class=\"s\">Two secondary ones: lime + egg</text><text x=\"346\" y=\"148\" text-anchor=\"end\" class=\"r b s\">do not join</text><rect x=\"4\" y=\"164\" width=\"352\" height=\"28\" rx=\"6\" class=\"tl\"/><text x=\"14\" y=\"182\" text-anchor=\"start\" class=\"s\">Snow + egg membrane</text><text x=\"346\" y=\"182\" text-anchor=\"end\" class=\"r b s\">do not join</text><text x=\"180\" y=\"212\" text-anchor=\"middle\" class=\"m s\">e.g. half a gris of one + half a gris of the other</text></svg>",
+   "cap": "Bartenura: the practical difference is combining to make the size of a nega. The two main shades join, and a main shade joins with its own secondary, but two secondary shades do not join. So for the Chachamim, snow and wool join, but snow and egg membrane do not."
+  }
+ ]
+}

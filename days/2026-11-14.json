@@ -1,0 +1,248 @@
+{
+ "date": "2026-11-14",
+ "refs": [
+  [
+   "Ohalos",
+   18,
+   4
+  ],
+  [
+   "Ohalos",
+   18,
+   5
+  ]
+ ],
+ "title": "אהלות פרק י״ח, משניות ד׳–ה׳",
+ "summary": "Mishna 4 begins with the third kind of beis haperas, the 'field of weeping': a place away from the graves where the bier was set down and people gathered to cry. It may not be planted or sown, because the public has a right to it, but its earth is tahor and may even be used to make ovens for kodesh. Then the mishna returns to the field where a grave was plowed: someone who walked through it may check the soil in order to bring his Korban Pesach (both Beis Shammai and Beis Hillel agree), but not in order to eat terumah; for a nazir, Beis Shammai say he may check and Beis Hillel say not. The check is done by putting loose earth into a fine sieve and crumbling it: if a bone the size of a barley grain is found, he is tamei. Mishna 5 teaches how to make a plowed-grave field tahor: dig out three tefachim of soil, or cover it with three tefachim of earth, or dig out half and cover the other half; Rabbi Shimon allows a tefach and a half each way. Paving it with stones that cannot be moved also makes it tahor, and Rabbi Shimon says even digging over the whole field does (the halacha is not like Rabbi Shimon).",
+ "card": [
+  {
+   "m": "18:4",
+   "he": "שְׂדֵה בוֹכִין · בּוֹדְקִין · כְּבָרָה",
+   "pts": [
+    "Field of weeping: not planted or sown; earth tahor, ovens for kodesh",
+    "Plowed-grave field: check for Pesach, not for terumah (all agree)",
+    "Nazir: Beis Shammai check, Beis Hillel don't",
+    "Check: loose earth in a fine sieve; barley-grain bone = tamei"
+   ]
+  },
+  {
+   "m": "18:5",
+   "he": "מְטַהֲרִין בֵּית הַפְּרָס · הָרוֹצֵף",
+   "pts": [
+    "To purify: dig out 3 tefachim, or cover with 3, or half and half",
+    "R' Shimon: 1½ tefach out and 1½ added is enough",
+    "Paved with stones that can't be moved: tahor",
+    "R' Shimon: even digging it over (halacha not like him)"
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "he": "שְׂדֵה בוֹכִין",
+   "en": "Field of weeping",
+   "x": "A place away from the cemetery where the bier is set down and people gather to cry. It is not tamei at all, but it may not be planted or sown because the owners gave it up to the public (Bartenura)."
+  },
+  {
+   "he": "בְּדִיקַת בֵּית הַפְּרָס",
+   "en": "Checking a beis haperas",
+   "x": "Sifting the soil of a plowed-grave field to see whether there is a bone the size of a barley grain. It helps only for the Korban Pesach (and for a nazir according to Beis Shammai)."
+  },
+  {
+   "he": "לֹא הֶעֱמִידוּ דִבְרֵיהֶם בִּמְקוֹם כָּרֵת",
+   "en": "No rabbinic decree where kareis is at stake",
+   "x": "The tumah of a beis haperas is rabbinic. The Chachamim did not keep it in force against the Korban Pesach, whose neglect carries kareis, but they did keep it for terumah (Bartenura)."
+  },
+  {
+   "he": "שְׁלֹשָׁה טְפָחִים",
+   "en": "Three handbreadths",
+   "x": "How deep a plow reaches and turns over bones (Bartenura). Removing or covering this much soil makes a plowed-grave field tahor."
+  },
+  {
+   "he": "הֶסֵּט",
+   "en": "Moving (heset)",
+   "x": "Moving a source of tumah even without touching it makes one tamei. Stones that can be moved might shift a bone under them; heavy stones do not (Bartenura)."
+  }
+ ],
+ "vocab": [
+  {
+   "he": "בוֹכִין",
+   "en": "weeping (mourners)"
+  },
+  {
+   "he": "תַנּוּרִים לַקֹּדֶשׁ",
+   "en": "ovens used for holy food"
+  },
+  {
+   "he": "וּמוֹדִים",
+   "en": "and they agree"
+  },
+  {
+   "he": "בּוֹדְקִים",
+   "en": "they check, examine"
+  },
+  {
+   "he": "לְעוֹשֶׂה פֶסַח",
+   "en": "for one bringing the Korban Pesach"
+  },
+  {
+   "he": "לַהֲסִיטוֹ",
+   "en": "to move it"
+  },
+  {
+   "he": "כְּבָרָה שֶׁנְּקָבֶיהָ דַקִּים",
+   "en": "a sieve with fine holes"
+  },
+  {
+   "he": "וּמְמַחֶה",
+   "en": "and crumbles it"
+  },
+  {
+   "he": "נוֹטְלִין מִמֶּנּוּ",
+   "en": "they take (dig) away from it"
+  },
+  {
+   "he": "עַל גַּבָּיו",
+   "en": "on top of it"
+  },
+  {
+   "he": "הָרוֹצֵף",
+   "en": "one who paves"
+  },
+  {
+   "he": "הָעוֹזֵק",
+   "en": "one who digs over (and clears stones)"
+  }
+ ],
+ "questions": [
+  {
+   "q": "מָה הִיא שְׂדֵה בוֹכִין, וּמַה דִּין עֲפָרָהּ?",
+   "a": "מָקוֹם רָחוֹק מִבֵּית הַקְּבָרוֹת שֶׁבּוֹכִין שָׁם עַל הַמֵּת; עֲפָרָהּ טָהוֹר וְעוֹשִׂין מִמֶּנָּה תַנּוּרִים לַקֹּדֶשׁ.",
+   "qEn": "What is a field of weeping, and what is the law of its earth?",
+   "aEn": "A place away from the graves where people gather to cry over the dead; its earth is tahor and may be used for ovens for kodesh."
+  },
+  {
+   "q": "לָמָּה שְׂדֵה בוֹכִין לֹא נִטַּעַת וְלֹא נִזְרַעַת?",
+   "a": "מִשּׁוּם שֶׁהַבְּעָלִים נִתְיָאֲשׁוּ מִמֶּנָּה וְהֶחֱזִיקוּ בָהּ רַבִּים (ברטנורא).",
+   "qEn": "Why may a field of weeping not be planted or sown?",
+   "aEn": "Because the owners gave it up and the public took hold of it (Bartenura)."
+  },
+  {
+   "q": "לָמָּה בּוֹדְקִין לְעוֹשֶׂה פֶסַח וְאֵין בּוֹדְקִין לִתְרוּמָה?",
+   "a": "טֻמְאַת בֵּית הַפְּרָס מִדְּרַבָּנָן, וְלֹא הֶעֱמִידוּ דִבְרֵיהֶם בִּמְקוֹם כָּרֵת שֶׁל פֶּסַח; בִּתְרוּמָה הֶעֱמִידוּ.",
+   "qEn": "Why do we check for one bringing the Pesach but not for terumah?",
+   "aEn": "The tumah of a beis haperas is rabbinic; the Chachamim did not enforce it against the Pesach, which carries kareis, but did for terumah (Bartenura)."
+  },
+  {
+   "q": "מַה בֵּין בֵּית שַׁמַּאי לְבֵית הִלֵּל בְּנָזִיר?",
+   "a": "בֵּית שַׁמַּאי: בּוֹדְקִין; בֵּית הִלֵּל: אֵין בּוֹדְקִין, וּמְגַלֵּחַ בֵּין כָּךְ וּבֵין כָּךְ.",
+   "qEn": "What is the dispute of Beis Shammai and Beis Hillel about a nazir?",
+   "aEn": "Beis Shammai: he may check; Beis Hillel: no checking, and he shaves either way (Bartenura)."
+  },
+  {
+   "q": "כֵּיצַד מְטַהֲרִין בֵּית הַפְּרָס?",
+   "a": "נוֹטְלִין מִמֶּנּוּ שְׁלֹשָׁה טְפָחִים, אוֹ נוֹתְנִין עָלָיו שְׁלֹשָׁה טְפָחִים, אוֹ חֶצְיוֹ כָּךְ וְחֶצְיוֹ כָּךְ.",
+   "qEn": "How is a beis haperas made tahor?",
+   "aEn": "Dig out three tefachim, or put three tefachim on top, or half one way and half the other."
+  },
+  {
+   "q": "לָמָּה הָרוֹצֵף בַּאֲבָנִים שֶׁאֵינוֹ יָכוֹל לַהֲסִיטָן טָהוֹר?",
+   "a": "שֶׁאִם הָיוּ נִסָּטוֹת כְּשֶׁהוֹלֵךְ עֲלֵיהֶן, הָיָה לָחוּשׁ שֶׁמֵּסִיט עֶצֶם שֶׁתַּחְתֵּיהֶן.",
+   "qEn": "Why is paving with stones that cannot be moved effective?",
+   "aEn": "If the stones moved when he walked on them, he might move a bone under them (Bartenura)."
+  }
+ ],
+ "tf": [
+  {
+   "en": "The earth of a field of weeping is tahor.",
+   "ok": true,
+   "why": "True — ovens for kodesh may even be made from it (18:4)."
+  },
+  {
+   "en": "A field of weeping may be sown but not planted with trees.",
+   "ok": false,
+   "why": "It may be neither planted nor sown (18:4)."
+  },
+  {
+   "en": "Checking the soil lets a person who walked through a plowed-grave field eat terumah.",
+   "ok": false,
+   "why": "Checking helps for the Pesach, not for terumah (18:4)."
+  },
+  {
+   "en": "Beis Hillel say a nazir does not check the field.",
+   "ok": true,
+   "why": "True — Beis Shammai say he checks, Beis Hillel say he does not (18:4)."
+  },
+  {
+   "en": "Removing one tefach of soil is enough to purify a beis haperas.",
+   "ok": false,
+   "why": "Three tefachim are needed; Rabbi Shimon allows 1½ out plus 1½ added (18:5)."
+  },
+  {
+   "en": "Paving the field with stones that cannot be moved makes it tahor.",
+   "ok": true,
+   "why": "True (18:5)."
+  }
+ ],
+ "which": [
+  {
+   "en": "Ovens for kodesh may be made from its earth",
+   "m": "18:4"
+  },
+  {
+   "en": "Loose earth is crumbled in a fine sieve",
+   "m": "18:4"
+  },
+  {
+   "en": "Half dug out and half covered with earth",
+   "m": "18:5"
+  },
+  {
+   "en": "Paving the field with heavy stones",
+   "m": "18:5"
+  }
+ ],
+ "who": [
+  {
+   "en": "A nazir who walked through the field checks the soil",
+   "who": "Beis Shammai"
+  },
+  {
+   "en": "A nazir does not check; he shaves either way",
+   "who": "Beis Hillel"
+  },
+  {
+   "en": "A tefach and a half dug out and a tefach and a half added is enough",
+   "who": "Rabbi Shimon"
+  },
+  {
+   "en": "Even digging over the whole field makes it tahor",
+   "who": "Rabbi Shimon"
+  }
+ ],
+ "pics": [
+  {
+   "m": "18:4",
+   "t": "The field of weeping",
+   "svg": "<svg viewBox=\"0 0 360 170\" role=\"img\" aria-label=\"A field of weeping near the cemetery where the bier is set down and mourners cry: it may not be planted or sown, but its earth is tahor and may be used for ovens for kodesh.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Field of weeping (שְׂדֵה בּוֹכִין)</text><rect x=\"0\" y=\"112\" width=\"360\" height=\"12\" class=\"gr\"/><line x1=\"0\" y1=\"112\" x2=\"360\" y2=\"112\" class=\"ln\"/><rect x=\"20\" y=\"90\" width=\"70\" height=\"8\" class=\"vs\"/><line x1=\"26\" y1=\"98\" x2=\"26\" y2=\"112\" class=\"ln\"/><line x1=\"84\" y1=\"98\" x2=\"84\" y2=\"112\" class=\"ln\"/><text x=\"55\" y=\"82\" text-anchor=\"middle\" class=\"m s\">the bier</text><circle cx=\"115\" cy=\"70\" r=\"6\" class=\"pp hd\"/><line x1=\"115\" y1=\"76\" x2=\"115\" y2=\"96\" class=\"pp\"/><line x1=\"115\" y1=\"96\" x2=\"109\" y2=\"112\" class=\"pp\"/><line x1=\"115\" y1=\"96\" x2=\"121\" y2=\"112\" class=\"pp\"/><line x1=\"107\" y1=\"84\" x2=\"123\" y2=\"84\" class=\"pp\"/><circle cx=\"140\" cy=\"70\" r=\"6\" class=\"pp hd\"/><line x1=\"140\" y1=\"76\" x2=\"140\" y2=\"96\" class=\"pp\"/><line x1=\"140\" y1=\"96\" x2=\"134\" y2=\"112\" class=\"pp\"/><line x1=\"140\" y1=\"96\" x2=\"146\" y2=\"112\" class=\"pp\"/><line x1=\"132\" y1=\"84\" x2=\"148\" y2=\"84\" class=\"pp\"/><text x=\"127\" y=\"56\" text-anchor=\"middle\" class=\"m s\">mourners</text><text x=\"85\" y=\"142\" text-anchor=\"middle\" class=\"m s\">far from the graves</text><rect x=\"180\" y=\"34\" width=\"176\" height=\"96\" rx=\"6\" class=\"vs\"/><text x=\"268\" y=\"54\" text-anchor=\"middle\" class=\"r s\">Not planted, not sown</text><text x=\"268\" y=\"68\" text-anchor=\"middle\" class=\"m s\">(the public has a right to it)</text><text x=\"268\" y=\"90\" text-anchor=\"middle\" class=\"g s\">Its earth is tahor</text><text x=\"268\" y=\"106\" text-anchor=\"middle\" class=\"g s\">Ovens for kodesh</text><text x=\"268\" y=\"119\" text-anchor=\"middle\" class=\"g s\">may be made of it</text></svg>",
+   "cap": "A place away from the graves where the bier was set down and people cried. No tumah is assumed there, so its earth is tahor and may be used for ovens for kodesh. It may not be planted or sown, because the owners gave it up to the public (Bartenura)."
+  },
+  {
+   "m": "18:4",
+   "t": "Who may check a plowed-grave field?",
+   "svg": "<svg viewBox=\"0 0 360 200\" role=\"img\" aria-label=\"Table: a person walked through a field where a grave was plowed. For the Korban Pesach the field is checked; for terumah it is not; for a nazir Beis Shammai say check and Beis Hillel say do not check.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">He walked through a plowed-grave field.</text><text x=\"180\" y=\"32\" text-anchor=\"middle\" class=\"b\">May he check the soil and be tahor?</text><line x1=\"0\" y1=\"44\" x2=\"360\" y2=\"44\" class=\"dm\"/><text x=\"6\" y=\"62\" text-anchor=\"start\" class=\"b s\">To bring his</text><text x=\"6\" y=\"76\" text-anchor=\"start\" class=\"b s\">Korban Pesach</text><text x=\"230\" y=\"62\" text-anchor=\"middle\" class=\"g s\">Yes, check — both agree</text><text x=\"230\" y=\"76\" text-anchor=\"middle\" class=\"m s\">(Pesach carries kareis)</text><line x1=\"0\" y1=\"88\" x2=\"360\" y2=\"88\" class=\"dm\"/><text x=\"6\" y=\"106\" text-anchor=\"start\" class=\"b s\">To eat terumah</text><text x=\"230\" y=\"106\" text-anchor=\"middle\" class=\"r s\">No checking — both agree</text><text x=\"230\" y=\"120\" text-anchor=\"middle\" class=\"m s\">(stays tamei)</text><line x1=\"0\" y1=\"132\" x2=\"360\" y2=\"132\" class=\"dm\"/><text x=\"6\" y=\"150\" text-anchor=\"start\" class=\"b s\">A nazir</text><text x=\"230\" y=\"150\" text-anchor=\"middle\" class=\"s\">Beis Shammai: check</text><text x=\"230\" y=\"164\" text-anchor=\"middle\" class=\"s\">Beis Hillel: no checking</text><text x=\"230\" y=\"180\" text-anchor=\"middle\" class=\"m s\">(he shaves either way)</text><line x1=\"0\" y1=\"190\" x2=\"360\" y2=\"190\" class=\"dm\"/><line x1=\"110\" y1=\"44\" x2=\"110\" y2=\"190\" class=\"dm\"/></svg>",
+   "cap": "The tumah of this field is only rabbinic, so for the Korban Pesach (which carries kareis) a check of the soil is accepted. For terumah it is not. For a nazir, Beis Shammai allow a check; Beis Hillel say he shaves and brings his korban whether a bone is found or not."
+  },
+  {
+   "m": "18:4",
+   "t": "Checking the soil with a sieve",
+   "svg": "<svg viewBox=\"0 0 360 180\" role=\"img\" aria-label=\"How the check is done: loose earth is put in a sieve with fine holes and crumbled. A bone the size of a barley grain found: tamei. None found: he may bring his Pesach.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">How the field is checked</text><path d=\"M20,110 Q50,70 80,110 Z\" class=\"dg\"/><text x=\"50\" y=\"128\" text-anchor=\"middle\" class=\"m s\">loose earth</text><text x=\"50\" y=\"141\" text-anchor=\"middle\" class=\"m s\">he can move</text><line x1=\"84\" y1=\"88\" x2=\"122\" y2=\"74\" class=\"ar2\"/><polygon points=\"122,74 115,73 117,79\" class=\"ah2\"/><path d=\"M128,60 L232,60 L218,96 L142,96 Z\" class=\"vs\"/><line x1=\"142\" y1=\"96\" x2=\"218\" y2=\"96\" class=\"dm\" stroke-dasharray=\"2 2\"/><ellipse cx=\"180\" cy=\"82\" rx=\"30\" ry=\"7\" class=\"dg\"/><circle cx=\"192\" cy=\"80\" r=\"3\" class=\"tm\"/><text x=\"180\" y=\"50\" text-anchor=\"middle\" class=\"s\">fine-mesh sieve: crumble it</text><circle cx=\"165\" cy=\"108\" r=\"1.5\" class=\"dg\"/><circle cx=\"180\" cy=\"116\" r=\"1.5\" class=\"dg\"/><circle cx=\"195\" cy=\"106\" r=\"1.5\" class=\"dg\"/><circle cx=\"172\" cy=\"124\" r=\"1.5\" class=\"dg\"/><circle cx=\"188\" cy=\"128\" r=\"1.5\" class=\"dg\"/><text x=\"180\" y=\"146\" text-anchor=\"middle\" class=\"m s\">fine dust falls through</text><line x1=\"236\" y1=\"78\" x2=\"252\" y2=\"78\" class=\"ar\"/><polygon points=\"252,78 246,75 246,81\" class=\"ah\"/><text x=\"306\" y=\"70\" text-anchor=\"middle\" class=\"r s\">a bone the size</text><text x=\"306\" y=\"83\" text-anchor=\"middle\" class=\"r s\">of a barley grain:</text><text x=\"306\" y=\"97\" text-anchor=\"middle\" class=\"r b\">tamei</text><text x=\"306\" y=\"128\" text-anchor=\"middle\" class=\"g s\">nothing found:</text><text x=\"306\" y=\"142\" text-anchor=\"middle\" class=\"g s\">tahor for his Pesach</text></svg>",
+   "cap": "He takes loose earth that he can move, puts it in a sieve with fine holes and crumbles it by hand. If a bone the size of a barley grain is found, he is tamei."
+  },
+  {
+   "m": "18:5",
+   "t": "Four ways to make the field tahor",
+   "svg": "<svg viewBox=\"0 0 360 250\" role=\"img\" aria-label=\"Four ways to make a plowed-grave field tahor: dig out three tefachim, cover with three tefachim of new earth, dig out half and cover half, or pave it with heavy stones.\" xmlns=\"http://www.w3.org/2000/svg\"><g transform=\"translate(4,0)\"><text x=\"87\" y=\"12\" text-anchor=\"middle\" class=\"b s\">Dig out 3 tefachim</text><rect x=\"0\" y=\"72\" width=\"175\" height=\"22\" class=\"gr\"/><rect x=\"0\" y=\"50\" width=\"175\" height=\"22\" class=\"pk\"/><text x=\"87.5\" y=\"65\" text-anchor=\"middle\" class=\"g s\">dug out</text><line x1=\"0\" y1=\"72\" x2=\"175\" y2=\"72\" class=\"ln\"/><text x=\"87\" y=\"108\" text-anchor=\"middle\" class=\"g b\">tahor</text></g><g transform=\"translate(185,0)\"><text x=\"87\" y=\"12\" text-anchor=\"middle\" class=\"b s\">Cover with 3 tefachim</text><rect x=\"0\" y=\"72\" width=\"175\" height=\"22\" class=\"gr\"/><rect x=\"0\" y=\"50\" width=\"175\" height=\"22\" class=\"st\"/><circle cx=\"20\" cy=\"62\" r=\"2.5\" class=\"tm\"/><circle cx=\"60\" cy=\"58\" r=\"2.5\" class=\"tm\"/><circle cx=\"100\" cy=\"65\" r=\"2.5\" class=\"tm\"/><circle cx=\"140\" cy=\"60\" r=\"2.5\" class=\"tm\"/><circle cx=\"160\" cy=\"66\" r=\"2.5\" class=\"tm\"/><rect x=\"0\" y=\"28\" width=\"175\" height=\"22\" class=\"fd\"/><line x1=\"0\" y1=\"28\" x2=\"175\" y2=\"28\" class=\"ln\"/><text x=\"87.5\" y=\"43\" text-anchor=\"middle\" class=\"g s\">new earth</text><text x=\"87\" y=\"108\" text-anchor=\"middle\" class=\"g b\">tahor</text></g><g transform=\"translate(4,124)\"><text x=\"87\" y=\"12\" text-anchor=\"middle\" class=\"b s\">Half dug out, half covered</text><rect x=\"0\" y=\"72\" width=\"175\" height=\"22\" class=\"gr\"/><rect x=\"0\" y=\"50\" width=\"87\" height=\"22\" class=\"pk\"/><text x=\"43.5\" y=\"65\" text-anchor=\"middle\" class=\"g s\">dug out</text><rect x=\"88\" y=\"50\" width=\"87\" height=\"22\" class=\"st\"/><circle cx=\"100\" cy=\"65\" r=\"2.5\" class=\"tm\"/><circle cx=\"140\" cy=\"60\" r=\"2.5\" class=\"tm\"/><circle cx=\"160\" cy=\"66\" r=\"2.5\" class=\"tm\"/><rect x=\"88\" y=\"28\" width=\"87\" height=\"22\" class=\"fd\"/><line x1=\"88\" y1=\"28\" x2=\"175\" y2=\"28\" class=\"ln\"/><text x=\"131.5\" y=\"43\" text-anchor=\"middle\" class=\"g s\">new earth</text><line x1=\"0\" y1=\"72\" x2=\"87\" y2=\"72\" class=\"ln\"/><text x=\"87\" y=\"108\" text-anchor=\"middle\" class=\"g b\">tahor</text></g><g transform=\"translate(185,124)\"><text x=\"87\" y=\"12\" text-anchor=\"middle\" class=\"b s\">Paved with stones</text><rect x=\"0\" y=\"72\" width=\"175\" height=\"22\" class=\"gr\"/><rect x=\"0\" y=\"50\" width=\"175\" height=\"22\" class=\"st\"/><circle cx=\"20\" cy=\"62\" r=\"2.5\" class=\"tm\"/><circle cx=\"60\" cy=\"58\" r=\"2.5\" class=\"tm\"/><circle cx=\"100\" cy=\"65\" r=\"2.5\" class=\"tm\"/><circle cx=\"140\" cy=\"60\" r=\"2.5\" class=\"tm\"/><circle cx=\"160\" cy=\"66\" r=\"2.5\" class=\"tm\"/><rect x=\"2\" y=\"36\" width=\"26\" height=\"14\" rx=\"3\" class=\"rk\"/><rect x=\"31\" y=\"36\" width=\"26\" height=\"14\" rx=\"3\" class=\"rk\"/><rect x=\"60\" y=\"36\" width=\"26\" height=\"14\" rx=\"3\" class=\"rk\"/><rect x=\"89\" y=\"36\" width=\"26\" height=\"14\" rx=\"3\" class=\"rk\"/><rect x=\"118\" y=\"36\" width=\"26\" height=\"14\" rx=\"3\" class=\"rk\"/><rect x=\"147\" y=\"36\" width=\"26\" height=\"14\" rx=\"3\" class=\"rk\"/><text x=\"87\" y=\"30\" text-anchor=\"middle\" class=\"s\">heavy stones he cannot move</text><text x=\"87\" y=\"108\" text-anchor=\"middle\" class=\"g b\">tahor</text></g><text x=\"180\" y=\"246\" text-anchor=\"middle\" class=\"m s\">Pink dots: bones the plow may have scattered (3 tefachim deep).</text></svg>",
+   "cap": "A plow turns over the soil three tefachim deep, so taking away three tefachim, covering with three tefachim of new earth, or doing half of each makes the field tahor. Paving it with stones too heavy to move also works. Rabbi Shimon is more lenient (1½ + 1½ tefachim, or digging it over), but the halacha is not like him."
+  }
+ ]
+}

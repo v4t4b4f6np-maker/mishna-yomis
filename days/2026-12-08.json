@@ -1,0 +1,240 @@
+{
+ "date": "2026-12-08",
+ "refs": [
+  [
+   "Negaim",
+   6,
+   7
+  ],
+  [
+   "Negaim",
+   6,
+   8
+  ]
+ ],
+ "title": "נגעים פרק ו׳, משניות ז׳–ח׳",
+ "summary": "Mishna 7 lists twenty-four tips of limbs that never become tamei because of healthy flesh (michya): the tips of the fingers and toes, the tips of the ears, the tip of the nose, the tip of the gid, and a woman's nipples. Bartenura explains that the kohen must see the whole nega with its healthy flesh at one glance, and a spot on a tip runs over both sides so it cannot be seen all at once. Rabbi Yehuda adds a man's nipples and Rabbi Eliezer adds warts and hanging flesh, but the halacha follows neither. Mishna 8 lists places that do not count as regular skin: inside the eye, ear, nose and mouth, wrinkles, under the breast, the armpit, the sole of the foot, the nail, the head and beard, and a boil, burn or blister that has not healed. These cannot become tamei by a nega, do not join with skin to make a gris, a nega does not spread into them, they have no tumah of michya, and they do not stop a person from counting as 'turned all white'. If the head or beard went bald, or the boil or burn healed into a scar, they can become tamei by a nega and they do stop 'turned all white', but the other rules stay; a head or beard before hair grew, and hanging flesh there, are like regular skin.",
+ "card": [
+  {
+   "m": "6:7",
+   "he": "רָאשֵׁי אֵבָרִין",
+   "pts": [
+    "24 tips of limbs: no tumah because of michya",
+    "Fingers, toes, ears, nose, gid, a woman's nipples",
+    "Reason: the kohen can't see a tip all at once",
+    "R' Yehuda: a man's too; R' Eliezer: warts too"
+   ]
+  },
+  {
+   "m": "6:8",
+   "he": "תּוֹךְ הָעַיִן · הַשְּׁחִין הַמּוֹרְדִין",
+   "pts": [
+    "Inside eye/mouth, wrinkles, sole, nail, head, beard, unhealed boil: not skin",
+    "Not tamei, don't join, no spreading, no michya, don't block 'all white'",
+    "Went bald / healed to a scar: tamei, and block 'all white'",
+    "Head or beard before hair grew: like regular skin"
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "he": "מִחְיָה",
+   "en": "Michya (healthy flesh)",
+   "x": "A patch of raw, healthy flesh inside a white spot, one of the signs of tumah. On the tips of limbs it is not a sign, because the kohen must see the nega with its michya all at once (Bartenura on 6:7)."
+  },
+  {
+   "he": "עוֹר בְּשָׂרוֹ",
+   "en": "Regular skin",
+   "x": "The Torah says the nega is 'in the skin of his flesh'. The inside of the eye, ear, nose and mouth, and the other listed places, do not count as this skin (Bartenura on 6:8)."
+  },
+  {
+   "he": "מִצְטָרְפִין",
+   "en": "Joining together",
+   "x": "Two half-gris spots joining to make a full gris. Half a gris on skin and half on one of the listed places do not join (Bartenura on 6:8)."
+  },
+  {
+   "he": "הַהוֹפֵךְ כֻּלּוֹ לָבָן",
+   "en": "Turned all white",
+   "x": "A person whose whole body is covered by the nega is tahor. The listed places do not stop this, but a bald head or a healed scar that stayed uncovered does, and he is tamei until it covers everything (Bartenura on 6:8)."
+  },
+  {
+   "he": "צָרֶבֶת",
+   "en": "Tzarevet (a healed scar)",
+   "x": "A boil or burn that has healed and grown a crust as thin as a garlic peel. Before that it is 'moredes' (unhealed) and not like skin (Bartenura on 6:8)."
+  }
+ ],
+ "vocab": [
+  {
+   "he": "רָאשֵׁי אֵבָרִין",
+   "en": "the tips of limbs"
+  },
+  {
+   "he": "הַדַּדִּים",
+   "en": "the breasts; nipples"
+  },
+  {
+   "he": "הַיַּבָּלוֹת",
+   "en": "warts"
+  },
+  {
+   "he": "הַדִּלְדּוּלִין",
+   "en": "loose, hanging pieces of flesh"
+  },
+  {
+   "he": "הַקְּמָטִין",
+   "en": "wrinkles; folds of skin"
+  },
+  {
+   "he": "בֵּית הַשֶּׁחִי",
+   "en": "the armpit"
+  },
+  {
+   "he": "כַּף הָרֶגֶל",
+   "en": "the sole of the foot"
+  },
+  {
+   "he": "הַצִּפֹּרֶן",
+   "en": "the nail"
+  },
+  {
+   "he": "הַשְּׁחִין וְהַמִּכְוָה וְהַקֶּדַח הַמּוֹרְדִין",
+   "en": "a boil, a burn and a blister that have not healed"
+  },
+  {
+   "he": "וְנִקְרְחוּ",
+   "en": "and they became bald"
+  },
+  {
+   "he": "צָרֶבֶת",
+   "en": "a healed scar"
+  },
+  {
+   "he": "עַד שֶׁלֹּא הֶעֱלוּ שֵׂעָר",
+   "en": "before they grew hair"
+  }
+ ],
+ "questions": [
+  {
+   "q": "כַּמָּה רָאשֵׁי אֵבָרִין אֵינָן מִטַּמְּאִין מִשּׁוּם מִחְיָה, וּמָה הֵם?",
+   "a": "עֶשְׂרִים וְאַרְבָּעָה: רָאשֵׁי אֶצְבְּעוֹת יָדַיִם וְרַגְלַיִם, רָאשֵׁי אָזְנַיִם, רֹאשׁ הַחֹטֶם, רֹאשׁ הַגְּוִיָּה, וְרָאשֵׁי הַדַּדִּים שֶׁבָּאִשָּׁה.",
+   "qEn": "How many tips of limbs do not become tamei because of michya, and which are they?",
+   "aEn": "Twenty-four: the tips of the fingers and toes, the ears, the nose, the gid, and a woman's nipples."
+  },
+  {
+   "q": "לָמָּה רָאשֵׁי אֵבָרִין אֵינָן מִטַּמְּאִין מִשּׁוּם מִחְיָה?",
+   "a": "שֶׁצָּרִיךְ לִרְאוֹת הַנֶּגַע עִם הַמִּחְיָה כְּאֶחָד, וּבָרֹאשׁ הוּא שׁוֹפֵעַ אֵילָךְ וָאֵילָךְ (ברטנורא).",
+   "qEn": "Why do the tips of limbs not become tamei because of michya?",
+   "aEn": "The kohen must see the nega with the michya all at once, and on a tip it runs over both sides (Bartenura)."
+  },
+  {
+   "q": "מָה מוֹסִיפִים רַבִּי יְהוּדָה וְרַבִּי אֱלִיעֶזֶר?",
+   "a": "רַבִּי יְהוּדָה: אַף דַּדִּים שֶׁל אִישׁ. רַבִּי אֱלִיעֶזֶר: אַף הַיַּבָּלוֹת וְהַדִּלְדּוּלִין. וְאֵין הֲלָכָה כְּמוֹתָם.",
+   "qEn": "What do Rabbi Yehuda and Rabbi Eliezer add?",
+   "aEn": "Rabbi Yehuda: a man's nipples too. Rabbi Eliezer: warts and hanging flesh too. The halacha follows neither."
+  },
+  {
+   "q": "לָמָּה תּוֹךְ הָעַיִן וְתוֹךְ הַפֶּה אֵינָן מִטַּמְּאִין בְּבַהֶרֶת?",
+   "a": "שֶׁאֵינָן חֲשׁוּבִים כְּעוֹר בָּשָׂר, וְהַכָּתוּב אוֹמֵר בְּעוֹר בְּשָׂרוֹ (ברטנורא).",
+   "qEn": "Why do the inside of the eye and mouth not become tamei by a white spot?",
+   "aEn": "They do not count as skin, and the Torah says 'in the skin of his flesh' (Bartenura)."
+  },
+  {
+   "q": "חֲצִי גְרִיס בְּעוֹר בָּשָׂר וַחֲצִי גְרִיס בִּשְׁחִין שֶׁלֹּא נִתְרַפָּא – מָה הַדִּין?",
+   "a": "אֵינָן מִצְטָרְפִין לְכַגְּרִיס, וְהוּא טָהוֹר.",
+   "qEn": "Half a gris on regular skin and half a gris on an unhealed boil: what is the ruling?",
+   "aEn": "They do not join to make a gris, so it is tahor."
+  },
+  {
+   "q": "רֹאשׁ וְזָקָן שֶׁנִּקְרְחוּ, וּשְׁחִין שֶׁנַּעֲשָׂה צָרֶבֶת – בַּמָּה דִּינָם שׁוֹנֶה?",
+   "a": "מִטַּמְּאִין בַּנְּגָעִים וּמְעַכְּבִין אֶת הַהוֹפֵךְ כֻּלּוֹ לָבָן; אֲבָל אֵינָן מִצְטָרְפִין, אֵין הַנֶּגַע פּוֹשֶׂה לְתוֹכָן, וְאֵינָן מִטַּמְּאִין מִשּׁוּם מִחְיָה.",
+   "qEn": "A head or beard that went bald, and a boil that became a scar: how do their rules change?",
+   "aEn": "They become tamei by a nega and they stop 'turned all white'; but they still do not join, a nega does not spread into them, and there is no tumah of michya."
+  }
+ ],
+ "tf": [
+  {
+   "en": "A spot on the tip of the nose can become tamei because of healthy flesh in it.",
+   "ok": false,
+   "why": "False — the tip of the nose is one of the 24 tips (6:7)."
+  },
+  {
+   "en": "Rabbi Eliezer says warts also do not become tamei because of michya.",
+   "ok": true,
+   "why": "True — but the halacha is not like him (6:7, Bartenura)."
+  },
+  {
+   "en": "Inside the mouth a white spot can make a person tamei.",
+   "ok": false,
+   "why": "False — inside the mouth is not 'skin of his flesh' (6:8)."
+  },
+  {
+   "en": "Half a gris on the skin and half a gris on an unhealed burn join to make a gris.",
+   "ok": false,
+   "why": "False — they do not join (6:8)."
+  },
+  {
+   "en": "A beard that became bald can become tamei by a nega.",
+   "ok": true,
+   "why": "True — once bald it can become tamei (6:8)."
+  },
+  {
+   "en": "A child's head before it grew hair is judged like regular skin.",
+   "ok": true,
+   "why": "True — head and beard before hair are like skin (6:8, Bartenura)."
+  }
+ ],
+ "which": [
+  {
+   "en": "Twenty-four tips of limbs",
+   "m": "6:7"
+  },
+  {
+   "en": "Warts and hanging flesh, according to Rabbi Eliezer",
+   "m": "6:7"
+  },
+  {
+   "en": "Inside the eye, ear, nose and mouth",
+   "m": "6:8"
+  },
+  {
+   "en": "A boil that healed into a scar",
+   "m": "6:8"
+  }
+ ],
+ "who": [
+  {
+   "en": "A man's nipples are also among the tips that have no tumah of michya",
+   "who": "Rabbi Yehuda"
+  },
+  {
+   "en": "Warts and hanging flesh also have no tumah of michya",
+   "who": "Rabbi Eliezer"
+  }
+ ],
+ "pics": [
+  {
+   "m": "6:7",
+   "t": "A spot on a fingertip",
+   "svg": "<svg viewBox=\"0 0 360 200\" role=\"img\" aria-label=\"A white spot the size of a gris on the tip of a finger wraps around both sides of the tip. A kohen looking from one side cannot see the whole spot with its healthy flesh at once, so a tip does not become tamei because of healthy flesh.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Why a tip is different (6:7)</text><path d=\"M30,70 L210,70 Q250,70 250,100 Q250,130 210,130 L30,130\" class=\"vs\"/><path d=\"M196,70 L210,70 Q250,70 250,100 Q250,130 210,130 L196,130 Z\" class=\"tl\"/><rect x=\"231\" y=\"96\" width=\"8\" height=\"8\" class=\"vs\"/><text x=\"120\" y=\"104\" text-anchor=\"middle\" class=\"s m\">finger</text><text x=\"222\" y=\"62\" text-anchor=\"middle\" class=\"s r\">gris spot</text><g transform=\"translate(206,166)\"><ellipse cx=\"0\" cy=\"0\" rx=\"14\" ry=\"7\" class=\"vs\"/><circle cx=\"0\" cy=\"0\" r=\"3\" class=\"rf\"/></g><line x1=\"206\" y1=\"158\" x2=\"206\" y2=\"138\" class=\"ar2\"/><polygon points=\"206,134 203,141 209,141\" class=\"ah2\"/><text x=\"160\" y=\"186\" text-anchor=\"middle\" class=\"s\">from one side the kohen sees only part</text><text x=\"300\" y=\"96\" text-anchor=\"middle\" class=\"s\">the spot runs</text><text x=\"300\" y=\"110\" text-anchor=\"middle\" class=\"s\">over both sides</text><text x=\"180\" y=\"40\" text-anchor=\"middle\" class=\"s m\">He must see the nega with its michya all at once</text></svg>",
+   "cap": "A spot on the tip of a finger runs over both sides of the tip. The kohen must see the nega with its healthy flesh at one glance, and here he cannot, so the tips of limbs never become tamei because of healthy flesh (Bartenura)."
+  },
+  {
+   "m": "6:7",
+   "t": "The 24 tips",
+   "svg": "<svg viewBox=\"0 0 360 236\" role=\"img\" aria-label=\"Chart of the 24 tips of limbs that do not become tamei because of healthy flesh: tips of fingers and toes, ears, nose, the gid, and a woman's nipples. Rabbi Yehuda adds a man's nipples; Rabbi Eliezer adds warts and hanging flesh. The halacha is not like either of them.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">24 tips: no tumah because of michya (6:7)</text><rect x=\"4\" y=\"26\" width=\"352\" height=\"22\" class=\"cv\"/><text x=\"12\" y=\"41\" text-anchor=\"start\" class=\"s b\">Tip</text><text x=\"300\" y=\"41\" text-anchor=\"middle\" class=\"s b\">Who says so</text><line x1=\"4\" y1=\"72\" x2=\"356\" y2=\"72\" class=\"dm\"/><text x=\"12\" y=\"64\" text-anchor=\"start\" class=\"s\">Tips of fingers and toes</text><text x=\"300\" y=\"64\" text-anchor=\"middle\" class=\"s g b\">all agree</text><line x1=\"4\" y1=\"96\" x2=\"356\" y2=\"96\" class=\"dm\"/><text x=\"12\" y=\"88\" text-anchor=\"start\" class=\"s\">Tips of the ears</text><text x=\"300\" y=\"88\" text-anchor=\"middle\" class=\"s g b\">all agree</text><line x1=\"4\" y1=\"120\" x2=\"356\" y2=\"120\" class=\"dm\"/><text x=\"12\" y=\"112\" text-anchor=\"start\" class=\"s\">Tip of the nose</text><text x=\"300\" y=\"112\" text-anchor=\"middle\" class=\"s g b\">all agree</text><line x1=\"4\" y1=\"144\" x2=\"356\" y2=\"144\" class=\"dm\"/><text x=\"12\" y=\"136\" text-anchor=\"start\" class=\"s\">Tip of the gid (male organ)</text><text x=\"300\" y=\"136\" text-anchor=\"middle\" class=\"s g b\">all agree</text><line x1=\"4\" y1=\"168\" x2=\"356\" y2=\"168\" class=\"dm\"/><text x=\"12\" y=\"160\" text-anchor=\"start\" class=\"s\">A woman's nipples</text><text x=\"300\" y=\"160\" text-anchor=\"middle\" class=\"s g b\">all agree</text><line x1=\"4\" y1=\"192\" x2=\"356\" y2=\"192\" class=\"dm\"/><text x=\"12\" y=\"184\" text-anchor=\"start\" class=\"s\">A man's nipples too</text><text x=\"300\" y=\"184\" text-anchor=\"middle\" class=\"s m b\">R. Yehuda</text><line x1=\"4\" y1=\"216\" x2=\"356\" y2=\"216\" class=\"dm\"/><text x=\"12\" y=\"208\" text-anchor=\"start\" class=\"s\">Warts and hanging flesh too</text><text x=\"300\" y=\"208\" text-anchor=\"middle\" class=\"s m b\">R. Eliezer</text><line x1=\"244\" y1=\"26\" x2=\"244\" y2=\"216\" class=\"dm\"/><text x=\"180\" y=\"232\" text-anchor=\"middle\" class=\"s m\">Halacha not like R. Yehuda or R. Eliezer (Bartenura).</text></svg>",
+   "cap": "The tips that never become tamei because of healthy flesh. Rabbi Yehuda adds a man's nipples and Rabbi Eliezer adds warts and hanging flesh, but the halacha is not like either of them (Bartenura)."
+  },
+  {
+   "m": "6:8",
+   "t": "Five rulings for places that are not skin",
+   "svg": "<svg viewBox=\"0 0 360 240\" role=\"img\" aria-label=\"Chart of five rulings. The listed places, such as inside the eye or mouth, wrinkles, the sole, the nail, the head and beard, and an unhealed boil or burn: not tamei by a nega, do not join, a nega does not spread into them, no tumah from michya, and they do not stop a person turned all white. A head or beard that became bald, or a boil or burn that healed into a scar: tamei by a nega, but do not join, no spreading, no michya, and they do stop turned all white.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Places that are not regular skin (6:8)</text><rect x=\"4\" y=\"26\" width=\"352\" height=\"34\" class=\"cv\"/><text x=\"240\" y=\"40\" text-anchor=\"middle\" class=\"s b\">Listed</text><text x=\"240\" y=\"54\" text-anchor=\"middle\" class=\"s b\">places</text><text x=\"310\" y=\"40\" text-anchor=\"middle\" class=\"s b\">Went bald /</text><text x=\"310\" y=\"54\" text-anchor=\"middle\" class=\"s b\">healed scar</text><text x=\"10\" y=\"78\" text-anchor=\"start\" class=\"s\">Tamei by a nega?</text><text x=\"240\" y=\"78\" text-anchor=\"middle\" class=\"s b g\">No</text><text x=\"310\" y=\"78\" text-anchor=\"middle\" class=\"s b r\">Yes</text><line x1=\"4\" y1=\"88\" x2=\"356\" y2=\"88\" class=\"dm\"/><text x=\"10\" y=\"106\" text-anchor=\"start\" class=\"s\">Join with skin to make a gris?</text><text x=\"240\" y=\"106\" text-anchor=\"middle\" class=\"s b\">No</text><text x=\"310\" y=\"106\" text-anchor=\"middle\" class=\"s b\">No</text><line x1=\"4\" y1=\"116\" x2=\"356\" y2=\"116\" class=\"dm\"/><text x=\"10\" y=\"134\" text-anchor=\"start\" class=\"s\">Does a nega spread into them?</text><text x=\"240\" y=\"134\" text-anchor=\"middle\" class=\"s b\">No</text><text x=\"310\" y=\"134\" text-anchor=\"middle\" class=\"s b\">No</text><line x1=\"4\" y1=\"144\" x2=\"356\" y2=\"144\" class=\"dm\"/><text x=\"10\" y=\"162\" text-anchor=\"start\" class=\"s\">Tamei because of michya?</text><text x=\"240\" y=\"162\" text-anchor=\"middle\" class=\"s b\">No</text><text x=\"310\" y=\"162\" text-anchor=\"middle\" class=\"s b\">No</text><line x1=\"4\" y1=\"172\" x2=\"356\" y2=\"172\" class=\"dm\"/><text x=\"10\" y=\"190\" text-anchor=\"start\" class=\"s\">Stop 'turned all white'?</text><text x=\"240\" y=\"190\" text-anchor=\"middle\" class=\"s b\">No</text><text x=\"310\" y=\"190\" text-anchor=\"middle\" class=\"s b\">Yes</text><line x1=\"4\" y1=\"200\" x2=\"356\" y2=\"200\" class=\"dm\"/><line x1=\"205\" y1=\"26\" x2=\"205\" y2=\"200\" class=\"dm\"/><line x1=\"275\" y1=\"26\" x2=\"275\" y2=\"200\" class=\"dm\"/><text x=\"180\" y=\"218\" text-anchor=\"middle\" class=\"s m\">Head and beard before hair grew, and hanging flesh there:</text><text x=\"180\" y=\"234\" text-anchor=\"middle\" class=\"s b\">judged like regular skin.</text></svg>",
+   "cap": "The listed places get none of the laws of a nega. Once a head or beard goes bald, or a boil or burn heals into a scar, they can become tamei by a nega and they stop a person from counting as 'turned all white', but the other three rules stay the same."
+  },
+  {
+   "m": "6:8",
+   "t": "Half and half do not join",
+   "svg": "<svg viewBox=\"0 0 360 180\" role=\"img\" aria-label=\"Half a gris on regular skin and half a gris on one of the listed places, such as a boil that has not healed, do not join to make a gris, so it is tahor.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">They do not join (6:8)</text><rect x=\"20\" y=\"40\" width=\"320\" height=\"80\" class=\"vs\"/><rect x=\"180\" y=\"40\" width=\"160\" height=\"80\" class=\"cv\"/><text x=\"100\" y=\"58\" text-anchor=\"middle\" class=\"s m\">regular skin</text><text x=\"260\" y=\"58\" text-anchor=\"middle\" class=\"s m\">a listed place</text><text x=\"260\" y=\"72\" text-anchor=\"middle\" class=\"s m\">(e.g. unhealed boil)</text><rect x=\"150\" y=\"82\" width=\"30\" height=\"26\" class=\"tl\"/><rect x=\"180\" y=\"82\" width=\"30\" height=\"26\" class=\"tl\"/><text x=\"110\" y=\"100\" text-anchor=\"middle\" class=\"s r b\">½ gris</text><text x=\"250\" y=\"100\" text-anchor=\"middle\" class=\"s r b\">½ gris</text><line x1=\"180\" y1=\"40\" x2=\"180\" y2=\"120\" class=\"ln\"/><text x=\"180\" y=\"146\" text-anchor=\"middle\" class=\"s b\">½ + ½ do not make a gris</text><text x=\"180\" y=\"166\" text-anchor=\"middle\" class=\"g b\">tahor</text></svg>",
+   "cap": "Half a gris on regular skin and half a gris on one of the listed places, such as a boil that has not healed, do not join to make a gris, so the person stays tahor (Bartenura)."
+  }
+ ]
+}

@@ -1,0 +1,243 @@
+{
+ "date": "2026-12-17",
+ "refs": [
+  [
+   "Negaim",
+   9,
+   2
+  ],
+  [
+   "Negaim",
+   9,
+   3
+  ]
+ ],
+ "title": "נגעים פרק ט׳, משניות ב׳–ג׳",
+ "summary": "Mishna 2 continues the laws of a nega on a shechin (boil) or michvah (burn). They are kept apart: half a gris on a shechin and half a gris on a michvah do not combine to make the size of a nega, and a nega does not spread from one to the other, or from them into ordinary skin, or from ordinary skin into them. While they are still festering (not healed and still oozing) they are tahor; once a crust as thin as a garlic peel forms, that is the 'scar of the shechin' the Torah speaks of; and once they heal completely, even if a scar shows, they are judged like ordinary skin. Mishna 3: Rabbi Eliezer was asked about a baheres the size of a sela on the palm of the hand, on a shechin scar, and said to shut him away. They asked why, since none of the signs can come: the palm grows no hair, a shechin does not spread into skin, and michya is not a sign there. He answered that it may shrink and then spread again; asked about a scar only the size of a gris, he said he had not heard a reason. Rabbi Yehuda ben Beseira explained: another shechin may form outside it and spread into it (Bartenura: a shechin spreads into a shechin), and Rabbi Eliezer praised him for upholding the words of the Chachamim.",
+ "card": [
+  {
+   "m": "9:2",
+   "he": "אֵין מִצְטָרְפִין · מוֹרְדִין · קְלִפַּת הַשּׁוּם",
+   "pts": [
+    "Shechin and michvah don't combine or spread into each other",
+    "No spreading from them into skin, or from skin into them",
+    "Still festering: tahor; crust like garlic peel: 'tzarevet hashechin'",
+    "Fully healed, even with a scar: judged as ordinary skin"
+   ]
+  },
+  {
+   "m": "9:3",
+   "he": "בַּהֶרֶת כַּסֶּלַע · צָרֶבֶת שְׁחִין · כַּגְּרִיס",
+   "pts": [
+    "Sela-size baheres on a palm shechin scar: R' Eliezer: shut away",
+    "R' Eliezer's reason: it may shrink and spread again",
+    "Gris-size scar: R' Yehuda ben Beseira: a new shechin may spread in"
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "he": "שְׁחִין וּמִכְוָה",
+   "en": "Shechin and michvah",
+   "x": "A boil from an injury not caused by fire, and a burn caused by fire. A nega on them is shut away one week and becomes tamei only by white hair or spreading (9:1)."
+  },
+  {
+   "he": "צָרֶבֶת הַשְּׁחִין",
+   "en": "The scar of the shechin",
+   "x": "The stage when the wound has formed a thin crust like a garlic peel. This is the shechin the Torah speaks of, so the special shechin rules apply (9:2)."
+  },
+  {
+   "he": "מִצְטָרְפִין",
+   "en": "Combining",
+   "x": "Joining two small patches to reach the minimum size of a nega, a gris. Half a gris on a shechin and half a gris on a michvah do not combine (Bartenura)."
+  },
+  {
+   "he": "פִּשְׂיוֹן",
+   "en": "Spreading",
+   "x": "A sign of tumah when the nega grows. If a baheres on a shechin spreads into a michvah next to it or into the skin, it is not counted as spreading (Bartenura)."
+  },
+  {
+   "he": "הֶסְגֵּר",
+   "en": "Being shut away",
+   "x": "The kohen isolates the person for a week to see whether a sign of tumah appears. Rabbi Eliezer rules to shut away even when it seems no sign could come (9:3)."
+  }
+ ],
+ "vocab": [
+  {
+   "he": "אֵין מִצְטָרְפִין",
+   "en": "they do not combine (to make the size)"
+  },
+  {
+   "he": "פּוֹשִׂין",
+   "en": "spread"
+  },
+  {
+   "he": "עוֹר הַבָּשָׂר",
+   "en": "the skin of the flesh: ordinary healthy skin"
+  },
+  {
+   "he": "מוֹרְדִין",
+   "en": "festering: not healed, still oozing"
+  },
+  {
+   "he": "קְרוּם",
+   "en": "a crust; a thin skin"
+  },
+  {
+   "he": "כִּקְלִפַּת הַשּׁוּם",
+   "en": "like the peel of garlic"
+  },
+  {
+   "he": "צָרֶבֶת",
+   "en": "a scar (of a wound)"
+  },
+  {
+   "he": "חָזְרוּ וְחָיוּ",
+   "en": "they healed again"
+  },
+  {
+   "he": "צַלֶּקֶת",
+   "en": "a scar mark"
+  },
+  {
+   "he": "כַּסֶּלַע",
+   "en": "the size of a sela coin"
+  },
+  {
+   "he": "תִכְנֹס",
+   "en": "it will shrink (draw in)"
+  },
+  {
+   "he": "אֲלַמֵּד בּוֹ",
+   "en": "may I teach (a reason) about it?"
+  }
+ ],
+ "questions": [
+  {
+   "q": "חֲצִי גְרִיס בַּשְּׁחִין וַחֲצִי גְרִיס בַּמִּכְוָה – מִצְטָרְפִין?",
+   "a": "לֹא, הַשְּׁחִין וְהַמִּכְוָה אֵין מִצְטָרְפִין זֶה עִם זֶה.",
+   "qEn": "Half a gris on a shechin and half a gris on a michvah: do they combine?",
+   "aEn": "No; a shechin and a michvah do not combine."
+  },
+  {
+   "q": "בַּהֶרֶת בַּשְּׁחִין שֶׁפָּשְׂתָה לְעוֹר הַבָּשָׂר – הֲזֶהוּ פִּשְׂיוֹן?",
+   "a": "לֹא, אֵין פּוֹשִׂין לְעוֹר הַבָּשָׂר.",
+   "qEn": "A baheres on a shechin spread into ordinary skin. Is that spreading?",
+   "aEn": "No; they do not spread into the skin of the flesh."
+  },
+  {
+   "q": "שְׁחִין וּמִכְוָה שֶׁהָיוּ מוֹרְדִין – מַה דִּינָם, וְלָמָּה?",
+   "a": "טְהוֹרִין, שֶׁלֹּא נִתְרַפְּאוּ, וְהַתּוֹרָה אוֹמֶרֶת ״וְנִרְפָּא״ (ברטנורא).",
+   "qEn": "A shechin or michvah that is still festering: what is the ruling, and why?",
+   "aEn": "Tahor, because it has not healed, and the Torah says 'and it healed' (Bartenura)."
+  },
+  {
+   "q": "חָזְרוּ וְחָיוּ וּמְקוֹמָן צַלֶּקֶת – כֵּיצַד נִדּוֹנִין?",
+   "a": "כְּעוֹר הַבָּשָׂר.",
+   "qEn": "They healed again but a scar shows. How are they judged?",
+   "aEn": "Like ordinary skin."
+  },
+  {
+   "q": "מָה הֵשִׁיבוּ לְרַבִּי אֱלִיעֶזֶר כְּשֶׁאָמַר ״יַסְגִּיר״?",
+   "a": "לְגַדֵּל שֵׂעָר לָבָן אֵינָהּ רְאוּיָה, לְפִשְׂיוֹן אֵינָהּ פּוֹשָׂה, וּלְמִחְיָה אֵינָהּ מִטַּמָּא.",
+   "qEn": "What did they answer Rabbi Eliezer when he said 'shut him away'?",
+   "aEn": "It cannot grow white hair, it cannot spread, and michya does not make it tamei."
+  },
+  {
+   "q": "מַה טַּעְמוֹ שֶׁל רַבִּי יְהוּדָה בֶן בְּתֵירָא כְּשֶׁמְּקוֹמָהּ כַּגְּרִיס?",
+   "a": "שֶׁמָּא יִוָּלֵד לוֹ שְׁחִין אַחֵר חוּצָה לוֹ וְיִפְשֶׂה לְתוֹכוֹ.",
+   "qEn": "What is Rabbi Yehuda ben Beseira's reason when the scar is only a gris?",
+   "aEn": "Another shechin may form outside it and spread into it."
+  }
+ ],
+ "tf": [
+  {
+   "en": "Half a gris on a shechin and half a gris on a michvah combine to make a nega.",
+   "ok": false,
+   "why": "They do not combine (9:2)."
+  },
+  {
+   "en": "A nega on ordinary skin that spreads into a shechin is not counted as spreading.",
+   "ok": true,
+   "why": "Skin does not spread into them (9:2)."
+  },
+  {
+   "en": "A shechin that is still festering can become tamei with negaim.",
+   "ok": false,
+   "why": "While festering it is tahor (9:2)."
+  },
+  {
+   "en": "A fully healed shechin, even with a scar, is judged as ordinary skin.",
+   "ok": true,
+   "why": "9:2: 'nidonin ke'or habasar'."
+  },
+  {
+   "en": "Rabbi Eliezer ruled that the sela-size baheres on the palm is tahor right away.",
+   "ok": false,
+   "why": "He said to shut him away (9:3)."
+  },
+  {
+   "en": "Rabbi Eliezer praised Rabbi Yehuda ben Beseira for upholding the Chachamim.",
+   "ok": true,
+   "why": "9:3: 'you are a great chacham'."
+  }
+ ],
+ "which": [
+  {
+   "en": "A shechin and a michvah do not combine",
+   "m": "9:2"
+  },
+  {
+   "en": "A crust as thin as a garlic peel",
+   "m": "9:2"
+  },
+  {
+   "en": "A baheres the size of a sela on the palm",
+   "m": "9:3"
+  },
+  {
+   "en": "Another shechin may form outside it",
+   "m": "9:3"
+  }
+ ],
+ "who": [
+  {
+   "en": "A sela-size baheres on a shechin scar on the palm must be shut away",
+   "who": "Rabbi Eliezer"
+  },
+  {
+   "en": "The palm grows no hair, it cannot spread, and michya is no sign: why shut him away?",
+   "who": "the Chachamim"
+  },
+  {
+   "en": "When the scar is only a gris: another shechin may form outside and spread into it",
+   "who": "Rabbi Yehuda ben Beseira"
+  }
+ ],
+ "pics": [
+  {
+   "m": "9:2",
+   "t": "Shechin and michvah do not combine or spread",
+   "svg": "<svg viewBox=\"0 0 360 240\" role=\"img\" aria-label=\"Plan for 9:2. Top: half a gris of baheres on a shechin and half a gris on a michvah do not combine to make a full gris. Bottom: a baheres on a shechin that spreads into a michvah next to it, or into ordinary skin, is not counted as spreading.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Shechin and michvah stay separate (9:2)</text><text x=\"180\" y=\"36\" text-anchor=\"middle\" class=\"s b\">1. They do not combine</text><ellipse cx=\"122\" cy=\"72\" rx=\"56\" ry=\"24\" class=\"cv\"/><ellipse cx=\"238\" cy=\"72\" rx=\"56\" ry=\"24\" class=\"cv\"/><text x=\"98\" y=\"76\" text-anchor=\"middle\" class=\"s\">shechin</text><text x=\"262\" y=\"76\" text-anchor=\"middle\" class=\"s\">michvah</text><circle cx=\"160\" cy=\"72\" r=\"7\" class=\"tl\"/><circle cx=\"200\" cy=\"72\" r=\"7\" class=\"tl\"/><text x=\"160\" y=\"108\" text-anchor=\"middle\" class=\"s\">½ gris</text><text x=\"200\" y=\"108\" text-anchor=\"middle\" class=\"s\">½ gris</text><text x=\"180\" y=\"124\" text-anchor=\"middle\" class=\"s g\">½ + ½ do not make a gris: no nega</text><line x1=\"10\" y1=\"134\" x2=\"350\" y2=\"134\" class=\"dm\"/><text x=\"180\" y=\"150\" text-anchor=\"middle\" class=\"s b\">2. They do not spread from one to the other</text><ellipse cx=\"62\" cy=\"194\" rx=\"48\" ry=\"20\" class=\"cv\"/><ellipse cx=\"180\" cy=\"194\" rx=\"48\" ry=\"20\" class=\"cv\"/><text x=\"62\" y=\"198\" text-anchor=\"middle\" class=\"s\">michvah</text><text x=\"180\" y=\"168\" text-anchor=\"middle\" class=\"s b\">shechin</text><circle cx=\"180\" cy=\"196\" r=\"7\" class=\"tl\"/><line x1=\"170\" y1=\"196\" x2=\"124\" y2=\"196\" class=\"ar\" stroke-dasharray=\"4 3\"/><polygon points=\"116,196 124,192 124,200\" class=\"ah\"/><line x1=\"138\" y1=\"190\" x2=\"150\" y2=\"202\" class=\"stp\"/><line x1=\"138\" y1=\"202\" x2=\"150\" y2=\"190\" class=\"stp\"/><line x1=\"190\" y1=\"196\" x2=\"254\" y2=\"196\" class=\"ar\" stroke-dasharray=\"4 3\"/><polygon points=\"262,196 254,192 254,200\" class=\"ah\"/><line x1=\"220\" y1=\"190\" x2=\"232\" y2=\"202\" class=\"stp\"/><line x1=\"220\" y1=\"202\" x2=\"232\" y2=\"190\" class=\"stp\"/><text x=\"306\" y=\"192\" text-anchor=\"middle\" class=\"s\">ordinary skin</text><text x=\"306\" y=\"206\" text-anchor=\"middle\" class=\"s m\">(skin of flesh)</text><text x=\"180\" y=\"234\" text-anchor=\"middle\" class=\"s m\">Spreading into the other, or into skin: not spreading</text></svg>",
+   "cap": "Half a gris on a shechin and half a gris on a michvah do not add up to a nega. A baheres on one does not count as spreading if it grows into the other or into ordinary skin, and a nega on ordinary skin does not count as spreading into them (Bartenura)."
+  },
+  {
+   "m": "9:2",
+   "t": "Festering, crusted, healed",
+   "svg": "<svg viewBox=\"0 0 360 200\" role=\"img\" aria-label=\"Chart for 9:2 of the three stages of a shechin or michvah. Still festering: tahor, no laws of negaim. A crust as thin as a garlic peel: this is the scar of the shechin in the Torah. Healed again, even with a scar: judged like ordinary skin.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Stages of a shechin or michvah (9:2)</text><rect x=\"6\" y=\"28\" width=\"166\" height=\"44\" rx=\"4\" class=\"vs\"/><text x=\"89\" y=\"47\" text-anchor=\"middle\" class=\"s b\">Still festering (moredin)</text><text x=\"89\" y=\"62\" text-anchor=\"middle\" class=\"s\">not healed, still oozing</text><line x1=\"174\" y1=\"50\" x2=\"178\" y2=\"50\" class=\"ar2\"/><polygon points=\"186,50 178,46 178,54\" class=\"ah2\"/><rect x=\"188\" y=\"28\" width=\"166\" height=\"44\" rx=\"4\" class=\"th\"/><text x=\"271\" y=\"47\" text-anchor=\"middle\" class=\"s b g\">tahor</text><text x=\"271\" y=\"62\" text-anchor=\"middle\" class=\"s\">no laws of negaim yet</text><rect x=\"6\" y=\"82\" width=\"166\" height=\"44\" rx=\"4\" class=\"vs\"/><text x=\"89\" y=\"101\" text-anchor=\"middle\" class=\"s b\">Crust thin as garlic peel</text><text x=\"89\" y=\"116\" text-anchor=\"middle\" class=\"s\">(kerum)</text><line x1=\"174\" y1=\"104\" x2=\"178\" y2=\"104\" class=\"ar2\"/><polygon points=\"186,104 178,100 178,108\" class=\"ah2\"/><rect x=\"188\" y=\"82\" width=\"166\" height=\"44\" rx=\"4\" class=\"vs\"/><text x=\"271\" y=\"101\" text-anchor=\"middle\" class=\"s b\">tzarevet hashechin</text><text x=\"271\" y=\"116\" text-anchor=\"middle\" class=\"s\">of the Torah: shechin rules</text><rect x=\"6\" y=\"136\" width=\"166\" height=\"44\" rx=\"4\" class=\"vs\"/><text x=\"89\" y=\"155\" text-anchor=\"middle\" class=\"s b\">Healed again</text><text x=\"89\" y=\"170\" text-anchor=\"middle\" class=\"s\">(chazru vechayu)</text><line x1=\"174\" y1=\"158\" x2=\"178\" y2=\"158\" class=\"ar2\"/><polygon points=\"186,158 178,154 178,162\" class=\"ah2\"/><rect x=\"188\" y=\"136\" width=\"166\" height=\"44\" rx=\"4\" class=\"vs\"/><text x=\"271\" y=\"155\" text-anchor=\"middle\" class=\"s b\">like ordinary skin</text><text x=\"271\" y=\"170\" text-anchor=\"middle\" class=\"s\">even if a scar shows</text><text x=\"180\" y=\"194\" text-anchor=\"middle\" class=\"s m\">Bartenura: once a strong crust formed, it counts as skin.</text></svg>",
+   "cap": "While the wound still festers it is tahor. Once a crust thin as a garlic peel forms, it is the 'scar of the shechin' the Torah speaks of. Once it heals again, even with a scar, it is judged like ordinary skin."
+  },
+  {
+   "m": "9:3",
+   "t": "A sela-size baheres on the palm",
+   "svg": "<svg viewBox=\"0 0 360 236\" role=\"img\" aria-label=\"Plan for 9:3. A baheres the size of a sela on the palm of the hand, covering a shechin scar. Rabbi Eliezer says shut him away. The Chachamim asked why: the palm never grows hair, a shechin does not spread into the skin, and michya is not a sign on a shechin. Rabbi Eliezer: it may shrink and then spread again.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">The question to Rabbi Eliezer (9:3)</text><rect x=\"8\" y=\"32\" width=\"128\" height=\"150\" rx=\"40\" class=\"vs\"/><text x=\"72\" y=\"48\" text-anchor=\"middle\" class=\"s m\">palm of hand</text><circle cx=\"72\" cy=\"110\" r=\"44\" class=\"cv\"/><circle cx=\"72\" cy=\"110\" r=\"40\" class=\"tl\"/><text x=\"72\" y=\"106\" text-anchor=\"middle\" class=\"s b\">baheres</text><text x=\"72\" y=\"120\" text-anchor=\"middle\" class=\"s\">= a sela</text><text x=\"72\" y=\"198\" text-anchor=\"middle\" class=\"s\">on a shechin scar</text><text x=\"72\" y=\"212\" text-anchor=\"middle\" class=\"s\">the same size</text><text x=\"150\" y=\"44\" text-anchor=\"start\" class=\"s b\">R' Eliezer: shut him away!</text><text x=\"150\" y=\"66\" text-anchor=\"start\" class=\"s\">Chachamim: why? No sign can come:</text><text x=\"156\" y=\"86\" text-anchor=\"start\" class=\"s\">• no white hair: the palm</text><text x=\"166\" y=\"100\" text-anchor=\"start\" class=\"s m\">never grows hair</text><text x=\"156\" y=\"118\" text-anchor=\"start\" class=\"s\">• no spreading: a shechin</text><text x=\"166\" y=\"132\" text-anchor=\"start\" class=\"s m\">does not spread into skin</text><text x=\"156\" y=\"150\" text-anchor=\"start\" class=\"s\">• no michya: not a sign</text><text x=\"166\" y=\"164\" text-anchor=\"start\" class=\"s m\">on a shechin (9:1)</text><rect x=\"146\" y=\"178\" width=\"210\" height=\"44\" rx=\"4\" class=\"tl\"/><text x=\"251\" y=\"196\" text-anchor=\"middle\" class=\"s b\">R' Eliezer: it may shrink,</text><text x=\"251\" y=\"212\" text-anchor=\"middle\" class=\"s b\">then spread again</text></svg>",
+   "cap": "A baheres the size of a sela on the palm, on a shechin scar. Rabbi Eliezer says to shut him away. The Chachamim ask why, since no sign of tumah can appear there; he answers that it may shrink and then spread again."
+  },
+  {
+   "m": "9:3",
+   "t": "Sela-size scar or gris-size scar",
+   "svg": "<svg viewBox=\"0 0 360 236\" role=\"img\" aria-label=\"Two panels for 9:3. Left: the scar is the size of a sela; Rabbi Eliezer: the baheres may shrink to a gris and later spread back out inside the scar. Right: the scar is only a gris; Rabbi Yehuda ben Beseira: another shechin may form outside it and spread into it, since a shechin spreads into a shechin. Both: shut him away.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"88\" y=\"16\" text-anchor=\"middle\" class=\"s b\">Scar the size of a sela</text><text x=\"272\" y=\"16\" text-anchor=\"middle\" class=\"s b\">Scar only a gris</text><line x1=\"180\" y1=\"6\" x2=\"180\" y2=\"190\" class=\"dm\"/><circle cx=\"88\" cy=\"88\" r=\"50\" class=\"cv\"/><circle cx=\"88\" cy=\"88\" r=\"13\" class=\"tl\"/><text x=\"88\" y=\"92\" text-anchor=\"middle\" class=\"s b\">gris</text><line x1=\"103\" y1=\"88\" x2=\"126\" y2=\"88\" class=\"ar\" stroke-dasharray=\"4 3\"/><polygon points=\"134,88 126,84 126,92\" class=\"ah\"/><line x1=\"73\" y1=\"88\" x2=\"50\" y2=\"88\" class=\"ar\" stroke-dasharray=\"4 3\"/><polygon points=\"42,88 50,84 50,92\" class=\"ah\"/><text x=\"88\" y=\"32\" text-anchor=\"middle\" class=\"s m\">shechin scar</text><text x=\"88\" y=\"156\" text-anchor=\"middle\" class=\"s b\">R' Eliezer: it may shrink</text><text x=\"88\" y=\"170\" text-anchor=\"middle\" class=\"s\">to a gris, then spread</text><text x=\"88\" y=\"184\" text-anchor=\"middle\" class=\"s\">back inside the scar</text><circle cx=\"232\" cy=\"88\" r=\"16\" class=\"cv\"/><circle cx=\"232\" cy=\"88\" r=\"13\" class=\"tl\"/><text x=\"232\" y=\"124\" text-anchor=\"middle\" class=\"s\">scar + baheres</text><text x=\"232\" y=\"138\" text-anchor=\"middle\" class=\"s\">= a gris</text><ellipse cx=\"318\" cy=\"88\" rx=\"30\" ry=\"22\" class=\"cv\"/><text x=\"318\" y=\"84\" text-anchor=\"middle\" class=\"s\">new</text><text x=\"318\" y=\"98\" text-anchor=\"middle\" class=\"s\">shechin</text><line x1=\"287\" y1=\"88\" x2=\"258\" y2=\"88\" class=\"ar\" stroke-dasharray=\"4 3\"/><polygon points=\"250,88 258,84 258,92\" class=\"ah\"/><text x=\"272\" y=\"56\" text-anchor=\"middle\" class=\"s r\">spreads into it</text><text x=\"272\" y=\"156\" text-anchor=\"middle\" class=\"s b\">R' Yehuda ben Beseira:</text><text x=\"272\" y=\"170\" text-anchor=\"middle\" class=\"s\">another shechin may form</text><text x=\"272\" y=\"184\" text-anchor=\"middle\" class=\"s\">outside and spread into it</text><line x1=\"6\" y1=\"196\" x2=\"354\" y2=\"196\" class=\"dm\"/><text x=\"180\" y=\"214\" text-anchor=\"middle\" class=\"s b\">In both cases: shut him away (hesger).</text><text x=\"180\" y=\"230\" text-anchor=\"middle\" class=\"s m\">Bartenura: a shechin spreads into a shechin.</text></svg>",
+   "cap": "Rabbi Eliezer's reason works when the scar is a sela: the baheres may shrink to a gris and later spread back inside the scar (Bartenura). When the scar is only a gris, Rabbi Yehuda ben Beseira explains: another shechin may form outside it and spread into it, since a shechin spreads into a shechin."
+  }
+ ]
+}

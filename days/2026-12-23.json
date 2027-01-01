@@ -1,0 +1,224 @@
+{
+ "date": "2026-12-23",
+ "refs": [
+  [
+   "Negaim",
+   11,
+   1
+  ],
+  [
+   "Negaim",
+   11,
+   2
+  ]
+ ],
+ "title": "נגעים פרק י״א, משניות א׳–ב׳",
+ "summary": "Perek 11 begins the laws of negaim on clothing. Mishna 1: all garments can become tamei with negaim except garments of non-Jews; Bartenura adds that this includes garments of slaves, women and children, but only cloth of wool or linen, as the pasuk says. If a Jew buys garments from a non-Jew, they are inspected from the beginning: days the nega was there while it belonged to the non-Jew do not count. Hides of sea animals cannot get negaim, since leather must come from something that grows on land, like wool and linen (Bartenura); but if something that grows on land is joined to them — even a thread or cord — and it can become tamei, the whole thing can become tamei. Mishna 2: wool of camels and sheep mixed together into a garment follows the majority: mostly camel, no negaim; mostly sheep, it can get negaim; half and half, it can get negaim. Linen mixed with hemp has the same rule.",
+ "card": [
+  {
+   "m": "11:1",
+   "he": "בִּגְדֵי נָכְרִים · עוֹרוֹת הַיָּם",
+   "pts": [
+    "All garments get negaim except a non-Jew's",
+    "Bought from a non-Jew: inspected from the start",
+    "Hides of sea animals: no negaim",
+    "Joined to a land-grown thread or cord that can be tamei: tamei"
+   ]
+  },
+  {
+   "m": "11:2",
+   "he": "צֶמֶר גְּמַלִּים · פִּשְׁתָּן וְקַנְבּוֹס",
+   "pts": [
+    "Camel + sheep wool mixed: mostly camel, no negaim",
+    "Mostly sheep, or half and half: can get negaim",
+    "Linen mixed with hemp: the same rule"
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "he": "נִגְעֵי בְּגָדִים",
+   "en": "Negaim of garments",
+   "x": "Tzaraas can appear on clothing too. Bartenura: only cloth of wool or linen, as the pasuk says 'a garment of wool or a garment of linen'."
+  },
+  {
+   "he": "יֵרָאוּ בַתְּחִלָּה",
+   "en": "Inspected from the start",
+   "x": "A garment bought from a non-Jew is looked at as if the nega just appeared; the days it was in the non-Jew's hands do not count (Bartenura)."
+  },
+  {
+   "he": "הַגָּדֵל בָּאָרֶץ",
+   "en": "What grows on land",
+   "x": "Leather gets negaim only from an animal of a kind that grows on land, like wool and linen; so hides of sea animals do not (Bartenura)."
+  },
+  {
+   "he": "חִבּוּר",
+   "en": "Joining",
+   "x": "A land-grown thread or cord joined to a sea-animal hide makes it able to become tamei; Bartenura: sewn the normal way, with two stitches or more."
+  },
+  {
+   "he": "רֹב",
+   "en": "Majority",
+   "x": "In a mixed garment the smaller part is cancelled in the majority (Bartenura); when the two are equal, it can get negaim."
+  }
+ ],
+ "vocab": [
+  {
+   "he": "נָכְרִים",
+   "en": "non-Jews"
+  },
+  {
+   "he": "הַלּוֹקֵחַ",
+   "en": "one who buys"
+  },
+  {
+   "he": "יֵרָאוּ בַתְּחִלָּה",
+   "en": "they are inspected from the start"
+  },
+  {
+   "he": "עוֹרוֹת הַיָּם",
+   "en": "hides of sea animals"
+  },
+  {
+   "he": "חִבֵּר לָהֶם",
+   "en": "he joined (sewed) to them"
+  },
+  {
+   "he": "חוּט",
+   "en": "a thread"
+  },
+  {
+   "he": "מְשִׁיחָה",
+   "en": "a cord; a rope"
+  },
+  {
+   "he": "צֶמֶר גְּמַלִּים",
+   "en": "camel's wool (hair)"
+  },
+  {
+   "he": "צֶמֶר רְחֵלִים",
+   "en": "sheep's wool"
+  },
+  {
+   "he": "שֶׁטְּרָפָן זֶה בָזֶה",
+   "en": "that he mixed together (and made a garment)"
+  },
+  {
+   "he": "מֶחֱצָה לְמֶחֱצָה",
+   "en": "half and half"
+  },
+  {
+   "he": "הַקַּנְבּוֹס",
+   "en": "hemp"
+  }
+ ],
+ "questions": [
+  {
+   "q": "אֵילוּ בְּגָדִים אֵינָם מִטַּמְּאִין בַּנְּגָעִים?",
+   "a": "בִּגְדֵי נָכְרִים.",
+   "qEn": "Which garments do not become tamei with negaim?",
+   "aEn": "Garments of non-Jews."
+  },
+  {
+   "q": "הַלּוֹקֵחַ בְּגָדִים מִן הַנָּכְרִים וְיֵשׁ בָּהֶם נֶגַע – מַה דִּינָם?",
+   "a": "יֵרָאוּ בַתְּחִלָּה; הַיָּמִים שֶׁבִּרְשׁוּת הַנָּכְרִי אֵינָם עוֹלִים (ברטנורא).",
+   "qEn": "One buys garments with a nega from a non-Jew: what is the ruling?",
+   "aEn": "They are inspected from the start; the days in the non-Jew's hands do not count (Bartenura)."
+  },
+  {
+   "q": "מִפְּנֵי מָה עוֹרוֹת הַיָּם אֵינָן מִטַּמְּאִין בַּנְּגָעִים?",
+   "a": "מַה צֶּמֶר וּפִשְׁתִּים גְּדֵלִים בָּאָרֶץ, אַף עוֹר מִמִּין הַגָּדֵל בָּאָרֶץ (ברטנורא).",
+   "qEn": "Why don't hides of sea animals get negaim?",
+   "aEn": "Like wool and linen, which grow on land, the leather must be from a kind that grows on land (Bartenura)."
+  },
+  {
+   "q": "חִבֵּר לְעוֹרוֹת הַיָּם חוּט מִן הַגָּדֵל בָּאָרֶץ – מַה דִּינָם?",
+   "a": "טְמֵאִים, אִם הוּא דָּבָר הַמְּקַבֵּל טֻמְאָה.",
+   "qEn": "He joined a thread of something from land to sea hides: what is the ruling?",
+   "aEn": "They can become tamei, if it is something that can receive tumah."
+  },
+  {
+   "q": "צֶמֶר גְּמַלִּים וְצֶמֶר רְחֵלִים שֶׁטְּרָפָן – מָתַי מִטַּמְּאִין בַּנְּגָעִים?",
+   "a": "אִם רֹב מִן הָרְחֵלִים אוֹ מֶחֱצָה לְמֶחֱצָה.",
+   "qEn": "Camel's wool and sheep's wool mixed: when can they get negaim?",
+   "aEn": "If most is sheep's wool, or half and half."
+  },
+  {
+   "q": "פִּשְׁתָּן וְקַנְבּוֹס שֶׁטְּרָפָן – מַה דִּינָם?",
+   "a": "כְּדִין צֶמֶר גְּמַלִּים וּרְחֵלִים.",
+   "qEn": "Linen and hemp mixed: what is the ruling?",
+   "aEn": "The same as camel's and sheep's wool."
+  }
+ ],
+ "tf": [
+  {
+   "en": "A garment belonging to a non-Jew can become tamei with negaim.",
+   "ok": false,
+   "why": "Garments of non-Jews are excluded (11:1)."
+  },
+  {
+   "en": "A garment bought from a non-Jew is inspected as if the nega first appeared now.",
+   "ok": true,
+   "why": "'Yera'u batechila' (11:1)."
+  },
+  {
+   "en": "Hides of sea animals become tamei with negaim like other leather.",
+   "ok": false,
+   "why": "They do not, unless something from land is joined to them (11:1)."
+  },
+  {
+   "en": "Even a thread from land joined to a sea hide makes it able to become tamei.",
+   "ok": true,
+   "why": "'Afilu chut, afilu meshicha' (11:1)."
+  },
+  {
+   "en": "A mix of camel's and sheep's wool, half and half, cannot get negaim.",
+   "ok": false,
+   "why": "Half and half can get negaim (11:2)."
+  },
+  {
+   "en": "Mostly camel's wool mixed with sheep's wool cannot get negaim.",
+   "ok": true,
+   "why": "The sheep's wool is cancelled in the majority (11:2, Bartenura)."
+  }
+ ],
+ "which": [
+  {
+   "en": "Garments bought from a non-Jew",
+   "m": "11:1"
+  },
+  {
+   "en": "Hides of sea animals",
+   "m": "11:1"
+  },
+  {
+   "en": "Camel's wool mixed with sheep's wool",
+   "m": "11:2"
+  },
+  {
+   "en": "Linen mixed with hemp",
+   "m": "11:2"
+  }
+ ],
+ "who": [],
+ "pics": [
+  {
+   "m": "11:1",
+   "t": "Whose garment can get negaim?",
+   "svg": "<svg viewBox=\"0 0 360 214\" role=\"img\" aria-label=\"Chart for 11:1: garments of a Jew made of wool or linen can get negaim; garments of a non-Jew cannot; garments bought from a non-Jew are inspected from the beginning.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Whose garment? (11:1)</text><rect x=\"4\" y=\"28\" width=\"112\" height=\"112\" rx=\"8\" class=\"vs\"/><text x=\"60\" y=\"46\" text-anchor=\"middle\" class=\"s b\">Jew's garment</text><text x=\"60\" y=\"66\" text-anchor=\"middle\" class=\"s\">wool or linen;</text><text x=\"60\" y=\"80\" text-anchor=\"middle\" class=\"s\">also of slaves,</text><text x=\"60\" y=\"94\" text-anchor=\"middle\" class=\"s\">women, children</text><text x=\"60\" y=\"128\" text-anchor=\"middle\" class=\"s b r\">can get negaim</text><rect x=\"124\" y=\"28\" width=\"112\" height=\"112\" rx=\"8\" class=\"vs\"/><text x=\"180\" y=\"46\" text-anchor=\"middle\" class=\"s b\">Non-Jew's</text><text x=\"180\" y=\"66\" text-anchor=\"middle\" class=\"s\">garment, while it</text><text x=\"180\" y=\"80\" text-anchor=\"middle\" class=\"s\">belongs to him</text><text x=\"180\" y=\"128\" text-anchor=\"middle\" class=\"s b g\">no negaim</text><rect x=\"244\" y=\"28\" width=\"112\" height=\"112\" rx=\"8\" class=\"vs\"/><text x=\"300\" y=\"46\" text-anchor=\"middle\" class=\"s b\">Bought from</text><text x=\"300\" y=\"66\" text-anchor=\"middle\" class=\"s\">a non-Jew: the</text><text x=\"300\" y=\"80\" text-anchor=\"middle\" class=\"s\">kohen sees it</text><text x=\"300\" y=\"94\" text-anchor=\"middle\" class=\"s\">from the start</text><text x=\"300\" y=\"128\" text-anchor=\"middle\" class=\"s b r\">can get negaim</text><line x1=\"20\" y1=\"168\" x2=\"330\" y2=\"168\" class=\"ln\"/><line x1=\"180\" y1=\"160\" x2=\"180\" y2=\"176\" class=\"ln\"/><text x=\"100\" y=\"160\" text-anchor=\"middle\" class=\"s m\">days with the non-Jew</text><text x=\"100\" y=\"186\" text-anchor=\"middle\" class=\"s g\">do not count</text><text x=\"260\" y=\"160\" text-anchor=\"middle\" class=\"s m\">Jew buys it</text><text x=\"260\" y=\"186\" text-anchor=\"middle\" class=\"s r\">count begins now</text><line x1=\"188\" y1=\"196\" x2=\"300\" y2=\"196\" class=\"ar2\"/><polygon points=\"306,196 299,193 299,199\" class=\"ah2\"/><text x=\"180\" y=\"210\" text-anchor=\"middle\" class=\"s m\">Only cloth of wool or linen can get negaim (Bartenura).</text></svg>",
+   "cap": "A Jew's garment of wool or linen can get negaim; a non-Jew's garment cannot. If a Jew buys a garment from a non-Jew, the kohen inspects it from the start, and the days it had the nega with the non-Jew do not count (Bartenura)."
+  },
+  {
+   "m": "11:1",
+   "t": "A sea-animal hide with a thread sewn on",
+   "svg": "<svg viewBox=\"0 0 360 222\" role=\"img\" aria-label=\"Two panels for 11:1: a hide from a sea animal alone cannot get negaim; if a thread or cord of something that grows on land is sewn to it, it can.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Hides of sea animals (11:1)</text><path d=\"M30,50 Q90,36 150,50 L156,110 Q90,124 24,110 Z\" class=\"th\"/><text x=\"90\" y=\"82\" text-anchor=\"middle\" class=\"s\">sea-animal hide</text><text x=\"90\" y=\"152\" text-anchor=\"middle\" class=\"s b\">Alone:</text><text x=\"90\" y=\"168\" text-anchor=\"middle\" class=\"s b g\">no negaim</text><path d=\"M210,50 Q270,36 330,50 L336,110 Q270,124 204,110 Z\" class=\"tl\"/><text x=\"270\" y=\"72\" text-anchor=\"middle\" class=\"s\">sea-animal hide</text><path d=\"M222,96 L240,90 L258,96 L276,90 L294,96 L312,90 L326,96\" class=\"ar2\"/><line x1=\"240\" y1=\"86\" x2=\"240\" y2=\"94\" class=\"ln\"/><line x1=\"276\" y1=\"86\" x2=\"276\" y2=\"94\" class=\"ln\"/><line x1=\"312\" y1=\"86\" x2=\"312\" y2=\"94\" class=\"ln\"/><text x=\"270\" y=\"134\" text-anchor=\"middle\" class=\"s m\">(wool thread sewn on)</text><text x=\"270\" y=\"152\" text-anchor=\"middle\" class=\"s b\">Joined to something from land</text><text x=\"270\" y=\"168\" text-anchor=\"middle\" class=\"s b r\">can get negaim</text><line x1=\"180\" y1=\"40\" x2=\"180\" y2=\"172\" class=\"dm\"/><text x=\"180\" y=\"196\" text-anchor=\"middle\" class=\"s m\">Even a thread or cord, if it can become tamei.</text><text x=\"180\" y=\"212\" text-anchor=\"middle\" class=\"s m\">Bartenura: sewn the normal way, 2 stitches or more.</text></svg>",
+   "cap": "A hide from a sea animal cannot get negaim by itself. If something that grows on land and can become tamei is joined to it — even a thread or a cord — it can become tamei. Bartenura: sewn on the normal way, with two stitches or more."
+  },
+  {
+   "m": "11:2",
+   "t": "Mixed wool follows the majority",
+   "svg": "<svg viewBox=\"0 0 360 200\" role=\"img\" aria-label=\"Bars for 11:2: wool mixed from camel and sheep. Mostly camel: no negaim. Mostly sheep: can get negaim. Half and half: can get negaim. Linen and hemp mixed follow the same rule.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Camel wool mixed with sheep wool (11:2)</text><text x=\"4\" y=\"50\" text-anchor=\"start\" class=\"s b\">Mostly camel</text><rect x=\"90\" y=\"36\" width=\"112\" height=\"20\" class=\"cv\"/><rect x=\"202\" y=\"36\" width=\"48\" height=\"20\" class=\"vs\"/><text x=\"146.0\" y=\"70\" text-anchor=\"middle\" class=\"s m\">camel</text><text x=\"226.0\" y=\"70\" text-anchor=\"middle\" class=\"s m\">sheep</text><text x=\"262\" y=\"50\" text-anchor=\"start\" class=\"s b g\">no negaim</text><text x=\"4\" y=\"96\" text-anchor=\"start\" class=\"s b\">Mostly sheep</text><rect x=\"90\" y=\"82\" width=\"48\" height=\"20\" class=\"cv\"/><rect x=\"138\" y=\"82\" width=\"112\" height=\"20\" class=\"vs\"/><text x=\"114.0\" y=\"116\" text-anchor=\"middle\" class=\"s m\">camel</text><text x=\"194.0\" y=\"116\" text-anchor=\"middle\" class=\"s m\">sheep</text><text x=\"262\" y=\"96\" text-anchor=\"start\" class=\"s b r\">can get negaim</text><text x=\"4\" y=\"142\" text-anchor=\"start\" class=\"s b\">Half and half</text><rect x=\"90\" y=\"128\" width=\"80\" height=\"20\" class=\"cv\"/><rect x=\"170\" y=\"128\" width=\"80\" height=\"20\" class=\"vs\"/><text x=\"130.0\" y=\"162\" text-anchor=\"middle\" class=\"s m\">camel</text><text x=\"210.0\" y=\"162\" text-anchor=\"middle\" class=\"s m\">sheep</text><text x=\"262\" y=\"142\" text-anchor=\"start\" class=\"s b r\">can get negaim</text><text x=\"180\" y=\"190\" text-anchor=\"middle\" class=\"s\">Same for linen mixed with hemp: mostly hemp, no negaim.</text></svg>",
+   "cap": "Camel's wool and sheep's wool mixed into one garment: if most is camel's wool it cannot get negaim; if most is sheep's wool, or half and half, it can. Linen mixed with hemp works the same way."
+  }
+ ]
+}

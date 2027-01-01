@@ -1,0 +1,247 @@
+{
+ "date": "2026-12-19",
+ "refs": [
+  [
+   "Negaim",
+   10,
+   3
+  ],
+  [
+   "Negaim",
+   10,
+   4
+  ]
+ ],
+ "title": "נגעים פרק י׳, משניות ג׳–ד׳",
+ "summary": "Mishna 3 teaches what saves a nesek from tumah: two black hairs. Black hair that grew in the nesek (tzomeach) saves it from the two signs of tumah, thin yellow hair and spreading, whether the hairs are clustered or scattered, in the middle or at the side; Bartenura adds that it saves even after he was already declared tamei. Black hair left over from before the nesek (mesho'ar) also saves when clustered, scattered, or in the middle, but at the side it saves only if it is two hairs' width away from the standing hair around the nesek. A pair of one yellow and one black hair, or one yellow and one white, does not save. Mishna 4: yellow hair that was there before the nesek is tahor according to the first Tanna; Rabbi Yehuda says it makes the nesek tamei; Rabbi Eliezer ben Yaakov says it neither makes tamei nor saves; Rabbi Shimon says anything that is not a sign of tumah in a nesek is a sign of tahara. Bartenura rules like Rabbi Yehuda.",
+ "card": [
+  {
+   "m": "10:3",
+   "he": "הַצּוֹמֵחַ · הַמְשֹׁאָר · מִן הַצַּד",
+   "pts": [
+    "Two black hairs that grew in the nesek save it from yellow hair and from spreading",
+    "Grown black hair saves clustered or scattered, middle or side; even after he was certified (Bartenura)",
+    "Left-over black hair saves too, but at the side only if two hairs' width from the surrounding hair",
+    "A pair of one yellow + one black, or yellow + white, does not save"
+   ]
+  },
+  {
+   "m": "10:4",
+   "he": "שֵׂעָר צָהֹב שֶׁקָּדַם",
+   "pts": [
+    "Yellow hair there before the nesek: tahor (first Tanna); R' Yehuda: tamei (halacha, Bartenura)",
+    "R' Eliezer ben Yaakov: such hair neither makes it tamei nor saves it",
+    "R' Shimon: whatever is not a sign of tumah in a nesek is a sign of tahara"
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "he": "שֵׂעָר שָׁחֹר מַצִּיל",
+   "en": "Black hair saves",
+   "x": "Two black hairs inside a nesek are a sign of tahara: they keep yellow hair or spreading from making it tamei, and even release one already declared tamei (Bartenura)."
+  },
+  {
+   "he": "הַצּוֹמֵחַ",
+   "en": "Hair that grew in",
+   "x": "Black hair that sprouted in the bald nesek after it appeared. It saves wherever it is in the nesek (10:3)."
+  },
+  {
+   "he": "הַמְשֹׁאָר",
+   "en": "Left-over hair",
+   "x": "Black hair that was already there when the hair fell out and was left inside the nesek (Bartenura). It saves, but at the side only if far enough from the edge."
+  },
+  {
+   "he": "קָמָה",
+   "en": "The standing hair",
+   "x": "The hair all around the nesek, called 'standing grain' (Bartenura). Left-over hairs two hairs' width away from it count as in the middle."
+  },
+  {
+   "he": "סִימַן טָהֳרָה",
+   "en": "A sign of tahara",
+   "x": "Something that shows the nega is tahor. Rabbi Shimon says whatever is not a sign of tumah in a nesek is a sign of tahara (10:4)."
+  }
+ ],
+ "vocab": [
+  {
+   "he": "הַצּוֹמֵחַ",
+   "en": "that which sprouts (grows in)"
+  },
+  {
+   "he": "מַצִּיל מִיַּד",
+   "en": "saves from"
+  },
+  {
+   "he": "הַפִּשְׂיוֹן",
+   "en": "the spreading"
+  },
+  {
+   "he": "מְכֻנָּס",
+   "en": "clustered together"
+  },
+  {
+   "he": "מְפֻזָּר",
+   "en": "scattered"
+  },
+  {
+   "he": "מְבֻצָּר",
+   "en": "enclosed, in the middle"
+  },
+  {
+   "he": "וְהַמְשֹׁאָר",
+   "en": "and that which was left over"
+  },
+  {
+   "he": "מִן הַצַּד",
+   "en": "at the side (near the edge)"
+  },
+  {
+   "he": "הַקָּמָה",
+   "en": "the standing hair around the nesek (lit. standing grain)"
+  },
+  {
+   "he": "צְהֻבָּה",
+   "en": "yellow (one hair)"
+  },
+  {
+   "he": "שֶׁקָּדַם אֶת הַנֶּתֶק",
+   "en": "that came before the nesek"
+  },
+  {
+   "he": "סִימַן טָהֳרָה",
+   "en": "a sign of tahara"
+  }
+ ],
+ "questions": [
+  {
+   "q": "מִמָּה מַצִּיל שֵׂעָר שָׁחֹר הַצּוֹמֵחַ בַּנֶּתֶק?",
+   "a": "מִיַּד שֵׂעָר צָהֹב וּמִיַּד הַפִּשְׂיוֹן.",
+   "qEn": "From what does black hair that grows in a nesek save?",
+   "aEn": "From yellow hair and from spreading."
+  },
+  {
+   "q": "מַהוּ ״הַמְשֹׁאָר״?",
+   "a": "שְׂעָרוֹת שְׁחֹרוֹת שֶׁקָּדְמוּ לַנֶּתֶק וְנִשְׁאֲרוּ בְתוֹכוֹ (ברטנורא).",
+   "qEn": "What is 'the left-over' hair?",
+   "aEn": "Black hairs that were there before the nesek and remained inside it (Bartenura)."
+  },
+  {
+   "q": "מָתַי אֵין הַמְשֹׁאָר מַצִּיל?",
+   "a": "מִן הַצַּד, עַד שֶׁיְּהֵא רָחוֹק מִן הַקָּמָה מְקוֹם שְׁתֵּי שְׂעָרוֹת.",
+   "qEn": "When does the left-over hair not save?",
+   "aEn": "At the side, unless it is two hairs' width away from the standing hair."
+  },
+  {
+   "q": "אַחַת צְהֻבָּה וְאַחַת שְׁחֹרָה – מַצִּילוֹת?",
+   "a": "לֹא, אֵינָן מַצִּילוֹת; וְכֵן אַחַת צְהֻבָּה וְאַחַת לְבָנָה.",
+   "qEn": "One yellow hair and one black: do they save?",
+   "aEn": "No; and the same for one yellow and one white."
+  },
+  {
+   "q": "שֵׂעָר צָהֹב שֶׁקָּדַם אֶת הַנֶּתֶק – מָה אוֹמְרִים הַתַּנָּאִים?",
+   "a": "תַּנָּא קַמָּא: טָהוֹר. רַבִּי יְהוּדָה: מְטַמֵּא. רַבִּי אֱלִיעֶזֶר בֶּן יַעֲקֹב: לֹא מְטַמֵּא וְלֹא מַצִּיל. רַבִּי שִׁמְעוֹן: סִימַן טָהֳרָה.",
+   "qEn": "Yellow hair that came before the nesek: what do the Tannaim say?",
+   "aEn": "First Tanna: tahor. Rabbi Yehuda: tamei. Rabbi Eliezer ben Yaakov: neither makes tamei nor saves. Rabbi Shimon: a sign of tahara."
+  },
+  {
+   "q": "כְּמִי הֲלָכָה?",
+   "a": "כְּרַבִּי יְהוּדָה (ברטנורא).",
+   "qEn": "Whom does the halacha follow?",
+   "aEn": "Rabbi Yehuda (Bartenura)."
+  }
+ ],
+ "tf": [
+  {
+   "en": "Black hair that grew in the nesek saves even when the hairs are scattered.",
+   "ok": true,
+   "why": "True: clustered or scattered (10:3)."
+  },
+  {
+   "en": "Left-over black hair at the very edge of the nesek saves it.",
+   "ok": false,
+   "why": "Only if two hairs' width from the standing hair (10:3)."
+  },
+  {
+   "en": "One yellow hair and one black hair together save the nesek.",
+   "ok": false,
+   "why": "They do not save (10:3)."
+  },
+  {
+   "en": "Black hair saves a nesek from spreading too, not only from yellow hair.",
+   "ok": true,
+   "why": "True: 'from yellow hair and from spreading' (10:3)."
+  },
+  {
+   "en": "Rabbi Eliezer ben Yaakov says yellow hair from before the nesek saves it.",
+   "ok": false,
+   "why": "He says it neither makes tamei nor saves (10:4)."
+  },
+  {
+   "en": "Rabbi Shimon says what is not a sign of tumah in a nesek is a sign of tahara.",
+   "ok": true,
+   "why": "True (10:4)."
+  }
+ ],
+ "which": [
+  {
+   "en": "Black hair that grew in saves, in the middle or not",
+   "m": "10:3"
+  },
+  {
+   "en": "Two hairs' width from the standing hair",
+   "m": "10:3"
+  },
+  {
+   "en": "Yellow hair that came before the nesek",
+   "m": "10:4"
+  },
+  {
+   "en": "Neither makes tamei nor saves",
+   "m": "10:4"
+  }
+ ],
+ "who": [
+  {
+   "en": "Yellow hair that came before the nesek is tahor",
+   "who": "the first Tanna"
+  },
+  {
+   "en": "Yellow hair that came before the nesek makes it tamei",
+   "who": "Rabbi Yehuda"
+  },
+  {
+   "en": "Yellow hair that came before the nesek neither makes tamei nor saves",
+   "who": "Rabbi Eliezer ben Yaakov"
+  },
+  {
+   "en": "Whatever is not a sign of tumah in a nesek is a sign of tahara",
+   "who": "Rabbi Shimon"
+  }
+ ],
+ "pics": [
+  {
+   "m": "10:3",
+   "t": "Grown-in hair or left-over hair",
+   "svg": "<svg viewBox=\"0 0 360 252\" role=\"img\" aria-label=\"Chart for 10:3. Two black hairs in a nesek save it from tumah by yellow hair or spreading. Hair that grew in the nesek saves whether clustered, scattered, in the middle or at the side. Hair left over from before the nesek saves when clustered, scattered or in the middle, but at the side only if it is two hairs' width away from the standing hair around the nesek.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Two black hairs save the nesek (10:3)</text><rect x=\"4\" y=\"26\" width=\"352\" height=\"34\" rx=\"0\" class=\"cv\"/><text x=\"62\" y=\"47\" text-anchor=\"middle\" class=\"s b\">Where the hairs are</text><text x=\"196\" y=\"40\" text-anchor=\"middle\" class=\"s b\">Grew in the nesek</text><text x=\"196\" y=\"54\" text-anchor=\"middle\" class=\"s m\">(tzomeach)</text><text x=\"298\" y=\"40\" text-anchor=\"middle\" class=\"s b\">Left from before</text><text x=\"298\" y=\"54\" text-anchor=\"middle\" class=\"s m\">(mesho'ar)</text><line x1=\"4\" y1=\"60\" x2=\"356\" y2=\"60\" class=\"dm\"/><text x=\"62\" y=\"77\" text-anchor=\"middle\" class=\"s b\">clustered</text><text x=\"62\" y=\"91\" text-anchor=\"middle\" class=\"s m\">together in one place</text><text x=\"196\" y=\"84\" text-anchor=\"middle\" class=\"s b g\">saves</text><text x=\"298\" y=\"84\" text-anchor=\"middle\" class=\"s b g\">saves</text><line x1=\"4\" y1=\"98\" x2=\"356\" y2=\"98\" class=\"dm\"/><text x=\"62\" y=\"115\" text-anchor=\"middle\" class=\"s b\">scattered</text><text x=\"62\" y=\"129\" text-anchor=\"middle\" class=\"s m\">one east, one west</text><text x=\"196\" y=\"122\" text-anchor=\"middle\" class=\"s b g\">saves</text><text x=\"298\" y=\"122\" text-anchor=\"middle\" class=\"s b g\">saves</text><line x1=\"4\" y1=\"136\" x2=\"356\" y2=\"136\" class=\"dm\"/><text x=\"62\" y=\"153\" text-anchor=\"middle\" class=\"s b\">in the middle</text><text x=\"62\" y=\"167\" text-anchor=\"middle\" class=\"s m\">(mevutzar)</text><text x=\"196\" y=\"160\" text-anchor=\"middle\" class=\"s b g\">saves</text><text x=\"298\" y=\"160\" text-anchor=\"middle\" class=\"s b g\">saves</text><line x1=\"4\" y1=\"174\" x2=\"356\" y2=\"174\" class=\"dm\"/><text x=\"62\" y=\"191\" text-anchor=\"middle\" class=\"s b\">at the side</text><text x=\"62\" y=\"205\" text-anchor=\"middle\" class=\"s m\">near the edge</text><text x=\"196\" y=\"198\" text-anchor=\"middle\" class=\"s b g\">saves</text><text x=\"298\" y=\"191\" text-anchor=\"middle\" class=\"s b r\">only if 2 hairs'</text><text x=\"298\" y=\"205\" text-anchor=\"middle\" class=\"s r\">width from edge</text><line x1=\"4\" y1=\"212\" x2=\"356\" y2=\"212\" class=\"dm\"/><line x1=\"120\" y1=\"26\" x2=\"120\" y2=\"212\" class=\"dm\"/><line x1=\"246\" y1=\"26\" x2=\"246\" y2=\"212\" class=\"dm\"/><text x=\"180\" y=\"230\" text-anchor=\"middle\" class=\"s\">Saves from yellow hair and from spreading,</text><text x=\"180\" y=\"244\" text-anchor=\"middle\" class=\"s m\">even after he was declared tamei (Bartenura).</text></svg>",
+   "cap": "Two black hairs in a nesek save it from yellow hair and from spreading. Hair that grew in saves wherever it is; hair left over from before saves at the side only if it is two hairs' width from the standing hair around the nesek."
+  },
+  {
+   "m": "10:3",
+   "t": "Left-over hairs near the edge",
+   "svg": "<svg viewBox=\"0 0 360 236\" role=\"img\" aria-label=\"Plan for 10:3. A bald nesek surrounded by standing hair (kamah). Left: two black hairs left over from before, right next to the standing hair at the side: they do not save. Right: the same hairs two hairs' width away from the standing hair: they count as in the middle and save.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Left-over black hairs at the side (10:3)</text><rect x=\"150.5\" y=\"106.0\" width=\"3\" height=\"10\" rx=\"1\" class=\"op2\"/><rect x=\"148.9\" y=\"119.8\" width=\"3\" height=\"10\" rx=\"1\" class=\"op2\"/><rect x=\"144.4\" y=\"132.9\" width=\"3\" height=\"10\" rx=\"1\" class=\"op2\"/><rect x=\"137.0\" y=\"144.7\" width=\"3\" height=\"10\" rx=\"1\" class=\"op2\"/><rect x=\"127.2\" y=\"154.5\" width=\"3\" height=\"10\" rx=\"1\" class=\"op2\"/><rect x=\"115.4\" y=\"161.9\" width=\"3\" height=\"10\" rx=\"1\" class=\"op2\"/><rect x=\"102.3\" y=\"166.4\" width=\"3\" height=\"10\" rx=\"1\" class=\"op2\"/><rect x=\"88.5\" y=\"168.0\" width=\"3\" height=\"10\" rx=\"1\" class=\"op2\"/><rect x=\"74.7\" y=\"166.4\" width=\"3\" height=\"10\" rx=\"1\" class=\"op2\"/><rect x=\"61.6\" y=\"161.9\" width=\"3\" height=\"10\" rx=\"1\" class=\"op2\"/><rect x=\"49.8\" y=\"154.5\" width=\"3\" height=\"10\" rx=\"1\" class=\"op2\"/><rect x=\"40.0\" y=\"144.7\" width=\"3\" height=\"10\" rx=\"1\" class=\"op2\"/><rect x=\"32.6\" y=\"132.9\" width=\"3\" height=\"10\" rx=\"1\" class=\"op2\"/><rect x=\"28.1\" y=\"119.8\" width=\"3\" height=\"10\" rx=\"1\" class=\"op2\"/><rect x=\"26.5\" y=\"106.0\" width=\"3\" height=\"10\" rx=\"1\" class=\"op2\"/><rect x=\"28.1\" y=\"92.2\" width=\"3\" height=\"10\" rx=\"1\" class=\"op2\"/><rect x=\"32.6\" y=\"79.1\" width=\"3\" height=\"10\" rx=\"1\" class=\"op2\"/><rect x=\"40.0\" y=\"67.3\" width=\"3\" height=\"10\" rx=\"1\" class=\"op2\"/><rect x=\"49.8\" y=\"57.5\" width=\"3\" height=\"10\" rx=\"1\" class=\"op2\"/><rect x=\"61.6\" y=\"50.1\" width=\"3\" height=\"10\" rx=\"1\" class=\"op2\"/><rect x=\"74.7\" y=\"45.6\" width=\"3\" height=\"10\" rx=\"1\" class=\"op2\"/><rect x=\"88.5\" y=\"44.0\" width=\"3\" height=\"10\" rx=\"1\" class=\"op2\"/><rect x=\"102.3\" y=\"45.6\" width=\"3\" height=\"10\" rx=\"1\" class=\"op2\"/><rect x=\"115.4\" y=\"50.1\" width=\"3\" height=\"10\" rx=\"1\" class=\"op2\"/><rect x=\"127.2\" y=\"57.5\" width=\"3\" height=\"10\" rx=\"1\" class=\"op2\"/><rect x=\"137.0\" y=\"67.3\" width=\"3\" height=\"10\" rx=\"1\" class=\"op2\"/><rect x=\"144.4\" y=\"79.1\" width=\"3\" height=\"10\" rx=\"1\" class=\"op2\"/><rect x=\"148.9\" y=\"92.2\" width=\"3\" height=\"10\" rx=\"1\" class=\"op2\"/><circle cx=\"90\" cy=\"112\" r=\"52\" class=\"tl\"/><rect x=\"42\" y=\"100\" width=\"4\" height=\"16\" rx=\"1\" class=\"op2\"/><rect x=\"44\" y=\"114\" width=\"4\" height=\"16\" rx=\"1\" class=\"op2\"/><rect x=\"330.5\" y=\"106.0\" width=\"3\" height=\"10\" rx=\"1\" class=\"op2\"/><rect x=\"328.9\" y=\"119.8\" width=\"3\" height=\"10\" rx=\"1\" class=\"op2\"/><rect x=\"324.4\" y=\"132.9\" width=\"3\" height=\"10\" rx=\"1\" class=\"op2\"/><rect x=\"317.0\" y=\"144.7\" width=\"3\" height=\"10\" rx=\"1\" class=\"op2\"/><rect x=\"307.2\" y=\"154.5\" width=\"3\" height=\"10\" rx=\"1\" class=\"op2\"/><rect x=\"295.4\" y=\"161.9\" width=\"3\" height=\"10\" rx=\"1\" class=\"op2\"/><rect x=\"282.3\" y=\"166.4\" width=\"3\" height=\"10\" rx=\"1\" class=\"op2\"/><rect x=\"268.5\" y=\"168.0\" width=\"3\" height=\"10\" rx=\"1\" class=\"op2\"/><rect x=\"254.7\" y=\"166.4\" width=\"3\" height=\"10\" rx=\"1\" class=\"op2\"/><rect x=\"241.6\" y=\"161.9\" width=\"3\" height=\"10\" rx=\"1\" class=\"op2\"/><rect x=\"229.8\" y=\"154.5\" width=\"3\" height=\"10\" rx=\"1\" class=\"op2\"/><rect x=\"220.0\" y=\"144.7\" width=\"3\" height=\"10\" rx=\"1\" class=\"op2\"/><rect x=\"212.6\" y=\"132.9\" width=\"3\" height=\"10\" rx=\"1\" class=\"op2\"/><rect x=\"208.1\" y=\"119.8\" width=\"3\" height=\"10\" rx=\"1\" class=\"op2\"/><rect x=\"206.5\" y=\"106.0\" width=\"3\" height=\"10\" rx=\"1\" class=\"op2\"/><rect x=\"208.1\" y=\"92.2\" width=\"3\" height=\"10\" rx=\"1\" class=\"op2\"/><rect x=\"212.6\" y=\"79.1\" width=\"3\" height=\"10\" rx=\"1\" class=\"op2\"/><rect x=\"220.0\" y=\"67.3\" width=\"3\" height=\"10\" rx=\"1\" class=\"op2\"/><rect x=\"229.8\" y=\"57.5\" width=\"3\" height=\"10\" rx=\"1\" class=\"op2\"/><rect x=\"241.6\" y=\"50.1\" width=\"3\" height=\"10\" rx=\"1\" class=\"op2\"/><rect x=\"254.7\" y=\"45.6\" width=\"3\" height=\"10\" rx=\"1\" class=\"op2\"/><rect x=\"268.5\" y=\"44.0\" width=\"3\" height=\"10\" rx=\"1\" class=\"op2\"/><rect x=\"282.3\" y=\"45.6\" width=\"3\" height=\"10\" rx=\"1\" class=\"op2\"/><rect x=\"295.4\" y=\"50.1\" width=\"3\" height=\"10\" rx=\"1\" class=\"op2\"/><rect x=\"307.2\" y=\"57.5\" width=\"3\" height=\"10\" rx=\"1\" class=\"op2\"/><rect x=\"317.0\" y=\"67.3\" width=\"3\" height=\"10\" rx=\"1\" class=\"op2\"/><rect x=\"324.4\" y=\"79.1\" width=\"3\" height=\"10\" rx=\"1\" class=\"op2\"/><rect x=\"328.9\" y=\"92.2\" width=\"3\" height=\"10\" rx=\"1\" class=\"op2\"/><circle cx=\"270\" cy=\"112\" r=\"52\" class=\"tl\"/><rect x=\"234\" y=\"100\" width=\"4\" height=\"16\" rx=\"1\" class=\"op2\"/><rect x=\"240\" y=\"112\" width=\"4\" height=\"16\" rx=\"1\" class=\"op2\"/><text x=\"100\" y=\"148\" text-anchor=\"middle\" class=\"s\">bald nesek</text><text x=\"280\" y=\"148\" text-anchor=\"middle\" class=\"s\">bald nesek</text><text x=\"180\" y=\"34\" text-anchor=\"middle\" class=\"s m\">dark ring = standing hair (kamah)</text><text x=\"90\" y=\"200\" text-anchor=\"middle\" class=\"s b\">touching the standing hair</text><text x=\"90\" y=\"216\" text-anchor=\"middle\" class=\"s b r\">does not save</text><text x=\"270\" y=\"200\" text-anchor=\"middle\" class=\"s b\">2 hairs' width away</text><text x=\"270\" y=\"216\" text-anchor=\"middle\" class=\"s b g\">saves (counts as middle)</text></svg>",
+   "cap": "The hair around the nesek is called the 'standing grain' (kamah). Left-over black hairs right next to it do not save; two hairs' width away, they count as in the middle and save (Bartenura)."
+  },
+  {
+   "m": "10:3",
+   "t": "Which pair of hairs saves?",
+   "svg": "<svg viewBox=\"0 0 360 184\" role=\"img\" aria-label=\"Chart for 10:3. Two black hairs save the nesek. One yellow and one black do not save. One yellow and one white do not save.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Which pair of hairs saves? (10:3)</text><circle cx=\"60\" cy=\"70\" r=\"36\" class=\"tl\"/><rect x=\"52\" y=\"58\" width=\"4\" height=\"22\" rx=\"1.5\" class=\"op2\"/><rect x=\"64\" y=\"58\" width=\"4\" height=\"22\" rx=\"1.5\" class=\"op2\"/><text x=\"60\" y=\"126\" text-anchor=\"middle\" class=\"s b\">black + black</text><text x=\"60\" y=\"142\" text-anchor=\"middle\" class=\"s b g\">saves</text><circle cx=\"180\" cy=\"70\" r=\"36\" class=\"tl\"/><rect x=\"172\" y=\"58\" width=\"4\" height=\"22\" rx=\"1.5\" class=\"dg\"/><rect x=\"184\" y=\"58\" width=\"4\" height=\"22\" rx=\"1.5\" class=\"op2\"/><text x=\"180\" y=\"126\" text-anchor=\"middle\" class=\"s b\">yellow + black</text><text x=\"180\" y=\"142\" text-anchor=\"middle\" class=\"s b r\">does not save</text><circle cx=\"300\" cy=\"70\" r=\"36\" class=\"tl\"/><rect x=\"292\" y=\"58\" width=\"4\" height=\"22\" rx=\"1.5\" class=\"dg\"/><rect x=\"304\" y=\"58\" width=\"4\" height=\"22\" rx=\"1.5\" class=\"vs\"/><text x=\"300\" y=\"126\" text-anchor=\"middle\" class=\"s b\">yellow + white</text><text x=\"300\" y=\"142\" text-anchor=\"middle\" class=\"s b r\">does not save</text><text x=\"180\" y=\"162\" text-anchor=\"middle\" class=\"s m\">Bartenura: yellow hair from before the nesek</text><text x=\"180\" y=\"176\" text-anchor=\"middle\" class=\"s m\">does not join with black to save.</text></svg>",
+   "cap": "Two black hairs save. One yellow with one black, or one yellow with one white, does not save."
+  },
+  {
+   "m": "10:4",
+   "t": "Yellow hair from before the nesek: four opinions",
+   "svg": "<svg viewBox=\"0 0 360 232\" role=\"img\" aria-label=\"Chart for 10:4 of yellow hair that was there before the nesek. Tanna Kamma: tahor. Rabbi Yehuda: tamei. Rabbi Eliezer ben Yaakov: it neither makes tamei nor saves. Rabbi Shimon: anything that is not a sign of tumah in a nesek is a sign of tahara, so it saves. The halacha follows Rabbi Yehuda.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Yellow hair there before the nesek (10:4)</text><rect x=\"4\" y=\"28\" width=\"352\" height=\"40\" rx=\"4\" class=\"th\"/><text x=\"12\" y=\"45\" class=\"s b\">First Tanna</text><text x=\"12\" y=\"60\" class=\"s m\">does not make tamei</text><text x=\"348\" y=\"53\" text-anchor=\"end\" class=\"s b g\">tahor</text><rect x=\"4\" y=\"74\" width=\"352\" height=\"40\" rx=\"4\" class=\"tl\"/><text x=\"12\" y=\"91\" class=\"s b\">Rabbi Yehuda</text><text x=\"12\" y=\"106\" class=\"s m\">it makes the nesek tamei</text><text x=\"348\" y=\"99\" text-anchor=\"end\" class=\"s b r\">tamei</text><rect x=\"4\" y=\"120\" width=\"352\" height=\"40\" rx=\"4\" class=\"vs\"/><text x=\"12\" y=\"137\" class=\"s b\">R' Eliezer ben Yaakov</text><text x=\"12\" y=\"152\" class=\"s m\">neither makes tamei nor saves</text><text x=\"348\" y=\"145\" text-anchor=\"end\" class=\"s b \">not tamei, does not save</text><rect x=\"4\" y=\"166\" width=\"352\" height=\"40\" rx=\"4\" class=\"th\"/><text x=\"12\" y=\"183\" class=\"s b\">Rabbi Shimon</text><text x=\"12\" y=\"198\" class=\"s m\">not a sign of tumah = a sign of tahara</text><text x=\"348\" y=\"191\" text-anchor=\"end\" class=\"s b g\">tahor and saves</text><text x=\"180\" y=\"220\" text-anchor=\"middle\" class=\"s m\">Bartenura: R' Eliezer b. Yaakov, R' Shimon: explaining the first Tanna</text><text x=\"180\" y=\"234\" text-anchor=\"middle\" class=\"s b\">Bartenura: the halacha follows Rabbi Yehuda.</text></svg>",
+   "cap": "The first Tanna says it is tahor. Rabbi Yehuda says it makes the nesek tamei. Rabbi Eliezer ben Yaakov: it neither makes tamei nor saves. Rabbi Shimon: it is a sign of tahara and saves. Bartenura rules like Rabbi Yehuda."
+  }
+ ]
+}

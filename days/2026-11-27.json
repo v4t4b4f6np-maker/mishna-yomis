@@ -1,0 +1,226 @@
+{
+ "date": "2026-11-27",
+ "refs": [
+  [
+   "Negaim",
+   4,
+   1
+  ],
+  [
+   "Negaim",
+   4,
+   2
+  ]
+ ],
+ "title": "נגעים פרק ד׳, משניות א׳–ב׳",
+ "summary": "Perek 4 compares the signs of tumah of a nega with each other. Mishna 1 compares white hair with spreading (pisyon). White hair is stronger in three ways: it makes the person tamei at the very first look (spreading only after a week), in any shade of white (Bartenura: even weaker than the four shades of a nega), and it is never a sign of tahara (spreading is, if the nega covers the whole body). Spreading is stronger in three other ways: any amount is enough (white hair needs two hairs), it is a sign in every kind of nega, and it counts even outside the nega (white hair must be inside it). Mishna 2 makes the same comparison between healthy flesh (michya) and spreading: michya makes tamei at the first look, in any color of flesh, and is never a sign of tahara; but it must be the size of a lentil and inside the nega (Bartenura), while spreading needs no size, works in all negaim, and counts outside the nega.",
+ "card": [
+  {
+   "m": "4:1",
+   "he": "שֵׂעָר לָבָן · פִּשְׂיוֹן",
+   "pts": [
+    "White hair: tamei at first look, any shade of white, never a tahara sign",
+    "Spreading: any amount, in every kind of nega, even outside the nega",
+    "White hair needs 2 hairs, inside the nega (Bartenura)",
+    "Spreading only after a week; covers whole body = tahor"
+   ]
+  },
+  {
+   "m": "4:2",
+   "he": "מִחְיָה · פִּשְׂיוֹן",
+   "pts": [
+    "Michya: tamei at first look, any flesh color, never a tahara sign",
+    "Spreading: any amount, in every kind of nega, even outside the nega",
+    "Michya must be lentil-size and inside the nega (Bartenura)"
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "he": "שֵׂעָר לָבָן",
+   "en": "White hair",
+   "x": "Hair inside the nega that turned white: a sign of tumah. Bartenura: at least two hairs, and they must be inside the nega."
+  },
+  {
+   "he": "מִחְיָה",
+   "en": "Michya (healthy flesh)",
+   "x": "A patch of ordinary, healthy flesh inside the nega, of any skin color. Bartenura: it must be the size of a lentil."
+  },
+  {
+   "he": "פִּשְׂיוֹן",
+   "en": "Pisyon (spreading)",
+   "x": "The nega grew larger. It is seen only at the end of a week of isolation, but any amount counts, even past the nega's old edge."
+  },
+  {
+   "he": "סִימַן טָהֳרָה",
+   "en": "A sign of tahara",
+   "x": "A sign that makes the person tahor. Bartenura: spreading has one, since if the nega covers the whole body he is tahor; white hair and michya never do."
+  },
+  {
+   "he": "מַרְאוֹת",
+   "en": "The shades of a nega",
+   "x": "A nega makes tamei only in four shades of white. Bartenura: white hair makes tamei in any white, even weaker than those four; spreading only in them."
+  }
+ ],
+ "vocab": [
+  {
+   "he": "יֵשׁ בְּ... מַה שֶּׁאֵין בְּ...",
+   "en": "there is in X what is not in Y (a list of differences)"
+  },
+  {
+   "he": "מְטַמֵּא בַתְּחִלָּה",
+   "en": "makes tamei at the beginning (first look)"
+  },
+  {
+   "he": "בְכָל מַרְאֵה לֹבֶן",
+   "en": "in any shade of white"
+  },
+  {
+   "he": "סִימַן טָהֳרָה",
+   "en": "a sign of being tahor"
+  },
+  {
+   "he": "בְכָל שֶׁהוּא",
+   "en": "in any amount, however small"
+  },
+  {
+   "he": "בְכָל הַנְּגָעִים",
+   "en": "in all kinds of negaim"
+  },
+  {
+   "he": "חוּץ לַנֶּגַע",
+   "en": "outside the nega"
+  },
+  {
+   "he": "מַה שֶּׁאֵין כֵּן",
+   "en": "which is not so (for the other)"
+  },
+  {
+   "he": "בְכָל מַרְאֶה",
+   "en": "in any color (of the flesh)"
+  },
+  {
+   "he": "כָעֲדָשָׁה",
+   "en": "the size of a lentil (Bartenura)"
+  },
+  {
+   "he": "פָּרַח בְּכֻלּוֹ",
+   "en": "broke out over the whole body (Bartenura)"
+  }
+ ],
+ "questions": [
+  {
+   "q": "בַּמֶּה שֵׂעָר לָבָן חָמוּר מִפִּשְׂיוֹן?",
+   "a": "מְטַמֵּא בַתְּחִלָּה, בְּכָל מַרְאֵה לֹבֶן, וְאֵין בּוֹ סִימַן טָהֳרָה.",
+   "qEn": "In what ways is white hair stricter than spreading?",
+   "aEn": "It makes tamei at the first look, in any shade of white, and it is never a sign of tahara."
+  },
+  {
+   "q": "לָמָּה פִּשְׂיוֹן אֵינוֹ מְטַמֵּא בַתְּחִלָּה?",
+   "a": "שֶׁאֵינוֹ נִרְאֶה אֶלָּא בְסוֹף שָׁבוּעַ (ברטנורא).",
+   "qEn": "Why does spreading not make tamei at the first look?",
+   "aEn": "It only makes tamei at the end of a week (Bartenura)."
+  },
+  {
+   "q": "מָה הוּא סִימַן הַטָּהֳרָה שֶׁיֵּשׁ בְּפִשְׂיוֹן?",
+   "a": "אִם פָּרַח בְּכֻלּוֹ – טָהוֹר (ברטנורא).",
+   "qEn": "What is the sign of tahara that spreading has?",
+   "aEn": "If the nega broke out over the whole body, he is tahor (Bartenura)."
+  },
+  {
+   "q": "בַּמֶּה פִּשְׂיוֹן חָמוּר מִשֵּׂעָר לָבָן?",
+   "a": "מְטַמֵּא בְכָל שֶׁהוּא, בְּכָל הַנְּגָעִים, וְחוּץ לַנֶּגַע.",
+   "qEn": "In what ways is spreading stricter than white hair?",
+   "aEn": "It makes tamei in any amount, in all kinds of negaim, and outside the nega."
+  },
+  {
+   "q": "כַּמָּה שֵׂעָר לָבָן צָרִיךְ, וְהֵיכָן?",
+   "a": "שְׁתֵּי שְׂעָרוֹת, בְּתוֹךְ הַנֶּגַע (ברטנורא).",
+   "qEn": "How much white hair is needed, and where?",
+   "aEn": "Two hairs, inside the nega (Bartenura)."
+  },
+  {
+   "q": "מָה שִׁעוּר הַמִּחְיָה, וּמָה פֵּרוּשׁ \"בְּכָל מַרְאֶה\"?",
+   "a": "כָּעֲדָשָׁה; כְּמַרְאֵה הַבָּשָׂר – כּוּשִׁי, לָבָן אוֹ אָדֹם (ברטנורא).",
+   "qEn": "What size must michya be, and what does 'any color' mean?",
+   "aEn": "The size of a lentil; the color of flesh, whether dark, white or red (Bartenura)."
+  }
+ ],
+ "tf": [
+  {
+   "en": "White hair can make a person tamei at the very first look.",
+   "ok": true,
+   "why": "True — 'metamei batechila' (4:1)."
+  },
+  {
+   "en": "Spreading can make a person tamei at the very first look.",
+   "ok": false,
+   "why": "No — spreading only makes tamei at the end of a week (4:1, Bartenura)."
+  },
+  {
+   "en": "A single white hair is enough to make a nega tamei.",
+   "ok": false,
+   "why": "No — white hair needs at least two hairs; spreading needs any amount (4:1, Bartenura)."
+  },
+  {
+   "en": "Spreading counts even when it goes outside the nega.",
+   "ok": true,
+   "why": "True — 'chutz lanega' (4:1 and 4:2)."
+  },
+  {
+   "en": "Michya must be white to make the nega tamei.",
+   "ok": false,
+   "why": "No — any color of flesh: dark, white or red (4:2, Bartenura)."
+  },
+  {
+   "en": "Michya is never a sign of tahara.",
+   "ok": true,
+   "why": "True — 'ein bah siman tahara' (4:2)."
+  }
+ ],
+ "which": [
+  {
+   "en": "White hair makes tamei in any shade of white",
+   "m": "4:1"
+  },
+  {
+   "en": "White hair is never a sign of tahara",
+   "m": "4:1"
+  },
+  {
+   "en": "Healthy flesh makes tamei in any color",
+   "m": "4:2"
+  },
+  {
+   "en": "Healthy flesh must be inside the nega, but spreading need not be",
+   "m": "4:2"
+  }
+ ],
+ "who": [],
+ "pics": [
+  {
+   "m": "4:1",
+   "t": "White hair vs. spreading: a chart",
+   "svg": "<svg viewBox=\"0 0 360 270\" role=\"img\" aria-label=\"Table comparing white hair and spreading: white hair makes tamei at the start, in any shade of white, and is never a sign of tahara; spreading makes tamei in any amount, in every kind of nega, and outside the nega.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">White hair vs. spreading (4:1)</text><rect x=\"0\" y=\"26\" width=\"360\" height=\"28\" class=\"cv\"/><text x=\"6\" y=\"45\" text-anchor=\"start\" class=\"s b\">Question</text><text x=\"219\" y=\"45\" text-anchor=\"middle\" class=\"s b\">White hair</text><text x=\"311\" y=\"45\" text-anchor=\"middle\" class=\"s b\">Spreading</text><line x1=\"0\" y1=\"54\" x2=\"360\" y2=\"54\" class=\"dm\"/><text x=\"6\" y=\"73\" text-anchor=\"start\" class=\"s b\">Tamei at the first look?</text><text x=\"219\" y=\"73\" text-anchor=\"middle\" class=\"s r b\">Yes</text><text x=\"311\" y=\"67\" text-anchor=\"middle\" class=\"s m\">No — only</text><text x=\"311\" y=\"80\" text-anchor=\"middle\" class=\"s m\">after a week</text><line x1=\"0\" y1=\"86\" x2=\"360\" y2=\"86\" class=\"dm\"/><text x=\"6\" y=\"105\" text-anchor=\"start\" class=\"s b\">Any shade of white?</text><text x=\"219\" y=\"105\" text-anchor=\"middle\" class=\"s r b\">Yes</text><text x=\"311\" y=\"99\" text-anchor=\"middle\" class=\"s m\">Only the 4</text><text x=\"311\" y=\"112\" text-anchor=\"middle\" class=\"s m\">shades</text><line x1=\"0\" y1=\"118\" x2=\"360\" y2=\"118\" class=\"dm\"/><text x=\"6\" y=\"137\" text-anchor=\"start\" class=\"s b\">Ever a sign of tahara?</text><text x=\"219\" y=\"137\" text-anchor=\"middle\" class=\"s r b\">Never</text><text x=\"311\" y=\"131\" text-anchor=\"middle\" class=\"s g b\">Yes: if it</text><text x=\"311\" y=\"144\" text-anchor=\"middle\" class=\"s g b\">covers the body</text><line x1=\"0\" y1=\"150\" x2=\"360\" y2=\"150\" class=\"dm\"/><text x=\"6\" y=\"169\" text-anchor=\"start\" class=\"s b\">How much is needed?</text><text x=\"219\" y=\"169\" text-anchor=\"middle\" class=\"s m\">2 hairs</text><text x=\"311\" y=\"169\" text-anchor=\"middle\" class=\"s r b\">Any amount</text><line x1=\"0\" y1=\"182\" x2=\"360\" y2=\"182\" class=\"dm\"/><text x=\"6\" y=\"201\" text-anchor=\"start\" class=\"s b\">In every kind of nega?</text><text x=\"219\" y=\"201\" text-anchor=\"middle\" class=\"s m\">No</text><text x=\"311\" y=\"201\" text-anchor=\"middle\" class=\"s r b\">Yes</text><line x1=\"0\" y1=\"214\" x2=\"360\" y2=\"214\" class=\"dm\"/><text x=\"6\" y=\"233\" text-anchor=\"start\" class=\"s b\">Outside the nega?</text><text x=\"219\" y=\"227\" text-anchor=\"middle\" class=\"s m\">No — must</text><text x=\"219\" y=\"240\" text-anchor=\"middle\" class=\"s m\">be inside</text><text x=\"311\" y=\"233\" text-anchor=\"middle\" class=\"s r b\">Yes</text><line x1=\"0\" y1=\"246\" x2=\"360\" y2=\"246\" class=\"dm\"/><line x1=\"174\" y1=\"26\" x2=\"174\" y2=\"246\" class=\"dm\"/><line x1=\"266\" y1=\"26\" x2=\"266\" y2=\"246\" class=\"dm\"/><text x=\"180\" y=\"263\" text-anchor=\"middle\" class=\"s m\">Pink = where that sign is stronger. Some details from Bartenura.</text></svg>",
+   "cap": "Mishna 1 lists three ways white hair is stronger than spreading and three ways spreading is stronger than white hair. The details (two hairs, after a week, the four shades, covering the whole body) are from the Bartenura."
+  },
+  {
+   "m": "4:1",
+   "t": "Where each sign must be",
+   "svg": "<svg viewBox=\"0 0 360 200\" role=\"img\" aria-label=\"Left: a nega on the skin with two white hairs inside it, tamei; a hair outside the nega does not count. Right: a nega that spread a little past its old edge, tamei.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"90\" y=\"16\" text-anchor=\"middle\" class=\"b\">White hair</text><text x=\"270\" y=\"16\" text-anchor=\"middle\" class=\"b\">Spreading</text><rect x=\"4\" y=\"28\" width=\"172\" height=\"120\" rx=\"8\" class=\"vs\"/><rect x=\"184\" y=\"28\" width=\"172\" height=\"120\" rx=\"8\" class=\"vs\"/><ellipse cx=\"90\" cy=\"88\" rx=\"44\" ry=\"30\" class=\"tl\"/><line x1=\"80\" y1=\"96\" x2=\"84\" y2=\"74\" class=\"ln\"/><line x1=\"98\" y1=\"96\" x2=\"102\" y2=\"74\" class=\"ln\"/><line x1=\"152\" y1=\"70\" x2=\"156\" y2=\"50\" class=\"ln\"/><text x=\"90\" y=\"138\" text-anchor=\"middle\" class=\"s r b\">2 hairs inside</text><text x=\"150\" y=\"44\" text-anchor=\"middle\" class=\"s m\">outside</text><text x=\"90\" y=\"166\" text-anchor=\"middle\" class=\"s r\">tamei: at least 2 hairs,</text><text x=\"90\" y=\"180\" text-anchor=\"middle\" class=\"s r\">inside the nega</text><ellipse cx=\"270\" cy=\"88\" rx=\"52\" ry=\"36\" class=\"tl\"/><ellipse cx=\"270\" cy=\"88\" rx=\"40\" ry=\"27\" class=\"pk\"/><text x=\"270\" y=\"92\" text-anchor=\"middle\" class=\"s m\">old edge</text><text x=\"270\" y=\"166\" text-anchor=\"middle\" class=\"s r\">tamei: even a tiny bit,</text><text x=\"270\" y=\"180\" text-anchor=\"middle\" class=\"s r\">past the old edge</text><line x1=\"310\" y1=\"88\" x2=\"321\" y2=\"88\" class=\"ar2\"/><polygon points=\"322,88 316,85 316,91\" class=\"ah2\"/><text x=\"180\" y=\"196\" text-anchor=\"middle\" class=\"s m\">Spreading shows only after a week of isolation (Bartenura).</text></svg>",
+   "cap": "White hair counts only inside the nega, and at least two hairs. Spreading counts in any amount, even when it reaches past the nega's old edge."
+  },
+  {
+   "m": "4:2",
+   "t": "Healthy flesh vs. spreading: a chart",
+   "svg": "<svg viewBox=\"0 0 360 284\" role=\"img\" aria-label=\"Table comparing healthy flesh (michya) and spreading: michya makes tamei at the start, in any color, and is never a sign of tahara; spreading makes tamei in any amount, in every kind of nega, and outside the nega.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Healthy flesh vs. spreading (4:2)</text><rect x=\"0\" y=\"26\" width=\"360\" height=\"28\" class=\"cv\"/><text x=\"6\" y=\"45\" text-anchor=\"start\" class=\"s b\">Question</text><text x=\"219\" y=\"45\" text-anchor=\"middle\" class=\"s b\">Healthy flesh</text><text x=\"311\" y=\"45\" text-anchor=\"middle\" class=\"s b\">Spreading</text><line x1=\"0\" y1=\"54\" x2=\"360\" y2=\"54\" class=\"dm\"/><text x=\"6\" y=\"73\" text-anchor=\"start\" class=\"s b\">Tamei at the first look?</text><text x=\"219\" y=\"73\" text-anchor=\"middle\" class=\"s r b\">Yes</text><text x=\"311\" y=\"67\" text-anchor=\"middle\" class=\"s m\">No — only</text><text x=\"311\" y=\"80\" text-anchor=\"middle\" class=\"s m\">after a week</text><line x1=\"0\" y1=\"86\" x2=\"360\" y2=\"86\" class=\"dm\"/><text x=\"6\" y=\"105\" text-anchor=\"start\" class=\"s b\">Any color?</text><text x=\"219\" y=\"99\" text-anchor=\"middle\" class=\"s r b\">Yes: dark,</text><text x=\"219\" y=\"112\" text-anchor=\"middle\" class=\"s r b\">white or red</text><text x=\"311\" y=\"105\" text-anchor=\"middle\" class=\"s m\">—</text><line x1=\"0\" y1=\"118\" x2=\"360\" y2=\"118\" class=\"dm\"/><text x=\"6\" y=\"137\" text-anchor=\"start\" class=\"s b\">Ever a sign of tahara?</text><text x=\"219\" y=\"137\" text-anchor=\"middle\" class=\"s r b\">Never</text><text x=\"311\" y=\"131\" text-anchor=\"middle\" class=\"s g b\">Yes: if it</text><text x=\"311\" y=\"144\" text-anchor=\"middle\" class=\"s g b\">covers the body</text><line x1=\"0\" y1=\"150\" x2=\"360\" y2=\"150\" class=\"dm\"/><text x=\"6\" y=\"169\" text-anchor=\"start\" class=\"s b\">How much is needed?</text><text x=\"219\" y=\"169\" text-anchor=\"middle\" class=\"s m\">A lentil</text><text x=\"311\" y=\"169\" text-anchor=\"middle\" class=\"s r b\">Any amount</text><line x1=\"0\" y1=\"182\" x2=\"360\" y2=\"182\" class=\"dm\"/><text x=\"6\" y=\"201\" text-anchor=\"start\" class=\"s b\">In every kind of nega?</text><text x=\"219\" y=\"201\" text-anchor=\"middle\" class=\"s m\">No</text><text x=\"311\" y=\"201\" text-anchor=\"middle\" class=\"s r b\">Yes</text><line x1=\"0\" y1=\"214\" x2=\"360\" y2=\"214\" class=\"dm\"/><text x=\"6\" y=\"233\" text-anchor=\"start\" class=\"s b\">Outside the nega?</text><text x=\"219\" y=\"227\" text-anchor=\"middle\" class=\"s m\">No — must</text><text x=\"219\" y=\"240\" text-anchor=\"middle\" class=\"s m\">be inside</text><text x=\"311\" y=\"233\" text-anchor=\"middle\" class=\"s r b\">Yes</text><line x1=\"0\" y1=\"246\" x2=\"360\" y2=\"246\" class=\"dm\"/><line x1=\"174\" y1=\"26\" x2=\"174\" y2=\"246\" class=\"dm\"/><line x1=\"266\" y1=\"26\" x2=\"266\" y2=\"246\" class=\"dm\"/><text x=\"180\" y=\"263\" text-anchor=\"middle\" class=\"s m\">Same pattern as white hair in 4:1.</text><text x=\"180\" y=\"277\" text-anchor=\"middle\" class=\"s m\">Pink = where that sign is stronger.</text></svg>",
+   "cap": "Mishna 2 makes the same comparison between healthy flesh (michya) and spreading. Michya can be any color of flesh, but must be the size of a lentil (Bartenura)."
+  },
+  {
+   "m": "4:2",
+   "t": "Michya inside, spreading outside",
+   "svg": "<svg viewBox=\"0 0 360 200\" role=\"img\" aria-label=\"Left: a nega with a patch of healthy flesh the size of a lentil inside it, tamei; the flesh may be dark, white or red. Right: a nega that spread past its old edge, tamei in any amount.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"90\" y=\"16\" text-anchor=\"middle\" class=\"b\">Healthy flesh (michya)</text><text x=\"270\" y=\"16\" text-anchor=\"middle\" class=\"b\">Spreading</text><rect x=\"4\" y=\"28\" width=\"172\" height=\"120\" rx=\"8\" class=\"vs\"/><rect x=\"184\" y=\"28\" width=\"172\" height=\"120\" rx=\"8\" class=\"vs\"/><ellipse cx=\"90\" cy=\"84\" rx=\"50\" ry=\"34\" class=\"tl\"/><circle cx=\"90\" cy=\"84\" r=\"10\" class=\"cv\"/><text x=\"90\" y=\"136\" text-anchor=\"middle\" class=\"s r b\">lentil-size, inside</text><line x1=\"102\" y1=\"80\" x2=\"140\" y2=\"60\" class=\"ar2\"/><text x=\"146\" y=\"58\" text-anchor=\"start\" class=\"s\">flesh</text><text x=\"90\" y=\"166\" text-anchor=\"middle\" class=\"s r\">tamei at the first look,</text><text x=\"90\" y=\"180\" text-anchor=\"middle\" class=\"s r\">any color of flesh</text><ellipse cx=\"270\" cy=\"88\" rx=\"52\" ry=\"36\" class=\"tl\"/><ellipse cx=\"270\" cy=\"88\" rx=\"40\" ry=\"27\" class=\"pk\"/><text x=\"270\" y=\"92\" text-anchor=\"middle\" class=\"s m\">old edge</text><text x=\"270\" y=\"166\" text-anchor=\"middle\" class=\"s r\">tamei: any amount,</text><text x=\"270\" y=\"180\" text-anchor=\"middle\" class=\"s r\">even outside the nega</text><line x1=\"310\" y1=\"88\" x2=\"321\" y2=\"88\" class=\"ar2\"/><polygon points=\"322,88 316,85 316,91\" class=\"ah2\"/><text x=\"180\" y=\"196\" text-anchor=\"middle\" class=\"s m\">Michya: dark, white or red, like ordinary flesh (Bartenura).</text></svg>",
+   "cap": "Michya must be inside the nega and the size of a lentil; then it makes him tamei even at the first look. Spreading needs no size and counts outside the nega."
+  }
+ ]
+}

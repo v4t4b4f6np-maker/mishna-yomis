@@ -1,0 +1,272 @@
+{
+ "date": "2026-12-31",
+ "refs": [
+  [
+   "Negaim",
+   12,
+   5
+  ],
+  [
+   "Negaim",
+   12,
+   6
+  ]
+ ],
+ "title": "נגעים פרק י״ב, משניות ה׳–ו׳",
+ "summary": "These two mishnayos describe how a house with a nega is inspected and treated. Mishna 5: the owner tells the kohen “something like a nega appeared to me in the house” – even a scholar who is sure may not say it is definitely a nega. The kohen orders the house cleared first, so that its contents do not become tamei; Rabbi Yehuda says even bundles of wood and reeds are removed, Rabbi Shimon disagrees, and Rabbi Meir explains that the Torah is sparing the owner's earthenware, which cannot be purified in a mikvah – and if the Torah spares a man's cheap belongings, how much more his precious ones and his children. Mishna 6: the kohen goes out and isolates the house for seven days from its entrance, not from inside or from his own house. If the nega spread, the stones are pulled out and thrown to an unclean place outside the city, and new stones and earth (not lime, and not taken from the other side of the house) are brought, two stones for two, three or four but not one for two or two for one. If the wall is shared, the neighbor helps remove and bring stones, but only the owner plasters.",
+ "tr": [
+  "How is a house inspected? The Torah says (Vayikra 14) that the owner comes and tells the kohen, “Something like a nega has appeared to me in the house.” Even if he is a talmid chacham and knows that it is certainly a nega, he must not state it as a fact and say “a nega.” He says “something like a nega.” The Torah continues that the kohen has the house emptied before he comes to look, so that its contents will not become tamei, and then he comes to inspect it. Everything is taken out, including bundles of wood and of reeds. These are the words of Rabbi Yehuda. Rabbi Shimon asks: does the Torah only want to keep him busy with emptying? Rabbi Meir said: what of his could become tamei? If you say his wooden things, his clothing and his metal things, he can immerse them in a mikvah and they become tahor. So what did the Torah want to spare? His earthenware, even his small jug and his little dripping pot. If the Torah cares this much about his cheap belongings, how much more does it care about the belongings he treasures. If it cares this much about his property, how much more about the lives of his sons and daughters. If it cares this much about what belongs to a rasha, how much more about what belongs to a tzaddik.",
+  "The kohen does not go to his own house and shut up the house with the nega from there, and he does not stand inside the house with the nega and shut it. He stands at its doorway and shuts it, as the Torah says (Vayikra 14) that the kohen goes out to the doorway and shuts the house for seven days. At the end of the week he comes back and looks. If the nega has spread, he orders that the stones with the nega be pulled out and thrown into a tamei place outside the city. Other stones are put in their place, and other earth is used to plaster the house. He may not take stones from one side of the house to repair the other side, or earth from one side for the other, and he may not use lime from anywhere. He may not bring one stone in place of two, or two in place of one. He brings two stones in place of two, of three or of four. From here they said: woe to the rasha, and woe to his neighbor. When the wall is shared, both of them pull out the stones, both scrape, and both bring the new stones. But the owner alone brings the earth. The Torah says “he shall take” other earth and plaster the house, so his neighbor does not take part in the plastering."
+ ],
+ "card": [
+  {
+   "m": "12:5",
+   "he": "כְּנֶגַע נִרְאָה לִי · וּפִנּוּ אֶת הַבַּיִת · חָסָה הַתּוֹרָה",
+   "pts": [
+    "The owner says “something like a nega,” even if he is a talmid chacham and sure that it is one.",
+    "The kohen has the house emptied first, so that its contents won't become tamei.",
+    "R' Yehuda: empty out even bundles of wood and reeds (not the halacha). R' Shimon disagrees.",
+    "R' Meir: the Torah is sparing his cheap clay pots, which a mikvah can't make tahor."
+   ]
+  },
+  {
+   "m": "12:6",
+   "he": "עַל פֶּתַח הַבַּיִת · חִלְּצוּ אֲבָנִים · אוֹי לִשְׁכֵנוֹ",
+   "pts": [
+    "The kohen shuts the house from outside its doorway, not from inside it or from his own home.",
+    "If it spread: replace those stones and earth, but not from another side of the house. No lime.",
+    "Two stones may replace two, three or four, but never one for two or two for one.",
+    "Nega in a shared wall: the neighbor helps remove, scrape and bring stones, but not plaster."
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "he": "כְּנֶגַע נִרְאָה לִי",
+   "en": "“Something like a nega”",
+   "x": "The owner reports only a possible nega, since only the kohen declares it; Bartenura: the pasuk says “like a nega”, not “a nega”."
+  },
+  {
+   "he": "פִּנּוּי הַבַּיִת",
+   "en": "Clearing the house",
+   "x": "Before the kohen looks, everything is taken out, because once he declares the house tamei, what is inside it becomes tamei too."
+  },
+  {
+   "he": "כְּלֵי חֶרֶס",
+   "en": "Earthenware vessels",
+   "x": "Clay vessels cannot be purified in a mikvah (Bartenura), so if they become tamei they are lost; wood, cloth and metal can be immersed."
+  },
+  {
+   "he": "הֶסְגֵּר",
+   "en": "Isolation (hesger)",
+   "x": "The kohen closes up the house for seven days and checks it again. He must be fully outside the house, at its entrance (Bartenura)."
+  },
+  {
+   "he": "חִלּוּץ, קְצִיעָה וְטִיחָה",
+   "en": "Removing, scraping and plastering",
+   "x": "If the nega spread, the stones with it are pulled out, the walls are scraped, new stones are put in, and the house is plastered with new earth."
+  }
+ ],
+ "vocab": [
+  {
+   "he": "לֹא יִגְזֹר",
+   "en": "he may not state for certain"
+  },
+  {
+   "he": "וּפִנּוּ",
+   "en": "and they shall clear out"
+  },
+  {
+   "he": "חֲבִילֵי עֵצִים",
+   "en": "bundles of wood"
+  },
+  {
+   "he": "חֲבִילֵי קָנִים",
+   "en": "bundles of reeds"
+  },
+  {
+   "he": "מַטְבִּילָן",
+   "en": "he immerses them (in a mikvah)"
+  },
+  {
+   "he": "חָסָה",
+   "en": "spared, had pity on"
+  },
+  {
+   "he": "פַּכּוֹ",
+   "en": "his small jug"
+  },
+  {
+   "he": "מָמוֹנוֹ הַבָּזוּי",
+   "en": "his cheap (lowly) possessions"
+  },
+  {
+   "he": "וּמַסְגִּיר",
+   "en": "and isolates (closes up for seven days)"
+  },
+  {
+   "he": "וְחִלְּצוּ",
+   "en": "and they shall pull out"
+  },
+  {
+   "he": "סִיד",
+   "en": "lime (made from burnt stone)"
+  },
+  {
+   "he": "קוֹצְעִין",
+   "en": "scrape (the walls)"
+  }
+ ],
+ "questions": [
+  {
+   "q": "מָה אוֹמֵר בַּעַל הַבַּיִת לַכֹּהֵן?",
+   "a": "כְּנֶגַע נִרְאָה לִי בַּבַּיִת – וַאֲפִלּוּ תַּלְמִיד חָכָם לֹא יֹאמַר נֶגַע וַדַּאי.",
+   "qEn": "What does the owner say to the kohen?",
+   "aEn": "“Something like a nega appeared to me in the house” – even a scholar may not say it is definitely a nega."
+  },
+  {
+   "q": "לָמָּה מְפַנִּין אֶת הַבַּיִת קֹדֶם שֶׁיָּבֹא הַכֹּהֵן?",
+   "a": "שֶׁלֹּא יִטְמָא כָּל אֲשֶׁר בַּבַּיִת; לְדִבְרֵי רַבִּי מֵאִיר, הַתּוֹרָה חָסָה עַל כְּלֵי הַחֶרֶס שֶׁאֵין לָהֶם טָהֳרָה בְּמִקְוֶה.",
+   "qEn": "Why is the house cleared before the kohen comes?",
+   "aEn": "So that nothing in the house becomes tamei; Rabbi Meir: the Torah spares his earthenware, which has no purification in a mikvah."
+  },
+  {
+   "q": "מָה מַחֲלֹקֶת רַבִּי יְהוּדָה וְרַבִּי שִׁמְעוֹן?",
+   "a": "רַבִּי יְהוּדָה: מְפַנִּין אֲפִלּוּ חֲבִילֵי עֵצִים וְקָנִים; רַבִּי שִׁמְעוֹן: אֵין צֹרֶךְ, וְכִי עֵסֶק הוּא לַפִּנּוּי?",
+   "qEn": "What do Rabbi Yehuda and Rabbi Shimon argue about?",
+   "aEn": "Rabbi Yehuda: even bundles of wood and reeds are cleared out; Rabbi Shimon: no – is the Torah just keeping him busy with clearing?"
+  },
+  {
+   "q": "מֵהֵיכָן הַכֹּהֵן מַסְגִּיר אֶת הַבַּיִת?",
+   "a": "עוֹמֵד עַל פֶּתַח הַבַּיִת מִבַּחוּץ, לֹא בְּתוֹךְ הַבַּיִת וְלֹא מִבֵּיתוֹ.",
+   "qEn": "From where does the kohen isolate the house?",
+   "aEn": "He stands outside at the entrance of the house, not inside it and not from his own house."
+  },
+  {
+   "q": "לָמָּה אֵין מְבִיאִין סִיד?",
+   "a": "שֶׁהַכָּתוּב אוֹמֵר עָפָר אַחֵר, וְסִיד אֵינוֹ עָפָר אֶלָּא אֶבֶן שְׂרוּפָה (ברטנורא).",
+   "qEn": "Why may lime not be used?",
+   "aEn": "The pasuk says “other earth,” and lime is not earth but burnt stone (Bartenura)."
+  },
+  {
+   "q": "מָה עוֹשֶׂה הַשָּׁכֵן כְּשֶׁהַנֶּגַע בַּכֹּתֶל הַמְשֻׁתָּף?",
+   "a": "חוֹלֵץ, קוֹצֵעַ וּמֵבִיא אֲבָנִים עִם בַּעַל הַבַּיִת, אֲבָל אֵינוֹ מִטַּפֵּל בַּטִּיחָה.",
+   "qEn": "What does the neighbor do when the nega is in a shared wall?",
+   "aEn": "He pulls out, scrapes and brings stones with the owner, but does not join in the plastering."
+  }
+ ],
+ "tf": [
+  {
+   "en": "A scholar who is sure may tell the kohen “a nega appeared in my house.”",
+   "ok": false,
+   "why": "False: even he must say “something like a nega” (12:5)."
+  },
+  {
+   "en": "Rabbi Meir says the Torah is sparing the owner's earthenware vessels.",
+   "ok": true,
+   "why": "True: wood, cloth and metal can be immersed; earthenware cannot (12:5)."
+  },
+  {
+   "en": "Rabbi Shimon says even bundles of reeds must be cleared out.",
+   "ok": false,
+   "why": "False: that is Rabbi Yehuda; Rabbi Shimon disagrees (12:5)."
+  },
+  {
+   "en": "The kohen may isolate the house while standing under the lintel of its doorway.",
+   "ok": false,
+   "why": "False: he must be fully out of the house, at the entrance (12:6, Bartenura)."
+  },
+  {
+   "en": "Two new stones may replace three removed stones.",
+   "ok": true,
+   "why": "True: two for two, three or four is allowed (12:6)."
+  },
+  {
+   "en": "In a shared wall, the neighbor also helps plaster the house.",
+   "ok": false,
+   "why": "False: both remove, scrape and bring stones, but only the owner plasters (12:6)."
+  }
+ ],
+ "which": [
+  {
+   "en": "Even a scholar says only “something like a nega”",
+   "m": "12:5"
+  },
+  {
+   "en": "The Torah spares his cheap clay jug – all the more his children",
+   "m": "12:5"
+  },
+  {
+   "en": "The kohen stands at the entrance of the house to isolate it",
+   "m": "12:6"
+  },
+  {
+   "en": "Both neighbors pull out stones, but only the owner plasters",
+   "m": "12:6"
+  }
+ ],
+ "who": [
+  {
+   "en": "Even bundles of wood and bundles of reeds are cleared out of the house",
+   "who": "Rabbi Yehuda"
+  },
+  {
+   "en": "There is no need to clear things that cannot become tamei – is clearing just to keep him busy?",
+   "who": "Rabbi Shimon"
+  },
+  {
+   "en": "Wood, cloth and metal could be immersed; the Torah is sparing his earthenware",
+   "who": "Rabbi Meir"
+  }
+ ],
+ "pics": [
+  {
+   "m": "12:5",
+   "t": "Clearing the house",
+   "svg": "<svg viewBox=\"0 0 360 236\" role=\"img\" aria-label=\"Side view of a house with a nega on its wall. The owner tells the kohen: something like a nega appeared to me in the house. Before the kohen comes in, the things in the house are carried out through the door, so they will not become tamei. Afterwards the kohen comes in to look.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Clear the house before the kohen sees (12:5)</text><rect x=\"0\" y=\"180\" width=\"360\" height=\"22\" class=\"gr\"/><line x1=\"0\" y1=\"180\" x2=\"360\" y2=\"180\" class=\"ln\"/><rect x=\"20\" y=\"74\" width=\"170\" height=\"106\" class=\"vs\"/><rect x=\"14\" y=\"66\" width=\"182\" height=\"9\" class=\"rf\"/><rect x=\"181\" y=\"122\" width=\"18\" height=\"58\" class=\"op2\"/><rect x=\"28\" y=\"100\" width=\"14\" height=\"12\" class=\"tm\"/><text x=\"48\" y=\"94\" text-anchor=\"start\" class=\"s r\">nega</text><path d=\"M70 180 L66 150 Q80 140 94 150 L90 180 Z\" class=\"vs\"/><text x=\"80\" y=\"136\" text-anchor=\"middle\" class=\"s m\">clay jug</text><rect x=\"110\" y=\"160\" width=\"40\" height=\"20\" class=\"vs\"/><text x=\"130\" y=\"152\" text-anchor=\"middle\" class=\"s m\">clothes</text><circle cx=\"250\" cy=\"141\" r=\"6\" class=\"pp hd\"/><line x1=\"250\" y1=\"147\" x2=\"250\" y2=\"166\" class=\"pp\"/><line x1=\"250\" y1=\"166\" x2=\"244\" y2=\"178\" class=\"pp\"/><line x1=\"250\" y1=\"166\" x2=\"256\" y2=\"178\" class=\"pp\"/><line x1=\"242\" y1=\"154\" x2=\"258\" y2=\"154\" class=\"pp\"/><path d=\"M254 152 L251 132 Q262 125 273 132 L270 152 Z\" class=\"vs\"/><line x1=\"205\" y1=\"160\" x2=\"232\" y2=\"160\" class=\"ar\"/><polygon points=\"240,160 231,155 231,165\" class=\"ah\"/><text x=\"300\" y=\"108\" text-anchor=\"middle\" class=\"s g\">carried out</text><text x=\"300\" y=\"122\" text-anchor=\"middle\" class=\"s g\">stays tahor</text><text x=\"250\" y=\"50\" text-anchor=\"middle\" class=\"s\">Owner says:</text><text x=\"250\" y=\"64\" text-anchor=\"middle\" class=\"s b\">“like a nega</text><text x=\"250\" y=\"78\" text-anchor=\"middle\" class=\"s b\">appeared to me”</text><text x=\"180\" y=\"218\" text-anchor=\"middle\" class=\"s m\">Even a scholar who is sure may not say “a nega”.</text><text x=\"180\" y=\"232\" text-anchor=\"middle\" class=\"s m\">Then the kohen comes in to look.</text></svg>",
+   "cap": "The owner tells the kohen “something like a nega appeared to me in the house”; even a scholar who knows it is a nega may not say it for certain. The kohen orders the house cleared before he comes to look, so that the things in it do not become tamei when he declares the house tamei."
+  },
+  {
+   "m": "12:5",
+   "t": "What is cleared, and why",
+   "svg": "<svg viewBox=\"0 0 360 222\" role=\"img\" aria-label=\"Chart: earthenware like a jug or small vessel cannot be purified in a mikvah, so it is what the Torah spared by clearing the house. Wood, cloth and metal vessels could be immersed and become tahor. Bundles of wood or reeds: Rabbi Yehuda says they are also taken out; Rabbi Shimon says there is no need.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">What is cleared out, and why? (12:5)</text><rect x=\"10\" y=\"28\" width=\"340\" height=\"26\" rx=\"4\" class=\"vs\"/><text x=\"20\" y=\"45\" text-anchor=\"start\" class=\"s\">Earthenware: jug, small vessel</text><text x=\"340\" y=\"45\" text-anchor=\"end\" class=\"s b r\">no mikvah fix</text><rect x=\"10\" y=\"60\" width=\"340\" height=\"26\" rx=\"4\" class=\"vs\"/><text x=\"20\" y=\"77\" text-anchor=\"start\" class=\"s\">Wood, cloth, metal vessels</text><text x=\"340\" y=\"77\" text-anchor=\"end\" class=\"s b g\">immerse: tahor</text><rect x=\"10\" y=\"92\" width=\"340\" height=\"46\" rx=\"4\" class=\"vs\"/><text x=\"20\" y=\"109\" text-anchor=\"start\" class=\"s\">Bundles of wood or reeds</text><text x=\"340\" y=\"109\" text-anchor=\"end\" class=\"s b\">R. Yehuda: take out too</text><text x=\"340\" y=\"129\" text-anchor=\"end\" class=\"s b\">R. Shimon: no need</text><rect x=\"10\" y=\"150\" width=\"340\" height=\"66\" rx=\"6\" class=\"th\"/><text x=\"180\" y=\"170\" text-anchor=\"middle\" class=\"s\">R. Meir: the Torah spared even his cheap clay jug.</text><text x=\"180\" y=\"188\" text-anchor=\"middle\" class=\"s\">All the more his precious things, all the more his</text><text x=\"180\" y=\"206\" text-anchor=\"middle\" class=\"s\">children; for a wicked man, all the more a tzaddik.</text></svg>",
+   "cap": "Rabbi Meir: wood, cloth and metal vessels could just be immersed and become tahor; the Torah is sparing his earthenware, which has no purification in a mikvah (Bartenura). Rabbi Yehuda says even bundles of wood and reeds, which cannot become tamei, are taken out; Rabbi Shimon disagrees (Bartenura: the halacha is not like Rabbi Yehuda)."
+  },
+  {
+   "m": "12:6",
+   "t": "Where the kohen stands",
+   "svg": "<svg viewBox=\"0 0 360 236\" role=\"img\" aria-label=\"Side view of a house with a nega on its wall. A kohen standing inside the house may not isolate it; a kohen standing under the lintel of the doorway may not; a kohen standing outside at the entrance does isolate it. He also may not isolate it from his own house.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Where does the kohen stand to isolate? (12:6)</text><rect x=\"0\" y=\"180\" width=\"360\" height=\"22\" class=\"gr\"/><line x1=\"0\" y1=\"180\" x2=\"360\" y2=\"180\" class=\"ln\"/><rect x=\"30\" y=\"74\" width=\"190\" height=\"106\" class=\"vs\"/><rect x=\"24\" y=\"66\" width=\"202\" height=\"9\" class=\"rf\"/><rect x=\"211\" y=\"122\" width=\"18\" height=\"58\" class=\"op2\"/><rect x=\"38\" y=\"104\" width=\"14\" height=\"12\" class=\"tm\"/><text x=\"58\" y=\"98\" text-anchor=\"start\" class=\"s r\">nega</text><circle cx=\"120\" cy=\"141\" r=\"6\" class=\"pp hd\"/><line x1=\"120\" y1=\"147\" x2=\"120\" y2=\"166\" class=\"pp\"/><line x1=\"120\" y1=\"166\" x2=\"114\" y2=\"178\" class=\"pp\"/><line x1=\"120\" y1=\"166\" x2=\"126\" y2=\"178\" class=\"pp\"/><line x1=\"112\" y1=\"154\" x2=\"128\" y2=\"154\" class=\"pp\"/><line x1=\"109\" y1=\"117\" x2=\"131\" y2=\"139\" class=\"stp\"/><line x1=\"109\" y1=\"139\" x2=\"131\" y2=\"117\" class=\"stp\"/><text x=\"120\" y=\"60\" text-anchor=\"middle\" class=\"s\">inside the house</text><circle cx=\"220\" cy=\"141\" r=\"6\" class=\"pp hd\"/><line x1=\"220\" y1=\"147\" x2=\"220\" y2=\"166\" class=\"pp\"/><line x1=\"220\" y1=\"166\" x2=\"214\" y2=\"178\" class=\"pp\"/><line x1=\"220\" y1=\"166\" x2=\"226\" y2=\"178\" class=\"pp\"/><line x1=\"212\" y1=\"154\" x2=\"228\" y2=\"154\" class=\"pp\"/><line x1=\"209\" y1=\"117\" x2=\"231\" y2=\"139\" class=\"stp\"/><line x1=\"209\" y1=\"139\" x2=\"231\" y2=\"117\" class=\"stp\"/><text x=\"220\" y=\"48\" text-anchor=\"middle\" class=\"s\">under the lintel</text><circle cx=\"285\" cy=\"141\" r=\"6\" class=\"pp hd\"/><line x1=\"285\" y1=\"147\" x2=\"285\" y2=\"166\" class=\"pp\"/><line x1=\"285\" y1=\"166\" x2=\"279\" y2=\"178\" class=\"pp\"/><line x1=\"285\" y1=\"166\" x2=\"291\" y2=\"178\" class=\"pp\"/><line x1=\"277\" y1=\"154\" x2=\"293\" y2=\"154\" class=\"pp\"/><text x=\"285\" y=\"120\" text-anchor=\"middle\" class=\"s g\">outside,</text><text x=\"285\" y=\"134\" text-anchor=\"middle\" class=\"s g\">at the entrance</text><text x=\"180\" y=\"214\" text-anchor=\"middle\" class=\"s m\">Bartenura: he must be fully out of the house.</text><text x=\"180\" y=\"228\" text-anchor=\"middle\" class=\"s m\">Not from his own house either.</text></svg>",
+   "cap": "The kohen may not isolate the house from inside it, from under the lintel of its doorway, or from his own house. He goes fully out of the house (Bartenura) and stands at its entrance, as the pasuk says “the kohen shall go out of the house to the entrance of the house.”"
+  },
+  {
+   "m": "12:6",
+   "t": "Replacing the stones",
+   "svg": "<svg viewBox=\"0 0 360 236\" role=\"img\" aria-label=\"Chart of how the removed stones are replaced: other stones and other earth are allowed; stones or earth from the other side of the house are not; lime from anywhere is not; one stone for two is not; two for one is not; two stones for two, three or four is allowed.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Replacing the stones that had the nega (12:6)</text><rect x=\"10\" y=\"28\" width=\"340\" height=\"26\" rx=\"4\" class=\"vs\"/><text x=\"20\" y=\"45\" text-anchor=\"start\" class=\"s\">Other stones, other earth</text><text x=\"340\" y=\"45\" text-anchor=\"end\" class=\"s b g\">allowed</text><rect x=\"10\" y=\"59\" width=\"340\" height=\"26\" rx=\"4\" class=\"vs\"/><text x=\"20\" y=\"76\" text-anchor=\"start\" class=\"s\">Stones or earth from the other side</text><text x=\"340\" y=\"76\" text-anchor=\"end\" class=\"s b r\">not allowed</text><rect x=\"10\" y=\"90\" width=\"340\" height=\"26\" rx=\"4\" class=\"vs\"/><text x=\"20\" y=\"107\" text-anchor=\"start\" class=\"s\">Lime (sid), from anywhere</text><text x=\"340\" y=\"107\" text-anchor=\"end\" class=\"s b r\">not allowed</text><rect x=\"10\" y=\"121\" width=\"340\" height=\"26\" rx=\"4\" class=\"vs\"/><text x=\"20\" y=\"138\" text-anchor=\"start\" class=\"s\">One big stone for two</text><text x=\"340\" y=\"138\" text-anchor=\"end\" class=\"s b r\">not allowed</text><rect x=\"10\" y=\"152\" width=\"340\" height=\"26\" rx=\"4\" class=\"vs\"/><text x=\"20\" y=\"169\" text-anchor=\"start\" class=\"s\">Two stones for one</text><text x=\"340\" y=\"169\" text-anchor=\"end\" class=\"s b r\">not allowed</text><rect x=\"10\" y=\"183\" width=\"340\" height=\"26\" rx=\"4\" class=\"vs\"/><text x=\"20\" y=\"200\" text-anchor=\"start\" class=\"s\">Two for two, three or four</text><text x=\"340\" y=\"200\" text-anchor=\"end\" class=\"s b g\">allowed</text><text x=\"180\" y=\"230\" text-anchor=\"middle\" class=\"s m\">Bartenura: lime is not earth but burnt stone.</text></svg>",
+   "cap": "If the nega spread after the week, the stones with the nega are pulled out and thrown outside the city to an unclean place. New stones and earth must come from elsewhere, not from the other side of the house, and lime may not be used at all. He may not put one stone in place of two or two in place of one, but may put two in place of two, three or four."
+  },
+  {
+   "m": "12:6",
+   "t": "The neighbor helps",
+   "svg": "<svg viewBox=\"0 0 360 220\" role=\"img\" aria-label=\"Plan from above of two houses sharing one wall, with the nega on the owner side of the wall. Both owners pull out the stones, scrape, and bring new stones; only the owner whose side has the nega plasters.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Woe to the wicked, woe to his neighbor (12:6)</text><rect x=\"20\" y=\"30\" width=\"150\" height=\"90\" class=\"vs\"/><rect x=\"190\" y=\"30\" width=\"150\" height=\"90\" class=\"vs\"/><rect x=\"170\" y=\"30\" width=\"20\" height=\"90\" class=\"cv\"/><rect x=\"160\" y=\"62\" width=\"10\" height=\"22\" class=\"tm\"/><text x=\"95\" y=\"70\" text-anchor=\"middle\" class=\"s\">house with</text><text x=\"95\" y=\"84\" text-anchor=\"middle\" class=\"s r\">the nega</text><text x=\"265\" y=\"70\" text-anchor=\"middle\" class=\"s\">neighbor's</text><text x=\"265\" y=\"84\" text-anchor=\"middle\" class=\"s\">house</text><text x=\"180\" y=\"134\" text-anchor=\"middle\" class=\"s m\">shared wall</text><rect x=\"10\" y=\"144\" width=\"340\" height=\"68\" rx=\"6\" class=\"vs\"/><text x=\"180\" y=\"162\" text-anchor=\"middle\" class=\"s\">Both: pull out stones · scrape · bring new stones</text><text x=\"180\" y=\"182\" text-anchor=\"middle\" class=\"s b\">Only the owner of the nega side: brings earth and plasters</text><text x=\"180\" y=\"202\" text-anchor=\"middle\" class=\"s m\">(\"and he shall take other earth\" is singular)</text></svg>",
+   "cap": "When the nega is in a wall shared with a neighbor, both owners pull out the stones, scrape, and bring new stones (Bartenura: “they shall pull out” is plural). Only the owner of the house with the nega brings the earth and plasters. Bartenura: he is called “wicked” because negaim come for lashon hara."
+  }
+ ],
+ "comic": {
+  "he": [
+   "img/comics/2026-12-31-1.jpg",
+   "img/comics/2026-12-31-2.jpg",
+   "img/comics/2026-12-31-3.jpg",
+   "img/comics/2026-12-31-4.jpg",
+   "img/comics/2026-12-31-5.jpg",
+   "img/comics/2026-12-31-6.jpg"
+  ],
+  "en": [
+   "img/comics/2026-12-31-en-1.jpg",
+   "img/comics/2026-12-31-en-2.jpg",
+   "img/comics/2026-12-31-en-3.jpg",
+   "img/comics/2026-12-31-en-4.jpg",
+   "img/comics/2026-12-31-en-5.jpg",
+   "img/comics/2026-12-31-en-6.jpg"
+  ]
+ }
+}

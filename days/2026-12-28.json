@@ -1,0 +1,234 @@
+{
+ "date": "2026-12-28",
+ "refs": [
+  [
+   "Negaim",
+   11,
+   11
+  ],
+  [
+   "Negaim",
+   11,
+   12
+  ]
+ ],
+ "title": "נגעים פרק י״א, משניות י״א–י״ב",
+ "summary": "Mishna 11 teaches that anything that can become tamei through a dead body (Bartenura: made of wool, linen or leather) can also become tamei with negaim, even if it cannot become tamei through midras (being sat or lain on). Examples are a ship's sail, a curtain, the band of a hair-net, wrappings of scrolls, a coiled belt, and shoe or sandal straps that are a gris wide. For a sagos, a very thick hairy cloak, Rabbi Eliezer ben Yaakov says it is tamei only if the nega shows both on the woven cloth and on the hairs sticking out of it, and the halacha is like him. A leather bottle and a shepherd's leather bag are inspected the way they are used, without unfolding the fold at the knot, and a nega that spreads from the inside to the outside (or the reverse) counts as spreading. Mishna 12: if a garment that was only isolated (musgar) got mixed up with other garments, all are tahor, and if it was cut up into shreds it is tahor and may be used. But if a garment already declared tamei (muchlat) got mixed up, all are tamei, and its shreds stay tamei and are forbidden to benefit from, because it must be burned.",
+ "tr": [
+  "Anything that can become tamei from a meis can become tamei with negaim, even if it cannot become tamei with midras (from a zav sitting or leaning on it). Examples are a ship's sail, a curtain, the band of a hairnet, wrappings for sefarim, a sash, and shoe and sandal straps that are as wide as a gris (a split bean). All of these can become tamei with negaim. If a nega appears on a thick, shaggy cloak, Rabbi Eliezer ben Yaakov says it is not tamei until the nega shows on both the weave and the tufts. A leather flask and a shepherd's leather bag are inspected just as they are, without stretching out the folds. On these, a nega counts as spreading if it goes from the inside to the outside, or from the outside to the inside.",
+  "A garment that was shut away because of a nega (musgar) got mixed up with others: all of them are tahor. If he cut it up into small shreds, it is tahor, and he may have benefit from it. A garment that was declared definitely tamei (muchlat) got mixed up with others: all of them are tamei. If he cut it up into small shreds, it is still tamei, and it is forbidden to have benefit from it."
+ ],
+ "card": [
+  {
+   "m": "11:11",
+   "he": "קֶלַע · וִילוֹן · סָגוֹס · חֵמֶת",
+   "pts": [
+    "Whatever can become tamei from a meis can get a nega, even if it can't become tamei by sitting (midras).",
+    "Examples: a ship's sail, a curtain, a hair-net band, scroll covers, a belt, and shoe straps a gris wide.",
+    "A thick shaggy cloak (sagos): the nega must show on the cloth and also on its hairs (halacha).",
+    "A leather bottle or pouch is inspected just as it is. Spreading from inside to outside counts."
+   ]
+  },
+  {
+   "m": "11:12",
+   "he": "מֻסְגָּר · מֻחְלָט · מוֹכִין",
+   "pts": [
+    "A musgar garment (shut away, still in doubt) got mixed with others: they are all tahor.",
+    "If it was cut into small shreds, it is tahor and you may benefit from it.",
+    "A muchlat garment (confirmed tamei) got mixed with others: they are all tamei.",
+    "If it was cut into shreds, it is still tamei and no benefit is allowed, since it must be burned."
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "he": "טֻמְאַת מִדְרָס",
+   "en": "Midras tumah",
+   "x": "Tumah of something a zav sits or lies on. Bartenura: a cloth must be three tefachim by three to take midras, but a smaller cloth (three by three) takes tumas mes."
+  },
+  {
+   "he": "טְמֵא מֵת",
+   "en": "Tumah from a dead body",
+   "x": "The mishna's rule: anything of wool, linen or leather that can become tamei from a dead body can also become tamei with negaim."
+  },
+  {
+   "he": "מֻסְגָּר",
+   "en": "Isolated garment",
+   "x": "A garment with a doubtful nega put on hold for a week; it is not yet certainly tamei, so a mix-up does not make the others tamei."
+  },
+  {
+   "he": "מֻחְלָט",
+   "en": "Declared tamei",
+   "x": "A garment certified tamei with tzaraas; it must be burned, so even its shreds are forbidden to benefit from."
+  },
+  {
+   "he": "פִּשְׂיוֹן",
+   "en": "Spreading",
+   "x": "Growth of the nega after isolation, which makes the item tamei; Bartenura: a nega first inside, then found on the outside, counts as spreading (Tosefta: only with leather)."
+  }
+ ],
+ "vocab": [
+  {
+   "he": "קֶלַע שֶׁל סְפִינָה",
+   "en": "a ship's sail"
+  },
+  {
+   "he": "וִילוֹן",
+   "en": "a curtain"
+  },
+  {
+   "he": "שָׁבִיס שֶׁל סְבָכָה",
+   "en": "the forehead band of a hair-net"
+  },
+  {
+   "he": "מִטְפָּחוֹת שֶׁל סְפָרִים",
+   "en": "wrappings of scrolls"
+  },
+  {
+   "he": "גַלְגִּלּוֹן",
+   "en": "a belt one girds with"
+  },
+  {
+   "he": "כַּגְּרִיס",
+   "en": "the size of a split bean"
+  },
+  {
+   "he": "סָגוֹס",
+   "en": "a very thick, hairy cloak"
+  },
+  {
+   "he": "בָאָרִיג וּבַמּוֹכִין",
+   "en": "on the woven cloth and on the hairs sticking out"
+  },
+  {
+   "he": "הַחֵמֶת",
+   "en": "a leather bottle"
+  },
+  {
+   "he": "הַתּוּרְמָל",
+   "en": "a shepherd's large leather bag"
+  },
+  {
+   "he": "שֶׁנִּתְעָרֵב בַּאֲחֵרִים",
+   "en": "that got mixed up with others"
+  },
+  {
+   "he": "קְצָצוֹ",
+   "en": "he cut it up"
+  }
+ ],
+ "questions": [
+  {
+   "q": "דָּבָר שֶׁמִּטַּמֵּא בְּמֵת וְאֵינוֹ מִטַּמֵּא מִדְרָס, מַה דִּינוֹ בִּנְגָעִים?",
+   "a": "מִטַּמֵּא בַּנְּגָעִים, כְּגוֹן קֶלַע שֶׁל סְפִינָה וּוִילוֹן.",
+   "qEn": "Something that becomes tamei from a dead body but not from midras: what is its law for negaim?",
+   "aEn": "It becomes tamei with negaim, for example a ship's sail or a curtain."
+  },
+  {
+   "q": "מַה אוֹמֵר רַבִּי אֱלִיעֶזֶר בֶּן יַעֲקֹב בְּסָגוֹס?",
+   "a": "אֵינוֹ טָמֵא עַד שֶׁיֵּרָאֶה הַנֶּגַע בָּאָרִיג וּבַמּוֹכִין; וַהֲלָכָה כְּמוֹתוֹ.",
+   "qEn": "What does Rabbi Eliezer ben Yaakov say about a sagos?",
+   "aEn": "It is not tamei until the nega shows on the cloth and on the hairs; the halacha is like him."
+  },
+  {
+   "q": "כֵּיצַד רוֹאִים נֶגַע בַּחֵמֶת וּבַתּוּרְמָל?",
+   "a": "כְּדַרְכָּן, בְּלִי לִפְשֹׁט אֶת הַכְּפָלִים שֶׁבִּמְקוֹם הַקֶּשֶׁר.",
+   "qEn": "How is a nega on a leather bottle or shepherd's bag inspected?",
+   "aEn": "As they are used, without unfolding the folds at the knot."
+  },
+  {
+   "q": "בֶּגֶד מֻסְגָּר שֶׁנִּתְעָרֵב בַּאֲחֵרִים, מַה דִּינָם, וְלָמָּה?",
+   "a": "כֻּלָּן טְהוֹרִים, שֶׁהַנֶּגַע מְטַמֵּא אֶת הַוַּדַּאי וְלֹא אֶת הַסָּפֵק.",
+   "qEn": "An isolated garment got mixed with others: what is their law, and why?",
+   "aEn": "All are tahor, because a nega makes tamei only what is certain, not what is in doubt."
+  },
+  {
+   "q": "בֶּגֶד מֻחְלָט שֶׁנִּתְעָרֵב בַּאֲחֵרִים, מַה דִּינָם?",
+   "a": "כֻּלָּם טְמֵאִין, שֶׁכֵּיוָן שֶׁנִּזְקַק לַטֻּמְאָה אֵין הַסָּפֵק מְטַהֲרוֹ.",
+   "qEn": "A garment declared tamei got mixed with others: what is their law?",
+   "aEn": "All are tamei, since once it was set as tamei, the doubt does not make it tahor."
+  },
+  {
+   "q": "מֻחְלָט שֶׁקְּצָצוֹ וַעֲשָׂאוֹ מוֹכִין, לָמָּה אָסוּר בַּהֲנָאָה?",
+   "a": "מִפְּנֵי שֶׁהוּא צָרִיךְ שְׂרֵפָה.",
+   "qEn": "A declared-tamei garment cut into shreds: why is benefit forbidden?",
+   "aEn": "Because it must be burned."
+  }
+ ],
+ "tf": [
+  {
+   "en": "A curtain can become tamei with negaim even though it cannot take midras.",
+   "ok": true,
+   "why": "True: anything that takes tumas mes gets negaim (11:11)."
+  },
+  {
+   "en": "Shoe straps of any width become tamei with negaim.",
+   "ok": false,
+   "why": "False: only straps a gris wide (11:11)."
+  },
+  {
+   "en": "A leather bottle must be unfolded at the knot to check for a nega.",
+   "ok": false,
+   "why": "False: it is inspected as it is normally used (11:11)."
+  },
+  {
+   "en": "An isolated garment mixed with other garments makes all of them tamei.",
+   "ok": false,
+   "why": "False: all are tahor (11:12)."
+  },
+  {
+   "en": "A declared-tamei garment cut into shreds stays tamei and is forbidden to benefit from.",
+   "ok": true,
+   "why": "True: it must be burned (11:12)."
+  },
+  {
+   "en": "An isolated garment cut into shreds may be used.",
+   "ok": true,
+   "why": "True: it is tahor and benefit is allowed (11:12)."
+  }
+ ],
+ "which": [
+  {
+   "en": "A ship's sail and scroll wrappings can get negaim",
+   "m": "11:11"
+  },
+  {
+   "en": "A thick hairy cloak needs the nega on cloth and hairs",
+   "m": "11:11"
+  },
+  {
+   "en": "An isolated garment mixed with others: all tahor",
+   "m": "11:12"
+  },
+  {
+   "en": "A declared-tamei garment's shreds are forbidden to use",
+   "m": "11:12"
+  }
+ ],
+ "who": [
+  {
+   "en": "A sagos is tamei only if the nega appears on the woven cloth and on the hairs",
+   "who": "Rabbi Eliezer ben Yaakov"
+  }
+ ],
+ "pics": [
+  {
+   "m": "11:11",
+   "t": "Tumas mes but not midras",
+   "svg": "<svg viewBox=\"0 0 360 236\" role=\"img\" aria-label=\"Chart for 11:11: six items that can become tamei through a dead body but not through midras: a ship's sail, a curtain, the band of a hair-net, scroll wrappings, a coiled belt, and shoe or sandal straps a gris wide. A nega makes each of them tamei.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Tamei mes, not midras: still gets negaim (11:11)</text><rect x=\"12\" y=\"30\" width=\"108\" height=\"48\" rx=\"5\" class=\"vs\"/><text x=\"66.0\" y=\"58.0\" text-anchor=\"middle\" class=\"s b\">Ship's sail</text><rect x=\"126\" y=\"30\" width=\"108\" height=\"48\" rx=\"5\" class=\"vs\"/><text x=\"180.0\" y=\"58.0\" text-anchor=\"middle\" class=\"s b\">Curtain</text><rect x=\"240\" y=\"30\" width=\"108\" height=\"48\" rx=\"5\" class=\"vs\"/><text x=\"294.0\" y=\"58.0\" text-anchor=\"middle\" class=\"s b\">Hair-net band</text><rect x=\"12\" y=\"88\" width=\"108\" height=\"48\" rx=\"5\" class=\"vs\"/><text x=\"66.0\" y=\"116.0\" text-anchor=\"middle\" class=\"s b\">Scroll wrappings</text><rect x=\"126\" y=\"88\" width=\"108\" height=\"48\" rx=\"5\" class=\"vs\"/><text x=\"180.0\" y=\"116.0\" text-anchor=\"middle\" class=\"s b\">Coiled belt</text><rect x=\"240\" y=\"88\" width=\"108\" height=\"48\" rx=\"5\" class=\"vs\"/><text x=\"294.0\" y=\"108.0\" text-anchor=\"middle\" class=\"s b\">Shoe/sandal straps</text><text x=\"294.0\" y=\"124.0\" text-anchor=\"middle\" class=\"s m\">a gris wide</text><line x1=\"180\" y1=\"150\" x2=\"180\" y2=\"164\" class=\"ar\"/><polygon points=\"180,172 175,163 185,163\" class=\"ah\"/><text x=\"200\" y=\"190\" text-anchor=\"end\" class=\"s b\">A nega on any of these makes it</text><text x=\"206\" y=\"190\" text-anchor=\"start\" class=\"s b r\">tamei</text><text x=\"180\" y=\"210\" text-anchor=\"middle\" class=\"s m\">Bartenura: of wool, linen or leather; and all the more so</text><text x=\"180\" y=\"226\" text-anchor=\"middle\" class=\"s m\">anything that takes midras, if white and not dyed.</text></svg>",
+   "cap": "These items can become tamei from a dead body but cannot take midras. Even so, a nega makes each of them tamei. Shoe and sandal straps count only if they are a gris wide."
+  },
+  {
+   "m": "11:11",
+   "t": "Thick cloak and leather bottle",
+   "svg": "<svg viewBox=\"0 0 360 214\" role=\"img\" aria-label=\"Two panels for 11:11. Left: a thick hairy cloak; Rabbi Eliezer ben Yaakov says it is tamei only if the nega shows on the cloth and on the hairs. Right: a leather bottle tied with a knot; it is inspected as it is normally used, and a nega spreading from inside to outside counts as spreading.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Thick cloak and leather bottle (11:11)</text><line x1=\"180\" y1=\"28\" x2=\"180\" y2=\"214\" class=\"pt\"/><text x=\"90\" y=\"38\" text-anchor=\"middle\" class=\"s b\">Sagos (thick hairy cloak)</text><rect x=\"30\" y=\"56\" width=\"120\" height=\"70\" rx=\"4\" class=\"vs\"/><line x1=\"38\" y1=\"56\" x2=\"42\" y2=\"46\" class=\"ln\"/><line x1=\"53\" y1=\"56\" x2=\"57\" y2=\"46\" class=\"ln\"/><line x1=\"68\" y1=\"56\" x2=\"72\" y2=\"46\" class=\"ln\"/><line x1=\"83\" y1=\"56\" x2=\"87\" y2=\"46\" class=\"ln\"/><line x1=\"98\" y1=\"56\" x2=\"102\" y2=\"46\" class=\"ln\"/><line x1=\"113\" y1=\"56\" x2=\"117\" y2=\"46\" class=\"ln\"/><line x1=\"128\" y1=\"56\" x2=\"132\" y2=\"46\" class=\"ln\"/><line x1=\"143\" y1=\"56\" x2=\"147\" y2=\"46\" class=\"ln\"/><circle cx=\"70\" cy=\"92\" r=\"7\" class=\"tm\"/><circle cx=\"57\" cy=\"50\" r=\"5\" class=\"tm\"/><text x=\"90\" y=\"146\" text-anchor=\"middle\" class=\"s\">R' Eliezer ben Yaakov:</text><text x=\"90\" y=\"162\" text-anchor=\"middle\" class=\"s\">nega must show on the cloth</text><text x=\"90\" y=\"178\" text-anchor=\"middle\" class=\"s\">AND on the hairs (mochin)</text><text x=\"90\" y=\"198\" text-anchor=\"middle\" class=\"s m\">Halacha like him</text><text x=\"270\" y=\"38\" text-anchor=\"middle\" class=\"s b\">Leather bottle / shepherd's bag</text><path d=\"M240,70 Q230,120 250,130 L290,130 Q310,120 300,70 Z\" class=\"vs\"/><rect x=\"256\" y=\"56\" width=\"28\" height=\"14\" rx=\"3\" class=\"oh\"/><text x=\"320\" y=\"66\" text-anchor=\"start\" class=\"s m\">knot</text><circle cx=\"258\" cy=\"104\" r=\"6\" class=\"tm\"/><text x=\"270\" y=\"150\" text-anchor=\"middle\" class=\"s\">Inspected as it is used:</text><text x=\"270\" y=\"166\" text-anchor=\"middle\" class=\"s\">no unfolding at the knot</text><text x=\"270\" y=\"186\" text-anchor=\"middle\" class=\"s\">Spread from inside to outside</text><text x=\"270\" y=\"202\" text-anchor=\"middle\" class=\"s\">(or back) counts as spreading</text></svg>",
+   "cap": "Rabbi Eliezer ben Yaakov says a thick hairy cloak is tamei only if the nega shows on the cloth and on the hairs; the halacha is like him. A leather bottle or shepherd's bag is inspected as it is used, and spreading from inside to outside counts."
+  },
+  {
+   "m": "11:12",
+   "t": "Musgar vs. muchlat mixed up",
+   "svg": "<svg viewBox=\"0 0 360 224\" role=\"img\" aria-label=\"Two panels for 11:12. Left: a garment that was only isolated got mixed with others; all are tahor, and if cut into shreds it is tahor and may be used. Right: a garment declared tamei got mixed with others; all are tamei, and if cut into shreds it stays tamei and is forbidden to benefit from.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">A nega garment mixed with others (11:12)</text><line x1=\"180\" y1=\"28\" x2=\"180\" y2=\"196\" class=\"pt\"/><text x=\"90\" y=\"40\" text-anchor=\"middle\" class=\"s b\">Musgar (isolated)</text><text x=\"90\" y=\"56\" text-anchor=\"middle\" class=\"s m\">only on hold, unsure</text><rect x=\"16\" y=\"68\" width=\"30\" height=\"34\" rx=\"3\" class=\"th\"/><rect x=\"54\" y=\"68\" width=\"30\" height=\"34\" rx=\"3\" class=\"th\"/><rect x=\"92\" y=\"68\" width=\"30\" height=\"34\" rx=\"3\" class=\"th\"/><rect x=\"130\" y=\"68\" width=\"30\" height=\"34\" rx=\"3\" class=\"th\"/><text x=\"90\" y=\"122\" text-anchor=\"middle\" class=\"s\">Mixed with others:</text><text x=\"90\" y=\"138\" text-anchor=\"middle\" class=\"s b g\">all tahor</text><text x=\"90\" y=\"162\" text-anchor=\"middle\" class=\"s\">Cut into shreds (mochin):</text><text x=\"90\" y=\"178\" text-anchor=\"middle\" class=\"s b g\">tahor, may benefit</text><text x=\"270\" y=\"40\" text-anchor=\"middle\" class=\"s b\">Muchlat (declared tamei)</text><text x=\"270\" y=\"56\" text-anchor=\"middle\" class=\"s m\">certainly tamei</text><rect x=\"196\" y=\"68\" width=\"30\" height=\"34\" rx=\"3\" class=\"tl\"/><rect x=\"234\" y=\"68\" width=\"30\" height=\"34\" rx=\"3\" class=\"tl\"/><rect x=\"272\" y=\"68\" width=\"30\" height=\"34\" rx=\"3\" class=\"tl\"/><rect x=\"310\" y=\"68\" width=\"30\" height=\"34\" rx=\"3\" class=\"tl\"/><text x=\"270\" y=\"122\" text-anchor=\"middle\" class=\"s\">Mixed with others:</text><text x=\"270\" y=\"138\" text-anchor=\"middle\" class=\"s b r\">all tamei</text><text x=\"270\" y=\"162\" text-anchor=\"middle\" class=\"s\">Cut into shreds (mochin):</text><text x=\"270\" y=\"178\" text-anchor=\"middle\" class=\"s b r\">tamei, no benefit</text><text x=\"180\" y=\"214\" text-anchor=\"middle\" class=\"s m\">Muchlat must be burned, so its shreds are forbidden.</text></svg>",
+   "cap": "An isolated garment mixed with others leaves them all tahor, and its shreds are tahor and usable. A garment declared tamei makes the whole mix tamei, and its shreds stay tamei and forbidden because it must be burned."
+  }
+ ]
+}

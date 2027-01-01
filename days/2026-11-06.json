@@ -1,0 +1,235 @@
+{
+ "date": "2026-11-06",
+ "refs": [
+  [
+   "Ohalos",
+   15,
+   8
+  ],
+  [
+   "Ohalos",
+   15,
+   9
+  ]
+ ],
+ "title": "אהלות טו:ח–ט",
+ "summary": "A courtyard surrounded on all four sides by burial caves: a person standing in it is tahor as long as the courtyard is four amos across, according to Beis Shammai; Beis Hillel say four tefachim is enough. A beam used as the golel (the cover over a grave's opening), whether standing up or lying on its side, is tamei only in the part directly over the opening; touching the rest of it is tahor. If only the end of a standing beam was used as the golel, only the four tefachim nearest the grave are tamei; Rabbi Yehuda says that as long as it has not been cut off, the whole beam is connected (Bartenura: the halacha is not like him). Mishna 9: a sealed jar of tahor liquid used as a golel makes one who touches it tamei for seven days, but the jar and liquid stay tahor because a sealed earthenware vessel is protected. An animal used as a golel also makes one who touches it tamei for seven days; Rabbi Meir says anything alive does not make tamei as a golel (Bartenura: the halacha is not like him).",
+ "concepts": [
+  {
+   "he": "גּוֹלֵל",
+   "en": "Golel (grave cover)",
+   "x": "The cover placed over the opening of a grave. Bartenura: the pasuk 'whoever touches on the face of the field' includes the golel and dofek, so touching it makes a person tamei for seven days."
+  },
+  {
+   "he": "חֲצַר הַקֶּבֶר",
+   "en": "Courtyard of graves",
+   "x": "Bartenura: a courtyard surrounded on all four sides by burial caves. The question is how big it must be for someone standing in it to stay tahor."
+  },
+  {
+   "he": "טֻמְאַת שִׁבְעָה",
+   "en": "Seven-day tumah",
+   "x": "The tumah of one who touches a meis (or a golel): it lasts seven days and needs sprinkling of the parah adumah water."
+  },
+  {
+   "he": "צָמִיד פָּתִיל",
+   "en": "A tightly sealed lid",
+   "x": "A sealed earthenware vessel does not become tamei in an ohel of a meis, and earthenware cannot become tamei from its outside, so the jar and its liquid stay tahor (Bartenura)."
+  },
+  {
+   "he": "חִבּוּר",
+   "en": "Connected",
+   "x": "Whether the whole beam counts as one piece with the part that is the golel. Rabbi Yehuda: as long as it is not cut, all of it is connected."
+  }
+ ],
+ "vocab": [
+  {
+   "he": "הָעוֹמֵד בְּתוֹכָהּ",
+   "en": "one who stands inside it"
+  },
+  {
+   "he": "קוֹרָה",
+   "en": "a beam"
+  },
+  {
+   "he": "עוֹמֶדֶת",
+   "en": "standing upright"
+  },
+  {
+   "he": "מֻטָּה עַל צִדָּהּ",
+   "en": "leaning (lying) on its side"
+  },
+  {
+   "he": "כְנֶגֶד הַפֶּתַח",
+   "en": "opposite (over) the opening"
+  },
+  {
+   "he": "רֹאשָׁהּ",
+   "en": "its top; its end"
+  },
+  {
+   "he": "עָתִיד לָגֹד",
+   "en": "is going to be cut off"
+  },
+  {
+   "he": "חָבִית",
+   "en": "a barrel; an earthenware jar"
+  },
+  {
+   "he": "מַשְׁקִים",
+   "en": "liquids"
+  },
+  {
+   "he": "מֻקֶּפֶת",
+   "en": "surrounded; closed around"
+  },
+  {
+   "he": "רוּחַ חַיִּים",
+   "en": "the breath of life (a living creature)"
+  }
+ ],
+ "questions": [
+  {
+   "q": "חֲצַר הַקֶּבֶר – כַּמָּה צְרִיכָה לִהְיוֹת כְּדֵי שֶׁהָעוֹמֵד בְּתוֹכָהּ יִהְיֶה טָהוֹר?",
+   "a": "לְבֵית שַׁמַּאי – אַרְבַּע אַמּוֹת; לְבֵית הִלֵּל – אַרְבָּעָה טְפָחִים.",
+   "qEn": "How big must a courtyard of graves be for one standing in it to be tahor?",
+   "aEn": "Beis Shammai: four amos. Beis Hillel: four tefachim."
+  },
+  {
+   "q": "קוֹרָה שֶׁעֲשָׂאָהּ גּוֹלֵל לְקֶבֶר – אֵיזֶה חֵלֶק מִמֶּנָּה טָמֵא?",
+   "a": "רַק מַה שֶּׁכְּנֶגֶד הַפֶּתַח, בֵּין עוֹמֶדֶת בֵּין מֻטָּה עַל צִדָּהּ.",
+   "qEn": "A beam was used as a golel. Which part of it is tamei?",
+   "aEn": "Only the part over the opening, whether it stands upright or lies on its side."
+  },
+  {
+   "q": "עָשָׂה רֹאשָׁהּ שֶׁל קוֹרָה גּוֹלֵל – עַד הֵיכָן טָמֵא? וּמָה אוֹמֵר רַבִּי יְהוּדָה?",
+   "a": "עַד אַרְבָּעָה טְפָחִים; רַבִּי יְהוּדָה אוֹמֵר: כֻּלָּהּ חִבּוּר כָּל זְמַן שֶׁלֹּא קָצַץ.",
+   "qEn": "The end of a beam was made the golel. How far is it tamei? What does Rabbi Yehuda say?",
+   "aEn": "Up to four tefachim. Rabbi Yehuda: the whole beam is connected as long as it has not been cut."
+  },
+  {
+   "q": "חָבִית מְלֵאָה מַשְׁקִים טְהוֹרִים וּמֻקֶּפֶת צָמִיד פָּתִיל שֶׁעֲשָׂאָהּ גּוֹלֵל – מַה דִּין הַנּוֹגֵעַ בָּהּ, וּמַה דִּין הֶחָבִית וְהַמַּשְׁקִין?",
+   "a": "הַנּוֹגֵעַ טָמֵא טֻמְאַת שִׁבְעָה, וְהֶחָבִית וְהַמַּשְׁקִין טְהוֹרִין.",
+   "qEn": "A sealed jar of tahor liquid was used as a golel. What about one who touches it, and what about the jar and liquid?",
+   "aEn": "The one who touches it is tamei for seven days; the jar and the liquid stay tahor."
+  },
+  {
+   "q": "לָמָּה הֶחָבִית טְהוֹרָה?",
+   "a": "כְּלִי חֶרֶס הַמֻּקָּף צָמִיד פָּתִיל אֵינוֹ מִטַּמֵּא בְּאֹהֶל הַמֵּת, וְאֵינוֹ מְקַבֵּל טֻמְאָה מִגַּבּוֹ (ברטנורא).",
+   "qEn": "Why does the jar stay tahor?",
+   "aEn": "A sealed earthenware vessel does not become tamei in the ohel of a meis, and earthenware does not take tumah from its outside (Bartenura)."
+  },
+  {
+   "q": "בְּהֵמָה שֶׁעֲשָׂאָהּ גּוֹלֵל – מָה אוֹמֵר תַּנָּא קַמָּא וּמָה אוֹמֵר רַבִּי מֵאִיר?",
+   "a": "תַּנָּא קַמָּא: הַנּוֹגֵעַ בָּהּ טָמֵא טֻמְאַת שִׁבְעָה. רַבִּי מֵאִיר: כֹּל שֶׁיֵּשׁ בּוֹ רוּחַ חַיִּים אֵינוֹ מְטַמֵּא מִשּׁוּם גּוֹלֵל.",
+   "qEn": "An animal was used as a golel. What do the first Tanna and Rabbi Meir say?",
+   "aEn": "First Tanna: one who touches it is tamei for seven days. Rabbi Meir: anything alive does not make tamei as a golel."
+  }
+ ],
+ "tf": [
+  {
+   "en": "Beis Hillel say a courtyard of graves needs four amos for one standing in it to be tahor.",
+   "ok": false,
+   "why": "That is Beis Shammai; Beis Hillel say four tefachim (15:8)."
+  },
+  {
+   "en": "A beam used as a golel is tamei only in the part over the grave's opening.",
+   "ok": true,
+   "why": "15:8: 'ein tamei ela keneged hapesach'."
+  },
+  {
+   "en": "A sealed jar used as a golel makes the liquid inside it tamei.",
+   "ok": false,
+   "why": "The jar and the liquid stay tahor (15:9)."
+  },
+  {
+   "en": "One who touches a sealed jar used as a golel becomes tamei for seven days.",
+   "ok": true,
+   "why": "15:9: 'tamei tumas shivah'."
+  },
+  {
+   "en": "Rabbi Meir says a living animal used as a golel makes one who touches it tamei.",
+   "ok": false,
+   "why": "Rabbi Meir says anything alive does not make tamei as a golel (15:9)."
+  }
+ ],
+ "which": [
+  {
+   "en": "A courtyard surrounded by burial caves",
+   "m": "15:8"
+  },
+  {
+   "en": "Only four tefachim of the beam near the grave are tamei",
+   "m": "15:8"
+  },
+  {
+   "en": "A jar sealed with a tight lid used as a grave cover",
+   "m": "15:9"
+  },
+  {
+   "en": "Anything with the breath of life",
+   "m": "15:9"
+  }
+ ],
+ "who": [
+  {
+   "en": "One standing in a courtyard of graves is tahor if it is four amos",
+   "who": "Beis Shammai"
+  },
+  {
+   "en": "Four tefachim are enough for the courtyard",
+   "who": "Beis Hillel"
+  },
+  {
+   "en": "A beam used as a golel is all connected, even if it is going to be cut",
+   "who": "Rabbi Yehuda"
+  },
+  {
+   "en": "Anything alive does not make tamei as a golel",
+   "who": "Rabbi Meir"
+  },
+  {
+   "en": "An animal used as a golel makes one who touches it tamei for seven days",
+   "who": "the Chachamim"
+  }
+ ],
+ "card": [
+  {
+   "m": "15:8",
+   "he": "חֲצַר הַקֶּבֶר · קוֹרָה",
+   "pts": [
+    "Courtyard of graves: tahor if 4 amos (Beis Shammai) / 4 tefachim (Beis Hillel)",
+    "Beam as golel: only the part over the opening is tamei",
+    "End of a beam as golel: 4 tefachim tamei; R' Yehuda: all connected until cut"
+   ]
+  },
+  {
+   "m": "15:9",
+   "he": "חָבִית · בְּהֵמָה",
+   "pts": [
+    "Sealed jar as golel: one who touches it tamei 7 days; jar and liquid tahor",
+    "Animal as golel: one who touches it tamei 7 days",
+    "R' Meir: anything alive does not make tamei as a golel"
+   ]
+  }
+ ],
+ "pics": [
+  {
+   "m": "15:8",
+   "t": "A courtyard of graves (seen from above)",
+   "svg": "<svg viewBox=\"0 0 360 206\" role=\"img\" aria-label=\"A courtyard with a burial cave on each side. One standing in it is tahor if it is four amos (Beis Shammai) or four tefachim (Beis Hillel).\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"120\" y=\"50\" width=\"120\" height=\"120\" rx=\"0\" class=\"yd\"/><rect x=\"140\" y=\"18\" width=\"80\" height=\"32\" rx=\"0\" class=\"cv\"/><rect x=\"140\" y=\"170\" width=\"80\" height=\"32\" rx=\"0\" class=\"cv\"/><rect x=\"88\" y=\"70\" width=\"32\" height=\"80\" rx=\"0\" class=\"cv\"/><rect x=\"240\" y=\"70\" width=\"32\" height=\"80\" rx=\"0\" class=\"cv\"/><text x=\"180\" y=\"38\" text-anchor=\"middle\" class=\"m s\">burial cave</text><text x=\"180\" y=\"191\" text-anchor=\"middle\" class=\"m s\">burial cave</text><line x1=\"165\" y1=\"50\" x2=\"195\" y2=\"50\" class=\"op\"/><line x1=\"165\" y1=\"170\" x2=\"195\" y2=\"170\" class=\"op\"/><line x1=\"120\" y1=\"95\" x2=\"120\" y2=\"125\" class=\"op\"/><line x1=\"240\" y1=\"95\" x2=\"240\" y2=\"125\" class=\"op\"/><circle cx=\"180\" cy=\"110\" r=\"7\" class=\"pl hd\"/><text x=\"180\" y=\"132\" text-anchor=\"middle\" class=\"s\">stands here</text><text x=\"14\" y=\"96\" text-anchor=\"start\" class=\"s\">Tahor if</text><text x=\"14\" y=\"110\" text-anchor=\"start\" class=\"s\">it is:</text><text x=\"282\" y=\"96\" text-anchor=\"start\" class=\"b s\">B. Shammai:</text><text x=\"282\" y=\"110\" text-anchor=\"start\" class=\"s\">4 amos</text><text x=\"282\" y=\"128\" text-anchor=\"start\" class=\"b s\">B. Hillel:</text><text x=\"282\" y=\"142\" text-anchor=\"start\" class=\"s\">4 tefachim</text></svg>",
+   "cap": "Bartenura: the courtyard is closed in by burial caves on all four sides. Beis Shammai need four amos for the one standing inside to be tahor; Beis Hillel say four tefachim are enough."
+  },
+  {
+   "m": "15:8",
+   "t": "A beam used as a grave cover",
+   "svg": "<svg viewBox=\"0 0 360 202\" role=\"img\" aria-label=\"Left: a beam lying across a grave opening is tamei only over the opening. Right: a beam whose end is the grave cover is tamei only in the four tefachim nearest the grave.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"90\" y=\"16\" text-anchor=\"middle\" class=\"b\">Beam lying across</text><text x=\"275\" y=\"16\" text-anchor=\"middle\" class=\"b\">End of a beam on the grave</text><rect x=\"10\" y=\"40\" width=\"160\" height=\"100\" rx=\"0\" class=\"cv\"/><rect x=\"60\" y=\"70\" width=\"60\" height=\"60\" rx=\"0\" class=\"op2\"/><text x=\"90\" y=\"154\" text-anchor=\"middle\" class=\"m s\">grave opening</text><rect x=\"14\" y=\"96\" width=\"46\" height=\"12\" rx=\"0\" class=\"th\"/><rect x=\"60\" y=\"96\" width=\"60\" height=\"12\" rx=\"0\" class=\"tl\"/><rect x=\"120\" y=\"96\" width=\"46\" height=\"12\" rx=\"0\" class=\"th\"/><text x=\"37\" y=\"34\" text-anchor=\"middle\" class=\"g s\">tahor</text><text x=\"90\" y=\"34\" text-anchor=\"middle\" class=\"r s\">tamei</text><text x=\"143\" y=\"34\" text-anchor=\"middle\" class=\"g s\">tahor</text><line x1=\"90\" y1=\"37\" x2=\"90\" y2=\"94\" class=\"dm\"/><rect x=\"190\" y=\"150\" width=\"170\" height=\"12\" rx=\"0\" class=\"gr\"/><line x1=\"190\" y1=\"150\" x2=\"360\" y2=\"150\" class=\"ln\"/><rect x=\"240\" y=\"150\" width=\"70\" height=\"12\" rx=\"0\" class=\"op2\"/><text x=\"275\" y=\"178\" text-anchor=\"middle\" class=\"m s\">grave</text><rect x=\"268\" y=\"40\" width=\"14\" height=\"110\" rx=\"0\" class=\"th\"/><rect x=\"268\" y=\"104\" width=\"14\" height=\"46\" rx=\"0\" class=\"tl\"/><line x1=\"300\" y1=\"104\" x2=\"300\" y2=\"150\" class=\"dm\"/><line x1=\"296\" y1=\"104\" x2=\"304\" y2=\"104\" class=\"dm\"/><line x1=\"296\" y1=\"150\" x2=\"304\" y2=\"150\" class=\"dm\"/><text x=\"305\" y=\"131.0\" text-anchor=\"start\" class=\"m s\"></text><text x=\"306\" y=\"124\" text-anchor=\"start\" class=\"m s\">4</text><text x=\"306\" y=\"137\" text-anchor=\"start\" class=\"m s\">tefachim</text><text x=\"250\" y=\"132\" text-anchor=\"end\" class=\"r s\">tamei</text><text x=\"250\" y=\"70\" text-anchor=\"end\" class=\"g s\">tahor</text><text x=\"275\" y=\"196\" text-anchor=\"middle\" class=\"m s\">R' Yehuda: all of it, until cut</text></svg>",
+   "cap": "A beam used as the golel (grave cover) is tamei only where it is over the opening; touching the rest is tahor. If only its end covers the grave, the four tefachim nearest the grave are tamei. Rabbi Yehuda says all of it is connected until it is cut (the halacha is not like him)."
+  },
+  {
+   "m": "15:9",
+   "t": "A sealed jar used as a grave cover",
+   "svg": "<svg viewBox=\"0 0 360 184\" role=\"img\" aria-label=\"A sealed jar of liquid closes a grave opening. The jar and the liquid stay tahor; the person touching it is tamei for seven days.\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"30\" width=\"150\" height=\"130\" rx=\"0\" class=\"cv\"/><rect x=\"60\" y=\"70\" width=\"70\" height=\"90\" rx=\"0\" class=\"op2\"/><text x=\"95\" y=\"176\" text-anchor=\"middle\" class=\"m s\">grave opening</text><path d=\"M110,160 L104,104 Q104,92 116,90 L150,90 Q162,92 162,104 L156,160 Z\" class=\"th\"/><rect x=\"112\" y=\"82\" width=\"42\" height=\"8\" rx=\"2\" class=\"th\"/><text x=\"133\" y=\"128\" text-anchor=\"middle\" class=\"g s\">liquid</text><text x=\"133\" y=\"45\" text-anchor=\"middle\" class=\"g s\">sealed jar:</text><text x=\"133\" y=\"58\" text-anchor=\"middle\" class=\"g s\">tahor</text><circle cx=\"250\" cy=\"116\" r=\"7\" class=\"pl hd\"/><line x1=\"250\" y1=\"123\" x2=\"250\" y2=\"146\" class=\"pl\"/><line x1=\"250\" y1=\"146\" x2=\"243\" y2=\"160\" class=\"pl\"/><line x1=\"250\" y1=\"146\" x2=\"257\" y2=\"160\" class=\"pl\"/><line x1=\"250\" y1=\"128\" x2=\"162\" y2=\"118\" class=\"pl\"/><text x=\"290\" y=\"96\" text-anchor=\"middle\" class=\"r s\">touches it:</text><text x=\"290\" y=\"109\" text-anchor=\"middle\" class=\"r s\">tamei 7 days</text></svg>",
+   "cap": "Touching a golel makes a person tamei for seven days. But a sealed earthenware jar does not become tamei in an ohel of a meis or from its outside, so the jar and its liquid stay tahor. An animal used as a golel also makes the one touching it tamei (Rabbi Meir: not anything alive)."
+  }
+ ]
+}

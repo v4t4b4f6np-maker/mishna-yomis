@@ -1,0 +1,829 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Mishna Yomis</title>
+<meta name="description" content="Two mishnayos a day with the Bartenura, in Hebrew and English: animated videos, comics, pictures of the cases, review questions, games and printable cards. Free.">
+<meta property="og:title" content="Mishna Yomis">
+<meta property="og:description" content="Two mishnayos a day with the Bartenura, in Hebrew and English: animated videos, comics, pictures of the cases, review questions, games and printable cards. Free.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mishna-yomis.mpnp2gsdyj.workers.dev/">
+<meta property="og:image" content="https://mishna-yomis.mpnp2gsdyj.workers.dev/img/share.jpg">
+<link rel="canonical" href="https://mishna-yomis.mpnp2gsdyj.workers.dev/">
+<link rel="icon" href="img/icon-192.png">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style>
+<style>
+/* Layout: picture banner of an open sefer, then a "today" strip (date, the two mishnayos, check-off), then the row of doors, then one stage. */
+:root{
+  --paper:#f3f2f0; --sheet:#ffffff; --ink:#221c17; --muted:#665d55; --rule:#ddd7d0;
+  --cloth:#2a2019; --cloth-ink:#f4eee6; --gilt:#a8742a; --pink:#c43d5f; --green:#2f7d52; --amber:#c27a12;
+  --tint:#f1e9dd; --water:#5b93c7;
+  --heb:"Frank Ruhl Libre","Times New Roman",serif; --rashi:"Noto Rashi Hebrew","Frank Ruhl Libre",serif;
+  --display:"Spectral",Georgia,serif; --body:"Atkinson Hyperlegible","Segoe UI",system-ui,sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --paper:#15120f; --sheet:#1e1a16; --ink:#efe9e2; --muted:#a99f94; --rule:#352e27;
+  --cloth:#0e0b09; --cloth-ink:#f4eee6; --gilt:#e0aa58; --pink:#ee7392; --green:#62c58e; --amber:#e9a64a; --tint:#2b241d; --water:#6fa8dc; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --paper:#15120f; --sheet:#1e1a16; --ink:#efe9e2; --muted:#a99f94; --rule:#352e27;
+  --cloth:#0e0b09; --cloth-ink:#f4eee6; --gilt:#e0aa58; --pink:#ee7392; --green:#62c58e; --amber:#e9a64a; --tint:#2b241d; --water:#6fa8dc; color-scheme:dark}
+html,body{background:var(--paper);color:var(--ink)}
+body{font-family:var(--body);font-size:16px;line-height:1.55}
+.in{max-width:1100px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--gilt);outline-offset:2px}
+
+/* Banner */
+.banner{position:relative;background:var(--cloth);color:var(--cloth-ink)}
+.photo{position:relative;max-width:1100px;margin:0 auto}
+.photo img{display:block;width:100%;height:clamp(220px,40vw,440px);object-fit:cover;object-position:62% 50%}
+.photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(20,14,9,.86))}
+.cap{position:absolute;left:0;right:0;bottom:0;z-index:1;padding-block:14px 16px}
+.cap .eyebrow{font-family:var(--heb);font-size:1.05rem;color:#f3d49b;direction:rtl;text-align:left}
+.cap h1{font-family:var(--display);font-weight:700;font-size:clamp(1.7rem,4.6vw,2.7rem);line-height:1.05;margin:0;color:#fff;text-wrap:balance}
+.cap .who{font-size:.98rem;color:#dfe5ee;margin-top:2px}
+.bsd{position:absolute;z-index:2;top:8px;right:max(16px,env(safe-area-inset-right,0px));font-family:var(--heb);font-weight:700;font-size:1.5rem;line-height:1;color:#fff;direction:rtl;text-shadow:0 0 5px #140e09,0 0 10px #140e09,0 0 3px #140e09}
+
+/* Today strip */
+.today{background:var(--sheet);border-bottom:1px solid var(--rule)}
+.today .in{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px 24px;align-items:center;padding-block:16px}
+@media (max-width:700px){.today .in{grid-template-columns:minmax(0,1fr)}}
+.datebar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;color:var(--muted);font-size:.92rem}
+.datebar button{border:1px solid var(--rule);background:var(--paper);border-radius:999px;padding:3px 12px;cursor:pointer}
+.datebar button:disabled{opacity:.4;cursor:default}
+.datebar .hd{font-family:var(--heb);direction:rtl}
+.ref{font-family:var(--heb);font-weight:700;font-size:clamp(1.9rem,6vw,2.6rem);line-height:1.15;color:var(--cloth);direction:rtl;text-align:left;margin:4px 0 2px}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .ref{color:var(--gilt)}}
+:root[data-theme="dark"] .ref{color:var(--gilt)}
+.refen{font-family:var(--display);font-style:italic;color:var(--muted)}
+.prog{display:flex;align-items:center;gap:10px;margin-top:8px;font-size:.88rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.prog .bar{flex:1;max-width:340px;height:7px;border-radius:999px;background:var(--rule);overflow:hidden}
+.prog .bar i{display:block;height:100%;background:var(--gilt);border-radius:999px}
+.learned{display:flex;flex-direction:column;align-items:flex-start;gap:6px}
+.learnbtn{border:2px solid var(--green);background:transparent;color:var(--green);font-weight:700;border-radius:12px;padding:10px 18px;cursor:pointer;font-size:1.02rem}
+.learnbtn[aria-pressed="true"]{background:var(--green);color:#fff}
+.streak{font-size:.9rem;color:var(--muted)}
+.streak b{color:var(--ink)}
+
+/* Doors */
+main.in{padding-block:18px 48px;display:flex;flex-direction:column;gap:14px}
+.doors{display:grid;grid-template-columns:repeat(auto-fit,minmax(132px,1fr));gap:10px}
+@media (max-width:520px){.doors{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.door{cursor:pointer;text-align:left;display:flex;flex-direction:column;gap:2px;padding:12px 14px;border-radius:12px;border:1px solid var(--rule);background:var(--sheet)}
+.door .dh{font-family:var(--heb);font-size:1.3rem;font-weight:700;direction:rtl;text-align:right;color:var(--cloth)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .door .dh{color:var(--cloth-ink)}}
+:root[data-theme="dark"] .door .dh{color:var(--cloth-ink)}
+.door .de{font-size:.86rem;color:var(--muted);text-align:right;line-height:1.3}
+.door.en .dh{font-family:var(--display);direction:ltr;text-align:left}.door.en .de{text-align:left}
+.door[aria-pressed="true"]{border-color:var(--gilt);box-shadow:inset 0 0 0 2px var(--gilt)}
+.door.games{background:var(--cloth);border-color:var(--cloth)}
+.door.games .dh{color:#f3d49b!important}.door.games .de{color:#d9cfc3}
+.stage{background:var(--sheet);border:1px solid var(--rule);border-radius:14px;padding:18px 20px;min-width:0}
+@media (max-width:520px){.stage{padding:14px 12px}}
+.pane[hidden]{display:none}
+.intro{color:var(--muted);margin:0 0 12px;max-width:64ch}
+.empty{color:var(--muted);padding:18px 4px}
+
+/* Mishna text */
+.mish{display:grid;gap:18px}
+.m-one{display:grid;gap:8px}
+.m-tag{font-family:var(--heb);color:var(--gilt);font-weight:700;direction:rtl;text-align:right;font-size:1.05rem}
+.m-he{font-family:var(--heb);font-size:1.32rem;line-height:2;direction:rtl;text-align:justify}
+.bart{font-family:var(--rashi);font-size:1.02rem;line-height:1.85;direction:rtl;text-align:justify;color:var(--muted);border-top:1px dashed var(--rule);padding-top:8px}
+.bart p{margin:.25em 0}.bart b{color:var(--ink);font-weight:500}
+.toggles{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.chip{border:1px solid var(--rule);background:var(--paper);border-radius:999px;padding:4px 12px;cursor:pointer;font-size:.9rem}
+.chip[aria-pressed="true"]{background:var(--tint);border-color:var(--cloth);font-weight:700}
+
+/* English */
+.en-sum{font-size:1.06rem;max-width:66ch}
+.en-tr{display:grid;gap:12px;margin-top:10px}
+.en-tr .m-tag{direction:ltr;text-align:left;font-family:var(--body)}
+.en-tr p{margin:0;max-width:66ch}
+.credit{font-size:.82rem;color:var(--muted);margin-top:14px}
+
+/* Concepts and vocab */
+.concepts{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.cpt{border:1px solid var(--rule);border-radius:10px;padding:10px 14px;background:var(--paper)}
+.cpt .he{font-family:var(--heb);font-size:1.3rem;font-weight:700;direction:rtl;text-align:right;color:var(--cloth)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .cpt .he{color:var(--gilt)}}
+:root[data-theme="dark"] .cpt .he{color:var(--gilt)}
+.cpt .en{font-weight:700}.cpt .x{color:var(--muted);font-size:.95rem}
+table.vocab{border-collapse:collapse;width:100%}
+table.vocab td{border-bottom:1px solid var(--rule);padding:7px 8px;vertical-align:top}
+table.vocab td.he{font-family:var(--heb);font-size:1.25rem;direction:rtl;text-align:right;width:45%}
+.tbl{overflow-x:auto}
+
+/* Questions */
+.qs{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.qs li{border:1px solid var(--rule);border-radius:10px;padding:10px 14px;background:var(--paper)}
+.qs .qhe{font-family:var(--heb);font-size:1.18rem;direction:rtl;text-align:right;line-height:1.7}
+.qs .qen{color:var(--muted);font-size:.95rem}
+.qs details{margin-top:6px}
+.qs summary{cursor:pointer;display:inline-block;list-style:none;font-size:.85rem;border:1px solid var(--gilt);color:var(--gilt);border-radius:999px;padding:1px 12px}
+.qs summary::-webkit-details-marker{display:none}
+.qs details[open] summary{background:var(--gilt);color:#fff}
+.qs .ans{margin-top:6px;padding:6px 10px;border-right:3px solid var(--gilt);background:var(--tint);border-radius:4px}
+.qs .ans .he{font-family:var(--heb);font-size:1.1rem;direction:rtl;text-align:right}
+.qs .ans .en{font-size:.93rem;color:var(--muted)}
+.langrow{display:flex;gap:8px;margin-bottom:10px}
+
+/* Games */
+.sk-top{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;justify-content:space-between;margin-bottom:12px}
+.sk-stats{display:flex;gap:8px;flex-wrap:wrap}
+.sk-stats span{font-size:.88rem;border:1px solid var(--rule);border-radius:999px;padding:3px 12px;background:var(--paper);font-variant-numeric:tabular-nums}
+.sk-games{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px}
+.sk-game{cursor:pointer;text-align:left;border:1px solid var(--rule);border-radius:12px;background:var(--paper);padding:12px 14px;display:flex;flex-direction:column;gap:2px}
+.sk-game:hover:not([disabled]){border-color:var(--gilt)}
+.sk-game .gh{font-weight:700;font-size:1.04rem}
+.sk-game .gh i{font-style:normal;font-family:var(--heb);color:var(--gilt);margin-left:6px}
+.sk-game .gd{font-size:.88rem;color:var(--muted)}
+.sk-game small{font-size:.78rem;color:var(--muted)}
+.sk-game[disabled]{opacity:.5;cursor:default}
+.scope{display:flex;gap:6px;align-items:center;font-size:.9rem;color:var(--muted)}
+.sk-play{border:1px solid var(--rule);border-radius:12px;padding:14px;background:var(--paper)}
+.sk-bar{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px;font-size:.9rem;color:var(--muted)}
+.sk-bar .bar{flex:1;max-width:240px;height:7px;border-radius:999px;background:var(--rule);overflow:hidden}
+.sk-bar .bar i{display:block;height:100%;background:var(--pink)}
+.linkbtn{background:none;border:0;color:var(--cloth);text-decoration:underline;cursor:pointer;padding:0}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .linkbtn{color:var(--gilt)}}
+:root[data-theme="dark"] .linkbtn{color:var(--gilt)}
+.sk-prompt{color:var(--muted);margin:0 0 6px}
+.sk-big{font-family:var(--heb);font-size:1.9rem;line-height:1.5;direction:rtl;text-align:center;margin:6px 0}
+.sk-lead{font-size:1.2rem;text-align:center;margin:6px 0 4px}
+.sk-line{font-family:var(--heb);font-size:1.25rem;line-height:1.9;direction:rtl;text-align:right;margin:4px 0 8px;padding:8px 12px;border-right:3px solid var(--gilt);background:var(--sheet);border-radius:6px}
+.sk-line .gap{display:inline-block;min-width:3.5em;border-bottom:2px dashed var(--pink)}
+.sk-opts{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));margin-top:8px}
+.sk-opt{cursor:pointer;border:1px solid var(--rule);border-radius:10px;background:var(--sheet);padding:10px 12px;line-height:1.4;unicode-bidi:plaintext}
+.sk-opt.he{font-family:var(--heb);font-size:1.15rem;direction:rtl}
+.sk-opt:hover:not([disabled]){border-color:var(--cloth)}
+.sk-opt.right{background:color-mix(in srgb,var(--green) 18%,var(--sheet));border-color:var(--green)}
+.sk-opt.wrong{background:color-mix(in srgb,var(--pink) 14%,var(--sheet));border-color:var(--pink)}
+.sk-opt[disabled]{cursor:default}
+.sk-fb{margin:10px 0 0;padding:8px 12px;border-radius:8px;background:var(--sheet);border:1px solid var(--rule)}
+.sk-fb b{color:var(--green)} .sk-fb b.no{color:var(--pink)}
+.sk-next{display:flex;justify-content:flex-end;gap:8px;margin-top:10px}
+.btn{border:1px solid var(--cloth);background:var(--cloth);color:var(--cloth-ink);font-weight:700;border-radius:10px;padding:9px 16px;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--cloth)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .btn{background:var(--gilt);border-color:var(--gilt);color:#1a1205}:root:not([data-theme="light"]) .btn.ghost{background:transparent;color:var(--gilt)}}
+:root[data-theme="dark"] .btn{background:var(--gilt);border-color:var(--gilt);color:#1a1205}:root[data-theme="dark"] .btn.ghost{background:transparent;color:var(--gilt)}
+.sk-done{text-align:center;padding:10px 0}
+.sk-done .score{font-family:var(--display);font-size:2.4rem;font-weight:700;color:var(--pink)}
+.sk-miss{list-style:none;padding:0;margin:10px auto 0;max-width:520px;display:grid;gap:6px;text-align:left}
+.sk-miss li{border:1px solid var(--rule);border-radius:8px;padding:6px 10px;background:var(--sheet)}
+bdi[lang=he]{font-family:var(--heb);font-size:1.1em}
+.note{font-size:.85rem;color:var(--muted);margin:12px 0 0}
+/* Index card: a 3×5 inch card with the day's main points, printed on any paper and cut out */
+.learnrow{display:flex;gap:8px;flex-wrap:wrap}
+.printbtn{border:2px solid var(--gilt);background:transparent;color:var(--gilt);font-weight:700;border-radius:12px;padding:10px 18px;cursor:pointer;font-size:1.02rem}
+.printbtn:disabled{opacity:.45;cursor:default}
+.cardwrap{overflow-x:auto;padding:4px 0 8px}
+.icard{width:5in;height:3in;box-sizing:border-box;border:1px dashed #8a8178;border-radius:4px;padding:.15in .2in;background:#fff;color:#141414;font-family:var(--body);font-size:9pt;line-height:1.26;overflow:hidden;display:flex;flex-direction:column;gap:.35em;flex:none}
+.icard .ch{display:flex;justify-content:space-between;align-items:baseline;gap:8px;border-bottom:1.5px solid #141414;padding-bottom:2px}
+.icard .ct{font-family:var(--heb);font-weight:700;font-size:1.35em;direction:rtl}
+.icard .cd{font-size:.8em;color:#555;white-space:nowrap}
+.icard h4{margin:0 0 1px;font-size:1em;display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.icard h4 .cue{font-family:var(--heb);font-size:1.15em;direction:rtl;font-weight:700}
+.icard ul{margin:0;padding-left:1.1em}
+.icard li{margin:0 0 1px}
+@media (max-width:540px){.cardwrap .icard{zoom:.68}}
+.cardnote{font-size:.88rem;color:var(--muted);margin:8px 0 0}
+.printarea{display:none}
+#measure{position:fixed;left:-10000px;top:0}
+@media print{
+  @page{size:letter;margin:.5in}
+  html,body{background:#fff!important}
+  body>*:not(.printarea){display:none!important}
+  .printarea{display:block!important;font-family:var(--body)}
+  .printarea .cut{font-size:8pt;color:#666;margin:0 0 4px}
+  .icard{border-color:#666;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+/* Pictures of the cases: side views and plans drawn with a fixed set of classes */
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:.9rem;color:var(--muted);margin:0 0 14px}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend i{display:inline-block;width:14px;height:14px;border-radius:3px;border:1.5px solid}
+.legend .k-tm{background:var(--pink);border-color:var(--pink);border-radius:50%}
+.legend .k-tl{background:color-mix(in srgb,var(--pink) 22%,var(--sheet));border-color:var(--pink)}
+.legend .k-th{background:color-mix(in srgb,var(--green) 22%,var(--sheet));border-color:var(--green)}
+.legend .k-oh{background:color-mix(in srgb,var(--gilt) 45%,var(--sheet));border-color:var(--gilt)}
+.pics{display:grid;gap:22px}
+.pic{margin:0;display:grid;gap:8px;min-width:0}
+.pic h3{margin:0;font-family:var(--display);font-size:1.12rem;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+.pic h3 small{font-family:var(--body);font-weight:400;font-size:.85rem;color:var(--gilt)}
+.pic .frame{border:1px solid var(--rule);border-radius:10px;background:var(--sheet);padding:10px;overflow-x:auto}
+.pic svg{display:block;width:100%;max-width:640px;height:auto;margin:0 auto;color:var(--ink);font-family:var(--body);overflow:visible}
+.pic figcaption{color:var(--ink);max-width:66ch;font-size:1rem}
+.pic text{fill:currentColor;font-size:12px}
+.pic text.s{font-size:11px}.pic text.b{font-weight:700}
+.pic text.r{fill:var(--pink)}.pic text.g{fill:var(--green)}.pic text.m{fill:var(--muted)}
+.pic .ln{stroke:currentColor;stroke-width:1.5;fill:none}
+.pic .dm{stroke:var(--muted);stroke-width:1}
+.pic .gr{fill:var(--rule)}
+.pic .tm{fill:var(--pink)}
+.pic .tl{fill:color-mix(in srgb,var(--pink) 22%,var(--sheet));stroke:var(--pink);stroke-width:1.5}
+.pic .th{fill:color-mix(in srgb,var(--green) 22%,var(--sheet));stroke:var(--green);stroke-width:1.5}
+.pic .vs{fill:var(--sheet);stroke:currentColor;stroke-width:1.5}
+.pic .oh{fill:color-mix(in srgb,var(--gilt) 45%,var(--sheet));stroke:var(--gilt);stroke-width:1.5}
+.pic .rf{fill:currentColor}
+.pic .pt{stroke:var(--gilt);stroke-width:4}
+.pic .ar{stroke:var(--pink);stroke-width:1.8;fill:none}.pic .ah{fill:var(--pink)}
+.pic .ar2{stroke:currentColor;stroke-width:1.5;fill:none}.pic .ah2{fill:currentColor}
+.pic .st{fill:color-mix(in srgb,var(--amber) 26%,var(--sheet));stroke:var(--amber);stroke-width:1}
+.pic .bg{stroke:var(--sheet);stroke-width:4}
+.pic .pk{fill:var(--sheet);stroke:var(--green);stroke-width:1;stroke-dasharray:3 2}
+.pic .pl{stroke:var(--pink);stroke-width:2;fill:none}.pic .pp{stroke:currentColor;stroke-width:2;fill:none}.pic .hd{fill:var(--sheet)}
+.pic .cv{fill:color-mix(in srgb,var(--muted) 22%,var(--sheet));stroke:var(--muted);stroke-width:1}
+.pic .yd{fill:var(--sheet);stroke:currentColor;stroke-width:1.5}
+.pic .op{stroke:currentColor;stroke-width:5}
+.pic .op2{fill:color-mix(in srgb,var(--ink) 70%,var(--sheet))}
+.pic .gd{stroke:var(--gilt);stroke-width:5;stroke-linecap:round}
+.pic .wl{fill:color-mix(in srgb,var(--muted) 35%,var(--sheet))}
+.pic .fd{fill:color-mix(in srgb,var(--green) 7%,var(--sheet))}
+.pic .sz{fill:none;stroke:currentColor;stroke-width:1.5}
+.pic .dg{fill:color-mix(in srgb,var(--amber) 35%,var(--sheet));stroke:var(--amber)}.pic .sk{fill:var(--sheet);stroke:var(--rule)}
+.pic .rk{fill:color-mix(in srgb,var(--muted) 40%,var(--sheet))}
+.pic .pit{fill:var(--sheet);stroke:currentColor;stroke-width:1.5}
+.pic .wt{fill:color-mix(in srgb,var(--water) 40%,var(--sheet));stroke:var(--water)}
+.pic .stp{stroke:var(--pink);stroke-width:3}
+.paper{--paper:#f3f2f0;--sheet:#ffffff;--ink:#221c17;--muted:#665d55;--rule:#ddd7d0;--cloth:#2a2019;--gilt:#a8742a;--pink:#c43d5f;--green:#2f7d52;--amber:#c27a12;--tint:#f1e9dd;--water:#5b93c7;color:#221c17}
+.printbtn.alt{border-color:var(--cloth);color:var(--cloth)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .printbtn.alt{border-color:var(--cloth-ink);color:var(--cloth-ink)}}
+:root[data-theme="dark"] .printbtn.alt{border-color:var(--cloth-ink);color:var(--cloth-ink)}
+.comics{display:grid;gap:14px}.comics img{display:block;width:100%;height:auto;border-radius:8px;border:1px solid var(--rule);background:#fff}.comics a{display:block}
+.vids video{display:block;width:100%;aspect-ratio:16/9;border-radius:8px;background:#1f1612}.vids h3{margin:0 0 10px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.vids h3 bdi{font-family:var(--heb)}.vids .intro{margin:10px 0 0}.vids .toggles{margin-top:10px}.vids .chip{min-height:44px}
+@media (max-width:700px){.photo::after{display:none}.photo img{height:auto;aspect-ratio:16/9;object-position:64% 50%}.cap{position:static;padding-block:14px 18px}}
+.cap .by{font-size:.84rem;color:#c9bfb4;margin-top:12px}.foot h2{font-family:var(--display);font-size:1.25rem;color:var(--ink);margin:0 0 6px}.foot ul{margin:0 0 10px;padding-left:1.1em;max-width:70ch}.foot li{margin:0 0 6px}.foot b{color:var(--ink)}.foot .sp{margin-top:20px}.foot a,.credit a{color:var(--gilt)}.foot .cr{color:var(--ink);margin-top:14px}
+/* Print menu and printed sheets */
+#pmenu{border:0;border-radius:16px;padding:0;background:var(--sheet);color:var(--ink);width:min(480px,calc(100vw - 24px));max-height:calc(100dvh - 24px);overflow:auto}
+#pmenu::backdrop{background:rgba(15,8,5,.6)}#pmenu .pin{padding:18px 18px 16px}
+#pmenu h2{font-family:var(--display);font-size:1.35rem;line-height:1.2;margin:0}#pmenu h3{font-size:1rem;margin:16px 0 4px;color:var(--gilt)}
+#pmenu .pday{color:var(--muted);margin:2px 0 0}
+.pitem{display:block;width:100%;text-align:left;background:none;border:0;border-top:1px solid var(--rule);padding:10px 2px;cursor:pointer;min-height:44px}
+.pitem b{display:block}.pitem span{color:var(--muted);font-size:.9rem}.pitem:disabled{cursor:default;opacity:.5}.pitem:not(:disabled):hover b{color:var(--gilt)}
+#pmenu .pfoot{display:flex;justify-content:space-between;align-items:center;gap:12px;border-top:1px solid var(--rule);padding-top:12px}#pmenu .pmsg{font-size:.92rem}
+.psheet{position:absolute;left:0;top:0;width:730px;background:#fff;color:#1c1511;font-family:var(--body);font-size:15px;line-height:1.5}
+.psheet h3{font-family:var(--display);font-size:21px;line-height:1.3;margin:0;padding:6px 0 4px}.psheet h4{font-family:var(--heb);font-size:20px;direction:rtl;text-align:right;margin:0;padding:6px 0 2px;color:#8a5a1c}
+.psheet p{margin:0;padding:0 0 7px}.psheet .mh{font-family:var(--heb);font-size:22px;line-height:1.9;direction:rtl;text-align:right}
+.psheet .bt{font-family:var(--heb);font-size:16px;line-height:1.75;direction:rtl;text-align:right;padding-bottom:3px}.psheet .h{font-family:var(--heb);font-size:19px;direction:rtl;text-align:right}
+.psheet .row{display:grid;grid-template-columns:2fr 1fr;gap:18px;border-bottom:1px solid #cfc8bf;padding:6px 0;align-items:baseline}.psheet .q{border-bottom:1px solid #cfc8bf;padding:7px 0 9px}
+.icard .ca{margin-top:auto;font-size:6.4pt;color:#555;line-height:1.2}
+/* Learned progress: bar, map of the masechta, Shabbos catch-up, siyum */
+.prog .bar{position:relative;overflow:visible}.prog .bar u{position:absolute;top:-4px;bottom:-4px;width:2px;background:var(--ink)}
+.maplink{background:none;border:0;padding:6px 0;color:var(--gilt);text-decoration:underline;cursor:pointer;font-size:.9rem}
+.ask{border:1px solid var(--gilt);background:var(--tint);border-radius:12px;padding:12px 14px;max-width:420px}
+.ask[hidden]{display:none}.ask p{margin:0 0 8px}.ask .btn{padding:8px 14px}.ask .learnrow{gap:8px}
+.maptop{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.mapcount{font-family:var(--heb);font-weight:700;font-size:1.5rem;line-height:1.2;margin:0 0 4px}
+.mapsub{color:var(--muted);margin:0 0 14px}
+.maprows{display:grid;gap:5px;direction:rtl;width:max-content;max-width:100%}
+.maprow{display:grid;grid-template-columns:28px minmax(0,1fr);align-items:center;gap:6px}
+.maprow>b{font-family:var(--heb);font-size:1.1rem;color:var(--muted)}
+.maprow>div{display:flex;flex-wrap:wrap;gap:4px}
+.sq{width:clamp(22px,6.1vw,32px);height:clamp(28px,7.6vw,32px);padding:0;border-radius:5px;border:1.5px solid var(--rule);background:var(--paper);color:var(--muted);font-family:var(--heb);font-size:.86rem;cursor:pointer}
+.sq.due{border-color:var(--gilt);color:var(--ink);background:var(--sheet)}
+.sq.on{background:var(--green);border-color:var(--green);color:#fff}
+.sq.now{outline:3px solid var(--gilt);outline-offset:1px}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .sq.on{color:#0c1a11}}:root[data-theme="dark"] .sq.on{color:#0c1a11}
+.mapkey{display:flex;flex-wrap:wrap;gap:6px 16px;color:var(--muted);font-size:.9rem;margin:16px 0}
+.mapkey span{display:inline-flex;align-items:center;gap:6px}.mapkey i{width:16px;height:16px;border-radius:4px;border:1.5px solid var(--rule);background:var(--paper)}
+.mapkey .due{border-color:var(--gilt);background:var(--sheet)}.mapkey .on{background:var(--green);border-color:var(--green)}
+#siyum{border:0;padding:12px;background:#6b2418;color:#f7efe0;width:min(470px,calc(100vw - 28px));max-height:calc(100dvh - 28px);overflow:auto;color-scheme:light}
+#siyum::backdrop{background:rgba(15,8,5,.78)}
+#siyum .fr{border:3px solid #f7efe0;padding:5px}#siyum .fr>div{border:1px solid #f7efe0;padding:24px 18px 20px;text-align:center}
+#siyum .mz{font-family:var(--heb);font-weight:700;font-size:clamp(2rem,9vw,2.9rem);line-height:1.1;margin:0}
+#siyum .hd{font-family:var(--heb);font-size:1.22rem;line-height:1.75;margin:16px 0}
+#siyum hr{width:92px;border:0;border-top:3px double #f7efe0;margin:16px auto}
+#siyum p{margin:0 0 6px}#siyum button{margin-top:14px;border:1.5px solid #f7efe0;background:#f7efe0;color:#5a1d12;font-weight:700;border-radius:10px;padding:10px 22px;cursor:pointer}
+.foot{border-top:1px solid var(--rule);color:var(--muted);font-size:.92rem;padding-block:18px 36px}.foot p{margin:0 0 8px;max-width:70ch}
+@media (prefers-reduced-motion: reduce){*{transition:none!important}}
+@media (prefers-reduced-motion: reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<header class="banner">
+  <div class="photo">
+    <div class="bsd" lang="he" aria-label="B'siyata d'Shmaya">בס״ד</div>
+    <img src="img/sefer.jpg" alt="An open volume of mishnayos on a table by lamplight, with shelves of sefarim behind it" width="2200" height="1000">
+    <div class="cap in">
+      <div class="eyebrow">משניות · סדר טהרות</div>
+      <h1>Mishna Yomis</h1>
+      <div class="who">Two mishnayos a day, with pictures, comics and games</div>
+      <div class="by">Created by Arnie Frishman</div>
+    </div>
+  </div>
+</header>
+
+<section class="today" aria-label="Today's learning">
+  <div class="in">
+    <div style="min-width:0">
+      <div class="datebar">
+        <button type="button" id="prev" aria-label="Previous day">‹ Day before</button>
+        <span id="dateEn"></span><span class="hd" id="dateHe"></span>
+        <button type="button" id="next" aria-label="Next day">Next day ›</button>
+        <button type="button" id="todayBtn" hidden>Back to today</button>
+      </div>
+      <div class="ref" id="ref">…</div>
+      <div class="refen" id="refEn"></div>
+      <div class="prog"><span id="dayNum"></span><span class="bar"><i id="progBar"></i><u id="progMark" hidden title="Where the schedule is today"></u></span><span id="progTxt"></span></div>
+    </div>
+    <div class="learned">
+      <div class="learnrow"><button type="button" class="learnbtn" id="learnBtn" aria-pressed="false">I learned it</button><button type="button" class="printbtn" id="printBtn" aria-haspopup="dialog">Print…</button></div>
+      <span class="pmsg streak" role="status" hidden></span>
+      <div class="ask" id="ask" hidden><p id="askTxt"></p><div class="learnrow"><button type="button" class="btn" id="askYes">Yes, mark it</button><button type="button" class="btn ghost" id="askNo">Not yet</button></div></div>
+      <span class="streak" id="streak"></span>
+      <button type="button" class="maplink" id="mapLink">See the map of the masechta</button>
+    </div>
+  </div>
+</section>
+
+<main class="in">
+  <nav class="doors" aria-label="Parts of today's learning">
+    <button type="button" class="door" data-door="text" aria-pressed="false"><span class="dh">המשנה</span><span class="de">The mishnayos and Bartenura</span></button>
+    <button type="button" class="door en" data-door="english" aria-pressed="false"><span class="dh">English</span><span class="de">Summary and translation</span></button>
+    <button type="button" class="door" data-door="comic" aria-pressed="false"><span class="dh">קומיקס</span><span class="de">The day's mishnayos as a comic</span></button>
+    <button type="button" class="door" data-door="video" aria-pressed="false"><span class="dh">סרטון</span><span class="de">A mishna as an animated video</span></button>
+    <button type="button" class="door" data-door="pics" aria-pressed="false"><span class="dh">ציורים</span><span class="de">Pictures of the cases</span></button>
+    <button type="button" class="door" data-door="concepts" aria-pressed="false"><span class="dh">מושגים</span><span class="de">Key concepts of the day</span></button>
+    <button type="button" class="door" data-door="vocab" aria-pressed="false"><span class="dh">אוצר מילים</span><span class="de">Words and meanings</span></button>
+    <button type="button" class="door" data-door="questions" aria-pressed="false"><span class="dh">שאלות</span><span class="de">Review questions</span></button>
+    <button type="button" class="door" data-door="card" aria-pressed="false"><span class="dh">כרטיס</span><span class="de">Index cards to print: today or the week</span></button>
+    <button type="button" class="door" data-door="map" aria-pressed="false"><span class="dh">מפת המסכת</span><span class="de">What you have learned so far</span></button>
+    <button type="button" class="door games" data-door="games" aria-pressed="false"><span class="dh">משחקים</span><span class="de">Games to review with</span></button>
+  </nav>
+
+  <section class="stage" id="stage" aria-live="polite">
+    <div class="pane" id="p-text">
+      <div class="toggles"><button type="button" class="chip" id="bartBtn" aria-pressed="true">Bartenura</button><button type="button" class="chip" id="nikBtn" aria-pressed="true">Nikud</button></div>
+      <div class="mish" id="mish"></div>
+      <p class="credit">Hebrew mishna and Bartenura: Torat Emet, <a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="noopener">CC BY-NC</a>, via Sefaria.</p>
+    </div>
+    <div class="pane" id="p-english" hidden>
+      <p class="en-sum" id="sum"></p>
+      <div class="en-tr" id="entr"></div>
+      <p class="credit">The summary and translation were written with AI from the Hebrew text and the Bartenura. Please learn them alongside the sefer.</p>
+    </div>
+    <div class="pane" id="p-comic" hidden><div class="langrow" id="comicLangs" hidden><button type="button" class="chip" data-clang="he" aria-pressed="true">עברית</button><button type="button" class="chip" data-clang="en" aria-pressed="false">English</button></div><div class="comics" id="comics"></div></div>
+    <div class="pane" id="p-video" hidden><div class="vids" id="vids"></div></div>
+    <div class="pane" id="p-pics" hidden>
+      <p class="intro">Drawings of the cases in today's mishnayos, to see where the tumah goes.</p>
+      <div class="learnrow"><button type="button" class="printbtn" id="picsBtn" disabled>Print these pictures</button></div>
+      <p class="pmsg cardnote" role="status" hidden></p>
+      <p class="cardnote" style="margin-bottom:16px">Makes a PDF of this day's pictures with their explanations, on regular letter paper.</p>
+      <div class="legend" aria-label="What the colors mean"><span><i class="k-tm"></i><b id="tmLbl" style="font-weight:400">the tumah</b></span><span><i class="k-tl"></i>becomes tamei</span><span><i class="k-th"></i>stays tahor</span><span><i class="k-oh"></i>the ohel or cover</span></div>
+      <div class="pics" id="pics"></div>
+    </div>
+    <div class="pane" id="p-concepts" hidden><p class="intro">The ideas you need for today's mishnayos.</p><div class="concepts" id="cpts"></div></div>
+    <div class="pane" id="p-vocab" hidden><p class="intro">Words and phrases from today's mishnayos.</p><div class="tbl"><table class="vocab"><tbody id="voc"></tbody></table></div></div>
+    <div class="pane" id="p-questions" hidden>
+      <div class="langrow"><button type="button" class="chip" data-lang="he" aria-pressed="true">עברית</button><button type="button" class="chip" data-lang="en" aria-pressed="true">English</button></div>
+      <ol class="qs" id="qs"></ol>
+    </div>
+    <div class="pane" id="p-card" hidden>
+      <p class="intro">The main points of today's two mishnayos on a 3×5 index card. Print it, cut along the dashed line, and keep it in your pocket.</p>
+      <div class="cardwrap" id="cardBox"></div>
+      <div class="learnrow"><button type="button" class="printbtn" id="printBtn2">Print this card</button><button type="button" class="printbtn alt" id="weekBtn">Print the whole week</button></div>
+      <p class="pmsg cardnote" role="status" hidden></p>
+      <p class="cardnote">Print the whole week makes one PDF with every card from Sunday to Shabbos, three to a page, ready before Shabbos. Print this card saves just this day's card as a PDF. Open it and print on regular paper (cut along the dashed line), or feed a 3×5 card into the printer.</p>
+    </div>
+    <div class="pane" id="p-map" hidden>
+      <div class="maptop" id="mapTop" role="group" aria-label="Masechta"></div>
+      <p class="mapcount" id="mapCount"></p><p class="mapsub" id="mapSub"></p>
+      <div class="maprows" id="mapRows"></div>
+      <div class="mapkey"><span><i class="on"></i>learned</span><span><i class="due"></i>not marked yet</span><span><i></i>coming up</span></div>
+      <p class="intro">Each square is a mishna. Tap one to open its day.</p>
+      <div class="learnrow"><button type="button" class="btn ghost" id="mapAll" hidden></button><button type="button" class="btn" id="mapSiyum" hidden>See the siyum</button></div>
+      <p class="note">Kept on this phone or computer only.</p>
+    </div>
+    <div class="pane" id="p-games" hidden>
+      <div class="sk-top"><div class="sk-stats" id="skStats"></div>
+        <div class="scope"><span>Use</span><button type="button" class="chip" data-scope="day" aria-pressed="false">Today</button><button type="button" class="chip" data-scope="all" aria-pressed="true">Everything so far</button></div></div>
+      <div id="skHome"><div class="sk-games" id="skGames"></div><p class="note">Scores are kept on this phone or computer only.</p></div>
+      <div class="sk-play" id="skPlay" hidden></div>
+    </div>
+  </section>
+</main>
+<footer class="foot"><div class="in"><h2>About this page</h2><p>Arnie Frishman conceived and created Mishna Yomis in 2026. It began as a page for one chavrusa learning two mishnayos a day, and brings together ten ways into the same mishnayos: the text with Bartenura, English, comics, animated videos, pictures of the cases, key concepts, vocabulary, review questions, printable cards and games.</p><p>New here? Everyone learns the same two mishnayos each day, so start with today's.</p><p>The comics, videos, pictures and study notes were made with AI and can contain mistakes. Use them alongside the sefer, and rely on the mishna and Bartenura themselves.</p><h2 class="sp">Sources and permissions</h2><ul><li><b>Mishna and Bartenura in Hebrew:</b> <a href="http://www.toratemetfreeware.com/" target="_blank" rel="noopener">Torat Emet</a> editions, by way of <a href="https://www.sefaria.org/" target="_blank" rel="noopener">Sefaria</a>, used under <a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="noopener">CC BY-NC</a> (credit required, noncommercial use only).</li><li><b>English translation:</b> written for this page with AI, from the Hebrew text and the Bartenura. It can contain mistakes.</li><li><b>Changes to the texts:</b> laid out for this page, with a button that hides the nikud. The comics, videos, pictures and study notes are adapted from them.</li><li><b>Comics:</b> generated by AI with Google's NotebookLM. <b>Videos, pictures, summaries, questions and games:</b> generated by AI with Claude.</li></ul><p>This page is free and noncommercial. Please use and share it for learning, and do not sell it, charge for it or use it to advertise. The texts above stay under their own licenses, and nothing here limits the rights those licenses give you.</p><p>It is an independent project, not affiliated with or endorsed by Sefaria, Torat Emet, Google or Anthropic. It is for learning only, not for psak.</p><p class="cr">© 2026 Arnie Frishman, for the design, selection and arrangement.</p></div></footer>
+<dialog id="pmenu" aria-labelledby="ptitle"><div class="pin"><h2 id="ptitle">What would you like to print?</h2><p class="pday" id="pday"></p><div id="pitems"></div><div class="pfoot"><span class="pmsg" role="status" hidden></span><button type="button" class="btn ghost" id="pclose">Close</button></div></div></dialog>
+<dialog id="siyum" aria-labelledby="syMas"><div class="fr"><div><p>Mazel tov on your siyum</p><p class="mz" id="syMas" lang="he" dir="rtl"></p><hr><p class="hd" id="syHad" lang="he" dir="rtl"></p><p id="syEn"></p><p id="syDate"></p><button type="button" id="syClose">Yasher koach</button></div></div></dialog>
+<div class="printarea" id="printArea" aria-hidden="true"></div>
+<div id="measure" aria-hidden="true"></div>
+
+<script>
+(function(){
+  const $=id=>document.getElementById(id);
+  const ls={get(k,d){ try{ const v=localStorage.getItem(k); return v==null?d:JSON.parse(v); }catch(e){ return d; } },set(k,v){ try{ localStorage.setItem(k,JSON.stringify(v)); }catch(e){} }};
+  const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  const strip=s=>String(s).replace(/[֑-ׇ]/g,'');
+  const heb=n=>{ const o=['','א','ב','ג','ד','ה','ו','ז','ח','ט'],t=['','י','כ','ל','מ','נ','ס','ע','פ','צ']; if(n===15) return 'טו'; if(n===16) return 'טז'; return t[Math.floor(n/10)]+o[n%10]; };
+  function bidi(el,text){ el.textContent=''; String(text||'').split(/([֐-׿][֐-׿\s׳״'"\-–:]*[֐-׿׳״]|[֐-׿])/).forEach((p,i)=>{ if(!p) return; if(i%2){ const b=document.createElement('bdi'); b.dir='rtl'; b.lang='he'; b.textContent=p; el.appendChild(b); } else el.appendChild(document.createTextNode(p)); }); }
+  const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+  const fromIso=s=>{ const [y,m,d]=s.split('-').map(Number); return new Date(y,m-1,d); };
+
+  let SCHED=null, MAS={}, INDEX=[], DAY=null, CUR=null, TEXTS={}, DOOR=ls.get('door','text'), NIK=true, BART=true;
+  const START=fromIso('2026-11-03');
+  const dayIndex=d=>Math.round((fromIso(iso(d))-START)/864e5);
+  const todayD=()=>fromIso(iso(new Date()));
+
+  async function getJSON(u){ const r=await fetch(u,{cache:'no-cache'}); if(!r.ok) throw new Error(u); return r.json(); }
+  async function text(k){ if(!TEXTS[k]) TEXTS[k]=await getJSON('texts/'+k+'.json'); return TEXTS[k]; }
+  function refsFor(i){ return [SCHED.seq[2*i],SCHED.seq[2*i+1]].filter(Boolean); }
+  const gem=n=>{ const h=heb(n); return h.length>1?h.slice(0,-1)+'״'+h.slice(-1):h+'׳'; };
+  function refHe(rs){ if(!rs.length) return ''; const a=rs[0], b=rs[rs.length-1], m=MAS[a[0]];
+    if(rs.length===1) return m.he+' פרק '+gem(a[1])+', משנה '+gem(a[2]);
+    if(a[0]!==b[0]) return m.he+' '+gem(a[1])+' '+gem(a[2])+' – '+MAS[b[0]].he+' '+gem(b[1])+' '+gem(b[2]);
+    if(a[1]!==b[1]) return m.he+' פרק '+gem(a[1])+' '+gem(a[2])+' – פרק '+gem(b[1])+' '+gem(b[2]);
+    return m.he+' פרק '+gem(a[1])+', משניות '+gem(a[2])+'–'+gem(b[2]); }
+  function refEn(rs){ if(!rs.length) return ''; const a=rs[0], b=rs[rs.length-1]; return a[0]+' '+a[1]+':'+a[2]+(rs.length>1?(a[0]!==b[0]?' – '+b[0]+' '+b[1]+':'+b[2]:(a[1]!==b[1]?' – '+b[1]+':'+b[2]:'–'+b[2])):''); }
+
+  /* ---------- Today strip ---------- */
+  function heDate(d){ try{ return new Intl.DateTimeFormat('he-u-ca-hebrew',{day:'numeric',month:'long'}).format(d); }catch(e){ return ''; } }
+  function renderHead(){
+    const i=dayIndex(CUR), rs=refsFor(i), total=Math.ceil(SCHED.seq.length/2);
+    $('dateEn').textContent=CUR.toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'});
+    $('dateHe').textContent=heDate(CUR);
+    $('ref').textContent=rs.length?refHe(rs):'סדר טהרות נשלם!';
+    $('refEn').textContent=rs.length?refEn(rs):'You have finished Seder Taharos.';
+    renderProgress(); renderAsk();
+    $('prev').disabled=i<=0; $('next').disabled=i>=total-1;
+    $('todayBtn').hidden=iso(CUR)===iso(todayD());
+    const L=ls.get('learned',{}); const on=!!L[iso(CUR)];
+    $('learnBtn').setAttribute('aria-pressed',String(on)); $('learnBtn').textContent=on?'✓ I learned it':'I learned it';
+    const s=streak(L), n=Object.keys(L).filter(x=>L[x]).length; $('streak').innerHTML=n?('<b>'+s+'</b> day'+(s===1?'':'s')+' in a row · '+n+' day'+(n===1?'':'s')+' learned in all'):'Tap when you finish the day\'s mishnayos.';
+  }
+  $('learnBtn').addEventListener('click',()=>{ UNDO=null; const k=iso(CUR); mark([k],!learnedMap()[k]); });
+  /* ---------- What has been learned ----------
+     ls 'learned' = {date: 1}. A date stands for its two mishnayos, so the map, the bar and the siyum are all worked out from it. */
+  const addD=(d,n)=>{ const x=new Date(d); x.setDate(x.getDate()+n); return x; };
+  let HCAL=null; try{ HCAL=new Intl.DateTimeFormat('en-u-ca-hebrew',{month:'long',day:'numeric'}); }catch(e){}
+  function hday(d){ if(!HCAL) return ['',0]; let m='',n=0; try{ HCAL.formatToParts(d).forEach(p=>{ if(p.type==='month') m=p.value; if(p.type==='day') n=+p.value; }); }catch(e){} return [m,n]; }
+  /* Yom Tov as kept outside Israel. */
+  function yomTov(d){ const [m,n]=hday(d); return (/^Tish/.test(m)&&[1,2,10,15,16,22,23].includes(n))||(/^Nis/.test(m)&&[15,16,21,22].includes(n))||(/^Siv/.test(m)&&[6,7].includes(n)); }
+  const holy=d=>d.getDay()===6||yomTov(d);
+  function tishaBav(d){ const [m,n]=hday(d); return m==='Av'&&((n===9&&d.getDay()!==6)||(n===10&&d.getDay()===0)); }
+  const learnedMap=()=>ls.get('learned',{});
+  function streak(L){ let s=0,d=todayD(); if(!L[iso(d)]) d=addD(d,-1); while(d>=START){ if(L[iso(d)]) s++; else if(!holy(d)&&!tishaBav(d)) break; d=addD(d,-1); } return s; }
+  const entries=k=>SCHED.seq.map((x,j)=>({k:x[0],p:x[1],m:x[2],d:iso(addD(START,Math.floor(j/2)))})).filter(x=>x.k===k);
+  const masTotal=k=>MAS[k].counts.reduce((a,b)=>a+b,0);
+  const whole=k=>entries(k).length===masTotal(k);
+  const doneIn=(k,L)=>entries(k).filter(x=>L[x.d]).length;
+  const curMas=()=>{ const r=refsFor(dayIndex(CUR)); return r.length?r[r.length-1][0]:SCHED.seq[SCHED.seq.length-1][0]; };
+  const nice=d=>d.toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'});
+  function renderProgress(){
+    const L=learnedMap(), k=curMas(), all=entries(k), n=doneIn(k,L), t=iso(todayD()), at=all.filter(x=>x.d<=t).length;
+    $('dayNum').textContent='Learned '+n+' of '+all.length+' in '+MAS[k].en;
+    $('progBar').style.width=n/all.length*100+'%';
+    $('progMark').style.left='calc('+at/all.length*100+'% - 1px)'; $('progMark').hidden=!at||at===all.length;
+    const last=fromIso(all[all.length-1].d); $('progTxt').textContent='ends '+last.toLocaleDateString('en-US',{month:'short',day:'numeric'});
+  }
+  /* After Shabbos or Yom Tov, ask once about the days that could not be marked. */
+  function missedHoly(){ const L=learnedMap(), t=todayD(); if(holy(t)||!Object.keys(L).length) return [];
+    let d=addD(t,-1), skip=0; while(!holy(d)&&skip<3){ d=addD(d,-1); skip++; } const out=[];
+    while(holy(d)&&d>=START){ if(!L[iso(d)]&&!hday(d).join().match(/^Tish\w*,10$/)) out.unshift(d); d=addD(d,-1); }
+    const first=Object.keys(L).sort()[0]; return out.filter(x=>iso(x)>first&&iso(x)>ls.get('asked','')); }
+  function renderAsk(){ const b=$('ask'), M=missedHoly(); b.hidden=!M.length; if(!M.length) return;
+    const sh=M.some(d=>d.getDay()===6), yt=M.some(d=>yomTov(d)&&d.getDay()!==6), nm=sh&&yt?'Shabbos and Yom Tov':sh?'Shabbos':'Yom Tov';
+    $('askTxt').textContent='Did you learn the mishnayos for '+nm+' too? '+M.map(d=>refEn(refsFor(dayIndex(d)))).filter(Boolean).join(', ');
+    $('askYes').onclick=()=>mark(M.map(iso),true); $('askNo').onclick=()=>{ ls.set('asked',iso(M[M.length-1])); renderHead(); }; }
+  function mark(dates,on){ const L=learnedMap(); dates.forEach(d=>{ if(on) L[d]=1; else delete L[d]; }); ls.set('learned',L);
+    const S=ls.get('siyum',{}); let fresh=null;
+    SCHED.mas.forEach(m=>{ const k=m.k; if(!whole(k)) return; const full=doneIn(k,L)===masTotal(k); if(full&&!S[k]){ S[k]=iso(todayD()); fresh=k; } if(!full) delete S[k]; }); ls.set('siyum',S);
+    renderHead(); if(DOOR==='map') renderMap(); if(fresh) showSiyum(fresh); }
+  function showSiyum(k){ const d=fromIso(ls.get('siyum',{})[k]||iso(todayD())), h=MAS[k].he, x=$('siyum');
+    $('syMas').textContent='מסכת '+h; $('syHad').textContent='הדרן עלך מסכת '+h+' והדרך עלן. דעתן עלך מסכת '+h+' ודעתך עלן. לא נתנשי מינך מסכת '+h+' ולא תתנשי מינן, לא בעלמא הדין ולא בעלמא דאתי.';
+    $('syEn').textContent='All '+masTotal(k)+' mishnayos of '+MAS[k].en+', learned.'; $('syDate').textContent=nice(d)+' · '; const b=document.createElement('bdi'); b.lang='he'; b.textContent=heDate(d); $('syDate').appendChild(b);
+    if(x.showModal){ if(!x.open) x.showModal(); } else x.setAttribute('open',''); }
+  $('syClose').addEventListener('click',()=>{ const x=$('siyum'); if(x.close) x.close(); else x.removeAttribute('open'); });
+  /* ---------- Map ---------- */
+  let MK=null, UNDO=null;
+  function renderMap(){ const L=learnedMap(), k=MK||curMas(), E=entries(k), n=doneIn(k,L), t=iso(todayD()), c=iso(CUR), full=n===E.length;
+    const top=$('mapTop'); top.textContent=''; SCHED.mas.forEach(m=>{ const b=document.createElement('button'); b.type='button'; b.className='chip'; b.setAttribute('aria-pressed',String(m.k===k)); b.textContent=m.en; b.addEventListener('click',()=>{ MK=m.k; UNDO=null; renderMap(); }); top.appendChild(b); });
+    $('mapCount').textContent=n+' of '+E.length+' learned in '+MAS[k].en;
+    const late=E.filter(x=>x.d<=t&&!L[x.d]).length, f=E[0];
+    $('mapSub').textContent=(full?'The whole masechta. Yasher koach!':E[0].d>t?'Begins '+nice(fromIso(E[0].d))+'.':late?late+' you can still catch up on, whenever you like.':'All caught up.')+(whole(k)?'':' This map begins at '+f.p+':'+f.m+', where the page began.');
+    const box=$('mapRows'); box.textContent='';
+    MAS[k].counts.forEach((cnt,pi)=>{ const P=E.filter(x=>x.p===pi+1); if(!P.length) return; const r=document.createElement('div'); r.className='maprow'; const h=document.createElement('b'); h.textContent=heb(pi+1); const w=document.createElement('div');
+      P.forEach(x=>{ const s=document.createElement('button'), on=!!L[x.d]; s.type='button'; s.className='sq'+(on?' on':x.d<=t?' due':'')+(x.d===c?' now':''); s.textContent=heb(x.m);
+        s.setAttribute('aria-label',MAS[k].en+' '+x.p+':'+x.m+', '+(on?'learned':x.d<=t?'not marked yet':'coming up')); s.addEventListener('click',()=>{ CUR=fromIso(x.d); DOOR='text'; load(); scrollTo({top:0}); }); w.appendChild(s); });
+      r.append(h,w); box.appendChild(r); });
+    const a=$('mapAll'), past=[...new Set(E.filter(x=>x.d<=t&&!L[x.d]).map(x=>x.d))]; a.hidden=!UNDO&&past.length<2; a.textContent=UNDO?'Undo':'Mark everything through today as learned';
+    a.onclick=()=>{ if(UNDO){ const u=UNDO; UNDO=null; mark(u,false); } else { UNDO=past; mark(past,true); } };
+    $('mapSiyum').hidden=!(full&&whole(k)); $('mapSiyum').onclick=()=>showSiyum(k); }
+  $('mapLink').addEventListener('click',()=>{ MK=null; UNDO=null; setDoor('map'); $('stage').scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}); });
+  const go=n=>{ const d=new Date(CUR); d.setDate(d.getDate()+n); CUR=d; load(); };
+  $('prev').addEventListener('click',()=>go(-1)); $('next').addEventListener('click',()=>go(1));
+  $('todayBtn').addEventListener('click',()=>{ CUR=todayD(); load(); });
+
+  /* ---------- Panes ---------- */
+  async function renderText(){
+    const box=$('mish'); box.textContent=''; const rs=refsFor(dayIndex(CUR));
+    for(const [k,p,m] of rs){ let t; try{ t=await text(k); }catch(e){ box.innerHTML='<p class="empty">The text could not be loaded. Check your connection and try again.</p>'; return; }
+      const he=(t.he[p-1]||[])[m-1]||'', bt=((t.b[p-1]||[])[m-1])||[];
+      const one=document.createElement('div'); one.className='m-one';
+      one.innerHTML='<div class="m-tag">'+esc(MAS[k].he+' פרק '+heb(p)+' משנה '+heb(m))+'</div><div class="m-he">'+esc(NIK?he:strip(he))+'</div>'
+        +(BART&&bt.length?'<div class="bart">'+bt.map(c=>'<p>'+(NIK?c:strip(c)).replace(/<(?!\/?b>)[^>]+>/g,'')+'</p>').join('')+'</div>':'');
+      box.appendChild(one); }
+  }
+  $('bartBtn').addEventListener('click',()=>{ BART=!BART; $('bartBtn').setAttribute('aria-pressed',String(BART)); renderText(); });
+  $('nikBtn').addEventListener('click',()=>{ NIK=!NIK; $('nikBtn').setAttribute('aria-pressed',String(NIK)); renderText(); });
+  const waiting='<p class="empty">Today\'s study material is being prepared. The mishnayos themselves are under המשנה.</p>';
+  async function renderEnglish(){
+    const s=$('sum'); if(DAY&&DAY.summary) bidi(s,DAY.summary); else s.textContent='The summary for this day is being prepared.';
+    const box=$('entr'); box.textContent='';
+    const tr=DAY&&DAY.tr; if(!tr){ const e=document.createElement('p'); e.className='empty'; e.textContent='A new English translation for this day is being written.'; box.appendChild(e); return; }
+    refsFor(dayIndex(CUR)).forEach(([k,p,m],i)=>{ if(!tr[i]) return; const d=document.createElement('div'); d.innerHTML='<div class="m-tag">'+esc(k+' '+p+':'+m)+'</div>'; const pp=document.createElement('p'); pp.textContent=tr[i]; d.appendChild(pp); box.appendChild(d); });
+  }
+  const cleanSvg=s=>String(s||'').replace(/<script[\s\S]*?<\/script>/gi,'').replace(/<foreignObject[\s\S]*?<\/foreignObject>/gi,'').replace(/\son\w+\s*=\s*("[^"]*"|'[^']*')/gi,'').replace(/(href\s*=\s*["'])\s*javascript:/gi,'$1#');
+  function renderPics(){ const b=$('pics'), mk=(refsFor(dayIndex(CUR))[0]||[])[0]; $('tmLbl').textContent=mk==='Ohalos'?'the tumah (meis)':mk==='Negaim'?'the nega':'the tumah'; $('picsBtn').disabled=!(DAY&&DAY.pics&&DAY.pics.length);
+    if(!DAY||!DAY.pics||!DAY.pics.length){ b.innerHTML='<p class="empty">The pictures for this day are being prepared. The mishnayos themselves are under המשנה.</p>'; return; }
+    b.innerHTML=DAY.pics.map(p=>'<figure class="pic"><h3>'+esc(p.t||'')+'<small>Mishna '+esc(p.m||'')+'</small></h3><div class="frame">'+cleanSvg(p.svg)+'</div><figcaption>'+esc(p.cap||'')+'</figcaption></figure>').join(''); }
+  let CL=ls.get('comicLang','he');
+  function renderComic(){ const b=$('comics'), row=$('comicLangs');
+    const c=DAY&&DAY.comic, set=c?(Array.isArray(c)?{he:c}:c):{}, have=['he','en'].filter(k=>set[k]&&set[k].length);
+    if(!have.length){ row.hidden=true; b.innerHTML='<p class="empty">'+(iso(CUR)<iso(todayD())?'There is no comic for this day.':'The comic for this day is being prepared.')+' The mishnayos themselves are under המשנה.</p>'; return; }
+    if(!have.includes(CL)) CL=have[0];
+    row.hidden=have.length<2; row.querySelectorAll('[data-clang]').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.clang===CL)));
+    const pg=set[CL];
+    b.innerHTML=pg.map((src,i)=>'<a href="'+esc(src)+'" target="_blank" rel="noopener"><img src="'+esc(src)+'" alt="'+(CL==='he'?'Hebrew':'English')+' comic, page '+(i+1)+' of '+pg.length+'" loading="lazy"></a>').join(''); }
+  document.querySelectorAll('[data-clang]').forEach(x=>x.addEventListener('click',()=>{ CL=x.dataset.clang; ls.set('comicLang',CL); renderComic(); }));
+  /* Videos are listed in video/index.json: one entry per day that has one. */
+  let VIDS=null, VSPEED=ls.get('vspeed',0.6);
+  const SPEEDS=[[0.4,'Very slow'],[0.6,'Slow'],[1,'Regular']];
+  async function renderVideo(){ const b=$('vids'), day=iso(CUR);
+    if(!VIDS){ b.innerHTML='<p class="empty">Loading…</p>'; try{ VIDS=await getJSON('video/index.json'); }catch(e){ b.innerHTML='<p class="empty">The videos could not be loaded. Check your connection and try again.</p>'; return; } }
+    if(iso(CUR)!==day||DOOR!=='video') return;
+    const now=VIDS.filter(v=>v.date===day), rest=VIDS.filter(v=>v.date!==day);
+    b.innerHTML=(now.length?'<div class="toggles" role="group" aria-label="Video speed" style="margin:0 0 14px;align-items:center"><span>Speed:</span>'+SPEEDS.map(s=>'<button type="button" class="chip" data-vspeed="'+s[0]+'">'+s[1]+'</button>').join('')+'</div>'+now.map(v=>'<h3><span>'+esc(v.ref)+'</span><bdi lang="he" dir="rtl">'+esc(v.he)+'</bdi></h3><video controls playsinline preload="metadata" poster="'+esc(v.poster)+'" src="'+esc(v.src)+'" aria-label="Animated video of '+esc(v.ref)+'"></video><p class="intro">'+esc(v.note||'')+'</p>').join(''):'<p class="empty">There is no video for this day.</p>')
+      +(rest.length?'<p class="intro">'+(now.length?'Other videos:':'Videos so far:')+'</p><div class="toggles">'+rest.map(v=>'<button type="button" class="chip" data-vday="'+esc(v.date)+'">'+esc(v.ref)+'</button>').join('')+'</div>':'');
+    b.querySelectorAll('[data-vday]').forEach(x=>x.addEventListener('click',()=>{ CUR=fromIso(x.dataset.vday); load(); }));
+    const setSpeed=()=>{ b.querySelectorAll('video').forEach(v=>{ v.defaultPlaybackRate=VSPEED; v.playbackRate=VSPEED; }); b.querySelectorAll('[data-vspeed]').forEach(x=>x.setAttribute('aria-pressed',String(+x.dataset.vspeed===VSPEED))); };
+    b.querySelectorAll('[data-vspeed]').forEach(x=>x.addEventListener('click',()=>{ VSPEED=+x.dataset.vspeed; ls.set('vspeed',VSPEED); setSpeed(); })); setSpeed();
+    /* If a browser will not stream the file, load it whole and play that. */
+    b.querySelectorAll('video').forEach(v=>v.addEventListener('error',async()=>{ try{ const q=await fetch(v.getAttribute('src')); if(q.ok) v.src=URL.createObjectURL(await q.blob()); }catch(e){} },{once:true})); }
+  function renderConcepts(){ const b=$('cpts'); if(!DAY||!DAY.concepts) { b.innerHTML=waiting; return; }
+    b.innerHTML=DAY.concepts.map(c=>'<div class="cpt"><div class="he">'+esc(c.he)+'</div><div class="en">'+esc(c.en)+'</div><div class="x">'+esc(c.x||'')+'</div></div>').join(''); }
+  function renderVocab(){ const b=$('voc'); if(!DAY||!DAY.vocab){ b.innerHTML='<tr><td>'+waiting+'</td></tr>'; return; }
+    b.innerHTML=DAY.vocab.map(v=>'<tr><td class="he">'+esc(v.he)+'</td><td>'+esc(v.en)+'</td></tr>').join(''); }
+  let QL=ls.get('qlang',{he:true,en:true});
+  function renderQuestions(){ const b=$('qs'); if(!DAY||!DAY.questions){ b.innerHTML=waiting; return; }
+    document.querySelectorAll('[data-lang]').forEach(x=>x.setAttribute('aria-pressed',String(!!QL[x.dataset.lang])));
+    b.innerHTML=DAY.questions.map(q=>'<li>'+(QL.he?'<div class="qhe">'+esc(q.q)+'</div>':'')+(QL.en?'<div class="qen">'+esc(q.qEn)+'</div>':'')
+      +'<details><summary>'+(QL.he?'תשובה':'Answer')+'</summary><div class="ans">'+(QL.he?'<div class="he">'+esc(q.a)+'</div>':'')+(QL.en?'<div class="en">'+esc(q.aEn)+'</div>':'')+'</div></details></li>').join(''); }
+  document.querySelectorAll('[data-lang]').forEach(x=>x.addEventListener('click',()=>{ const k=x.dataset.lang; QL[k]=!QL[k]; if(!QL.he&&!QL.en) QL[k==='he'?'en':'he']=true; ls.set('qlang',QL); renderQuestions(); }));
+
+  function setDoor(d){ document.querySelectorAll('#vids video').forEach(v=>v.pause()); DOOR=d; ls.set('door',d);
+    document.querySelectorAll('.door').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.door===d)));
+    document.querySelectorAll('.pane').forEach(p=>p.hidden=p.id!=='p-'+d);
+    ({text:renderText,english:renderEnglish,comic:renderComic,video:renderVideo,pics:renderPics,concepts:renderConcepts,vocab:renderVocab,questions:renderQuestions,card:renderCard,map:()=>{ MK=null; UNDO=null; renderMap(); },games:renderGames}[d]||renderText)(); }
+
+  /* ---------- Index card ---------- */
+  function cardEl(d){
+    const c=document.createElement('div'); c.className='icard';
+    const h=document.createElement('div'); h.className='ch';
+    const t=document.createElement('span'); t.className='ct'; t.textContent=d.title||refHe(d.refs||[]);
+    const s=document.createElement('span'); s.className='cd'; s.textContent=refEn(d.refs||[])+' · '+fromIso(d.date).toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'});
+    h.append(s,t); c.appendChild(h);
+    (d.card||[]).forEach(sec=>{ const m=document.createElement('div');
+      const h4=document.createElement('h4'); const r=document.createElement('span'); r.textContent='Mishna '+sec.m; const cue=document.createElement('span'); cue.className='cue'; cue.textContent=sec.he||''; h4.append(r,cue); m.appendChild(h4);
+      const ul=document.createElement('ul'); (sec.pts||[]).forEach(p=>{ const li=document.createElement('li'); li.textContent=p; ul.appendChild(li); }); m.appendChild(ul); c.appendChild(m); });
+    const ca=document.createElement('div'); ca.className='ca'; ca.textContent='More on these mishnayos: mishna-yomis.mpnp2gsdyj.workers.dev'; c.appendChild(ca);
+    return c; }
+  function fit(c){ $('measure').appendChild(c); let f=11; c.style.fontSize=f+'pt'; while(c.scrollHeight>c.clientHeight+1&&f>6){ f-=.25; c.style.fontSize=f+'pt'; } return c; }
+  function renderCard(){ const b=$('cardBox'); $('printBtn2').disabled=!(DAY&&DAY.card);
+    if(!DAY||!DAY.card){ b.innerHTML='<p class="empty">The index card for this day is being prepared.</p>'; return; }
+    b.replaceChildren(fit(cardEl(DAY))); }
+  /* The viewer's frame cannot open the print dialog, so "Print me" makes a PDF of the card (3×5 in on a letter page) and hands it over to open and print. */
+  const LIBS=['js/html2canvas.min.js','js/jspdf.umd.min.js'];
+  const loadScript=src=>new Promise((ok,no)=>{ if(document.querySelector('script[src="'+src+'"]')) return ok(); const s=document.createElement('script'); s.src=src; s.onload=ok; s.onerror=()=>no(new Error('load')); document.head.appendChild(s); });
+  let DL; const downloadsNs=()=>DL||(DL=(window.claude&&window.claude.use)?window.claude.use('downloads').catch(()=>null):Promise.resolve(null));
+  function pmsg(t){ document.querySelectorAll('.pmsg').forEach(e=>{ e.textContent=t; e.hidden=!t; }); }
+  let busy=false;
+  async function cardBlob(d){ await Promise.all(LIBS.map(loadScript)); if(document.fonts&&document.fonts.ready) await document.fonts.ready;
+    const c=fit(cardEl(d)); c.style.borderRadius='0'; const canvas=await html2canvas(c,{scale:4,backgroundColor:'#ffffff',logging:false}); c.remove();
+    const pdf=new window.jspdf.jsPDF({unit:'in',format:'letter'}); pdf.setFontSize(8); pdf.setTextColor(110); pdf.text('Cut along the dashed line',0.5,0.42);
+    pdf.addImage(canvas.toDataURL('image/png'),'PNG',0.5,0.5,5,3,undefined,'FAST'); return pdf.output('blob'); }
+  async function printCard(){ if(!DAY||!DAY.card||busy) return; busy=true; const b=$('printBtn2'), d=DAY; b.disabled=true; b.textContent='Making the card…'; pmsg('');
+    try{ pmsg(await saveBlob(await cardBlob(d),'Mishna card '+d.date+'.pdf')); }catch(e){ pmsg('The card could not be made here. Check your connection and try again.'); }
+    finally{ busy=false; b.textContent='Print this card'; b.disabled=!(DAY&&DAY.card); } }
+  /* The whole week (Sunday to Shabbos) on letter pages, three cards to a page */
+  async function printWeek(){ if(busy) return; busy=true; const wb=$('weekBtn'); wb.disabled=true; wb.textContent='Making the week…'; pmsg('');
+    try{
+      const s=new Date(CUR); s.setDate(s.getDate()-s.getDay());
+      const dates=[...Array(7)].map((_,i)=>{ const d=new Date(s); d.setDate(d.getDate()+i); return iso(d); });
+      const days=(await Promise.all(dates.map(d=>INDEX.includes(d)?getJSON('days/'+d+'.json').catch(()=>null):null))).filter(d=>d&&d.card);
+      if(!days.length){ pmsg('No cards are ready for this week yet.'); return; }
+      await Promise.all(LIBS.map(loadScript)); if(document.fonts&&document.fonts.ready) await document.fonts.ready;
+      const pdf=new window.jspdf.jsPDF({unit:'in',format:'letter'});
+      const wk=fromIso(dates[0]).toLocaleDateString('en-US',{month:'long',day:'numeric'});
+      for(let i=0;i<days.length;i++){ const slot=i%3; if(i&&!slot) pdf.addPage();
+        if(!slot){ pdf.setFontSize(8); pdf.setTextColor(110); pdf.text('Mishna Yomis, week of '+wk+'. Cut along the dashed lines.',1.75,0.42); }
+        const c=fit(cardEl(days[i])); c.style.borderRadius='0';
+        const canvas=await html2canvas(c,{scale:4,backgroundColor:'#ffffff',logging:false}); c.remove();
+        pdf.addImage(canvas.toDataURL('image/png'),'PNG',1.75,0.6+slot*3.4,5,3,undefined,'FAST'); }
+      const blob=pdf.output('blob'), name='Mishna cards week of '+dates[0]+'.pdf';
+      const missing=7-days.length, extra=missing?' ('+missing+' day'+(missing===1?' is':'s are')+' not ready yet.)':'';
+      const dl=await downloadsNs();
+      if(dl){ try{ await dl.save({filename:name,data:blob}); pmsg('Saved '+days.length+' cards.'+extra+' Open the PDF and print it.'); }
+        catch(e){ if(e&&e.code==='declined') pmsg(''); else if(e&&e.code==='rate_limited') pmsg('One moment, then press the button again.'); else throw e; } }
+      else { const a=document.createElement('a'); a.href=URL.createObjectURL(blob); a.download=name; document.body.appendChild(a); a.click(); a.remove(); pmsg('Done. Look for the PDF in your downloads, then open it and print it (on a phone or tablet: Share, then Print).'+extra); }
+    }catch(e){ pmsg('The week could not be made here. Check your connection and try again.'); }
+    finally{ busy=false; wb.disabled=false; wb.textContent='Print the whole week'; } }
+  /* The pictures of the cases on letter pages. Each drawing is set in the light colors, then painted with its title and explanation. */
+  function picImage(svgText,wrap){ wrap.innerHTML='<div class="pic">'+cleanSvg(svgText)+'</div>'; const s=wrap.querySelector('svg'); if(!s) return Promise.resolve(null);
+    s.style.color='#221c17';
+    s.querySelectorAll('*').forEach(e=>{ const c=getComputedStyle(e); e.setAttribute('style',['fill','stroke','stroke-width','stroke-dasharray','stroke-linecap','font-size','font-weight','opacity'].map(p=>p+':'+c.getPropertyValue(p)).join(';')+(e.tagName.toLowerCase()==='text'?';font-family:Arial,Helvetica,sans-serif':'')); });
+    const v=(s.getAttribute('viewBox')||'0 0 360 240').split(/[\s,]+/).map(Number), w=v[2]+12, h=v[3]+8;
+    s.removeAttribute('class'); s.removeAttribute('style'); s.setAttribute('color','#221c17'); s.setAttribute('viewBox',(v[0]-6)+' '+(v[1]-4)+' '+w+' '+h); s.setAttribute('width',w*4); s.setAttribute('height',h*4); s.setAttribute('xmlns','http://www.w3.org/2000/svg');
+    const src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(new XMLSerializer().serializeToString(s));
+    return new Promise((ok,no)=>{ const im=new Image(); im.onload=()=>ok({im,r:h/w}); im.onerror=()=>no(new Error('picture')); im.src=src; }); }
+  async function printPics(){ if(!DAY||!DAY.pics||!DAY.pics.length||busy) return; busy=true; const btn=$('picsBtn'), d=DAY; btn.disabled=true; btn.textContent='Making the pages…'; pmsg('');
+    const wrap=document.createElement('div'); wrap.className='paper'; wrap.style.width='640px'; $('measure').appendChild(wrap);
+    try{
+      await loadScript(LIBS[1]); if(document.fonts&&document.fonts.ready) await document.fonts.ready;
+      const D=200, W=8.5*D, H=11*D, M=.6*D, pages=[]; let g=null, y=0;
+      const F=(px,wt,fam)=>(wt||400)+' '+px+'px '+(fam||'"Atkinson Hyperlegible",Arial,sans-serif');
+      const page=()=>{ const c=document.createElement('canvas'); c.width=W; c.height=H; g=c.getContext('2d'); g.fillStyle='#fff'; g.fillRect(0,0,W,H); g.textBaseline='alphabetic'; pages.push(c);
+        g.fillStyle='#221c17'; g.direction='rtl'; g.textAlign='right'; g.font=F(46,700,'"Frank Ruhl Libre","Times New Roman",serif'); g.fillText(d.title||refHe(d.refs||[]),W-M,M+36);
+        g.direction='ltr'; g.textAlign='left'; g.fillStyle='#665d55'; g.font=F(25); g.fillText(refEn(d.refs||[])+' · '+fromIso(d.date).toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'}),M,M+34);
+        g.fillRect(M,M+54,W-2*M,2); y=M+84; };
+      const lines=t=>{ g.font=F(27); const out=[]; let l=''; String(t||'').split(/\s+/).forEach(w=>{ const n=l?l+' '+w:w; if(l&&g.measureText(n).width>W-2*M){ out.push(l); l=w; } else l=n; }); if(l) out.push(l); return out; };
+      page();
+      for(const p of d.pics){ const q=await picImage(p.svg,wrap); if(!q) continue; const cap=lines(p.cap); const extra=46+20+cap.length*36+44;
+        let w=5*D, h=w*q.r; const max=H-M-(M+84)-extra; if(h>max){ h=max; w=h/q.r; }
+        if(y+extra+h>H-M+40&&y>M+90) page();
+        g.direction='ltr'; g.textAlign='left'; g.fillStyle='#221c17'; g.font=F(32,700); g.fillText(p.t||'',M,y+30); const tw=g.measureText(p.t||'').width; g.fillStyle='#a8742a'; g.font=F(25); g.fillText('Mishna '+(p.m||''),M+tw+18,y+30); y+=46;
+        g.drawImage(q.im,(W-w)/2,y,w,h); y+=h+20; g.fillStyle='#221c17'; g.font=F(27); cap.forEach(l=>{ g.fillText(l,M,y+26); y+=36; }); y+=44; }
+      const pdf=new window.jspdf.jsPDF({unit:'in',format:'letter'});
+      pages.forEach((c,i)=>{ if(i) pdf.addPage(); pdf.addImage(c.toDataURL('image/jpeg',.93),'JPEG',0,0,8.5,11); });
+      const blob=pdf.output('blob'), name='Mishna pictures '+d.date+'.pdf';
+      const dl=await downloadsNs();
+      if(dl){ try{ await dl.save({filename:name,data:blob}); pmsg('Saved. Open the PDF and print it (on a phone or tablet: Share, then Print).'); }
+        catch(e){ if(e&&e.code==='declined') pmsg(''); else if(e&&e.code==='rate_limited') pmsg('One moment, then press it again.'); else throw e; } }
+      else { const a=document.createElement('a'); a.href=URL.createObjectURL(blob); a.download=name; document.body.appendChild(a); a.click(); a.remove(); pmsg('Done. Look for the PDF in your downloads, then open it and print it.'); }
+    }catch(e){ pmsg('The pictures could not be made here. Check your connection and try again.'); }
+    finally{ wrap.remove(); busy=false; btn.textContent='Print these pictures'; btn.disabled=!(DAY&&DAY.pics&&DAY.pics.length); } }
+  $('picsBtn').addEventListener('click',printPics);
+  $('weekBtn').addEventListener('click',printWeek);
+  $('printBtn2').addEventListener('click',printCard);
+  document.querySelectorAll('.door').forEach(b=>b.addEventListener('click',()=>{ setDoor(b.dataset.door); const r=$('stage').getBoundingClientRect(); if(r.top>innerHeight*.7) $('stage').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'}); }));
+
+  /* ---------- Print menu ----------
+     Each choice makes a PDF on letter paper. A sheet is a list of blocks: every block is painted on its own and moved whole to the next page if it does not fit. */
+  const PUB='mishna-yomis.mpnp2gsdyj.workers.dev';
+  const ptag=(t,c,txt)=>{ const e=document.createElement(t); if(c) e.className=c; if(txt!=null) e.textContent=txt; return e; };
+  const loadImg=src=>new Promise((ok,no)=>{ const im=new Image(); im.onload=()=>ok(im); im.onerror=()=>no(new Error('image')); im.src=src; });
+  async function sheetPdf(build){
+    await Promise.all(LIBS.map(loadScript)); if(document.fonts&&document.fonts.ready) await document.fonts.ready;
+    const qr=await loadImg('img/qr.png').catch(()=>null);
+    const W=1700,H=2200,M=120,BOT=H-250, pdf=new window.jspdf.jsPDF({unit:'in',format:'letter'}); let c=null,g=null,y=0,n=0,head=['',''];
+    const wrap=ptag('div','psheet'); $('measure').appendChild(wrap);
+    const flush=()=>{ if(!c) return; if(n++) pdf.addPage(); pdf.addImage(c.toDataURL('image/jpeg',.9),'JPEG',0,0,8.5,11); c=null; };
+    const page=()=>{ flush(); c=document.createElement('canvas'); c.width=W; c.height=H; g=c.getContext('2d'); g.fillStyle='#fff'; g.fillRect(0,0,W,H);
+      g.fillStyle='#1c1511'; g.direction='rtl'; g.textAlign='right'; g.font='700 44px "Frank Ruhl Libre","Times New Roman",serif'; g.fillText(head[0],W-M,M+30); g.direction='ltr'; g.textAlign='left'; g.fillStyle='#5c534b'; g.font='400 25px "Atkinson Hyperlegible",Arial,sans-serif'; g.fillText(head[1],M,M+28); g.fillRect(M,M+48,W-2*M,2);
+      const fy=H-186; g.fillRect(M,fy,W-2*M,1); g.font='400 19px "Atkinson Hyperlegible",Arial,sans-serif';
+      ['Mishna and Bartenura: Torat Emet (CC BY-NC), via Sefaria.','The English and the study aids are made with AI and can contain mistakes. Please learn alongside the sefer. Not for sale.','Contains divrei Torah. Please treat with respect.   '+PUB].forEach((t,i)=>g.fillText(t,M,fy+34+i*27));
+      if(qr) g.drawImage(qr,W-M-120,fy+8,120,120); y=M+74; };
+    const S={ day(d){ head=[d.title||refHe(d.refs||[]),refEn(d.refs||[])+' · '+fromIso(d.date).toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'}).replace('Saturday','Shabbos')]; page(); },
+      page, async add(e,need){ wrap.replaceChildren(e); const k=await html2canvas(e,{scale:2,backgroundColor:'#ffffff',logging:false}); const h=k.height*(W-2*M)/k.width; if(y+h+(need||0)>BOT&&y>M+80) page(); g.drawImage(k,M,y,W-2*M,h); y+=h; },
+      pic(im,r,wIn,need){ let w=wIn*200,h=w*r; const max=BOT-(M+74)-(need||0); if(h>max){ h=max; w=h/r; } if(y+h+(need||0)>BOT&&y>M+80) page(); g.drawImage(im,(W-w)/2,y,w,h); y+=h+14; },
+      gap(v){ y+=v; }, wrap };
+    try{ await build(S); flush(); } finally{ wrap.remove(); }
+    return pdf.output('blob'); }
+  const clean=h=>String(h).replace(/<(?!\/?b>)[^>]+>/g,'');
+  async function secText(S,d,en){ let n=-1; for(const [k,p,m] of d.refs){ n++; const tr=d.tr&&d.tr[n]; const t=await text(k), b=((t.b[p-1]||[])[m-1])||[];
+      await S.add(ptag('h4','',MAS[k].he+' פרק '+heb(p)+' משנה '+heb(m)),120); await S.add(ptag('p','mh',(t.he[p-1]||[])[m-1]||''));
+      if(b.length) await S.add(ptag('h4','','ברטנורא'),70); for(const c of b){ const e=ptag('p','bt'); e.innerHTML=clean(c); await S.add(e); }
+      if(en&&tr){ S.gap(10); const e=ptag('div'); e.append(ptag('h3','',MAS[k].en+' '+p+':'+m+' in English'),ptag('p','',tr)); await S.add(e); } S.gap(26); }
+    if(en&&d.summary){ await S.add(ptag('h3','','In short'),90); const e=ptag('p'); bidi(e,d.summary); await S.add(e); } }
+  async function secPics(S,d){ for(const p of d.pics||[]){ const q=await picImage(p.svg,picBox()); if(!q) continue; const cap=ptag('p'); bidi(cap,p.cap||''); S.wrap.replaceChildren(cap); const ch=cap.offsetHeight*2;
+      await S.add(ptag('h3','',(p.t||'')+' ('+(p.m||'')+')'),Math.min(1300,840*q.r)+ch+26); S.pic(q.im,q.r,4.2,ch); await S.add(cap); S.gap(14); } picBox(true); }
+  let PB=null; function picBox(end){ if(end){ if(PB) PB.remove(); PB=null; return null; } if(!PB){ PB=ptag('div','paper'); PB.style.width='640px'; $('measure').appendChild(PB); } return PB; }
+  const comicOf=(d,l)=>{ const c=d&&d.comic; return c?((Array.isArray(c)?{he:c}:c)[l]||[]):[]; };
+  async function secComic(S,d,l){ for(const src of comicOf(d,l)){ S.page(); const im=await loadImg(src); S.pic(im,im.naturalHeight/im.naturalWidth,7.3); } }
+  async function secQs(S,d){ await S.add(ptag('h3','','Review questions'),160); let i=0;
+    for(const q of d.questions||[]){ i++; const e=ptag('div','q'); e.append(ptag('div','h',heb(i)+'. '+q.q),ptag('div','',i+'. '+q.qEn)); await S.add(e); }
+    S.page(); await S.add(ptag('h3','','Answers'),160); i=0; for(const q of d.questions||[]){ i++; const e=ptag('div','q'); e.append(ptag('div','h',heb(i)+'. '+q.a),ptag('div','',i+'. '+q.aEn)); await S.add(e); } }
+  async function secWords(S,d){ await S.add(ptag('h3','','Key concepts'),160); for(const c of d.concepts||[]){ const e=ptag('div','row'), l=ptag('div'); l.append(ptag('b','',c.en),ptag('div','',c.x||'')); e.append(l,ptag('div','h',c.he)); await S.add(e); }
+    S.gap(26); await S.add(ptag('h3','','Words and phrases'),160); for(const v of d.vocab||[]){ const e=ptag('div','row'); e.append(ptag('div','',v.en),ptag('div','h',v.he)); await S.add(e); } }
+  /* The next Shabbos or Yom Tov, with any holy days right after it (at most three). */
+  function nextHoly(){ let d=todayD(), i=0; while(!holy(d)&&i++<8) d=addD(d,1); const out=[]; while(holy(d)&&out.length<3){ out.push(iso(d)); d=addD(d,1); } return out; }
+  async function saveBlob(blob,name){ const dl=await downloadsNs();
+    if(dl){ try{ await dl.save({filename:name,data:blob}); return 'Saved. Open the PDF and print it (on a phone or tablet: Share, then Print).'; }catch(e){ if(e&&e.code==='declined') return ''; if(e&&e.code==='rate_limited') return 'One moment, then press it again.'; throw e; } }
+    const a=document.createElement('a'); a.href=URL.createObjectURL(blob); a.download=name; document.body.appendChild(a); a.click(); a.remove(); return 'Done. Look for the PDF in your downloads, then open it and print it (on a phone or tablet: Share, then Print).'; }
+  async function runPrint(btn,make,name){ if(busy) return; busy=true; const b=btn.querySelector('b'), t=b.textContent; $('pmenu').querySelectorAll('.pitem').forEach(x=>{ x.dataset.off=x.disabled?'1':''; x.disabled=true; }); btn.style.opacity=1; b.textContent='Making the pages…'; pmsg('');
+    try{ pmsg(await saveBlob(await make(),name)); }catch(e){ pmsg('That could not be made here. Check your connection and try again.'); }
+    finally{ busy=false; picBox(true); b.textContent=t; btn.style.opacity=''; $('pmenu').querySelectorAll('.pitem').forEach(x=>x.disabled=x.dataset.off==='1'); } }
+  function openPrint(){ const box=$('pitems'), d=DAY; pmsg(''); box.textContent='';
+    const day=d||{date:iso(CUR),refs:refsFor(dayIndex(CUR))}; $('pday').textContent=refEn(day.refs)+' · '+CUR.toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'});
+    const item=(t,s,ok,go)=>{ const b=ptag('button','pitem'); b.type='button'; b.append(ptag('b','',t),ptag('span','',s)); b.disabled=!ok; b.addEventListener('click',()=>go(b)); box.appendChild(b); };
+    const one=(t,s,ok,f,nm)=>item(t,s,ok,b=>runPrint(b,()=>sheetPdf(async S=>{ S.day(day); await f(S,day); }),'Mishna Yomis '+nm+' '+day.date+'.pdf'));
+    box.appendChild(ptag('h3','','This day'));
+    item('Pocket card','The main points on one 3×5 card',!!(d&&d.card),b=>runPrint(b,()=>cardBlob(d),'Mishna card '+d.date+'.pdf'));
+    one('Mishnayos','Hebrew with Bartenura, and the English',day.refs.length>0,(S,x)=>secText(S,x,true),'text');
+    one('Pictures','The cases drawn out, with explanations',!!(d&&d.pics&&d.pics.length),secPics,'pictures');
+    one('Review questions','Hebrew and English, answers on a separate page',!!(d&&d.questions),secQs,'questions');
+    one('Words and concepts','Key ideas and vocabulary',!!(d&&d.vocab),secWords,'words');
+    const comic=(l,nm)=>{ const ok=comicOf(d,l).length>0; item('Comic in '+nm,ok?comicOf(d,l).length+' pages':'Not made for this day yet',ok,b=>runPrint(b,()=>sheetPdf(async S=>{ S.day(d); let f=true; for(const src of comicOf(d,l)){ if(!f) S.page(); f=false; const im=await loadImg(src); S.pic(im,im.naturalHeight/im.naturalWidth,7.3); } }),'Mishna Yomis comic '+nm+' '+d.date+'.pdf')); };
+    comic('he','Hebrew'); comic('en','English');
+    box.appendChild(ptag('h3','','For Shabbos and the week'));
+    const H=nextHoly(), ready=H.filter(x=>INDEX.includes(x)), sh=H.some(x=>fromIso(x).getDay()===6), nm=H.every(x=>fromIso(x).getDay()===6)?'Shabbos':sh?'Yom Tov and Shabbos':'Yom Tov';
+    const when=ready.map(x=>refEn(refsFor(dayIndex(fromIso(x))))).join(', ');
+    item(nm+' packet',ready.length?'Mishnayos, pictures, questions and words for '+when+(ready.length<H.length?' (the rest isn\'t ready yet)':''):'Ready two days before '+nm,ready.length>0,b=>runPrint(b,()=>sheetPdf(async S=>{ for(const x of ready){ const q=await getJSON('days/'+x+'.json'); S.day(q); await secText(S,q,true); S.page(); await secPics(S,q); S.page(); await secWords(S,q); await secComic(S,q,'en'); S.page(); await secQs(S,q); } }),'Mishna Yomis '+nm+' packet '+H[0]+'.pdf'));
+    item('Cards for the whole week','Sunday to Shabbos, three to a page',true,async()=>{ await printWeek(); });
+    const m=$('pmenu'); if(m.showModal){ if(!m.open) m.showModal(); } else m.setAttribute('open',''); }
+  $('pclose').addEventListener('click',()=>{ const m=$('pmenu'); if(m.close) m.close(); else m.removeAttribute('open'); });
+  $('printBtn').addEventListener('click',openPrint);
+
+  /* ---------- Games ---------- */
+  const SK=Object.assign({pts:0,best:{},miss:{},known:{}},ls.get('games',{})); const skSave=()=>ls.set('games',SK);
+  let SCOPE=ls.get('scope','all');
+  const shuf=a=>{ a=a.slice(); for(let i=a.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; } return a; };
+  async function pool(){
+    const today=iso(CUR); const dates=SCOPE==='day'?[today]:INDEX.filter(d=>d<=today);
+    const days=(await Promise.all(dates.map(d=>getJSON('days/'+d+'.json').catch(()=>null)))).filter(Boolean);
+    const P={vocab:[],concepts:[],tf:[],which:[],who:[],lines:[]};
+    days.forEach(d=>{ (d.vocab||[]).forEach(v=>P.vocab.push(v)); (d.concepts||[]).forEach(c=>P.concepts.push(c)); (d.tf||[]).forEach(t=>P.tf.push(t));
+      (d.which||[]).forEach(w=>P.which.push(Object.assign({opts:(d.refs||[]).map(r=>r[1]+':'+r[2])},w))); (d.who||[]).forEach(w=>P.who.push(w)); });
+    for(const d of days) for(const [k,p,m] of (d.refs||[])){ try{ const t=await text(k); const he=(t.he[p-1]||[])[m-1]; if(he) P.lines.push(he); }catch(e){} }
+    return P;
+  }
+  const GAMES=[
+    {id:'words',n:'Word match',he:'מילים',d:'Pick the meaning of each word. Missed words come back.',ok:P=>P.vocab.length>=4},
+    {id:'concepts',n:'Concept match',he:'מושגים',d:'Match each term of Taharos to what it means.',ok:P=>P.concepts.length>=3},
+    {id:'tf',n:'True or false?',he:'אמת או לא',d:'Is this what the mishna says?',ok:P=>P.tf.length>=3},
+    {id:'which',n:'Which mishna?',he:'איזו משנה',d:'Which of the day\'s mishnayos teaches this?',ok:P=>P.which.length>=3},
+    {id:'who',n:'Who said it?',he:'מי אמר',d:'Rabbi Meir, Rabbi Yehuda or the Chachamim?',ok:P=>P.who.length>=3},
+    {id:'fill',n:'Fill in the word',he:'השלם',d:'A line of the mishna with one word missing.',ok:P=>P.lines.length>=1}];
+  function stats(){ const b=$('skStats'); b.innerHTML='<span>Points: <b>'+SK.pts+'</b></span><span>Words known: <b>'+Object.keys(SK.known).length+'</b></span>';
+    document.querySelectorAll('[data-scope]').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.scope===SCOPE))); }
+  document.querySelectorAll('[data-scope]').forEach(x=>x.addEventListener('click',()=>{ SCOPE=x.dataset.scope; ls.set('scope',SCOPE); renderGames(); }));
+  let PL=null;
+  async function renderGames(){ stats(); $('skPlay').hidden=true; $('skHome').hidden=false; const box=$('skGames'); box.textContent='Loading…';
+    const P=await pool(); box.textContent='';
+    GAMES.forEach(g=>{ const ok=g.ok(P); if(g.id==='who'&&!ok) return; const b=document.createElement('button'); b.type='button'; b.className='sk-game'; b.disabled=!ok;
+      b.innerHTML='<span class="gh">'+esc(g.n)+'<i>'+esc(g.he)+'</i></span><span class="gd">'+esc(ok?g.d:'Comes with more days of learning.')+'</span>'+(SK.best[g.id]!=null?'<small>Best: '+SK.best[g.id]+'%</small>':'');
+      b.addEventListener('click',()=>start(g.id,P)); box.appendChild(b); }); }
+  function mc(items,key,val,n){ return items.map(it=>{ const others=shuf(items.filter(x=>x!==it&&x[val]!==it[val])).slice(0,n-1); return {it,opts:shuf([it].concat(others))}; }); }
+  function start(id,P){ let qs=[];
+    if(id==='words'){ const due=P.vocab.filter(v=>SK.miss[v.he]); const pick=shuf(due).concat(shuf(P.vocab.filter(v=>!SK.miss[v.he]))).filter((v,i,a)=>a.findIndex(x=>x.he===v.he)===i).slice(0,8);
+      qs=pick.map(w=>{ const o=shuf(P.vocab.filter(x=>x.he!==w.he&&x.en!==w.en)).slice(0,3); return {prompt:'What does this mean?',big:w.he,opts:shuf([w].concat(o)).map(x=>({t:x.en,ok:x===w})),fb:w.he+' = '+w.en,word:w}; }); }
+    else if(id==='concepts'){ qs=shuf(P.concepts).slice(0,6).map(c=>{ const o=shuf(P.concepts.filter(x=>x.he!==c.he)).slice(0,3); return {prompt:'What is this?',big:c.he,opts:shuf([c].concat(o)).map(x=>({t:x.en,ok:x===c})),fb:c.he+' = '+c.en+'. '+(c.x||'')}; }); }
+    else if(id==='tf'){ qs=shuf(P.tf).slice(0,8).map(t=>({prompt:'True or false?',lead:t.en,opts:[{t:'True',ok:t.ok},{t:'False',ok:!t.ok}],fb:t.why||'',keep:true})); }
+    else if(id==='which'){ qs=shuf(P.which).slice(0,8).map(w=>({prompt:'Which mishna teaches this?',lead:w.en,opts:w.opts.map(o=>({t:'Mishna '+o,ok:o===w.m})),fb:'Mishna '+w.m,keep:true})); }
+    else if(id==='who'){ const names=[...new Set(P.who.map(w=>w.who))]; qs=shuf(P.who).slice(0,8).map(w=>({prompt:'Who said it?',lead:w.en,opts:shuf(names).slice(0,4).concat(names.slice(0,4).includes(w.who)?[]:[w.who]).filter((v,i,a)=>a.indexOf(v)===i).map(n=>({t:n,ok:n===w.who})),fb:w.who})); }
+    else if(id==='fill'){ const all=[...new Set(P.lines.join(' ').split(/\s+/).map(w=>w.replace(/[.,:;?!]+$/,'')).filter(w=>strip(w).replace(/[^א-ת]/g,'').length>=3))];
+      const out=[]; for(let tries=0;tries<40&&out.length<8;tries++){ const l=P.lines[Math.floor(Math.random()*P.lines.length)]; const ws=l.split(/\s+/); const c=ws.map((w,j)=>j).filter(j=>j>0&&strip(ws[j]).replace(/[^א-ת]/g,'').length>=3); if(!c.length) continue;
+        const j=c[Math.floor(Math.random()*c.length)]; const ans=ws[j].replace(/[.,:;?!]+$/,''); if(out.some(q=>q.ans===ans)) continue;
+        const dis=shuf(all.filter(w=>strip(w)!==strip(ans))).slice(0,3); if(dis.length<2) continue; const lo=Math.max(0,j-8), hi=Math.min(ws.length,j+8);
+        out.push({prompt:'Which word is missing?',ans,parts:[(lo>0?'… ':'')+ws.slice(lo,j).join(' '),ws.slice(j+1,hi).join(' ')+(hi<ws.length?' …':'')],opts:shuf([ans].concat(dis)).map(t=>({t,ok:t===ans,he:true})),fb:ws.slice(lo,hi).join(' '),fbHe:true}); }
+      qs=out; }
+    if(!qs.length) return; PL={id,qs,i:0,right:0,missed:[]}; $('skHome').hidden=true; $('skPlay').hidden=false; show(); }
+  function show(){ const box=$('skPlay'), q=PL.qs[PL.i], g=GAMES.find(x=>x.id===PL.id); box.textContent='';
+    const bar=document.createElement('div'); bar.className='sk-bar'; bar.innerHTML='<span>'+esc(g.n)+' · '+(PL.i+1)+' of '+PL.qs.length+'</span><span class="bar"><i style="width:'+(PL.i/PL.qs.length*100)+'%"></i></span>';
+    const stop=document.createElement('button'); stop.type='button'; stop.className='linkbtn'; stop.textContent='Stop'; stop.addEventListener('click',renderGames); bar.appendChild(stop); box.appendChild(bar);
+    const p=document.createElement('p'); p.className='sk-prompt'; p.textContent=q.prompt; box.appendChild(p);
+    if(q.big){ const b=document.createElement('div'); b.className='sk-big'; b.textContent=q.big; box.appendChild(b); }
+    if(q.lead){ const b=document.createElement('div'); b.className='sk-lead'; bidi(b,q.lead); box.appendChild(b); }
+    if(q.parts){ const l=document.createElement('div'); l.className='sk-line'; l.append(q.parts[0]+' '); const gp=document.createElement('span'); gp.className='gap'; gp.textContent=' '; l.appendChild(gp); l.append(' '+q.parts[1]); box.appendChild(l); }
+    const os=document.createElement('div'); os.className='sk-opts'; box.appendChild(os);
+    q.opts.forEach(o=>{ const b=document.createElement('button'); b.type='button'; b.className='sk-opt'+(o.he?' he':''); b.textContent=o.t;
+      b.addEventListener('click',()=>{ os.querySelectorAll('button').forEach(x=>x.disabled=true); b.classList.add(o.ok?'right':'wrong'); if(!o.ok) [...os.children].forEach((x,i)=>{ if(q.opts[i].ok) x.classList.add('right'); });
+        const fb=document.createElement('div'); fb.className='sk-fb'; const t=document.createElement('b'); if(!o.ok) t.className='no'; t.textContent=o.ok?'Right! ':'Not quite. '; fb.appendChild(t);
+        if(q.fbHe){ const d=document.createElement('div'); d.dir='rtl'; d.style.fontFamily='var(--heb)'; d.style.fontSize='1.1rem'; d.textContent=q.fb; fb.appendChild(d); } else { const s=document.createElement('span'); bidi(s,q.fb); fb.appendChild(s); }
+        box.appendChild(fb);
+        if(o.ok){ PL.right++; SK.pts+=10; } else PL.missed.push(q);
+        if(q.word){ const k=q.word.he; if(o.ok){ if(SK.miss[k]) delete SK.miss[k]; else SK.known[k]=1; } else { SK.miss[k]=1; delete SK.known[k]; } }
+        skSave(); stats();
+        const nx=document.createElement('div'); nx.className='sk-next'; const nb=document.createElement('button'); nb.type='button'; nb.className='btn'; nb.textContent=PL.i+1<PL.qs.length?'Next':'Finish';
+        nb.addEventListener('click',()=>{ PL.i++; PL.i<PL.qs.length?show():finish(); }); nx.appendChild(nb); box.appendChild(nx); nb.focus({preventScroll:true}); });
+      os.appendChild(b); }); }
+  function finish(){ const box=$('skPlay'); const pct=Math.round(PL.right/PL.qs.length*100); SK.best[PL.id]=Math.max(SK.best[PL.id]||0,pct); skSave(); stats();
+    box.innerHTML='<div class="sk-done"><div class="score">'+PL.right+' / '+PL.qs.length+'</div><p>'+(pct===100?'Perfect round. Yasher koach!':pct>=70?'Very good. Try another round.':'Good effort. The ones you missed will come back.')+'</p></div>';
+    const w=PL.missed.filter(q=>q.word); if(w.length){ const ul=document.createElement('ul'); ul.className='sk-miss'; w.forEach(q=>{ const li=document.createElement('li'); bidi(li,q.word.he+' = '+q.word.en); ul.appendChild(li); }); box.firstChild.appendChild(ul); }
+    const row=document.createElement('div'); row.className='sk-next'; row.style.justifyContent='center';
+    const again=document.createElement('button'); again.type='button'; again.className='btn'; again.textContent='Play again'; const gid=PL.id; again.addEventListener('click',async()=>start(gid,await pool()));
+    const back=document.createElement('button'); back.type='button'; back.className='btn ghost'; back.textContent='All games'; back.addEventListener('click',renderGames);
+    row.append(again,back); box.firstChild.appendChild(row); }
+
+  /* ---------- Load ---------- */
+  async function load(){
+    renderHead(); DAY=null;
+    try{ DAY=await getJSON('days/'+iso(CUR)+'.json'); }catch(e){ DAY=null; }
+    setDoor(DOOR);
+  }
+  (async function init(){
+    try{ SCHED=await getJSON('schedule.json'); }catch(e){ $('ref').textContent='The schedule could not be loaded. Reload the page.'; return; }
+    SCHED.mas.forEach(m=>MAS[m.k]=m);
+    try{ INDEX=await getJSON('days/index.json'); }catch(e){ INDEX=[]; }
+    const t=todayD(); CUR=t<START?START:t; load();
+  })();
+})();
+</script>
+
+
+</body>
+</html>

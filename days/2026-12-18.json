@@ -1,0 +1,252 @@
+{
+ "date": "2026-12-18",
+ "refs": [
+  [
+   "Negaim",
+   10,
+   1
+  ],
+  [
+   "Negaim",
+   10,
+   2
+  ]
+ ],
+ "title": "נגעים פרק י׳, משניות א׳–ב׳",
+ "summary": "Perek 10 turns to nesakim: negaim on the head or beard, where the hair falls out (Bartenura). A nesek may be shut away for two weeks and becomes tamei by two signs: thin yellow hair and spreading. Rabbi Akiva says 'thin' means short, stunted hair; Rabbi Yochanan ben Nuri says even long hair, as people call a long reed 'thin'. Rabbi Akiva answers that we should learn from how people speak about hair, where 'thin hair' means short; the halacha follows Rabbi Akiva (Bartenura). Mishna 2: Rabbi Yehuda says thin yellow hair makes a nesek tamei whether the hairs are clustered or scattered, in the middle or not, and whether the hair turned yellow after the nesek came or was there before. Rabbi Shimon says only hair that turned yellow because of the nesek, arguing from white hair; Rabbi Yehuda answers that the Torah says 'turned' only where needed, and the halacha follows Rabbi Yehuda (Bartenura).",
+ "card": [
+  {
+   "m": "10:1",
+   "he": "נְתָקִים · שֵׂעָר צָהֹב דַּק",
+   "pts": [
+    "Nesek: a nega on the head or beard where the hair fell out; shut away up to two weeks",
+    "Two signs make it tamei: thin yellow hair (golden), or spreading (pisyon)",
+    "R' Akiva: \"thin\" means short and stunted, as in \"his hair is thin\" (halacha)",
+    "R' Yochanan ben Nuri: even long hair counts, as people call a long reed \"thin\""
+   ]
+  },
+  {
+   "m": "10:2",
+   "he": "מְכֻנָּס · מְפֻזָּר · הָפוּךְ",
+   "pts": [
+    "R' Yehuda: yellow hair makes it tamei clustered or scattered, in the middle or not",
+    "R' Yehuda: even if the yellow hair was there before the nesek (halacha, Bartenura)",
+    "R' Shimon: only hair that turned yellow after the nesek, like white hair in a baheres",
+    "R' Yehuda's answer: by nesek the Torah never says \"turned\", only \"no yellow hair in it\""
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "he": "נֶתֶק",
+   "en": "Nesek (scall)",
+   "x": "A nega in the place of hair, on the head or beard, called so because the hair is torn out and falls off. It is tamei in any color, not only the four shades (Bartenura)."
+  },
+  {
+   "he": "שֵׂעָר צָהֹב דַּק",
+   "en": "Thin yellow hair",
+   "x": "The sign of tumah of a nesek, instead of the white hair of a regular nega. Yellow like gold (Bartenura); 'thin' means short according to Rabbi Akiva."
+  },
+  {
+   "he": "שְׁנֵי שָׁבוּעוֹת",
+   "en": "Two weeks of hesger",
+   "x": "Like a regular nega, a nesek may be shut away for up to two weeks to see if a sign appears (10:1), unlike a shechin or michvah, which get only one week."
+  },
+  {
+   "he": "הָפוּךְ",
+   "en": "Turned (hafuch)",
+   "x": "Hair that turned color because of the nega, meaning the nega came first. Rabbi Shimon requires this for yellow hair; Rabbi Yehuda does not (10:2)."
+  },
+  {
+   "he": "שֵׂעָר אַחֵר מַצִּיל",
+   "en": "Other hair saves",
+   "x": "Two black hairs with the yellow hair in a nesek keep it from being tamei, but black hair does not save from two white hairs in a regular nega (Bartenura)."
+  }
+ ],
+ "vocab": [
+  {
+   "he": "הַנְּתָקִים",
+   "en": "scalls: negaim on the head or beard"
+  },
+  {
+   "he": "צָהֹב",
+   "en": "yellow (like gold)"
+  },
+  {
+   "he": "דַּק",
+   "en": "thin"
+  },
+  {
+   "he": "לָקוּי קָצָר",
+   "en": "stunted and short"
+  },
+  {
+   "he": "אֲפִלּוּ אָרֹךְ",
+   "en": "even long"
+  },
+  {
+   "he": "מַקֵּל",
+   "en": "a stick"
+  },
+  {
+   "he": "קָנֶה",
+   "en": "a reed"
+  },
+  {
+   "he": "מְכֻנָּס",
+   "en": "gathered together (in one place)"
+  },
+  {
+   "he": "מְפֻזָּר",
+   "en": "scattered"
+  },
+  {
+   "he": "מְבֻצָּר",
+   "en": "enclosed, in the middle (like a fort)"
+  },
+  {
+   "he": "הָפוּךְ",
+   "en": "turned (changed color because of the nega)"
+  },
+  {
+   "he": "מַצִּיל מִיָּדוֹ",
+   "en": "saves from it"
+  },
+  {
+   "he": "וְדִין הוּא",
+   "en": "and it is logical (a kal vachomer)"
+  }
+ ],
+ "questions": [
+  {
+   "q": "בְּכַמָּה שָׁבוּעוֹת וּבְכַמָּה סִימָנִים מִטַּמְּאִין הַנְּתָקִים?",
+   "a": "בִּשְׁנֵי שָׁבוּעוֹת, וּבִשְׁנֵי סִימָנִים: שֵׂעָר צָהֹב דַּק וּפִשְׂיוֹן.",
+   "qEn": "In how many weeks and by how many signs do nesakim become tamei?",
+   "aEn": "In two weeks, by two signs: thin yellow hair and spreading."
+  },
+  {
+   "q": "מַהוּ ״דַּק״ לְדַעַת רַבִּי עֲקִיבָא וּלְדַעַת רַבִּי יוֹחָנָן בֶּן נוּרִי?",
+   "a": "רַבִּי עֲקִיבָא: לָקוּי קָצָר. רַבִּי יוֹחָנָן בֶּן נוּרִי: אֲפִלּוּ אָרֹךְ.",
+   "qEn": "What does 'thin' mean according to Rabbi Akiva and according to Rabbi Yochanan ben Nuri?",
+   "aEn": "Rabbi Akiva: stunted and short. Rabbi Yochanan ben Nuri: even long."
+  },
+  {
+   "q": "מִמָּה לָמַד רַבִּי עֲקִיבָא?",
+   "a": "מִן הַשֵּׂעָר: ״דַּק שְׂעָרוֹ שֶׁל פְּלוֹנִי״ – לָקוּי קָצָר. וַהֲלָכָה כְּמוֹתוֹ (ברטנורא).",
+   "qEn": "From what did Rabbi Akiva learn?",
+   "aEn": "From hair: 'so-and-so's hair is thin' means short. The halacha follows him (Bartenura)."
+  },
+  {
+   "q": "שֵׂעָר צָהֹב שֶׁקָּדַם לַנֶּתֶק – מָה אוֹמְרִים רַבִּי יְהוּדָה וְרַבִּי שִׁמְעוֹן?",
+   "a": "רַבִּי יְהוּדָה: מְטַמֵּא. רַבִּי שִׁמְעוֹן: אֵינוֹ מְטַמֵּא אֶלָּא הָפוּךְ.",
+   "qEn": "Yellow hair that was there before the nesek: what do Rabbi Yehuda and Rabbi Shimon say?",
+   "aEn": "Rabbi Yehuda: tamei. Rabbi Shimon: only hair that turned yellow after makes it tamei."
+  },
+  {
+   "q": "מַהוּ הַקַּל וָחֹמֶר שֶׁל רַבִּי שִׁמְעוֹן?",
+   "a": "שֵׂעָר לָבָן, שֶׁאֵין שֵׂעָר אַחֵר מַצִּיל מִיָּדוֹ, אֵינוֹ מְטַמֵּא אֶלָּא הָפוּךְ; שֵׂעָר צָהֹב, שֶׁשֵּׂעָר אַחֵר מַצִּיל, לֹא כָּל שֶׁכֵּן?",
+   "qEn": "What is Rabbi Shimon's kal vachomer?",
+   "aEn": "White hair, which other hair cannot save from, is tamei only if it turned; yellow hair, which other hair does save from, surely so."
+  },
+  {
+   "q": "מָה עוֹנֶה רַבִּי יְהוּדָה?",
+   "a": "כָּל מָקוֹם שֶׁצָּרִיךְ לוֹמַר הָפוּךְ, אָמַר הָפוּךְ; וּבַנֶּתֶק נֶאֱמַר ״וְלֹא הָיָה בוֹ שֵׂעָר צָהֹב״.",
+   "qEn": "How does Rabbi Yehuda answer?",
+   "aEn": "Wherever 'turned' was needed, the Torah said it; by a nesek it says only 'there was no yellow hair in it'."
+  }
+ ],
+ "tf": [
+  {
+   "en": "A nesek can be shut away for two weeks.",
+   "ok": true,
+   "why": "True: two weeks and two signs (10:1)."
+  },
+  {
+   "en": "White hair is a sign of tumah in a nesek.",
+   "ok": false,
+   "why": "The sign is thin yellow hair, along with spreading (10:1)."
+  },
+  {
+   "en": "According to Rabbi Akiva, long thin yellow hair makes a nesek tamei.",
+   "ok": false,
+   "why": "Rabbi Akiva: only short, stunted hair; Rabbi Yochanan ben Nuri says even long (10:1)."
+  },
+  {
+   "en": "Rabbi Yehuda says scattered yellow hairs also make a nesek tamei.",
+   "ok": true,
+   "why": "True: clustered or scattered (10:2)."
+  },
+  {
+   "en": "Rabbi Shimon says yellow hair that came before the nesek makes it tamei.",
+   "ok": false,
+   "why": "Rabbi Shimon: only hair that turned after; Rabbi Yehuda says both (10:2)."
+  },
+  {
+   "en": "Black hairs can save a nesek with yellow hair from being tamei.",
+   "ok": true,
+   "why": "True: 'other hair saves from it' (10:2, Bartenura)."
+  }
+ ],
+ "which": [
+  {
+   "en": "Tamei in two weeks by two signs",
+   "m": "10:1"
+  },
+  {
+   "en": "Learning from a thin stick or reed",
+   "m": "10:1"
+  },
+  {
+   "en": "Hairs clustered or scattered",
+   "m": "10:2"
+  },
+  {
+   "en": "Whenever 'turned' was needed, the Torah said it",
+   "m": "10:2"
+  }
+ ],
+ "who": [
+  {
+   "en": "'Thin' yellow hair means stunted and short",
+   "who": "Rabbi Akiva"
+  },
+  {
+   "en": "'Thin' yellow hair counts even if it is long",
+   "who": "Rabbi Yochanan ben Nuri"
+  },
+  {
+   "en": "Yellow hair makes a nesek tamei whether it came before or after the nesek",
+   "who": "Rabbi Yehuda"
+  },
+  {
+   "en": "Yellow hair makes a nesek tamei only if it turned yellow after the nesek",
+   "who": "Rabbi Shimon"
+  }
+ ],
+ "pics": [
+  {
+   "m": "10:1",
+   "t": "A nesek: two weeks, two signs",
+   "svg": "<svg viewBox=\"0 0 360 224\" role=\"img\" aria-label=\"Chart for 10:1. A nesek is a nega on the head or beard where the hair has fallen out. The kohen may shut him away for up to two weeks. It becomes tamei by two signs: thin yellow hair or spreading.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">A nesek: nega on the head or beard (10:1)</text><circle cx=\"64\" cy=\"92\" r=\"52\" class=\"cv\"/><circle cx=\"64\" cy=\"92\" r=\"26\" class=\"tl\"/><text x=\"64\" y=\"60\" text-anchor=\"middle\" class=\"s m\">hair</text><text x=\"64\" y=\"90\" text-anchor=\"middle\" class=\"s b\">hair fell</text><text x=\"64\" y=\"103\" text-anchor=\"middle\" class=\"s b\">out here</text><text x=\"64\" y=\"158\" text-anchor=\"middle\" class=\"s m\">head or beard</text><rect x=\"130\" y=\"30\" width=\"224\" height=\"40\" rx=\"4\" class=\"vs\"/><text x=\"242\" y=\"47\" text-anchor=\"middle\" class=\"s b\">Kohen shuts him away</text><text x=\"242\" y=\"62\" text-anchor=\"middle\" class=\"s\">up to TWO weeks</text><line x1=\"242\" y1=\"70\" x2=\"242\" y2=\"80\" class=\"ar2\"/><polygon points=\"242,88 238,80 246,80\" class=\"ah2\"/><rect x=\"130\" y=\"88\" width=\"108\" height=\"58\" rx=\"4\" class=\"tl\"/><text x=\"184\" y=\"108\" text-anchor=\"middle\" class=\"s b\">thin yellow</text><text x=\"184\" y=\"122\" text-anchor=\"middle\" class=\"s b\">hair</text><text x=\"184\" y=\"138\" text-anchor=\"middle\" class=\"s b r\">tamei</text><rect x=\"246\" y=\"88\" width=\"108\" height=\"58\" rx=\"4\" class=\"tl\"/><text x=\"300\" y=\"108\" text-anchor=\"middle\" class=\"s b\">spreading</text><text x=\"300\" y=\"138\" text-anchor=\"middle\" class=\"s b r\">tamei</text><text x=\"180\" y=\"184\" text-anchor=\"middle\" class=\"s\">Two weeks, two signs: thin yellow hair and spreading.</text><text x=\"180\" y=\"200\" text-anchor=\"middle\" class=\"s m\">Bartenura: called nesek because the hair is torn away (nitak).</text><text x=\"180\" y=\"216\" text-anchor=\"middle\" class=\"s m\">A nesek is tamei in any shade, not only the four colors.</text></svg>",
+   "cap": "A nesek is a nega on the head or beard, where the hair has fallen out. It may be shut away for up to two weeks, and becomes tamei by thin yellow hair or by spreading."
+  },
+  {
+   "m": "10:1",
+   "t": "Short hair or long hair?",
+   "svg": "<svg viewBox=\"0 0 360 230\" role=\"img\" aria-label=\"Two panels for 10:1. Left: short, stunted thin yellow hair; both Rabbi Akiva and Rabbi Yochanan ben Nuri agree it makes the nesek tamei. Right: long thin yellow hair; Rabbi Akiva says it does not count, Rabbi Yochanan ben Nuri says even long hair counts. The halacha follows Rabbi Akiva.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">What does \"thin\" (dak) yellow hair mean? (10:1)</text><line x1=\"180\" y1=\"26\" x2=\"180\" y2=\"170\" class=\"dm\"/><text x=\"90\" y=\"38\" text-anchor=\"middle\" class=\"s b\">Short, stunted hair</text><text x=\"270\" y=\"38\" text-anchor=\"middle\" class=\"s b\">Long thin hair</text><rect x=\"20\" y=\"96\" width=\"140\" height=\"10\" class=\"cv\"/><rect x=\"200\" y=\"96\" width=\"140\" height=\"10\" class=\"cv\"/><line x1=\"60\" y1=\"96\" x2=\"62\" y2=\"84\" class=\"ar\" stroke-width=\"2\"/><line x1=\"80\" y1=\"96\" x2=\"82\" y2=\"86\" class=\"ar\" stroke-width=\"2\"/><line x1=\"100\" y1=\"96\" x2=\"102\" y2=\"84\" class=\"ar\" stroke-width=\"2\"/><line x1=\"120\" y1=\"96\" x2=\"122\" y2=\"86\" class=\"ar\" stroke-width=\"2\"/><line x1=\"240\" y1=\"96\" x2=\"242\" y2=\"52\" class=\"ar\" stroke-width=\"2\"/><line x1=\"270\" y1=\"96\" x2=\"272\" y2=\"48\" class=\"ar\" stroke-width=\"2\"/><line x1=\"300\" y1=\"96\" x2=\"302\" y2=\"52\" class=\"ar\" stroke-width=\"2\"/><text x=\"90\" y=\"124\" text-anchor=\"middle\" class=\"s\">R' Akiva: counts</text><text x=\"90\" y=\"140\" text-anchor=\"middle\" class=\"s\">R' Yochanan b. Nuri: counts</text><text x=\"90\" y=\"160\" text-anchor=\"middle\" class=\"s b r\">tamei</text><text x=\"270\" y=\"124\" text-anchor=\"middle\" class=\"s\">R' Akiva: does not count</text><text x=\"270\" y=\"140\" text-anchor=\"middle\" class=\"s\">R' Yochanan b. Nuri: counts</text><text x=\"270\" y=\"160\" text-anchor=\"middle\" class=\"s b\">disputed</text><line x1=\"6\" y1=\"176\" x2=\"354\" y2=\"176\" class=\"dm\"/><text x=\"180\" y=\"194\" text-anchor=\"middle\" class=\"s\">R' Yochanan: \"thin\" like a thin reed, short or long.</text><text x=\"180\" y=\"210\" text-anchor=\"middle\" class=\"s\">R' Akiva: learn from hair: \"thin hair\" means short.</text><text x=\"180\" y=\"226\" text-anchor=\"middle\" class=\"s m\">Bartenura: the halacha follows Rabbi Akiva.</text></svg>",
+   "cap": "Short, stunted thin yellow hair makes the nesek tamei according to everyone. Long thin hair counts only according to Rabbi Yochanan ben Nuri; Rabbi Akiva says 'thin hair' means short, and the halacha follows him (Bartenura)."
+  },
+  {
+   "m": "10:2",
+   "t": "Where the yellow hairs are",
+   "svg": "<svg viewBox=\"0 0 360 200\" role=\"img\" aria-label=\"Chart for 10:2. Four ways two thin yellow hairs can sit in a nesek: clustered in one place, scattered one on each side, in the middle of the nesek, or not in the middle. Rabbi Yehuda says in every case it is tamei.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Where the yellow hairs are (10:2, Rabbi Yehuda)</text><circle cx=\"48\" cy=\"64\" r=\"30\" class=\"cv\"/><circle cx=\"48\" cy=\"64\" r=\"30\" class=\"tl\"/><line x1=\"44\" y1=\"68\" x2=\"46\" y2=\"58\" class=\"ar\" stroke-width=\"2\"/><line x1=\"50\" y1=\"68\" x2=\"52\" y2=\"58\" class=\"ar\" stroke-width=\"2\"/><text x=\"48\" y=\"112\" text-anchor=\"middle\" class=\"s b\">clustered</text><text x=\"48\" y=\"126\" text-anchor=\"middle\" class=\"s m\">together</text><circle cx=\"136\" cy=\"64\" r=\"30\" class=\"cv\"/><circle cx=\"136\" cy=\"64\" r=\"30\" class=\"tl\"/><line x1=\"114\" y1=\"68\" x2=\"116\" y2=\"58\" class=\"ar\" stroke-width=\"2\"/><line x1=\"154\" y1=\"68\" x2=\"156\" y2=\"58\" class=\"ar\" stroke-width=\"2\"/><text x=\"136\" y=\"112\" text-anchor=\"middle\" class=\"s b\">scattered</text><text x=\"136\" y=\"126\" text-anchor=\"middle\" class=\"s m\">east and west</text><circle cx=\"224\" cy=\"64\" r=\"30\" class=\"cv\"/><circle cx=\"224\" cy=\"64\" r=\"30\" class=\"tl\"/><line x1=\"220\" y1=\"68\" x2=\"222\" y2=\"58\" class=\"ar\" stroke-width=\"2\"/><line x1=\"226\" y1=\"68\" x2=\"228\" y2=\"58\" class=\"ar\" stroke-width=\"2\"/><text x=\"224\" y=\"112\" text-anchor=\"middle\" class=\"s b\">in the middle</text><text x=\"224\" y=\"126\" text-anchor=\"middle\" class=\"s m\">(mevutzar)</text><circle cx=\"312\" cy=\"64\" r=\"30\" class=\"cv\"/><circle cx=\"312\" cy=\"64\" r=\"30\" class=\"tl\"/><line x1=\"292\" y1=\"62\" x2=\"294\" y2=\"52\" class=\"ar\" stroke-width=\"2\"/><line x1=\"299\" y1=\"74\" x2=\"301\" y2=\"64\" class=\"ar\" stroke-width=\"2\"/><text x=\"312\" y=\"112\" text-anchor=\"middle\" class=\"s b\">not in middle</text><text x=\"312\" y=\"126\" text-anchor=\"middle\" class=\"s m\"></text><rect x=\"30\" y=\"148\" width=\"300\" height=\"30\" rx=\"4\" class=\"tl\"/><text x=\"180\" y=\"168\" text-anchor=\"middle\" class=\"s b r\">Rabbi Yehuda: tamei in every case</text><text x=\"180\" y=\"194\" text-anchor=\"middle\" class=\"s m\">Bartenura: mevutzar = in the middle, like a fort in a city.</text></svg>",
+   "cap": "Rabbi Yehuda: thin yellow hair makes a nesek tamei whether the hairs are together or scattered, in the middle of the nesek or not."
+  },
+  {
+   "m": "10:2",
+   "t": "Turned yellow after, or yellow before?",
+   "svg": "<svg viewBox=\"0 0 360 236\" role=\"img\" aria-label=\"Two panels for 10:2. Left: the nesek came first and then the hair turned yellow (hafuch); both agree it is tamei. Right: the yellow hair was there before the nesek; Rabbi Yehuda says tamei, Rabbi Shimon says tahor, since yellow hair is tamei only when it turned yellow because of the nesek. The halacha follows Rabbi Yehuda.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Which came first? (10:2)</text><line x1=\"180\" y1=\"26\" x2=\"180\" y2=\"150\" class=\"dm\"/><text x=\"90\" y=\"38\" text-anchor=\"middle\" class=\"s b\">Nesek first, then hair</text><text x=\"90\" y=\"52\" text-anchor=\"middle\" class=\"s b\">turned yellow (hafuch)</text><text x=\"270\" y=\"38\" text-anchor=\"middle\" class=\"s b\">Yellow hair first,</text><text x=\"270\" y=\"52\" text-anchor=\"middle\" class=\"s b\">then the nesek</text><rect x=\"14\" y=\"64\" width=\"64\" height=\"26\" rx=\"4\" class=\"vs\"/><text x=\"46\" y=\"81\" text-anchor=\"middle\" class=\"s\">1. nesek</text><rect x=\"102\" y=\"64\" width=\"64\" height=\"26\" rx=\"4\" class=\"vs\"/><text x=\"134\" y=\"81\" text-anchor=\"middle\" class=\"s\">2. yellow</text><line x1=\"80\" y1=\"77\" x2=\"92\" y2=\"77\" class=\"ar2\"/><polygon points=\"100,77 92,73 92,81\" class=\"ah2\"/><rect x=\"194\" y=\"64\" width=\"64\" height=\"26\" rx=\"4\" class=\"vs\"/><text x=\"226\" y=\"81\" text-anchor=\"middle\" class=\"s\">1. yellow</text><rect x=\"282\" y=\"64\" width=\"64\" height=\"26\" rx=\"4\" class=\"vs\"/><text x=\"314\" y=\"81\" text-anchor=\"middle\" class=\"s\">2. nesek</text><line x1=\"260\" y1=\"77\" x2=\"272\" y2=\"77\" class=\"ar2\"/><polygon points=\"280,77 272,73 272,81\" class=\"ah2\"/><text x=\"90\" y=\"112\" text-anchor=\"middle\" class=\"s\">R' Yehuda: tamei</text><text x=\"90\" y=\"128\" text-anchor=\"middle\" class=\"s\">R' Shimon: tamei</text><text x=\"90\" y=\"146\" text-anchor=\"middle\" class=\"s b r\">tamei</text><text x=\"270\" y=\"112\" text-anchor=\"middle\" class=\"s r\">R' Yehuda: tamei</text><text x=\"270\" y=\"128\" text-anchor=\"middle\" class=\"s g\">R' Shimon: tahor</text><text x=\"270\" y=\"146\" text-anchor=\"middle\" class=\"s b\">disputed</text><line x1=\"6\" y1=\"156\" x2=\"354\" y2=\"156\" class=\"dm\"/><text x=\"180\" y=\"172\" text-anchor=\"middle\" class=\"s\">R' Shimon: white hair, which black hair cannot save,</text><text x=\"180\" y=\"186\" text-anchor=\"middle\" class=\"s\">is tamei only if it came after; so surely yellow.</text><text x=\"180\" y=\"204\" text-anchor=\"middle\" class=\"s\">R' Yehuda: by nesek the Torah does not say \"turned.\"</text><text x=\"180\" y=\"224\" text-anchor=\"middle\" class=\"s m\">Bartenura: the halacha follows Rabbi Yehuda.</text></svg>",
+   "cap": "If the nesek came first and the hair turned yellow, all agree it is tamei. If the yellow hair was there first, Rabbi Yehuda says tamei and Rabbi Shimon says not; the halacha follows Rabbi Yehuda (Bartenura)."
+  }
+ ]
+}

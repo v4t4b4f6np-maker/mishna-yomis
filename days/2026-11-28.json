@@ -1,0 +1,240 @@
+{
+ "date": "2026-11-28",
+ "refs": [
+  [
+   "Negaim",
+   4,
+   3
+  ],
+  [
+   "Negaim",
+   4,
+   4
+  ]
+ ],
+ "title": "נגעים פרק ד׳, משניות ג׳–ד׳",
+ "summary": "Mishna 3 continues comparing the signs of tumah, now white hair against healthy flesh (michya). White hair makes tamei even in a boil (shechin) or a burn (michva), whether the two hairs are together or scattered, and whether they are in the middle of the nega or in a narrow strip coming out of it; Bartenura explains that michya counts only when it is together and surrounded by the nega. Michya makes tamei on a bald head or forehead, whether the bright spot or the flesh came first (white hair that was there before the spot does not count), it keeps a person tamei even when the nega spreads over his whole body, and it counts in any color. Mishna 4 teaches that the hair must turn white at the root: black at the root and white at the tip is tahor, white at the root and black at the tip is tamei. Rabbi Meir says any amount of whiteness is enough, and Rabbi Shimon says enough to be cut with scissors. One hair that splits at the top and looks like two is tahor, and a spot with two white hairs is tamei even if black hairs also grow in it, since the black hairs do not make the spot smaller.",
+ "card": [
+  {
+   "m": "4:3",
+   "he": "שֵׂעָר לָבָן · מִחְיָה",
+   "pts": [
+    "White hair: tamei even in a boil or burn; michya is not",
+    "White hair: together or scattered, in the middle or in a strip",
+    "Michya: tamei on a bald head or forehead, whichever came first",
+    "Michya stops 'all white = tahor'; any color of flesh"
+   ]
+  },
+  {
+   "m": "4:4",
+   "he": "עִקָּרָן · לִקְרֹץ בְּזוּג",
+   "pts": [
+    "Black at the root, white at the tip: tahor; white root: tamei",
+    "How much white? R' Meir: any; R' Shimon: enough for scissors",
+    "One hair split at the top, looks like two: tahor",
+    "Black hairs in the bahares don't make it smaller: tamei"
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "he": "מְבֻצָּר",
+   "en": "Surrounded (\"fortified\")",
+   "x": "Hairs or flesh in the middle of the nega, like a fortress in the middle of a city (Bartenura). White hair makes tamei even when not surrounded; michya must be surrounded."
+  },
+  {
+   "he": "שְׁחִין וּמִכְוָה",
+   "en": "A boil and a burn",
+   "x": "Negaim that come on a healed boil or burn. The mishna says white hair makes tamei in them, but michya does not."
+  },
+  {
+   "he": "קָרַחַת וְגַבַּחַת",
+   "en": "Baldness of the head and forehead",
+   "x": "A nega on a bald scalp or bald forehead. Michya makes tamei there; white hair does not."
+  },
+  {
+   "he": "הֲפוּכָה וְשֶׁלֹּא הֲפוּכָה",
+   "en": "Which came first",
+   "x": "Bartenura: michya makes tamei whether the bright spot came before it or it came before the spot. White hair that was there before the spot makes him tahor."
+  },
+  {
+   "he": "הַהוֹפֵךְ כֻּלּוֹ לָבָן",
+   "en": "One who turns all white",
+   "x": "If the nega spreads over the whole body he is tahor. Bartenura: if he was declared tamei through michya and the rest of him turned white, he stays tamei; white hair does not hold him back."
+  }
+ ],
+ "vocab": [
+  {
+   "he": "בִּמְכֻנָּס",
+   "en": "gathered together (in one place)"
+  },
+  {
+   "he": "וּבִמְפֻזָּר",
+   "en": "and scattered (one here, one there)"
+  },
+  {
+   "he": "בִּמְבֻצָּר",
+   "en": "surrounded, in the middle (like a fortress)"
+  },
+  {
+   "he": "בַשְּׁחִין",
+   "en": "in a boil"
+  },
+  {
+   "he": "וּבַמִּכְוָה",
+   "en": "and in a burn"
+  },
+  {
+   "he": "בַקָּרַחַת",
+   "en": "on a bald (back of the) head"
+  },
+  {
+   "he": "וּבַגַּבַּחַת",
+   "en": "on a bald forehead"
+  },
+  {
+   "he": "וּמְעַכֶּבֶת",
+   "en": "and holds back, prevents"
+  },
+  {
+   "he": "עִקָּרָן מַשְׁחִיר",
+   "en": "their root is black"
+  },
+  {
+   "he": "וְרֹאשָׁן מַלְבִּין",
+   "en": "and their tip is white"
+  },
+  {
+   "he": "בַלַּבְנוּנִית",
+   "en": "in the whiteness"
+  },
+  {
+   "he": "לִקְרֹץ בְּזוּג",
+   "en": "to be cut with a pair of scissors"
+  }
+ ],
+ "questions": [
+  {
+   "q": "בְּאֵילוּ נְגָעִים שֵׂעָר לָבָן מְטַמֵּא וּמִחְיָה אֵינָהּ מְטַמְּאָה?",
+   "a": "בַּשְּׁחִין וּבַמִּכְוָה.",
+   "qEn": "In which negaim does white hair make tamei but michya does not?",
+   "aEn": "In a boil and in a burn."
+  },
+  {
+   "q": "מָה פֵּרוּשׁ \"שֶׁלֹּא בִמְבֻצָּר\" בְּשֵׂעָר לָבָן?",
+   "a": "בְּחוּט הַיּוֹצֵא מִן הַנֶּגַע, וְיֵשׁ בְּרָחְבּוֹ שְׁתֵּי שְׂעָרוֹת (ברטנורא).",
+   "qEn": "What does 'not surrounded' mean for white hair?",
+   "aEn": "In a narrow strip coming out of the nega, two hairs wide (Bartenura)."
+  },
+  {
+   "q": "מָה פֵּרוּשׁ \"הֲפוּכָה וְשֶׁלֹּא הֲפוּכָה\" בְּמִחְיָה?",
+   "a": "בֵּין שֶׁהַבַּהֶרֶת קָדְמָה לַמִּחְיָה בֵּין שֶׁהַמִּחְיָה קָדְמָה (ברטנורא).",
+   "qEn": "What does 'turned or not turned' mean for michya?",
+   "aEn": "Whether the bright spot came before the michya or the michya came first (Bartenura)."
+  },
+  {
+   "q": "מַה דִּין מִי שֶׁהֻחְלַט בְּמִחְיָה וּפָרְחָה הַצָּרַעַת בְּכֻלּוֹ חוּץ מִמְּקוֹם הַמִּחְיָה?",
+   "a": "עֲדַיִן טָמֵא, שֶׁהַמִּחְיָה מְעַכֶּבֶת (ברטנורא).",
+   "qEn": "One was declared tamei through michya, and the tzaraas spread over all of him except the michya. What is the law?",
+   "aEn": "He is still tamei; the michya holds him back (Bartenura)."
+  },
+  {
+   "q": "שְׁתֵּי שְׂעָרוֹת עִקָּרָן מַשְׁחִיר וְרֹאשָׁן מַלְבִּין – מַה דִּינָן, וּמַה טַּעַם?",
+   "a": "טָהוֹר, שֶׁצָּרִיךְ שֶׁהָעִקָּר הַסָּמוּךְ לַנֶּגַע יֵהָפֵךְ לָבָן (ברטנורא).",
+   "qEn": "Two hairs black at the root and white at the tip: what is the law, and why?",
+   "aEn": "Tahor, because the root, next to the nega, must turn white (Bartenura)."
+  },
+  {
+   "q": "בַּהֶרֶת וּבָהּ שֵׂעָר לָבָן וְשֵׂעָר שָׁחוֹר – לָמָּה טָמֵא?",
+   "a": "שֶׁאֵין חוֹשְׁשִׁין שֶׁמְּקוֹם הַשֵּׂעָר הַשָּׁחוֹר מִעֵט אֶת הַבַּהֶרֶת, שֶׁאֵין בּוֹ מַמָּשׁ.",
+   "qEn": "A bright spot with white hair and black hair: why is it tamei?",
+   "aEn": "We do not worry that the black hair's place makes the spot smaller, since it has no substance."
+  }
+ ],
+ "tf": [
+  {
+   "en": "Michya makes a person tamei in a boil or a burn.",
+   "ok": false,
+   "why": "No — white hair does, michya does not (4:3)."
+  },
+  {
+   "en": "White hair counts even when the two hairs are on opposite sides of the nega.",
+   "ok": true,
+   "why": "True — 'bimefuzar', scattered (4:3, Bartenura)."
+  },
+  {
+   "en": "Michya makes tamei on a bald head or a bald forehead.",
+   "ok": true,
+   "why": "True — 'bakarachas uvagabachas' (4:3)."
+  },
+  {
+   "en": "A hair that is white at the tip and black at the root makes the nega tamei.",
+   "ok": false,
+   "why": "No — tahor; the root must be white (4:4)."
+  },
+  {
+   "en": "Rabbi Meir says the hair must be white enough to be cut with scissors.",
+   "ok": false,
+   "why": "No — Rabbi Meir says any amount; that is Rabbi Shimon (4:4)."
+  },
+  {
+   "en": "One hair split at the top so it looks like two is tahor.",
+   "ok": true,
+   "why": "True — it is really one hair (4:4)."
+  }
+ ],
+ "which": [
+  {
+   "en": "White hair makes tamei in a boil or a burn",
+   "m": "4:3"
+  },
+  {
+   "en": "Michya keeps tamei one who turned all white",
+   "m": "4:3"
+  },
+  {
+   "en": "Hairs white at the root and black at the tip are tamei",
+   "m": "4:4"
+  },
+  {
+   "en": "Black hairs do not make the bright spot smaller",
+   "m": "4:4"
+  }
+ ],
+ "who": [
+  {
+   "en": "Any amount of whiteness in the hair is enough",
+   "who": "Rabbi Meir"
+  },
+  {
+   "en": "The white must be enough to be cut with scissors",
+   "who": "Rabbi Shimon"
+  }
+ ],
+ "pics": [
+  {
+   "m": "4:3",
+   "t": "White hair vs. healthy flesh: a chart",
+   "svg": "<svg viewBox=\"0 0 360 286\" role=\"img\" aria-label=\"Table comparing white hair and healthy flesh (michya): white hair makes tamei in a boil or burn, together or scattered, in the middle or in a strip; michya makes tamei on a bald head or forehead, whichever came first, stops one who turned all white from being tahor, and in any color.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">White hair vs. healthy flesh (4:3)</text><rect x=\"0\" y=\"26\" width=\"360\" height=\"28\" class=\"cv\"/><text x=\"6\" y=\"45\" text-anchor=\"start\" class=\"s b\">Question</text><text x=\"234\" y=\"45\" text-anchor=\"middle\" class=\"s b\">White hair</text><text x=\"318\" y=\"45\" text-anchor=\"middle\" class=\"s b\">Michya</text><line x1=\"0\" y1=\"54\" x2=\"360\" y2=\"54\" class=\"dm\"/><text x=\"6\" y=\"74\" text-anchor=\"start\" class=\"s b\">In a boil or a burn?</text><text x=\"234\" y=\"74\" text-anchor=\"middle\" class=\"s r b\">Yes</text><text x=\"318\" y=\"74\" text-anchor=\"middle\" class=\"s m\">No</text><line x1=\"0\" y1=\"84\" x2=\"360\" y2=\"84\" class=\"dm\"/><text x=\"6\" y=\"104\" text-anchor=\"start\" class=\"s b\">Together or scattered?</text><text x=\"234\" y=\"104\" text-anchor=\"middle\" class=\"s r b\">Either</text><text x=\"318\" y=\"104\" text-anchor=\"middle\" class=\"s m\">Together only</text><line x1=\"0\" y1=\"114\" x2=\"360\" y2=\"114\" class=\"dm\"/><text x=\"6\" y=\"134\" text-anchor=\"start\" class=\"s b\">Middle, or in a strip?</text><text x=\"234\" y=\"134\" text-anchor=\"middle\" class=\"s r b\">Either</text><text x=\"318\" y=\"134\" text-anchor=\"middle\" class=\"s m\">Middle only</text><line x1=\"0\" y1=\"144\" x2=\"360\" y2=\"144\" class=\"dm\"/><text x=\"6\" y=\"164\" text-anchor=\"start\" class=\"s b\">On a bald head or forehead?</text><text x=\"234\" y=\"164\" text-anchor=\"middle\" class=\"s m\">No</text><text x=\"318\" y=\"164\" text-anchor=\"middle\" class=\"s r b\">Yes</text><line x1=\"0\" y1=\"174\" x2=\"360\" y2=\"174\" class=\"dm\"/><text x=\"6\" y=\"194\" text-anchor=\"start\" class=\"s b\">Nega first or second?</text><text x=\"234\" y=\"194\" text-anchor=\"middle\" class=\"s m\">Nega first only</text><text x=\"318\" y=\"194\" text-anchor=\"middle\" class=\"s r b\">Either</text><line x1=\"0\" y1=\"204\" x2=\"360\" y2=\"204\" class=\"dm\"/><text x=\"6\" y=\"224\" text-anchor=\"start\" class=\"s b\">Stops 'all white = tahor'?</text><text x=\"234\" y=\"224\" text-anchor=\"middle\" class=\"s m\">No</text><text x=\"318\" y=\"224\" text-anchor=\"middle\" class=\"s r b\">Yes</text><line x1=\"0\" y1=\"234\" x2=\"360\" y2=\"234\" class=\"dm\"/><text x=\"6\" y=\"254\" text-anchor=\"start\" class=\"s b\">Any color?</text><text x=\"234\" y=\"254\" text-anchor=\"middle\" class=\"s m\">No</text><text x=\"318\" y=\"254\" text-anchor=\"middle\" class=\"s r b\">Yes</text><line x1=\"0\" y1=\"264\" x2=\"360\" y2=\"264\" class=\"dm\"/><line x1=\"190\" y1=\"26\" x2=\"190\" y2=\"264\" class=\"dm\"/><line x1=\"278\" y1=\"26\" x2=\"278\" y2=\"264\" class=\"dm\"/><text x=\"180\" y=\"282\" text-anchor=\"middle\" class=\"s m\">Pink = makes tamei there. Some details from Bartenura.</text></svg>",
+   "cap": "Mishna 3 lists what white hair does that michya does not, and what michya does that white hair does not. The meanings of 'together', 'in a strip' and 'which came first' are from the Bartenura."
+  },
+  {
+   "m": "4:3",
+   "t": "Where the two white hairs can be",
+   "svg": "<svg viewBox=\"0 0 360 196\" role=\"img\" aria-label=\"Four places white hairs can be in a nega, all tamei: two hairs together, scattered one on each side, in the middle, or in a narrow strip coming out of the nega two hairs wide.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Where the two white hairs can be (4:3)</text><g transform=\"translate(4,0)\"><text x=\"42\" y=\"34\" text-anchor=\"middle\" class=\"s b\">Together</text><rect x=\"0\" y=\"44\" width=\"84\" height=\"84\" rx=\"6\" class=\"vs\"/><ellipse cx=\"42\" cy=\"86\" rx=\"32\" ry=\"26\" class=\"tl\"/><line x1=\"38\" y1=\"92\" x2=\"40\" y2=\"80\" class=\"ln\"/><line x1=\"44\" y1=\"92\" x2=\"46\" y2=\"80\" class=\"ln\"/><text x=\"42\" y=\"146\" text-anchor=\"middle\" class=\"s r b\">tamei</text><text x=\"42\" y=\"160\" text-anchor=\"middle\" class=\"s m\">one place</text></g><g transform=\"translate(94,0)\"><text x=\"42\" y=\"34\" text-anchor=\"middle\" class=\"s b\">Scattered</text><rect x=\"0\" y=\"44\" width=\"84\" height=\"84\" rx=\"6\" class=\"vs\"/><ellipse cx=\"42\" cy=\"86\" rx=\"32\" ry=\"26\" class=\"tl\"/><line x1=\"18\" y1=\"92\" x2=\"20\" y2=\"80\" class=\"ln\"/><line x1=\"64\" y1=\"92\" x2=\"66\" y2=\"80\" class=\"ln\"/><text x=\"42\" y=\"146\" text-anchor=\"middle\" class=\"s r b\">tamei</text><text x=\"42\" y=\"160\" text-anchor=\"middle\" class=\"s m\">east and west</text></g><g transform=\"translate(184,0)\"><text x=\"42\" y=\"34\" text-anchor=\"middle\" class=\"s b\">In the middle</text><rect x=\"0\" y=\"44\" width=\"84\" height=\"84\" rx=\"6\" class=\"vs\"/><ellipse cx=\"42\" cy=\"86\" rx=\"32\" ry=\"26\" class=\"tl\"/><circle cx=\"42\" cy=\"86\" r=\"10\" class=\"pk\"/><line x1=\"38\" y1=\"92\" x2=\"40\" y2=\"80\" class=\"ln\"/><line x1=\"45\" y1=\"92\" x2=\"47\" y2=\"80\" class=\"ln\"/><text x=\"42\" y=\"146\" text-anchor=\"middle\" class=\"s r b\">tamei</text><text x=\"42\" y=\"160\" text-anchor=\"middle\" class=\"s m\">surrounded</text></g><g transform=\"translate(274,0)\"><text x=\"42\" y=\"34\" text-anchor=\"middle\" class=\"s b\">In a strip</text><rect x=\"0\" y=\"44\" width=\"84\" height=\"84\" rx=\"6\" class=\"vs\"/><ellipse cx=\"30\" cy=\"86\" rx=\"22\" ry=\"24\" class=\"tl\"/><rect x=\"50\" y=\"80\" width=\"30\" height=\"10\" class=\"tl\"/><line x1=\"62\" y1=\"90\" x2=\"64\" y2=\"78\" class=\"ln\"/><line x1=\"68\" y1=\"90\" x2=\"70\" y2=\"78\" class=\"ln\"/><text x=\"42\" y=\"146\" text-anchor=\"middle\" class=\"s r b\">tamei</text><text x=\"42\" y=\"160\" text-anchor=\"middle\" class=\"s m\">2 hairs wide</text></g><text x=\"180\" y=\"184\" text-anchor=\"middle\" class=\"s m\">Michya counts only together and in the middle (Bartenura).</text></svg>",
+   "cap": "White hair makes tamei wherever the two hairs are: together, scattered on two sides, in the middle, or in a narrow strip coming out of the nega that is two hairs wide (Bartenura). Michya counts only when it is together and surrounded by the nega."
+  },
+  {
+   "m": "4:4",
+   "t": "Root and tip of the hair",
+   "svg": "<svg viewBox=\"0 0 360 210\" role=\"img\" aria-label=\"Three hairs on a nega: black at the root and white at the tip is tahor; white at the root and black at the tip is tamei; one hair split at the top that looks like two is tahor.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Root and tip (4:4)</text><text x=\"60\" y=\"40\" text-anchor=\"middle\" class=\"s b\">Root black, tip white</text><text x=\"180\" y=\"40\" text-anchor=\"middle\" class=\"s b\">Root white, tip black</text><text x=\"300\" y=\"40\" text-anchor=\"middle\" class=\"s b\">One hair, split on top</text><rect x=\"0\" y=\"134\" width=\"360\" height=\"8\" class=\"gr\"/><line x1=\"0\" y1=\"134\" x2=\"360\" y2=\"134\" class=\"ln\"/><rect x=\"8\" y=\"124\" width=\"104\" height=\"10\" class=\"tl\"/><rect x=\"128\" y=\"124\" width=\"104\" height=\"10\" class=\"tl\"/><rect x=\"248\" y=\"124\" width=\"104\" height=\"10\" class=\"tl\"/><rect x=\"48\" y=\"60\" width=\"5\" height=\"34\" class=\"vs\"/><rect x=\"48\" y=\"94\" width=\"5\" height=\"30\" class=\"op2\"/><rect x=\"64\" y=\"60\" width=\"5\" height=\"34\" class=\"vs\"/><rect x=\"64\" y=\"94\" width=\"5\" height=\"30\" class=\"op2\"/><rect x=\"168\" y=\"60\" width=\"5\" height=\"34\" class=\"op2\"/><rect x=\"168\" y=\"94\" width=\"5\" height=\"30\" class=\"vs\"/><rect x=\"184\" y=\"60\" width=\"5\" height=\"34\" class=\"op2\"/><rect x=\"184\" y=\"94\" width=\"5\" height=\"30\" class=\"vs\"/><rect x=\"297\" y=\"94\" width=\"5\" height=\"30\" class=\"vs\"/><polygon points=\"297,94 302,94 292,60 287,60\" class=\"vs\"/><polygon points=\"297,94 302,94 314,60 309,60\" class=\"vs\"/><text x=\"60\" y=\"160\" text-anchor=\"middle\" class=\"s g b\">tahor</text><text x=\"180\" y=\"160\" text-anchor=\"middle\" class=\"s r b\">tamei</text><text x=\"300\" y=\"160\" text-anchor=\"middle\" class=\"s g b\">tahor</text><text x=\"60\" y=\"176\" text-anchor=\"middle\" class=\"s m\">root must turn white</text><text x=\"180\" y=\"176\" text-anchor=\"middle\" class=\"s m\">the root is white</text><text x=\"300\" y=\"176\" text-anchor=\"middle\" class=\"s m\">really only one hair</text><text x=\"76\" y=\"80\" text-anchor=\"start\" class=\"s m\">tip</text><text x=\"76\" y=\"112\" text-anchor=\"start\" class=\"s m\">root</text><text x=\"180\" y=\"200\" text-anchor=\"middle\" class=\"s m\">Dark = black part of the hair; white = white part.</text></svg>",
+   "cap": "The hair must turn white at the root, next to the nega (Bartenura, from the verse 'the hair in the nega turned white'). Black at the root and white at the tip is tahor; white at the root is tamei. One hair that splits at the top only looks like two, so it is tahor."
+  },
+  {
+   "m": "4:4",
+   "t": "A bright spot with black hairs too",
+   "svg": "<svg viewBox=\"0 0 360 196\" role=\"img\" aria-label=\"A bright spot exactly the size of a gris with two white hairs and the rest full of black hairs is tamei; the black hairs do not make it smaller. Beside it: how much of the hair must be white.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">A bahares with black hairs too (4:4)</text><rect x=\"30\" y=\"40\" width=\"120\" height=\"104\" rx=\"6\" class=\"tl\"/><rect x=\"39\" y=\"47\" width=\"2.5\" height=\"10\" class=\"op2\"/><rect x=\"39\" y=\"63\" width=\"2.5\" height=\"10\" class=\"op2\"/><rect x=\"39\" y=\"79\" width=\"2.5\" height=\"10\" class=\"op2\"/><rect x=\"39\" y=\"95\" width=\"2.5\" height=\"10\" class=\"op2\"/><rect x=\"39\" y=\"111\" width=\"2.5\" height=\"10\" class=\"op2\"/><rect x=\"39\" y=\"127\" width=\"2.5\" height=\"10\" class=\"op2\"/><rect x=\"55\" y=\"47\" width=\"2.5\" height=\"10\" class=\"op2\"/><rect x=\"55\" y=\"63\" width=\"2.5\" height=\"10\" class=\"op2\"/><rect x=\"55\" y=\"79\" width=\"2.5\" height=\"10\" class=\"op2\"/><rect x=\"55\" y=\"95\" width=\"2.5\" height=\"10\" class=\"op2\"/><rect x=\"55\" y=\"111\" width=\"2.5\" height=\"10\" class=\"op2\"/><rect x=\"55\" y=\"127\" width=\"2.5\" height=\"10\" class=\"op2\"/><rect x=\"71\" y=\"47\" width=\"2.5\" height=\"10\" class=\"op2\"/><rect x=\"71\" y=\"63\" width=\"2.5\" height=\"10\" class=\"op2\"/><rect x=\"71\" y=\"95\" width=\"2.5\" height=\"10\" class=\"op2\"/><rect x=\"71\" y=\"111\" width=\"2.5\" height=\"10\" class=\"op2\"/><rect x=\"71\" y=\"127\" width=\"2.5\" height=\"10\" class=\"op2\"/><rect x=\"87\" y=\"47\" width=\"2.5\" height=\"10\" class=\"op2\"/><rect x=\"87\" y=\"63\" width=\"2.5\" height=\"10\" class=\"op2\"/><rect x=\"87\" y=\"79\" width=\"2.5\" height=\"10\" class=\"op2\"/><rect x=\"87\" y=\"95\" width=\"2.5\" height=\"10\" class=\"op2\"/><rect x=\"87\" y=\"111\" width=\"2.5\" height=\"10\" class=\"op2\"/><rect x=\"87\" y=\"127\" width=\"2.5\" height=\"10\" class=\"op2\"/><rect x=\"103\" y=\"47\" width=\"2.5\" height=\"10\" class=\"op2\"/><rect x=\"103\" y=\"63\" width=\"2.5\" height=\"10\" class=\"op2\"/><rect x=\"103\" y=\"79\" width=\"2.5\" height=\"10\" class=\"op2\"/><rect x=\"103\" y=\"111\" width=\"2.5\" height=\"10\" class=\"op2\"/><rect x=\"103\" y=\"127\" width=\"2.5\" height=\"10\" class=\"op2\"/><rect x=\"119\" y=\"47\" width=\"2.5\" height=\"10\" class=\"op2\"/><rect x=\"119\" y=\"63\" width=\"2.5\" height=\"10\" class=\"op2\"/><rect x=\"119\" y=\"79\" width=\"2.5\" height=\"10\" class=\"op2\"/><rect x=\"119\" y=\"95\" width=\"2.5\" height=\"10\" class=\"op2\"/><rect x=\"119\" y=\"111\" width=\"2.5\" height=\"10\" class=\"op2\"/><rect x=\"119\" y=\"127\" width=\"2.5\" height=\"10\" class=\"op2\"/><rect x=\"135\" y=\"47\" width=\"2.5\" height=\"10\" class=\"op2\"/><rect x=\"135\" y=\"63\" width=\"2.5\" height=\"10\" class=\"op2\"/><rect x=\"135\" y=\"79\" width=\"2.5\" height=\"10\" class=\"op2\"/><rect x=\"135\" y=\"95\" width=\"2.5\" height=\"10\" class=\"op2\"/><rect x=\"135\" y=\"111\" width=\"2.5\" height=\"10\" class=\"op2\"/><rect x=\"135\" y=\"127\" width=\"2.5\" height=\"10\" class=\"op2\"/><rect x=\"71\" y=\"79\" width=\"3\" height=\"10\" class=\"vs\"/><rect x=\"103\" y=\"95\" width=\"3\" height=\"10\" class=\"vs\"/><line x1=\"76\" y1=\"84\" x2=\"170\" y2=\"60\" class=\"ar2\"/><line x1=\"108\" y1=\"98\" x2=\"170\" y2=\"62\" class=\"ar2\"/><text x=\"174\" y=\"64\" text-anchor=\"start\" class=\"s\">2 white hairs</text><text x=\"90\" y=\"160\" text-anchor=\"middle\" class=\"s m\">exactly a gris, rest black hairs</text><text x=\"90\" y=\"176\" text-anchor=\"middle\" class=\"s r b\">tamei: black hairs don't shrink it</text><rect x=\"196\" y=\"82\" width=\"160\" height=\"94\" rx=\"6\" class=\"vs\"/><text x=\"276\" y=\"100\" text-anchor=\"middle\" class=\"s b\">How much white?</text><text x=\"276\" y=\"118\" text-anchor=\"middle\" class=\"s\">R' Meir: any amount</text><text x=\"276\" y=\"134\" text-anchor=\"middle\" class=\"s\">R' Shimon: enough to cut</text><text x=\"276\" y=\"148\" text-anchor=\"middle\" class=\"s\">with scissors</text><text x=\"276\" y=\"166\" text-anchor=\"middle\" class=\"s m\">(Bartenura: see caption)</text></svg>",
+   "cap": "Bartenura: a bright spot exactly the size of a gris with two white hairs, and the rest full of black hairs, is tamei; the black hairs do not make the spot smaller than a gris. On how much white: Rabbi Meir says any amount, Rabbi Shimon enough to cut with scissors. Bartenura rules the hair must be long enough to cut with scissors, but any amount of white is enough."
+  }
+ ]
+}

@@ -1,0 +1,248 @@
+{
+ "date": "2026-12-10",
+ "refs": [
+  [
+   "Negaim",
+   7,
+   3
+  ],
+  [
+   "Negaim",
+   7,
+   4
+  ]
+ ],
+ "title": "נגעים פרק ז׳, משניות ג׳–ד׳",
+ "summary": "Mishna 3 goes through the steps of a white spot (baheres) shown to the kohen. If it has no signs of tumah (no white hair and no healthy flesh), at the start and at the end of the first week the kohen isolates the person for a week; at the end of the second week he releases him, and once released he stays released. If signs of tumah came out just before the kohen isolated or released him, or even after the release, he declares him definitely tamei (muchlat); a spot that has signs from the start is also declared tamei. If the signs went away just before the kohen declared him tamei, then at the start or end of the first week he isolates him, and at the end of the second week or after a release he releases him. Mishna 4 teaches that plucking out signs of tumah (like white hair) or burning away the healthy flesh breaks a negative commandment. If he did it before coming to the kohen he is tahor, but after he was declared tamei he stays tamei; Rabbi Akiva proved to Rabban Gamliel and Rabbi Yehoshua that during the isolation he is also tahor, and the halacha follows him. For one who plucked after being declared tamei, Rabbi Eliezer says he becomes tahor when another nega comes out and he becomes tahor from it, while the Chachamim (the halacha) say only when the nega spreads over his whole body or his spot shrinks to less than a gris.",
+ "card": [
+  {
+   "m": "7:3",
+   "he": "בַּהֶרֶת וְאֵין בָּהּ כְּלוּם · וּבָהּ סִימָנֵי טֻמְאָה",
+   "pts": [
+    "No signs: start and end of week 1, isolate; end of week 2, release",
+    "Signs came before he isolated or released (even after): declare tamei",
+    "Signs from the start: declare tamei",
+    "Signs left before declaring: start/week 1 isolate; week 2/after, release"
+   ]
+  },
+  {
+   "m": "7:4",
+   "he": "הַתּוֹלֵשׁ · הַכּוֹוֶה אֶת הַמִּחְיָה",
+   "pts": [
+    "Plucking signs or burning michya: a lav",
+    "Before the kohen, or during isolation (R' Akiva): tahor",
+    "After being declared tamei: stays tamei",
+    "Tahor when? R' Eliezer: a new nega healed; Chachamim: spreads all over or under a gris"
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "he": "הֶסְגֵּר",
+   "en": "Isolation (hesger)",
+   "x": "A spot with no signs of tumah is not yet tamei or tahor; the kohen shuts the person away for a week and looks again, up to two weeks (7:3)."
+  },
+  {
+   "he": "פְּטוּר",
+   "en": "Release",
+   "x": "If no sign came out by the end of the second week, the kohen releases him and he is tahor. Bartenura: if nothing new comes out, he stays released all his life and is not isolated again."
+  },
+  {
+   "he": "מֻחְלָט",
+   "en": "Declared definitely tamei",
+   "x": "When a sign of tumah is seen (white hair, healthy flesh, or spreading at the end of a week), the kohen declares him definitely tamei. Bartenura: once the kohen already isolated him, he does not declare him tamei in the middle of that week."
+  },
+  {
+   "he": "סִימָנֵי טֻמְאָה",
+   "en": "Signs of tumah",
+   "x": "In a white spot on the skin: white hair and healthy flesh (michya), and spreading at the end of a week. Bartenura on 7:4: also yellow hair in a nesek (a spot on the head or beard)."
+  },
+  {
+   "he": "הִשָּׁמֶר בְּנֶגַע הַצָּרַעַת",
+   "en": "\"Guard yourself in a nega of tzaraas\"",
+   "x": "The verse Bartenura brings for the lav against plucking the signs or burning the healthy flesh: wherever the Torah says hishamer, it is a negative commandment."
+  }
+ ],
+ "vocab": [
+  {
+   "he": "וְאֵין בָּהּ כְּלוּם",
+   "en": "and there is nothing in it (no white hair and no healthy flesh)"
+  },
+  {
+   "he": "יַסְגִּיר",
+   "en": "he isolates him (shuts him away for a week)"
+  },
+  {
+   "he": "יִפְטֹר",
+   "en": "he releases him (declares him tahor)"
+  },
+  {
+   "he": "לְאַחַר הַפְּטוּר",
+   "en": "after the release"
+  },
+  {
+   "he": "יַחְלִיט",
+   "en": "he declares him definitely tamei"
+  },
+  {
+   "he": "וְנוֹלְדוּ לוֹ",
+   "en": "and there came out on him (new signs)"
+  },
+  {
+   "he": "וְהָלְכוּ לָהֶן",
+   "en": "and they went away"
+  },
+  {
+   "he": "הַתּוֹלֵשׁ",
+   "en": "one who plucks out"
+  },
+  {
+   "he": "וְהַכּוֹוֶה אֶת הַמִּחְיָה",
+   "en": "and one who burns away the healthy flesh"
+  },
+  {
+   "he": "עוֹבֵר בְּלֹא תַעֲשֶׂה",
+   "en": "breaks a negative commandment"
+  },
+  {
+   "he": "בְּתוֹךְ הֶסְגֵּרוֹ",
+   "en": "during his isolation"
+  },
+  {
+   "he": "עַד שֶׁתִּפְרַח בְּכֻלּוֹ",
+   "en": "until it spreads over his whole body"
+  }
+ ],
+ "questions": [
+  {
+   "q": "בַּהֶרֶת וְאֵין בָּהּ כְּלוּם – מָה עוֹשֶׂה הַכֹּהֵן?",
+   "a": "בַּתְּחִלָּה וּבְסוֹף שָׁבוּעַ רִאשׁוֹן – יַסְגִּיר; בְּסוֹף שָׁבוּעַ שֵׁנִי – יִפְטֹר.",
+   "qEn": "A white spot with no signs in it: what does the kohen do?",
+   "aEn": "At the start and at the end of the first week he isolates him; at the end of the second week he releases him."
+  },
+  {
+   "q": "הָיָה הַכֹּהֵן עוֹמֵד לְהַסְגִּירוֹ, וְנוֹלְדוּ לוֹ סִימָנֵי טֻמְאָה – מָה הַדִּין?",
+   "a": "יַחְלִיט. אֲבָל מִשֶּׁהִסְגִּירוֹ, אֵין מַחְלִיטִין אֶת הַמֻּסְגָּר בְּתוֹךְ הַשָּׁבוּעַ (ברטנורא).",
+   "qEn": "The kohen was about to isolate him, and signs of tumah came out. What is the ruling?",
+   "aEn": "He declares him tamei. But once he has already isolated him, he does not declare him tamei during that week (Bartenura)."
+  },
+  {
+   "q": "הָיָה עוֹמֵד לְהַחְלִיטוֹ וְהָלְכוּ לָהֶן סִימָנֵי טֻמְאָה – מָה הַדִּין?",
+   "a": "בַּתְּחִלָּה אוֹ בְּסוֹף שָׁבוּעַ רִאשׁוֹן – יַסְגִּיר; בְּסוֹף שָׁבוּעַ שֵׁנִי אוֹ לְאַחַר הַפְּטוּר – יִפְטֹר.",
+   "qEn": "He was about to declare him tamei and the signs went away. What is the ruling?",
+   "aEn": "At the start or the end of the first week he isolates him; at the end of the second week or after a release he releases him."
+  },
+  {
+   "q": "הַתּוֹלֵשׁ סִימָנֵי טֻמְאָה – בְּאֵיזֶה אִסּוּר הוּא עוֹבֵר, וּמָה דִּינוֹ לְטָהֳרָה?",
+   "a": "עוֹבֵר בְּלֹא תַעֲשֶׂה (הִשָּׁמֶר בְּנֶגַע הַצָּרַעַת). עַד שֶׁלֹּא בָא אֵצֶל הַכֹּהֵן – טָהוֹר; לְאַחַר הֶחְלֵטוֹ – טָמֵא.",
+   "qEn": "One who plucks out signs of tumah: what prohibition does he break, and is he tahor?",
+   "aEn": "He breaks a negative commandment ('guard yourself in a nega of tzaraas'). Before coming to the kohen he is tahor; after he was declared tamei he stays tamei."
+  },
+  {
+   "q": "מָה שָׁאַל רַבִּי עֲקִיבָא, וּמַה פָּסַק?",
+   "a": "שָׁאַל: תָּלַשׁ בְּתוֹךְ הֶסְגֵּרוֹ, מַה הוּא? וְהֵבִיא רְאָיָה: בֵּין עוֹמֵד לִפְנֵי הַכֹּהֵן בֵּין בְּתוֹךְ הֶסְגֵּרוֹ – טָהוֹר עַד שֶׁיְּטַמְּאֶנּוּ הַכֹּהֵן. וְכֵן הֲלָכָה.",
+   "qEn": "What did Rabbi Akiva ask, and what did he rule?",
+   "aEn": "He asked about one who plucked during his isolation. He proved that whether standing before the kohen or during isolation, he is tahor until the kohen declares him tamei. The halacha follows him."
+  },
+  {
+   "q": "מֻחְלָט שֶׁתָּלַשׁ – מֵאֵימָתַי הִיא טָהֳרָתוֹ?",
+   "a": "רַבִּי אֱלִיעֶזֶר: לִכְשֶׁיִּוָּלֵד לוֹ נֶגַע אַחֵר וְיִטְהַר מִמֶּנּוּ. חֲכָמִים: עַד שֶׁתִּפְרַח בְּכֻלּוֹ, אוֹ עַד שֶׁתִּתְמַעֵט בַּהַרְתּוֹ מִכַּגְּרִיס. וַהֲלָכָה כַּחֲכָמִים.",
+   "qEn": "One declared tamei who plucked the signs: when does he become tahor?",
+   "aEn": "Rabbi Eliezer: when another nega comes out and he becomes tahor from it. The Chachamim: when it spreads over his whole body, or his spot shrinks to less than a gris. The halacha follows the Chachamim."
+  }
+ ],
+ "tf": [
+  {
+   "en": "A spot with no signs at the end of the second week is released as tahor.",
+   "ok": true,
+   "why": "True — at the end of week 2 he is released (7:3)."
+  },
+  {
+   "en": "A spot with no signs at the end of the first week is released as tahor.",
+   "ok": false,
+   "why": "False — at the end of week 1 he is isolated again (7:3)."
+  },
+  {
+   "en": "If signs of tumah come out after a person was released, the kohen declares him tamei.",
+   "ok": true,
+   "why": "True — even after the release, he declares him tamei (7:3, Bartenura)."
+  },
+  {
+   "en": "One who plucks out a white hair before coming to the kohen does nothing wrong.",
+   "ok": false,
+   "why": "False — he breaks a lav, even though he is tahor (7:4)."
+  },
+  {
+   "en": "One who plucked out the signs after being declared tamei becomes tahor right away.",
+   "ok": false,
+   "why": "False — after he was declared tamei he stays tamei (7:4)."
+  },
+  {
+   "en": "Rabbi Akiva rules that one who plucked during his isolation is tahor.",
+   "ok": true,
+   "why": "True — tahor until the kohen declares him tamei; halacha like him (7:4)."
+  }
+ ],
+ "which": [
+  {
+   "en": "A spot with nothing in it is isolated at the end of the first week",
+   "m": "7:3"
+  },
+  {
+   "en": "The signs went away just as the kohen was about to declare him tamei",
+   "m": "7:3"
+  },
+  {
+   "en": "Burning away the healthy flesh breaks a negative commandment",
+   "m": "7:4"
+  },
+  {
+   "en": "Rabbi Akiva's question on the way to Gadvad",
+   "m": "7:4"
+  }
+ ],
+ "who": [
+  {
+   "en": "Plucking during the isolation is like before the kohen: tahor until the kohen declares him tamei",
+   "who": "Rabbi Akiva"
+  },
+  {
+   "en": "We did not hear a ruling about plucking during the isolation",
+   "who": "Rabban Gamliel and Rabbi Yehoshua"
+  },
+  {
+   "en": "He becomes tahor when another nega comes out and he becomes tahor from it",
+   "who": "Rabbi Eliezer"
+  },
+  {
+   "en": "He becomes tahor only when it spreads over his whole body or the spot shrinks below a gris",
+   "who": "the Chachamim"
+  }
+ ],
+ "pics": [
+  {
+   "m": "7:3",
+   "t": "A spot with no signs, week by week",
+   "svg": "<svg viewBox=\"0 0 360 214\" role=\"img\" aria-label=\"Timeline of a white spot with no signs of tumah. When first shown to the kohen he isolates the person for a week. At the end of the first week, if nothing changed, he isolates again. At the end of the second week, if nothing changed, he releases him and he is tahor. If signs of tumah appear before the kohen isolates or releases him, or even after the release, he declares him definitely tamei.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">A spot with no signs of tumah (7:3)</text><rect x=\"4\" y=\"30\" width=\"104\" height=\"44\" rx=\"4\" class=\"vs\"/><text x=\"56.0\" y=\"49.0\" text-anchor=\"middle\" class=\"s\">shown to</text><text x=\"56.0\" y=\"63.0\" text-anchor=\"middle\" class=\"s\">the kohen</text><rect x=\"128\" y=\"30\" width=\"104\" height=\"44\" rx=\"4\" class=\"vs\"/><text x=\"180.0\" y=\"49.0\" text-anchor=\"middle\" class=\"s\">end of</text><text x=\"180.0\" y=\"63.0\" text-anchor=\"middle\" class=\"s\">week 1</text><rect x=\"252\" y=\"30\" width=\"104\" height=\"44\" rx=\"4\" class=\"vs\"/><text x=\"304.0\" y=\"49.0\" text-anchor=\"middle\" class=\"s\">end of</text><text x=\"304.0\" y=\"63.0\" text-anchor=\"middle\" class=\"s\">week 2</text><line x1=\"110\" y1=\"52\" x2=\"120\" y2=\"52\" class=\"ar2\"/><polygon points=\"126,52 119,49 119,55\" class=\"ah2\"/><line x1=\"234\" y1=\"52\" x2=\"244\" y2=\"52\" class=\"ar2\"/><polygon points=\"250,52 243,49 243,55\" class=\"ah2\"/><text x=\"56\" y=\"92\" text-anchor=\"middle\" class=\"s b\">isolate</text><text x=\"180\" y=\"92\" text-anchor=\"middle\" class=\"s b\">isolate again</text><text x=\"304\" y=\"92\" text-anchor=\"middle\" class=\"s g b\">release: tahor</text><text x=\"304\" y=\"106\" text-anchor=\"middle\" class=\"s m\">(stays released)</text><line x1=\"4\" y1=\"120\" x2=\"356\" y2=\"120\" class=\"dm\"/><text x=\"180\" y=\"140\" text-anchor=\"middle\" class=\"s\">Signs of tumah came out (white hair, healthy flesh, spreading)</text><text x=\"180\" y=\"154\" text-anchor=\"middle\" class=\"s\">before he isolated or released him, or after the release:</text><rect x=\"90\" y=\"164\" width=\"180\" height=\"30\" rx=\"4\" class=\"tl\"/><text x=\"180.0\" y=\"183.0\" text-anchor=\"middle\" class=\"s b r\">declare him tamei (muchlat)</text><text x=\"180\" y=\"210\" text-anchor=\"middle\" class=\"s m\">Bartenura: but not in the middle of an isolation week</text></svg>",
+   "cap": "A spot with no white hair and no healthy flesh is isolated when first shown and again at the end of the first week; at the end of the second week he is released as tahor. If signs of tumah come out before the kohen isolates or releases him, or even after the release, he declares him definitely tamei. Bartenura: once already isolated, he is not declared tamei in the middle of that week."
+  },
+  {
+   "m": "7:3",
+   "t": "When the signs come or go",
+   "svg": "<svg viewBox=\"0 0 360 206\" role=\"img\" aria-label=\"Table. If signs of tumah appeared just before the kohen acted, at any stage he declares him tamei. If signs went away just before he declared him tamei: at the start or the end of the first week he isolates him; at the end of the second week or after a release he releases him.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Signs came or went before the kohen spoke (7:3)</text><rect x=\"4\" y=\"26\" width=\"352\" height=\"34\" class=\"cv\"/><text x=\"10\" y=\"47\" class=\"s b\">When?</text><text x=\"208\" y=\"40\" text-anchor=\"middle\" class=\"s b\">Signs</text><text x=\"208\" y=\"54\" text-anchor=\"middle\" class=\"s b\">appeared</text><text x=\"306\" y=\"40\" text-anchor=\"middle\" class=\"s b\">Signs</text><text x=\"306\" y=\"54\" text-anchor=\"middle\" class=\"s b\">went away</text><text x=\"10\" y=\"78\" class=\"s\">At the start</text><text x=\"208\" y=\"78\" text-anchor=\"middle\" class=\"s b r\">tamei</text><text x=\"306\" y=\"78\" text-anchor=\"middle\" class=\"s b \">isolate</text><line x1=\"4\" y1=\"86\" x2=\"356\" y2=\"86\" class=\"dm\"/><text x=\"10\" y=\"104\" class=\"s\">End of week 1</text><text x=\"208\" y=\"104\" text-anchor=\"middle\" class=\"s b r\">tamei</text><text x=\"306\" y=\"104\" text-anchor=\"middle\" class=\"s b \">isolate</text><line x1=\"4\" y1=\"112\" x2=\"356\" y2=\"112\" class=\"dm\"/><text x=\"10\" y=\"130\" class=\"s\">End of week 2</text><text x=\"208\" y=\"130\" text-anchor=\"middle\" class=\"s b r\">tamei</text><text x=\"306\" y=\"130\" text-anchor=\"middle\" class=\"s b g\">release</text><line x1=\"4\" y1=\"138\" x2=\"356\" y2=\"138\" class=\"dm\"/><text x=\"10\" y=\"156\" class=\"s\">After the release</text><text x=\"208\" y=\"156\" text-anchor=\"middle\" class=\"s b r\">tamei</text><text x=\"306\" y=\"156\" text-anchor=\"middle\" class=\"s b g\">release</text><line x1=\"4\" y1=\"164\" x2=\"356\" y2=\"164\" class=\"dm\"/><line x1=\"160\" y1=\"26\" x2=\"160\" y2=\"164\" class=\"dm\"/><line x1=\"256\" y1=\"26\" x2=\"256\" y2=\"164\" class=\"dm\"/><text x=\"180\" y=\"182\" text-anchor=\"middle\" class=\"s m\">\"Tamei\" = he declares him muchlat. \"Release\" = tahor.</text><text x=\"180\" y=\"198\" text-anchor=\"middle\" class=\"s m\">A spot that had signs from the start: declared tamei.</text></svg>",
+   "cap": "If signs came out just before the kohen spoke, he declares him tamei at any stage. If the signs went away just before he declared him tamei, it depends on the stage: at the start or end of week 1 he isolates him; at the end of week 2 or after a release he releases him."
+  },
+  {
+   "m": "7:4",
+   "t": "Plucking out the signs",
+   "svg": "<svg viewBox=\"0 0 360 226\" role=\"img\" aria-label=\"Plucking out signs of tumah such as white hair, or burning away healthy flesh, breaks a negative commandment. If he plucked them before coming to the kohen, he is tahor. During the isolation, Rabbi Akiva says tahor, and the halacha follows him. After the kohen declared him tamei, he stays tamei.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Plucking out the signs (7:4)</text><ellipse cx=\"60\" cy=\"62\" rx=\"40\" ry=\"24\" class=\"vs\"/><line x1=\"48\" y1=\"66\" x2=\"44\" y2=\"48\" class=\"ln\"/><line x1=\"62\" y1=\"68\" x2=\"62\" y2=\"48\" class=\"ln\"/><line x1=\"76\" y1=\"66\" x2=\"80\" y2=\"48\" class=\"ln\"/><text x=\"60\" y=\"100\" text-anchor=\"middle\" class=\"s m\">white hairs plucked</text><text x=\"120\" y=\"52\" class=\"s b r\">Plucking signs or burning</text><text x=\"120\" y=\"66\" class=\"s b r\">the healthy flesh is a lav</text><text x=\"120\" y=\"80\" class=\"s m\">(\"Guard yourself in a nega of tzaraas\")</text><text x=\"180\" y=\"124\" text-anchor=\"middle\" class=\"s b\">Is he tamei? It depends when he plucked:</text><rect x=\"4\" y=\"134\" width=\"112\" height=\"46\" rx=\"4\" class=\"th\"/><text x=\"60.0\" y=\"154.0\" text-anchor=\"middle\" class=\"s\">before coming</text><text x=\"60.0\" y=\"168.0\" text-anchor=\"middle\" class=\"s\">to the kohen</text><rect x=\"124\" y=\"134\" width=\"112\" height=\"46\" rx=\"4\" class=\"th\"/><text x=\"180.0\" y=\"154.0\" text-anchor=\"middle\" class=\"s\">during the</text><text x=\"180.0\" y=\"168.0\" text-anchor=\"middle\" class=\"s\">isolation</text><rect x=\"244\" y=\"134\" width=\"112\" height=\"46\" rx=\"4\" class=\"tl\"/><text x=\"300.0\" y=\"154.0\" text-anchor=\"middle\" class=\"s\">after he was</text><text x=\"300.0\" y=\"168.0\" text-anchor=\"middle\" class=\"s\">declared tamei</text><text x=\"60\" y=\"196\" text-anchor=\"middle\" class=\"s g b\">tahor</text><text x=\"180\" y=\"196\" text-anchor=\"middle\" class=\"s g b\">tahor</text><text x=\"180\" y=\"210\" text-anchor=\"middle\" class=\"s m\">R' Akiva (halacha)</text><text x=\"300\" y=\"196\" text-anchor=\"middle\" class=\"s r b\">tamei</text></svg>",
+   "cap": "Plucking out a sign of tumah, like white hair, or burning away the healthy flesh breaks a lav. Before he came to the kohen he is tahor; during the isolation Rabbi Akiva rules tahor (the halacha); after the kohen declared him tamei he stays tamei."
+  },
+  {
+   "m": "7:4",
+   "t": "When does he become tahor?",
+   "svg": "<svg viewBox=\"0 0 360 214\" role=\"img\" aria-label=\"A man declared tamei who then plucked out the signs stays tamei. When does he become tahor? Rabbi Eliezer: when another nega comes out on him and he becomes tahor from it. The Chachamim: when the nega spreads over his whole body, or his white spot shrinks to less than a gris. The halacha follows the Chachamim.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">He plucked after being declared tamei (7:4)</text><text x=\"180\" y=\"34\" text-anchor=\"middle\" class=\"s m\">He stays tamei. When can he become tahor?</text><rect x=\"4\" y=\"46\" width=\"170\" height=\"90\" rx=\"4\" class=\"vs\"/><text x=\"89\" y=\"64\" text-anchor=\"middle\" class=\"s b\">Rabbi Eliezer</text><text x=\"89\" y=\"84\" text-anchor=\"middle\" class=\"s\">when another nega</text><text x=\"89\" y=\"98\" text-anchor=\"middle\" class=\"s\">comes out on him and he</text><text x=\"89\" y=\"112\" text-anchor=\"middle\" class=\"s\">becomes tahor from it</text><rect x=\"186\" y=\"46\" width=\"170\" height=\"90\" rx=\"4\" class=\"th\"/><text x=\"271\" y=\"64\" text-anchor=\"middle\" class=\"s b\">Chachamim (halacha)</text><text x=\"271\" y=\"84\" text-anchor=\"middle\" class=\"s\">when it spreads over</text><text x=\"271\" y=\"98\" text-anchor=\"middle\" class=\"s\">his whole body, or his</text><text x=\"271\" y=\"112\" text-anchor=\"middle\" class=\"s\">spot shrinks under a gris</text><text x=\"180\" y=\"160\" text-anchor=\"middle\" class=\"s m\">Bartenura: \"spreads over his whole body\" helps only</text><text x=\"180\" y=\"174\" text-anchor=\"middle\" class=\"s m\">one who plucked hair, not one who burned the healthy flesh.</text><text x=\"180\" y=\"200\" text-anchor=\"middle\" class=\"s g b\">Under a gris he is tahor even without plucking.</text></svg>",
+   "cap": "One declared tamei who then plucked the signs stays tamei. Rabbi Eliezer says he becomes tahor when a new nega comes out and he is cleansed from it. The Chachamim, whom the halacha follows, say only when the nega spreads over his whole body or the spot shrinks below a gris."
+  }
+ ]
+}

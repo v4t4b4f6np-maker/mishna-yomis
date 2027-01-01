@@ -1,0 +1,224 @@
+{
+ "date": "2026-12-13",
+ "refs": [
+  [
+   "Negaim",
+   8,
+   4
+  ],
+  [
+   "Negaim",
+   8,
+   5
+  ]
+ ],
+ "title": "נגעים פרק ח׳, משניות ד׳–ה׳",
+ "summary": "These two mishnayos continue the rule that white covering the whole body (poreach bechulo) makes a person tahor. Mishna 4: whenever the white covering the tips of the limbs made a tamei person tahor, if the tips show again he is tamei; and whenever the tips showing again made him tamei, if they are covered again he is tahor — back and forth, even a hundred times. Mishna 5: any part of the body that can get a baheres (ordinary skin) must be covered for him to become tahor, but parts that cannot get a baheres — the head and beard, and a festering boil, burn or blister — do not hold it back. So if the white covered everything except those places, he is tahor, and stays tahor even if the head later goes bald or the boil turns into a scar. But if half a lentil of skin next to those places was left uncovered, and then the head went bald or the boil became a scar, he is tamei until the white covers all of him, even if that half lentil later turns white.",
+ "card": [
+  {
+   "m": "8:4",
+   "he": "רָאשֵׁי אֵבָרִים · אֲפִלּוּ מֵאָה פְעָמִים",
+   "pts": [
+    "Tips covered made him tahor; tips show again: tamei",
+    "Tips showing made him tamei; covered again: tahor",
+    "Back and forth, even a hundred times"
+   ]
+  },
+  {
+   "m": "8:5",
+   "he": "מְעַכֵּב אֶת הַפְּרִיחָה · נִקְרְחוּ · צָרֶבֶת",
+   "pts": [
+    "Skin that can get a baheres, left uncovered, holds back tahara",
+    "Head, beard, festering boil/burn/blister don't hold back",
+    "White over all but those, later bald or scarred: tahor",
+    "½ lentil left next to them, later bald/scar: tamei till white covers all"
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "he": "פָּרְחָה בְכֻלּוֹ",
+   "en": "Spread over his whole body",
+   "x": "When the white of the tzaraas covers the person from head to foot, someone who was tamei becomes tahor."
+  },
+  {
+   "he": "רָאשֵׁי אֵבָרִים",
+   "en": "Tips of the limbs",
+   "x": "Places like the fingers, toes and nose. Bartenura says they count as ordinary skin, since the nega can spread onto them, so they must be covered too."
+  },
+  {
+   "he": "מְעַכֵּב אֶת הַפְּרִיחָה",
+   "en": "Holds back the spreading",
+   "x": "A place that is not covered by the white and keeps him from becoming tahor. Bartenura: even the smallest bit of ordinary skin left uncovered holds back his tahara."
+  },
+  {
+   "he": "הָרָאוּי לִטַּמֵּא בְנֶגַע הַבַּהֶרֶת",
+   "en": "Fit to get a baheres",
+   "x": "Ordinary skin of the body (Bartenura: 'like skin of the flesh'). The head and beard and a festering boil, burn or blister are not fit, so they do not hold back the spreading."
+  },
+  {
+   "he": "צָרֶבֶת",
+   "en": "A scar",
+   "x": "A boil, burn or blister that healed into a scar. Bartenura: once it is a scar (or the head is bald) it is like ordinary skin, but if it was not fit when the white spread, it does not hold back."
+  }
+ ],
+ "vocab": [
+  {
+   "he": "פְּרִיחַת",
+   "en": "the breaking out (spreading) of"
+  },
+  {
+   "he": "כְּשֶׁיַּחְזְרוּ",
+   "en": "when they come back (show again)"
+  },
+  {
+   "he": "חֲזִירַת",
+   "en": "the return (reappearing) of"
+  },
+  {
+   "he": "נִתְכַּסּוּ",
+   "en": "they became covered"
+  },
+  {
+   "he": "נִתְגַּלּוּ",
+   "en": "they became uncovered"
+  },
+  {
+   "he": "אֲפִלּוּ מֵאָה פְעָמִים",
+   "en": "even a hundred times"
+  },
+  {
+   "he": "מְעַכֵּב",
+   "en": "holds back; prevents"
+  },
+  {
+   "he": "הַזָּקָן",
+   "en": "the beard"
+  },
+  {
+   "he": "הַשְּׁחִין",
+   "en": "the boil"
+  },
+  {
+   "he": "הַמִּכְוָה",
+   "en": "the burn"
+  },
+  {
+   "he": "הַקֶּדַח הַמּוֹרְדִין",
+   "en": "the festering (inflamed) blister"
+  },
+  {
+   "he": "נִקְרְחוּ",
+   "en": "became bald"
+  }
+ ],
+ "questions": [
+  {
+   "q": "רָאשֵׁי אֵבָרִים שֶׁבִּפְרִיחָתָן טִהֲרוּ אֶת הַטָּמֵא, וְחָזְרוּ וְנִתְגַּלּוּ – מַה דִּינוֹ?",
+   "a": "טָמֵא.",
+   "qEn": "The tips of the limbs were covered and that made a tamei person tahor; then they showed again. What is the ruling?",
+   "aEn": "He is tamei."
+  },
+  {
+   "q": "רָאשֵׁי אֵבָרִים שֶׁבַּחֲזִירָתָם טִמְּאוּ אֶת הַטָּהוֹר, וְחָזְרוּ וְנִתְכַּסּוּ – מַה דִּינוֹ?",
+   "a": "טָהוֹר, שֶׁפָּשָׂה עֲלֵיהֶם הַנֶּגַע (ברטנורא).",
+   "qEn": "The tips showing again made a tahor person tamei; then they were covered again. What is the ruling?",
+   "aEn": "He is tahor; the nega spread over them (Bartenura)."
+  },
+  {
+   "q": "כַּמָּה פְעָמִים יָכוֹל הַדִּין לְהִשְׁתַּנּוֹת כָּךְ?",
+   "a": "אֲפִלּוּ מֵאָה פְעָמִים.",
+   "qEn": "How many times can the ruling switch back and forth this way?",
+   "aEn": "Even a hundred times."
+  },
+  {
+   "q": "אֵיזֶה מָקוֹם מְעַכֵּב אֶת הַפְּרִיחָה, וְאֵיזֶה אֵינוֹ מְעַכֵּב?",
+   "a": "עוֹר בָּשָׂר הָרָאוּי לִטַּמֵּא בְּבַהֶרֶת מְעַכֵּב; רֹאשׁ וְזָקָן, שְׁחִין, מִכְוָה וְקֶדַח הַמּוֹרְדִין אֵינָם מְעַכְּבִין.",
+   "qEn": "Which places hold back the spreading, and which do not?",
+   "aEn": "Ordinary skin that can get a baheres holds it back; the head and beard and a festering boil, burn or blister do not."
+  },
+  {
+   "q": "פָּרְחָה בְכֻלּוֹ חוּץ מִן הָרֹאשׁ וְהַזָּקָן, וְאַחַר כָּךְ נִקְרְחוּ – מַה דִּינוֹ, וְלָמָּה?",
+   "a": "טָהוֹר, שֶׁבִּשְׁעַת הַפְּרִיחָה לֹא הָיוּ רְאוּיִין (ברטנורא).",
+   "qEn": "The white covered all of him except the head and beard, and then they became bald. What is the ruling, and why?",
+   "aEn": "Tahor, because when the white spread those places were not fit for a baheres (Bartenura)."
+  },
+  {
+   "q": "פָּרְחָה בְכֻלּוֹ חוּץ מִכַּחֲצִי עֲדָשָׁה הַסָּמוּךְ לָרֹאשׁ, וְנִקְרַח הָרֹאשׁ, וְנַעֲשָׂה מְקוֹם הַמִּחְיָה בַּהֶרֶת – מַה דִּינוֹ?",
+   "a": "טָמֵא, עַד שֶׁתִּפְרַח בְּכֻלּוֹ.",
+   "qEn": "The white covered all except half a lentil of skin next to the head; then the head became bald and that half lentil turned white. What is the ruling?",
+   "aEn": "Tamei, until the white covers all of him."
+  }
+ ],
+ "tf": [
+  {
+   "en": "Once the tips of the limbs were covered and he became tahor, he stays tahor even if they show again.",
+   "ok": false,
+   "why": "If they show again he is tamei (8:4)."
+  },
+  {
+   "en": "The ruling can switch between tamei and tahor even a hundred times.",
+   "ok": true,
+   "why": "8:4: 'afilu meah pe'amim'."
+  },
+  {
+   "en": "If the white covers everything except the beard, he is still tamei.",
+   "ok": false,
+   "why": "The head and beard do not hold back the spreading; he is tahor (8:5)."
+  },
+  {
+   "en": "A festering burn left uncovered does not hold back the spreading.",
+   "ok": true,
+   "why": "8:5: a place that cannot get a baheres does not hold it back."
+  },
+  {
+   "en": "If half a lentil next to the head was left, and the head later went bald, he is tahor once that half lentil turns white.",
+   "ok": false,
+   "why": "He is tamei until the white covers all of him, the bald head too (8:5, Bartenura)."
+  },
+  {
+   "en": "A head that went bald after the spreading does not spoil his tahara.",
+   "ok": true,
+   "why": "8:5: it was not fit when the white spread, so he stays tahor."
+  }
+ ],
+ "which": [
+  {
+   "en": "Tips of the limbs covered and uncovered again and again",
+   "m": "8:4"
+  },
+  {
+   "en": "Even a hundred times",
+   "m": "8:4"
+  },
+  {
+   "en": "The head and beard do not hold back the spreading",
+   "m": "8:5"
+  },
+  {
+   "en": "Half a lentil of skin next to a boil",
+   "m": "8:5"
+  }
+ ],
+ "who": [],
+ "pics": [
+  {
+   "m": "8:4",
+   "t": "The tips of the limbs, back and forth",
+   "svg": "<svg viewBox=\"0 0 360 214\" role=\"img\" aria-label=\"Chart for 8:4. He was tamei; the white covered all of him including the tips of the limbs: tahor. The tips show again: tamei. They are covered again: tahor. They show again: tamei, even a hundred times.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">The tips of the limbs, back and forth (8:4)</text><rect x=\"6\" y=\"32\" width=\"80\" height=\"40\" rx=\"4\" class=\"tl\"/><text x=\"46.0\" y=\"48\" text-anchor=\"middle\" class=\"s\">he was</text><text x=\"46.0\" y=\"64\" text-anchor=\"middle\" class=\"s\">tamei</text><line x1=\"86\" y1=\"52\" x2=\"88\" y2=\"52\" class=\"ar2\"/><polygon points=\"96,52 88,48 88,56\" class=\"ah2\"/><rect x=\"96\" y=\"32\" width=\"80\" height=\"40\" rx=\"4\" class=\"th\"/><text x=\"136.0\" y=\"48\" text-anchor=\"middle\" class=\"s\">white covers</text><text x=\"136.0\" y=\"64\" text-anchor=\"middle\" class=\"s\">all, tips too</text><text x=\"136.0\" y=\"87\" text-anchor=\"middle\" class=\"s b g\">tahor</text><line x1=\"176\" y1=\"52\" x2=\"178\" y2=\"52\" class=\"ar2\"/><polygon points=\"186,52 178,48 178,56\" class=\"ah2\"/><rect x=\"186\" y=\"32\" width=\"80\" height=\"40\" rx=\"4\" class=\"tl\"/><text x=\"226.0\" y=\"48\" text-anchor=\"middle\" class=\"s\">tips show</text><text x=\"226.0\" y=\"64\" text-anchor=\"middle\" class=\"s\">again</text><text x=\"226.0\" y=\"87\" text-anchor=\"middle\" class=\"s b r\">tamei</text><line x1=\"266\" y1=\"52\" x2=\"268\" y2=\"52\" class=\"ar2\"/><polygon points=\"276,52 268,48 268,56\" class=\"ah2\"/><rect x=\"276\" y=\"32\" width=\"78\" height=\"40\" rx=\"4\" class=\"th\"/><text x=\"315.0\" y=\"48\" text-anchor=\"middle\" class=\"s\">tips covered</text><text x=\"315.0\" y=\"64\" text-anchor=\"middle\" class=\"s\">again</text><text x=\"315.0\" y=\"87\" text-anchor=\"middle\" class=\"s b g\">tahor</text><path d=\"M315,90 L315,118 L226,118 L226,98\" class=\"ar2\"/><polygon points=\"226,90 222,98 230,98\" class=\"ah2\"/><text x=\"270\" y=\"134\" text-anchor=\"middle\" class=\"s\">shows again: tamei</text><rect x=\"20\" y=\"150\" width=\"320\" height=\"52\" rx=\"6\" class=\"vs\"/><text x=\"180\" y=\"170\" text-anchor=\"middle\" class=\"s b\">Each time the tips show: tamei. Each time</text><text x=\"180\" y=\"186\" text-anchor=\"middle\" class=\"s b\">they are covered: tahor. Even 100 times.</text></svg>",
+   "cap": "When the white covers the tips of the limbs he is tahor; when they show again he is tamei. If they are covered again he is tahor, and if they show again he is tamei — this can happen even a hundred times."
+  },
+  {
+   "m": "8:5",
+   "t": "What must the white cover?",
+   "svg": "<svg viewBox=\"0 0 360 200\" role=\"img\" aria-label=\"Chart for 8:5. Ordinary skin, including the tips of the limbs, can get a baheres, so if any of it is left uncovered he does not become tahor. The head, the beard, and a festering boil, burn or blister cannot get a baheres, so if they are left uncovered he is still tahor.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">What must the white cover? (8:5)</text><rect x=\"8\" y=\"30\" width=\"166\" height=\"74\" rx=\"4\" class=\"tl\"/><text x=\"91.0\" y=\"56\" text-anchor=\"middle\" class=\"s\">Ordinary skin</text><text x=\"91.0\" y=\"71\" text-anchor=\"middle\" class=\"s\">(can get a baheres),</text><text x=\"91.0\" y=\"86\" text-anchor=\"middle\" class=\"s\">tips of the limbs too</text><rect x=\"186\" y=\"30\" width=\"166\" height=\"74\" rx=\"4\" class=\"th\"/><text x=\"269.0\" y=\"56\" text-anchor=\"middle\" class=\"s\">Head and beard; festering</text><text x=\"269.0\" y=\"71\" text-anchor=\"middle\" class=\"s\">boil, burn or blister</text><text x=\"269.0\" y=\"86\" text-anchor=\"middle\" class=\"s\">(cannot get a baheres)</text><text x=\"91\" y=\"124\" text-anchor=\"middle\" class=\"s b r\">any bit left uncovered:</text><text x=\"91\" y=\"140\" text-anchor=\"middle\" class=\"s b r\">holds back — still tamei</text><text x=\"269\" y=\"124\" text-anchor=\"middle\" class=\"s b g\">left uncovered:</text><text x=\"269\" y=\"140\" text-anchor=\"middle\" class=\"s b g\">does not hold back — tahor</text><text x=\"180\" y=\"172\" text-anchor=\"middle\" class=\"s m\">Bartenura: the tips of the limbs count as ordinary</text><text x=\"180\" y=\"188\" text-anchor=\"middle\" class=\"s m\">skin, since the nega can spread onto them.</text></svg>",
+   "cap": "Any ordinary skin that can get a baheres must be covered; even a small bit left uncovered keeps him tamei. The head and beard, and a festering boil, burn or blister, cannot get a baheres, so they do not need to be covered."
+  },
+  {
+   "m": "8:5",
+   "t": "Bald later, or scarred later",
+   "svg": "<svg viewBox=\"0 0 360 236\" role=\"img\" aria-label=\"Two cases in 8:5. Top: the white covered all of him except the head, beard or a boil; later the head became bald or the boil became a scar: tahor. Bottom: the white covered all except half a lentil of skin next to the head or the boil; later the head became bald or the boil a scar, and the half lentil turned white: tamei until the white covers all of him.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Two cases (8:5)</text><text x=\"8\" y=\"38\" class=\"s b\">Case 1</text><rect x=\"8\" y=\"46\" width=\"104\" height=\"48\" rx=\"4\" class=\"vs\"/><text x=\"60.0\" y=\"66\" text-anchor=\"middle\" class=\"s\">white over all but</text><text x=\"60.0\" y=\"82\" text-anchor=\"middle\" class=\"s\">head, beard, boil</text><line x1=\"112\" y1=\"70\" x2=\"116\" y2=\"70\" class=\"ar2\"/><polygon points=\"124,70 116,66 116,74\" class=\"ah2\"/><rect x=\"124\" y=\"46\" width=\"104\" height=\"48\" rx=\"4\" class=\"vs\"/><text x=\"176.0\" y=\"66\" text-anchor=\"middle\" class=\"s\">later: head bald,</text><text x=\"176.0\" y=\"82\" text-anchor=\"middle\" class=\"s\">boil a scar</text><line x1=\"228\" y1=\"70\" x2=\"232\" y2=\"70\" class=\"ar2\"/><polygon points=\"240,70 232,66 232,74\" class=\"ah2\"/><rect x=\"240\" y=\"46\" width=\"112\" height=\"48\" rx=\"4\" class=\"th\"/><text x=\"296.0\" y=\"74\" text-anchor=\"middle\" class=\"s\">still tahor</text><text x=\"296\" y=\"108\" text-anchor=\"middle\" class=\"s m\">they were not fit</text><text x=\"296\" y=\"121\" text-anchor=\"middle\" class=\"s m\">when it spread</text><line x1=\"8\" y1=\"132\" x2=\"352\" y2=\"132\" class=\"dm\"/><text x=\"8\" y=\"150\" class=\"s b\">Case 2</text><rect x=\"8\" y=\"158\" width=\"104\" height=\"48\" rx=\"4\" class=\"vs\"/><text x=\"60.0\" y=\"178\" text-anchor=\"middle\" class=\"s\">all but ½ lentil</text><text x=\"60.0\" y=\"194\" text-anchor=\"middle\" class=\"s\">next to head/boil</text><line x1=\"112\" y1=\"182\" x2=\"116\" y2=\"182\" class=\"ar2\"/><polygon points=\"124,182 116,178 116,186\" class=\"ah2\"/><rect x=\"124\" y=\"158\" width=\"104\" height=\"48\" rx=\"4\" class=\"vs\"/><text x=\"176.0\" y=\"178\" text-anchor=\"middle\" class=\"s\">head bald, boil a</text><text x=\"176.0\" y=\"194\" text-anchor=\"middle\" class=\"s\">scar; ½ lentil white</text><line x1=\"228\" y1=\"182\" x2=\"232\" y2=\"182\" class=\"ar2\"/><polygon points=\"240,182 232,178 232,186\" class=\"ah2\"/><rect x=\"240\" y=\"158\" width=\"112\" height=\"48\" rx=\"4\" class=\"tl\"/><text x=\"296.0\" y=\"178\" text-anchor=\"middle\" class=\"s\">tamei until white</text><text x=\"296.0\" y=\"194\" text-anchor=\"middle\" class=\"s\">covers all of him</text><text x=\"180\" y=\"228\" text-anchor=\"middle\" class=\"s m\">Now the bald head and the scar count as skin too.</text></svg>",
+   "cap": "If the white covered everything except the head, beard or a boil, he is tahor even if the head later goes bald or the boil becomes a scar. But if half a lentil of skin next to them was left, the first spreading did not count; once the head is bald or the boil is a scar they count as skin, so he is tamei until the white covers all of him."
+  }
+ ]
+}

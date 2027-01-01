@@ -1,0 +1,224 @@
+{
+ "date": "2026-12-20",
+ "refs": [
+  [
+   "Negaim",
+   10,
+   5
+  ],
+  [
+   "Negaim",
+   10,
+   6
+  ]
+ ],
+ "title": "נגעים פרק י׳, משניות ה׳–ו׳",
+ "summary": "Mishna 5 explains how a person with a nesek is shaved: at the end of the first week of being shut away (Bartenura), the hair around the nesek is shaved, but two hairs are left right next to it all around, like a crown, so the kohen can see if it spreads. It then teaches that once the kohen has certified him tamei (muchlat), he stays tamei as long as a sign is there: if he was certified by yellow hair and the hair went away, and then yellow hair came back or the nesek spread, he is tamei as before. This is true whether he was certified at the start, at the end of the first or second week, or after he had been released; the same holds if he was certified by spreading, except that spreading cannot be 'at the start', since it only counts after being shut away (Bartenura). Mishna 6: two nesakim side by side with a line of hair between them. If the line of hair breaks open in one place, the nesek has spread and he is tamei; if it breaks in two places, he is tahor, because the hairs left in the middle are enclosed and save him (Bartenura). Each gap must be the space of two hairs, and a gap in one place, even as big as a gris, makes him tamei.",
+ "card": [
+  {
+   "m": "10:5",
+   "he": "מְגַלֵּחַ חוּצָה לוֹ · הֶחְלִיטוֹ",
+   "pts": [
+    "After week one, shave around the nesek but leave two hairs next to it all around, like a crown",
+    "Those two hairs let the kohen see whether the nesek spreads",
+    "Certified by yellow hair, the hair left, then yellow hair or spreading came back: still tamei",
+    "Same if certified at the start, after week 1 or 2, or after release; spreading never \"at the start\""
+   ]
+  },
+  {
+   "m": "10:6",
+   "he": "שְׁנֵי נְתָקִים · שִׁיטָה שֶׁל שֵׂעָר",
+   "pts": [
+    "Two nesakim with a line of hair between: if it breaks in one place, it spread, tamei",
+    "Breaks in two places: tahor, since the hairs left in the middle are enclosed and save (Bartenura)",
+    "Each gap must be two hairs wide; one gap, even as wide as a gris: tamei"
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "he": "מֻחְלָט",
+   "en": "Muchlat (certified tamei)",
+   "x": "A person the kohen has declared definitely tamei with a nega, not just shut away to wait. In 10:5 he stays muchlat as long as a sign of tumah is there."
+  },
+  {
+   "he": "הֶסְגֵּר",
+   "en": "Hesger (being shut away)",
+   "x": "When a nega has no sign yet, the kohen shuts the person away for a week, and for a nesek up to two weeks, to see if a sign appears."
+  },
+  {
+   "he": "פְּטוּר",
+   "en": "Release",
+   "x": "If the nesek stayed the same for two weeks, the kohen releases him as tahor. If a sign appears after that, he is certified tamei (Bartenura on 10:5)."
+  },
+  {
+   "he": "פִּשְׂיוֹן",
+   "en": "Spreading",
+   "x": "The nega getting bigger. For a nesek it is a sign of tumah, but only after hesger, never at the first look (Bartenura)."
+  },
+  {
+   "he": "שֵׂעָר מְבֻצָּר",
+   "en": "Enclosed hair",
+   "x": "Hair surrounded on all sides by the nesek. In 10:6, when the line of hair breaks in two places, the hairs left in the middle are enclosed and save him from tumah (Bartenura)."
+  }
+ ],
+ "vocab": [
+  {
+   "he": "מְגַלְּחִין",
+   "en": "they shave"
+  },
+  {
+   "he": "חוּצָה לוֹ",
+   "en": "outside it (around it)"
+  },
+  {
+   "he": "סָמוּךְ לוֹ",
+   "en": "next to it"
+  },
+  {
+   "he": "נִכָּר",
+   "en": "noticeable, able to be seen"
+  },
+  {
+   "he": "הֶחְלִיטוֹ",
+   "en": "(the kohen) certified him definitely tamei"
+  },
+  {
+   "he": "וְחָזַר",
+   "en": "and came back"
+  },
+  {
+   "he": "לְאַחַר הַפְּטוּר",
+   "en": "after he was released"
+  },
+  {
+   "he": "שִׁיטָה שֶׁל שֵׂעָר",
+   "en": "a line (row) of hair"
+  },
+  {
+   "he": "מַפְסֶקֶת",
+   "en": "separates, divides"
+  },
+  {
+   "he": "נִפְרַץ",
+   "en": "broke open, got a gap"
+  },
+  {
+   "he": "הַפִּרְצָה",
+   "en": "the gap, the break"
+  },
+  {
+   "he": "כַּגְּרִיס",
+   "en": "the size of a gris (a split bean)"
+  }
+ ],
+ "questions": [
+  {
+   "q": "כֵּיצַד מְגַלְּחִין אֶת הַנֶּתֶק?",
+   "a": "מְגַלֵּחַ חוּצָה לוֹ וּמַנִּיחַ שְׁתֵּי שְׂעָרוֹת סָמוּךְ לוֹ.",
+   "qEn": "How is a nesek shaved?",
+   "aEn": "He shaves around it and leaves two hairs next to it."
+  },
+  {
+   "q": "לָמָּה מַנִּיחַ שְׁתֵּי שְׂעָרוֹת סָמוּךְ לוֹ?",
+   "a": "כְּדֵי שֶׁיְּהֵא נִכָּר אִם פָּשָׂה.",
+   "qEn": "Why does he leave two hairs next to it?",
+   "aEn": "So it can be seen whether it spread."
+  },
+  {
+   "q": "הֶחְלִיטוֹ בְשֵׂעָר צָהֹב, הָלַךְ וְאַחַר כָּךְ פָּשָׂה – מַה דִּינוֹ?",
+   "a": "הֲרֵי הוּא כְמוֹת שֶׁהָיָה – מֻחְלָט.",
+   "qEn": "He was certified tamei by yellow hair; it went away and then the nesek spread. What is the law?",
+   "aEn": "He is as he was: still certified tamei."
+  },
+  {
+   "q": "לָמָּה בְּהֶחְלִיטוֹ בְּפִשְׂיוֹן לֹא נֶאֱמַר ״בַּתְּחִלָּה״?",
+   "a": "שֶׁאֵין הַפִּשְׂיוֹן מְטַמֵּא אֶלָּא אַחַר הֶסְגֵּר (ברטנורא).",
+   "qEn": "Why does the mishna not say 'at the start' for one certified by spreading?",
+   "aEn": "Because spreading only makes tamei after being shut away (Bartenura)."
+  },
+  {
+   "q": "שְׁנֵי נְתָקִים וְשִׁיטָה שֶׁל שֵׂעָר בֵּינֵיהֶם, נִפְרַץ מִמָּקוֹם אֶחָד – מַה דִּינוֹ? וּמִשְּׁנֵי מְקוֹמוֹת?",
+   "a": "מִמָּקוֹם אֶחָד – טָמֵא; מִשְּׁנֵי מְקוֹמוֹת – טָהוֹר.",
+   "qEn": "Two nesakim with a line of hair between them: if it broke open in one place, what is the law? In two places?",
+   "aEn": "One place: tamei. Two places: tahor."
+  },
+  {
+   "q": "כַּמָּה תְהֵא הַפִּרְצָה?",
+   "a": "מְקוֹם שְׁתֵּי שְׂעָרוֹת; וְנִפְרַץ מִמָּקוֹם אֶחָד אֲפִלּוּ כַּגְּרִיס – טָמֵא.",
+   "qEn": "How big must the gap be?",
+   "aEn": "The place of two hairs; a gap in one place, even as big as a gris, is tamei."
+  }
+ ],
+ "tf": [
+  {
+   "en": "When shaving a nesek, the hair right next to it is shaved too.",
+   "ok": false,
+   "why": "Two hairs are left next to it, to see if it spreads (10:5)."
+  },
+  {
+   "en": "If one certified tamei by yellow hair loses the hair and it grows back, he is still tamei.",
+   "ok": true,
+   "why": "True: he is as he was (10:5)."
+  },
+  {
+   "en": "One certified tamei by spreading can be certified 'at the start', at the first look.",
+   "ok": false,
+   "why": "Spreading counts only after hesger, so not at the start (10:5, Bartenura)."
+  },
+  {
+   "en": "If the line of hair between two nesakim breaks in one place, he is tamei.",
+   "ok": true,
+   "why": "True: the nesek spread (10:6)."
+  },
+  {
+   "en": "If the line of hair breaks in two places, he is tamei.",
+   "ok": false,
+   "why": "In two places he is tahor; the middle hairs are enclosed and save (10:6)."
+  },
+  {
+   "en": "A gap in one place must be at least the size of a gris to make him tamei.",
+   "ok": false,
+   "why": "No: it is tamei even if the gap is as big as a gris; each gap is the place of two hairs (10:6)."
+  }
+ ],
+ "which": [
+  {
+   "en": "Two hairs are left next to the nesek",
+   "m": "10:5"
+  },
+  {
+   "en": "Certified tamei, the sign left, then came back",
+   "m": "10:5"
+  },
+  {
+   "en": "A line of hair between two nesakim",
+   "m": "10:6"
+  },
+  {
+   "en": "A gap the place of two hairs",
+   "m": "10:6"
+  }
+ ],
+ "who": [],
+ "pics": [
+  {
+   "m": "10:5",
+   "t": "Shaving around the nesek",
+   "svg": "<svg viewBox=\"0 0 360 200\" role=\"img\" aria-label=\"View from above for 10:5. The nesek is the bald spot in the middle. The area around it is shaved, but a ring two hairs wide is left right next to the nesek, like a crown, so the kohen can see if the nesek spreads.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">How the nesek is shaved (10:5)</text><circle cx=\"180\" cy=\"96\" r=\"72\" class=\"cv\"/><circle cx=\"180\" cy=\"96\" r=\"54\" class=\"vs\"/><line x1=\"220.0\" y1=\"96.0\" x2=\"225.0\" y2=\"96.0\" class=\"ln\"/><line x1=\"227.0\" y1=\"96.0\" x2=\"232.0\" y2=\"96.0\" class=\"ln\"/><line x1=\"219.0\" y1=\"104.9\" x2=\"223.9\" y2=\"106.0\" class=\"ln\"/><line x1=\"225.8\" y1=\"106.5\" x2=\"230.7\" y2=\"107.6\" class=\"ln\"/><line x1=\"216.0\" y1=\"113.4\" x2=\"220.5\" y2=\"115.5\" class=\"ln\"/><line x1=\"222.3\" y1=\"116.4\" x2=\"226.9\" y2=\"118.6\" class=\"ln\"/><line x1=\"211.3\" y1=\"120.9\" x2=\"215.2\" y2=\"124.1\" class=\"ln\"/><line x1=\"216.7\" y1=\"125.3\" x2=\"220.7\" y2=\"128.4\" class=\"ln\"/><line x1=\"204.9\" y1=\"127.3\" x2=\"208.1\" y2=\"131.2\" class=\"ln\"/><line x1=\"209.3\" y1=\"132.7\" x2=\"212.4\" y2=\"136.7\" class=\"ln\"/><line x1=\"197.4\" y1=\"132.0\" x2=\"199.5\" y2=\"136.5\" class=\"ln\"/><line x1=\"200.4\" y1=\"138.3\" x2=\"202.6\" y2=\"142.9\" class=\"ln\"/><line x1=\"188.9\" y1=\"135.0\" x2=\"190.0\" y2=\"139.9\" class=\"ln\"/><line x1=\"190.5\" y1=\"141.8\" x2=\"191.6\" y2=\"146.7\" class=\"ln\"/><line x1=\"180.0\" y1=\"136.0\" x2=\"180.0\" y2=\"141.0\" class=\"ln\"/><line x1=\"180.0\" y1=\"143.0\" x2=\"180.0\" y2=\"148.0\" class=\"ln\"/><line x1=\"171.1\" y1=\"135.0\" x2=\"170.0\" y2=\"139.9\" class=\"ln\"/><line x1=\"169.5\" y1=\"141.8\" x2=\"168.4\" y2=\"146.7\" class=\"ln\"/><line x1=\"162.6\" y1=\"132.0\" x2=\"160.5\" y2=\"136.5\" class=\"ln\"/><line x1=\"159.6\" y1=\"138.3\" x2=\"157.4\" y2=\"142.9\" class=\"ln\"/><line x1=\"155.1\" y1=\"127.3\" x2=\"151.9\" y2=\"131.2\" class=\"ln\"/><line x1=\"150.7\" y1=\"132.7\" x2=\"147.6\" y2=\"136.7\" class=\"ln\"/><line x1=\"148.7\" y1=\"120.9\" x2=\"144.8\" y2=\"124.1\" class=\"ln\"/><line x1=\"143.3\" y1=\"125.3\" x2=\"139.3\" y2=\"128.4\" class=\"ln\"/><line x1=\"144.0\" y1=\"113.4\" x2=\"139.5\" y2=\"115.5\" class=\"ln\"/><line x1=\"137.7\" y1=\"116.4\" x2=\"133.1\" y2=\"118.6\" class=\"ln\"/><line x1=\"141.0\" y1=\"104.9\" x2=\"136.1\" y2=\"106.0\" class=\"ln\"/><line x1=\"134.2\" y1=\"106.5\" x2=\"129.3\" y2=\"107.6\" class=\"ln\"/><line x1=\"140.0\" y1=\"96.0\" x2=\"135.0\" y2=\"96.0\" class=\"ln\"/><line x1=\"133.0\" y1=\"96.0\" x2=\"128.0\" y2=\"96.0\" class=\"ln\"/><line x1=\"141.0\" y1=\"87.1\" x2=\"136.1\" y2=\"86.0\" class=\"ln\"/><line x1=\"134.2\" y1=\"85.5\" x2=\"129.3\" y2=\"84.4\" class=\"ln\"/><line x1=\"144.0\" y1=\"78.6\" x2=\"139.5\" y2=\"76.5\" class=\"ln\"/><line x1=\"137.7\" y1=\"75.6\" x2=\"133.1\" y2=\"73.4\" class=\"ln\"/><line x1=\"148.7\" y1=\"71.1\" x2=\"144.8\" y2=\"67.9\" class=\"ln\"/><line x1=\"143.3\" y1=\"66.7\" x2=\"139.3\" y2=\"63.6\" class=\"ln\"/><line x1=\"155.1\" y1=\"64.7\" x2=\"151.9\" y2=\"60.8\" class=\"ln\"/><line x1=\"150.7\" y1=\"59.3\" x2=\"147.6\" y2=\"55.3\" class=\"ln\"/><line x1=\"162.6\" y1=\"60.0\" x2=\"160.5\" y2=\"55.5\" class=\"ln\"/><line x1=\"159.6\" y1=\"53.7\" x2=\"157.4\" y2=\"49.1\" class=\"ln\"/><line x1=\"171.1\" y1=\"57.0\" x2=\"170.0\" y2=\"52.1\" class=\"ln\"/><line x1=\"169.5\" y1=\"50.2\" x2=\"168.4\" y2=\"45.3\" class=\"ln\"/><line x1=\"180.0\" y1=\"56.0\" x2=\"180.0\" y2=\"51.0\" class=\"ln\"/><line x1=\"180.0\" y1=\"49.0\" x2=\"180.0\" y2=\"44.0\" class=\"ln\"/><line x1=\"188.9\" y1=\"57.0\" x2=\"190.0\" y2=\"52.1\" class=\"ln\"/><line x1=\"190.5\" y1=\"50.2\" x2=\"191.6\" y2=\"45.3\" class=\"ln\"/><line x1=\"197.4\" y1=\"60.0\" x2=\"199.5\" y2=\"55.5\" class=\"ln\"/><line x1=\"200.4\" y1=\"53.7\" x2=\"202.6\" y2=\"49.1\" class=\"ln\"/><line x1=\"204.9\" y1=\"64.7\" x2=\"208.1\" y2=\"60.8\" class=\"ln\"/><line x1=\"209.3\" y1=\"59.3\" x2=\"212.4\" y2=\"55.3\" class=\"ln\"/><line x1=\"211.3\" y1=\"71.1\" x2=\"215.2\" y2=\"67.9\" class=\"ln\"/><line x1=\"216.7\" y1=\"66.7\" x2=\"220.7\" y2=\"63.6\" class=\"ln\"/><line x1=\"216.0\" y1=\"78.6\" x2=\"220.5\" y2=\"76.5\" class=\"ln\"/><line x1=\"222.3\" y1=\"75.6\" x2=\"226.9\" y2=\"73.4\" class=\"ln\"/><line x1=\"219.0\" y1=\"87.1\" x2=\"223.9\" y2=\"86.0\" class=\"ln\"/><line x1=\"225.8\" y1=\"85.5\" x2=\"230.7\" y2=\"84.4\" class=\"ln\"/><circle cx=\"180\" cy=\"96\" r=\"38\" class=\"tl\"/><text x=\"180\" y=\"93\" text-anchor=\"middle\" class=\"s b\">nesek</text><text x=\"180\" y=\"106\" text-anchor=\"middle\" class=\"s m\">(no hair)</text><line x1=\"226\" y1=\"76\" x2=\"270\" y2=\"50\" class=\"ar2\"/><text x=\"274\" y=\"44\" class=\"s b\">2 hairs left</text><text x=\"274\" y=\"57\" class=\"s\">all around</text><text x=\"274\" y=\"70\" class=\"s m\">(like a crown)</text><line x1=\"125\" y1=\"127\" x2=\"80\" y2=\"150\" class=\"ar2\"/><text x=\"78\" y=\"160\" text-anchor=\"end\" class=\"s b\">shaved</text><text x=\"78\" y=\"173\" text-anchor=\"end\" class=\"s m\">around it</text><text x=\"180\" y=\"190\" text-anchor=\"middle\" class=\"s\">If the nesek grows into the 2 hairs, the kohen sees it spread.</text></svg>",
+   "cap": "At the end of the first week the hair around the nesek is shaved, but two hairs are left right next to it all around, like a crown (Bartenura). If the nesek grows into them, the kohen can see that it spread."
+  },
+  {
+   "m": "10:5",
+   "t": "Once certified tamei, he stays tamei",
+   "svg": "<svg viewBox=\"0 0 360 226\" role=\"img\" aria-label=\"Chart for 10:5. Top row: certified tamei by yellow hair, the yellow hair goes away, then yellow hair comes back or the nesek spreads: he stays tamei as before. Bottom row: certified tamei by spreading, the spreading goes away, then it spreads again or yellow hair appears: he stays tamei as before.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Once certified tamei (muchlat) (10:5)</text><text x=\"180\" y=\"32\" text-anchor=\"middle\" class=\"s m\">sign goes away, then a sign comes back:</text><rect x=\"4\" y=\"40\" width=\"100\" height=\"44\" rx=\"4\" class=\"tl\"/><text x=\"54.0\" y=\"59\" text-anchor=\"middle\" class=\"s b\">Certified tamei</text><text x=\"54.0\" y=\"73\" text-anchor=\"middle\" class=\"s \">by yellow hair</text><line x1=\"106\" y1=\"62\" x2=\"114\" y2=\"62\" class=\"ar2\"/><polygon points=\"122,62 114,58 114,66\" class=\"ah2\"/><rect x=\"122\" y=\"40\" width=\"100\" height=\"44\" rx=\"4\" class=\"vs\"/><text x=\"172.0\" y=\"59\" text-anchor=\"middle\" class=\"s b\">yellow hair</text><text x=\"172.0\" y=\"73\" text-anchor=\"middle\" class=\"s \">goes away</text><line x1=\"224\" y1=\"62\" x2=\"230\" y2=\"62\" class=\"ar2\"/><polygon points=\"238,62 230,58 230,66\" class=\"ah2\"/><rect x=\"238\" y=\"40\" width=\"118\" height=\"44\" rx=\"4\" class=\"vs\"/><text x=\"297.0\" y=\"59\" text-anchor=\"middle\" class=\"s b\">yellow hair returns,</text><text x=\"297.0\" y=\"73\" text-anchor=\"middle\" class=\"s b\">or it spreads</text><rect x=\"4\" y=\"112\" width=\"100\" height=\"44\" rx=\"4\" class=\"tl\"/><text x=\"54.0\" y=\"131\" text-anchor=\"middle\" class=\"s b\">Certified tamei</text><text x=\"54.0\" y=\"145\" text-anchor=\"middle\" class=\"s \">by spreading</text><line x1=\"106\" y1=\"134\" x2=\"114\" y2=\"134\" class=\"ar2\"/><polygon points=\"122,134 114,130 114,138\" class=\"ah2\"/><rect x=\"122\" y=\"112\" width=\"100\" height=\"44\" rx=\"4\" class=\"vs\"/><text x=\"172.0\" y=\"131\" text-anchor=\"middle\" class=\"s b\">spreading</text><text x=\"172.0\" y=\"145\" text-anchor=\"middle\" class=\"s \">goes away</text><line x1=\"224\" y1=\"134\" x2=\"230\" y2=\"134\" class=\"ar2\"/><polygon points=\"238,134 230,130 230,138\" class=\"ah2\"/><rect x=\"238\" y=\"112\" width=\"118\" height=\"44\" rx=\"4\" class=\"vs\"/><text x=\"297.0\" y=\"131\" text-anchor=\"middle\" class=\"s b\">spreading returns,</text><text x=\"297.0\" y=\"145\" text-anchor=\"middle\" class=\"s b\">or yellow hair</text><text x=\"180\" y=\"176\" text-anchor=\"middle\" class=\"s b r\">He stays tamei, just as he was</text><text x=\"180\" y=\"194\" text-anchor=\"middle\" class=\"s\">Yellow hair: at the start, end of week 1 or 2, or after release.</text><text x=\"180\" y=\"210\" text-anchor=\"middle\" class=\"s\">Spreading: same, but not \"at the start\" (Bartenura:</text><text x=\"180\" y=\"224\" text-anchor=\"middle\" class=\"s m\">spreading only counts after he was shut away).</text></svg>",
+   "cap": "If he was certified tamei by yellow hair or by spreading, and that sign went away and then a sign came back (either one), he stays tamei as before. This is true whenever he was certified; only spreading cannot be at the very first look."
+  },
+  {
+   "m": "10:6",
+   "t": "Two nesakim and a line of hair",
+   "svg": "<svg viewBox=\"0 0 360 236\" role=\"img\" aria-label=\"Two panels for 10:6, view from above. Two nesakim side by side with a line of hair between them. Left: the line of hair broke in one place, so the two joined: tamei. Right: it broke in two places, top and bottom, leaving hairs in the middle surrounded by the nesek: tahor.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Two nesakim with a line of hair between (10:6)</text><line x1=\"180\" y1=\"28\" x2=\"180\" y2=\"166\" class=\"dm\"/><g transform=\"translate(0,0)\"><text x=\"85\" y=\"40\" text-anchor=\"middle\" class=\"s b\">Broke in ONE place</text><rect x=\"10\" y=\"50\" width=\"150\" height=\"90\" rx=\"6\" class=\"cv\"/><rect x=\"22\" y=\"62\" width=\"56\" height=\"66\" rx=\"6\" class=\"tl\"/><rect x=\"92\" y=\"62\" width=\"56\" height=\"66\" rx=\"6\" class=\"tl\"/><line x1=\"80\" y1=\"64\" x2=\"90\" y2=\"66\" class=\"ln\"/><line x1=\"80\" y1=\"68\" x2=\"90\" y2=\"70\" class=\"ln\"/><line x1=\"80\" y1=\"72\" x2=\"90\" y2=\"74\" class=\"ln\"/><line x1=\"80\" y1=\"76\" x2=\"90\" y2=\"78\" class=\"ln\"/><line x1=\"80\" y1=\"80\" x2=\"90\" y2=\"82\" class=\"ln\"/><line x1=\"80\" y1=\"84\" x2=\"90\" y2=\"86\" class=\"ln\"/><line x1=\"80\" y1=\"100\" x2=\"90\" y2=\"102\" class=\"ln\"/><line x1=\"80\" y1=\"104\" x2=\"90\" y2=\"106\" class=\"ln\"/><line x1=\"80\" y1=\"108\" x2=\"90\" y2=\"110\" class=\"ln\"/><line x1=\"80\" y1=\"112\" x2=\"90\" y2=\"114\" class=\"ln\"/><line x1=\"80\" y1=\"116\" x2=\"90\" y2=\"118\" class=\"ln\"/><line x1=\"80\" y1=\"120\" x2=\"90\" y2=\"122\" class=\"ln\"/><line x1=\"80\" y1=\"124\" x2=\"90\" y2=\"126\" class=\"ln\"/><rect x=\"78\" y=\"88\" width=\"14\" height=\"12\" class=\"tl\"/><text x=\"85\" y=\"158\" text-anchor=\"middle\" class=\"b r\">tamei</text></g><g transform=\"translate(190,0)\"><text x=\"85\" y=\"40\" text-anchor=\"middle\" class=\"s b\">Broke in TWO places</text><rect x=\"10\" y=\"50\" width=\"150\" height=\"90\" rx=\"6\" class=\"cv\"/><rect x=\"22\" y=\"62\" width=\"56\" height=\"66\" rx=\"6\" class=\"tl\"/><rect x=\"92\" y=\"62\" width=\"56\" height=\"66\" rx=\"6\" class=\"tl\"/><line x1=\"80\" y1=\"76\" x2=\"90\" y2=\"78\" class=\"ln\"/><line x1=\"80\" y1=\"80\" x2=\"90\" y2=\"82\" class=\"ln\"/><line x1=\"80\" y1=\"84\" x2=\"90\" y2=\"86\" class=\"ln\"/><line x1=\"80\" y1=\"88\" x2=\"90\" y2=\"90\" class=\"ln\"/><line x1=\"80\" y1=\"92\" x2=\"90\" y2=\"94\" class=\"ln\"/><line x1=\"80\" y1=\"96\" x2=\"90\" y2=\"98\" class=\"ln\"/><line x1=\"80\" y1=\"100\" x2=\"90\" y2=\"102\" class=\"ln\"/><line x1=\"80\" y1=\"104\" x2=\"90\" y2=\"106\" class=\"ln\"/><line x1=\"80\" y1=\"108\" x2=\"90\" y2=\"110\" class=\"ln\"/><line x1=\"80\" y1=\"112\" x2=\"90\" y2=\"114\" class=\"ln\"/><rect x=\"78\" y=\"64\" width=\"14\" height=\"12\" class=\"tl\"/><rect x=\"78\" y=\"116\" width=\"14\" height=\"12\" class=\"tl\"/><text x=\"85\" y=\"158\" text-anchor=\"middle\" class=\"b g\">tahor</text></g><text x=\"85\" y=\"178\" text-anchor=\"middle\" class=\"s m\">it spread: one nesek</text><text x=\"275\" y=\"178\" text-anchor=\"middle\" class=\"s m\">hairs left in the middle</text><text x=\"275\" y=\"191\" text-anchor=\"middle\" class=\"s m\">are enclosed and save</text><line x1=\"6\" y1=\"200\" x2=\"354\" y2=\"200\" class=\"dm\"/><text x=\"180\" y=\"216\" text-anchor=\"middle\" class=\"s\">Each gap must be the place of two hairs.</text><text x=\"180\" y=\"231\" text-anchor=\"middle\" class=\"s\">One gap, even as big as a gris: tamei.</text></svg>",
+   "cap": "Two nesakim side by side with a row of hair between them. If the row breaks in one place, the nesek has spread and he is tamei. If it breaks in two places, the hairs left in the middle are enclosed and save him, so he is tahor (Bartenura)."
+  }
+ ]
+}

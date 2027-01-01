@@ -1,0 +1,231 @@
+{
+ "date": "2026-12-16",
+ "refs": [
+  [
+   "Negaim",
+   8,
+   10
+  ],
+  [
+   "Negaim",
+   9,
+   1
+  ]
+ ],
+ "title": "נגעים ח׳:י׳ – ט׳:א׳",
+ "summary": "Mishna 8:10 teaches that sometimes showing a nega to the kohen helps a person and sometimes it hurts him, because of the rule of white covering the whole body: if it covers him while he is tamei he becomes tahor, but if it covers him while he is tahor he becomes tamei. A muchlat whose signs of tumah went away, and the white covered all of him before he showed the kohen, is tahor; had he shown the kohen first, the kohen would have declared him tahor and then the covering would make him tamei. A baheres with no signs, where the white covered all of him before he showed the kohen, is tamei (Bartenura: he is shut away like one who came all white); had he shown the kohen, he would have been shut away and the covering during the hesger would make him tahor. Perek 9 begins with a nega on a shechin (boil) or michvah (burn): it is shut away for only one week and becomes tamei by only two signs, white hair and spreading, not michya, since that place is not healthy flesh (Bartenura). A shechin is an injury from anything not hot from fire (wood, stone, gefes, the hot springs of Teveria); a michvah is from anything hot from fire (a coal, embers).",
+ "card": [
+  {
+   "m": "8:10",
+   "he": "מַרְאֶה וְנִשְׂכָּר · מַרְאֶה וּמַפְסִיד",
+   "pts": [
+    "Muchlat, signs gone, white covers all before kohen sees: tahor",
+    "Had he shown the kohen: declared tahor, then covering makes him tamei",
+    "Baheres with nothing, white covers all before kohen sees: tamei",
+    "Had he shown the kohen: hesger, then covering makes him tahor"
+   ]
+  },
+  {
+   "m": "9:1",
+   "he": "שְׁחִין · מִכְוָה",
+   "pts": [
+    "Shechin or michvah: one week of hesger, two signs",
+    "Signs: white hair and spreading only, not michya",
+    "Shechin: injury not from fire (wood, stone, gefes, Teveria water)",
+    "Michvah: burn from fire (coal, embers)"
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "he": "פָּרְחָה בְכֻלּוֹ",
+   "en": "White covering the whole body",
+   "x": "If the white covers all of him while he is tamei, he becomes tahor; if it covers all of him while he is tahor, he becomes tamei (Bartenura on 8:10)."
+  },
+  {
+   "he": "מֻחְלָט",
+   "en": "Muchlat (certified tamei)",
+   "x": "One the kohen declared a definite metzora. Bartenura: he was certified by white hair, michya or spreading."
+  },
+  {
+   "he": "סִימָנֵי טֻמְאָה",
+   "en": "Signs of tumah",
+   "x": "White hair, michya (healthy flesh) and spreading. A nega on a shechin or michvah has only two of them: white hair and spreading (9:1)."
+  },
+  {
+   "he": "שְׁחִין",
+   "en": "Shechin (boil)",
+   "x": "A wound from anything whose heat is not from fire: wood, stone, gefes, or the hot springs of Teveria (9:1)."
+  },
+  {
+   "he": "מִכְוָה",
+   "en": "Michvah (burn)",
+   "x": "A burn from anything whose heat is from fire, such as a coal or hot embers; Bartenura adds water heated by fire (9:1)."
+  }
+ ],
+ "vocab": [
+  {
+   "he": "וְנִשְׂכָּר",
+   "en": "and he gains"
+  },
+  {
+   "he": "וּמַפְסִיד",
+   "en": "and he loses"
+  },
+  {
+   "he": "וְהָלְכוּ לָהֶן",
+   "en": "and they went away"
+  },
+  {
+   "he": "לֹא הִסְפִּיק",
+   "en": "he did not manage (in time)"
+  },
+  {
+   "he": "וְאֵין בָּהּ כְּלוּם",
+   "en": "and there is nothing in it (no sign)"
+  },
+  {
+   "he": "בְּשָׁבוּעַ אֶחָד",
+   "en": "in one week"
+  },
+  {
+   "he": "לָקָה",
+   "en": "was struck, injured"
+  },
+  {
+   "he": "בְגֶפֶת",
+   "en": "by gefes: olive waste left after pressing"
+  },
+  {
+   "he": "בְמֵי טְבֶרְיָא",
+   "en": "by the (hot spring) waters of Teveria"
+  },
+  {
+   "he": "בְגַחֶלֶת",
+   "en": "by a burning coal"
+  },
+  {
+   "he": "בְרֶמֶץ",
+   "en": "by hot embers (ashes of the stove)"
+  },
+  {
+   "he": "מֵחֲמַת הָאֵשׁ",
+   "en": "because of (heat from) fire"
+  }
+ ],
+ "questions": [
+  {
+   "q": "מֻחְלָט שֶׁהָלְכוּ סִימָנֵי טֻמְאָה, וּפָרְחָה בְכֻלּוֹ קֹדֶם שֶׁהֶרְאָה לַכֹּהֵן – מַה דִּינוֹ?",
+   "a": "טָהוֹר, שֶׁפָּרַח מִן הַטָּמֵא.",
+   "qEn": "A muchlat whose signs of tumah went away, and the white covered all of him before he showed the kohen. What is the ruling?",
+   "aEn": "Tahor, because it covered him while he was tamei."
+  },
+  {
+   "q": "וְאִלּוּ הֶרְאָה לַכֹּהֵן – לָמָּה הָיָה טָמֵא?",
+   "a": "הַכֹּהֵן הָיָה מְטַהֲרוֹ, וְאַחַר כָּךְ הָיָה פּוֹרֵחַ מִן הַטָּהוֹר (ברטנורא).",
+   "qEn": "Why would he have been tamei if he had shown the kohen?",
+   "aEn": "The kohen would have declared him tahor, and then the white would cover him while tahor (Bartenura)."
+  },
+  {
+   "q": "בַּהֶרֶת וְאֵין בָּהּ כְּלוּם, וּפָרְחָה בְכֻלּוֹ קֹדֶם שֶׁהֶרְאָה לַכֹּהֵן – מַה דִּינוֹ?",
+   "a": "טָמֵא – טָעוּן הֶסְגֵּר כְּבָא כֻלּוֹ לָבָן (ברטנורא).",
+   "qEn": "A baheres with no sign, and the white covered all of him before he showed the kohen. What is the ruling?",
+   "aEn": "Tamei: he must be shut away like one who came all white (Bartenura)."
+  },
+  {
+   "q": "בְּכַמָּה שָׁבוּעוֹת וּבְכַמָּה סִימָנִים מִטַּמְּאִין הַשְּׁחִין וְהַמִּכְוָה?",
+   "a": "בְּשָׁבוּעַ אֶחָד, בִּשְׁנֵי סִימָנִים: שֵׂעָר לָבָן וּפִשְׂיוֹן.",
+   "qEn": "In how many weeks and by how many signs do a shechin and michvah become tamei?",
+   "aEn": "In one week, by two signs: white hair and spreading."
+  },
+  {
+   "q": "לָמָּה אֵין הַשְּׁחִין וְהַמִּכְוָה מִטַּמְּאִין בְּמִחְיָה?",
+   "a": "שֶׁצָּרִיךְ בָּשָׂר חַי, וּמְקוֹמָן אֵינוֹ בָּשָׂר חַי (ברטנורא).",
+   "qEn": "Why do a shechin and michvah not become tamei by michya?",
+   "aEn": "Michya must be healthy flesh, and their place is not healthy flesh (Bartenura)."
+  },
+  {
+   "q": "מַה הַהֶבְדֵּל בֵּין שְׁחִין לְמִכְוָה?",
+   "a": "שְׁחִין – כֹּל שֶׁאֵינוֹ מֵחֲמַת הָאֵשׁ; מִכְוָה – כֹּל שֶׁהוּא מֵחֲמַת הָאֵשׁ.",
+   "qEn": "What is the difference between a shechin and a michvah?",
+   "aEn": "A shechin is from anything not hot from fire; a michvah is from anything hot from fire."
+  }
+ ],
+ "tf": [
+  {
+   "en": "A muchlat whose signs went away, covered all over before showing the kohen, is tahor.",
+   "ok": true,
+   "why": "True: it covered him while tamei (8:10)."
+  },
+  {
+   "en": "A baheres with no sign that covers all of him before he shows the kohen is tahor.",
+   "ok": false,
+   "why": "He is tamei, shut away like one who came all white (8:10)."
+  },
+  {
+   "en": "A shechin or michvah can be shut away for two weeks.",
+   "ok": false,
+   "why": "Only one week (9:1)."
+  },
+  {
+   "en": "Michya is a sign of tumah on a shechin.",
+   "ok": false,
+   "why": "Only white hair and spreading; a shechin is not healthy flesh (9:1, Bartenura)."
+  },
+  {
+   "en": "An injury from the hot springs of Teveria is a shechin, not a michvah.",
+   "ok": true,
+   "why": "True: their heat is not from fire (9:1)."
+  },
+  {
+   "en": "A burn from hot embers is a shechin.",
+   "ok": false,
+   "why": "Embers are hot from fire, so it is a michvah (9:1)."
+  }
+ ],
+ "which": [
+  {
+   "en": "Sometimes showing the kohen helps, sometimes it hurts",
+   "m": "8:10"
+  },
+  {
+   "en": "A baheres with no sign that covers his whole body",
+   "m": "8:10"
+  },
+  {
+   "en": "Tamei in one week by two signs",
+   "m": "9:1"
+  },
+  {
+   "en": "Hit by wood, stone or gefes",
+   "m": "9:1"
+  }
+ ],
+ "who": [],
+ "pics": [
+  {
+   "m": "8:10",
+   "t": "The muchlat who gains by not showing",
+   "svg": "<svg viewBox=\"0 0 360 212\" role=\"img\" aria-label=\"Flow chart for 8:10, first case. A muchlat whose signs of tumah went away. If he did not show the kohen before the white covered all of him, he is tahor, since it covered him while he was tamei. If he had shown the kohen, the kohen would have declared him tahor, and then covering all of him would make him tamei.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Muchlat; his signs of tumah went away (8:10)</text><rect x=\"60\" y=\"26\" width=\"240\" height=\"36\" rx=\"4\" class=\"vs\"/><text x=\"180.0\" y=\"41.0\" text-anchor=\"middle\" class=\"s\">Muchlat (by white hair, michya</text><text x=\"180.0\" y=\"55.0\" text-anchor=\"middle\" class=\"s\">or spreading); the signs went away</text><line x1=\"180\" y1=\"62\" x2=\"180\" y2=\"72\" class=\"ar2\"/><line x1=\"91\" y1=\"72\" x2=\"269\" y2=\"72\" class=\"ar2\"/><line x1=\"91\" y1=\"72\" x2=\"91\" y2=\"78\" class=\"ar2\"/><polygon points=\"91,86 87,78 95,78\" class=\"ah2\"/><line x1=\"269\" y1=\"72\" x2=\"269\" y2=\"78\" class=\"ar2\"/><polygon points=\"269,86 265,78 273,78\" class=\"ah2\"/><text x=\"91\" y=\"100\" text-anchor=\"middle\" class=\"s b\">Did NOT show the kohen;</text><text x=\"91\" y=\"113\" text-anchor=\"middle\" class=\"s\">then white covers all</text><text x=\"269\" y=\"100\" text-anchor=\"middle\" class=\"s b\">If he HAD shown the kohen:</text><text x=\"269\" y=\"113\" text-anchor=\"middle\" class=\"s\">kohen declares him tahor</text><line x1=\"91\" y1=\"118\" x2=\"91\" y2=\"124\" class=\"ar2\"/><polygon points=\"91,132 87,124 95,124\" class=\"ah2\"/><line x1=\"269\" y1=\"118\" x2=\"269\" y2=\"124\" class=\"ar2\"/><polygon points=\"269,132 265,124 273,124\" class=\"ah2\"/><rect x=\"8\" y=\"132\" width=\"166\" height=\"46\" rx=\"4\" class=\"th\"/><text x=\"91.0\" y=\"152.0\" text-anchor=\"middle\" class=\"s\">covers all from tumah:</text><text x=\"91.0\" y=\"166.0\" text-anchor=\"middle\" class=\"s b g\">tahor</text><rect x=\"186\" y=\"132\" width=\"166\" height=\"46\" rx=\"4\" class=\"tl\"/><text x=\"269.0\" y=\"152.0\" text-anchor=\"middle\" class=\"s\">then covers all from tahara:</text><text x=\"269.0\" y=\"166.0\" text-anchor=\"middle\" class=\"s b r\">tamei</text><text x=\"180\" y=\"200\" text-anchor=\"middle\" class=\"s m\">Not showing the kohen helped him: he gains.</text></svg>",
+   "cap": "A muchlat whose signs of tumah went away, and the white covered all of him before he showed the kohen, is tahor, since it covered him while he was tamei. Had he shown the kohen, he would have been declared tahor, and then covering all of him would make him tamei."
+  },
+  {
+   "m": "8:10",
+   "t": "The baheres that loses by not showing",
+   "svg": "<svg viewBox=\"0 0 360 212\" role=\"img\" aria-label=\"Flow chart for 8:10, second case. A baheres with no sign of tumah. If he did not show the kohen before the white covered all of him, he is tamei: he must be shut away like one who came all white. If he had shown the kohen, he would have been shut away, and covering all of him during the hesger would make him tahor.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">A baheres with no sign of tumah (8:10)</text><rect x=\"60\" y=\"26\" width=\"240\" height=\"36\" rx=\"4\" class=\"vs\"/><text x=\"180.0\" y=\"41.0\" text-anchor=\"middle\" class=\"s\">A baheres with nothing in it</text><text x=\"180.0\" y=\"55.0\" text-anchor=\"middle\" class=\"s\">(no white hair, michya or spreading)</text><line x1=\"180\" y1=\"62\" x2=\"180\" y2=\"72\" class=\"ar2\"/><line x1=\"91\" y1=\"72\" x2=\"269\" y2=\"72\" class=\"ar2\"/><line x1=\"91\" y1=\"72\" x2=\"91\" y2=\"78\" class=\"ar2\"/><polygon points=\"91,86 87,78 95,78\" class=\"ah2\"/><line x1=\"269\" y1=\"72\" x2=\"269\" y2=\"78\" class=\"ar2\"/><polygon points=\"269,86 265,78 273,78\" class=\"ah2\"/><text x=\"91\" y=\"100\" text-anchor=\"middle\" class=\"s b\">Did NOT show the kohen;</text><text x=\"91\" y=\"113\" text-anchor=\"middle\" class=\"s\">then white covers all</text><text x=\"269\" y=\"100\" text-anchor=\"middle\" class=\"s b\">If he HAD shown the kohen:</text><text x=\"269\" y=\"113\" text-anchor=\"middle\" class=\"s\">kohen shuts him away</text><line x1=\"91\" y1=\"118\" x2=\"91\" y2=\"124\" class=\"ar2\"/><polygon points=\"91,132 87,124 95,124\" class=\"ah2\"/><line x1=\"269\" y1=\"118\" x2=\"269\" y2=\"124\" class=\"ar2\"/><polygon points=\"269,132 265,124 273,124\" class=\"ah2\"/><rect x=\"8\" y=\"132\" width=\"166\" height=\"46\" rx=\"4\" class=\"tl\"/><text x=\"91.0\" y=\"152.0\" text-anchor=\"middle\" class=\"s\">like coming all white:</text><text x=\"91.0\" y=\"166.0\" text-anchor=\"middle\" class=\"s b r\">tamei (hesger)</text><rect x=\"186\" y=\"132\" width=\"166\" height=\"46\" rx=\"4\" class=\"th\"/><text x=\"269.0\" y=\"152.0\" text-anchor=\"middle\" class=\"s\">covers all during hesger:</text><text x=\"269.0\" y=\"166.0\" text-anchor=\"middle\" class=\"s b g\">tahor</text><text x=\"180\" y=\"200\" text-anchor=\"middle\" class=\"s m\">Not showing the kohen hurt him: he loses.</text></svg>",
+   "cap": "A baheres with nothing in it, and the white covered all of him before he showed the kohen: he is tamei, shut away like one who came all white. Had he shown the kohen, he would have been shut away, and covering all during the hesger makes him tahor (Bartenura)."
+  },
+  {
+   "m": "9:1",
+   "t": "Shechin or michvah",
+   "svg": "<svg viewBox=\"0 0 360 220\" role=\"img\" aria-label=\"Chart for 9:1. A shechin is an injury from anything not hot from fire: wood, stone, gefes (olive waste), the hot springs of Teveria. A michvah is a burn from anything hot from fire: a coal, hot embers, water heated by fire.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Shechin (boil) or michvah (burn)? (9:1)</text><rect x=\"4\" y=\"26\" width=\"172\" height=\"28\" rx=\"4\" class=\"cv\"/><text x=\"90\" y=\"44\" text-anchor=\"middle\" class=\"s b\">Shechin: NOT from fire</text><rect x=\"184\" y=\"26\" width=\"172\" height=\"28\" rx=\"4\" class=\"cv\"/><text x=\"270\" y=\"44\" text-anchor=\"middle\" class=\"s b\">Michvah: from fire</text><rect x=\"14\" y=\"62\" width=\"152\" height=\"24\" rx=\"4\" class=\"vs\"/><text x=\"90\" y=\"78\" text-anchor=\"middle\" class=\"s\">hit by wood</text><rect x=\"14\" y=\"92\" width=\"152\" height=\"24\" rx=\"4\" class=\"vs\"/><text x=\"90\" y=\"108\" text-anchor=\"middle\" class=\"s\">hit by stone</text><rect x=\"14\" y=\"122\" width=\"152\" height=\"24\" rx=\"4\" class=\"vs\"/><text x=\"90\" y=\"138\" text-anchor=\"middle\" class=\"s\">gefes (hot olive waste)</text><rect x=\"14\" y=\"152\" width=\"152\" height=\"24\" rx=\"4\" class=\"vs\"/><text x=\"90\" y=\"168\" text-anchor=\"middle\" class=\"s\">hot springs of Teveria</text><rect x=\"194\" y=\"62\" width=\"152\" height=\"24\" rx=\"4\" class=\"vs\"/><text x=\"270\" y=\"78\" text-anchor=\"middle\" class=\"s\">a burning coal</text><rect x=\"194\" y=\"92\" width=\"152\" height=\"24\" rx=\"4\" class=\"vs\"/><text x=\"270\" y=\"108\" text-anchor=\"middle\" class=\"s\">hot embers (remetz)</text><rect x=\"194\" y=\"122\" width=\"152\" height=\"24\" rx=\"4\" class=\"vs\"/><text x=\"270\" y=\"138\" text-anchor=\"middle\" class=\"s\">water heated by fire</text><text x=\"180\" y=\"196\" text-anchor=\"middle\" class=\"s m\">Gefes and Teveria water are hot by themselves,</text><text x=\"180\" y=\"210\" text-anchor=\"middle\" class=\"s m\">not from fire, so they make a shechin (Bartenura).</text></svg>",
+   "cap": "A shechin is an injury from anything whose heat is not from fire. A michvah is a burn from anything whose heat is from fire."
+  },
+  {
+   "m": "9:1",
+   "t": "One week, two signs",
+   "svg": "<svg viewBox=\"0 0 360 230\" role=\"img\" aria-label=\"Chart for 9:1. When a baheres appears on a shechin or michvah, the kohen shuts him away for one week. At the end, white hair or spreading makes him tamei; michya is not a sign there, because the place is not healthy flesh. With no sign he is let go.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">How a shechin or michvah becomes tamei (9:1)</text><rect x=\"40\" y=\"26\" width=\"280\" height=\"36\" rx=\"4\" class=\"vs\"/><text x=\"180.0\" y=\"41.0\" text-anchor=\"middle\" class=\"s\">A baheres appears on the</text><text x=\"180.0\" y=\"55.0\" text-anchor=\"middle\" class=\"s\">shechin or michvah</text><line x1=\"180\" y1=\"62\" x2=\"180\" y2=\"72\" class=\"ar2\"/><polygon points=\"180,80 176,72 184,72\" class=\"ah2\"/><rect x=\"40\" y=\"80\" width=\"280\" height=\"32\" rx=\"4\" class=\"vs\"/><text x=\"180.0\" y=\"100.0\" text-anchor=\"middle\" class=\"s b\">Kohen shuts him away: ONE week only</text><line x1=\"180\" y1=\"112\" x2=\"180\" y2=\"120\" class=\"ar2\"/><polygon points=\"180,128 176,120 184,120\" class=\"ah2\"/><rect x=\"4\" y=\"128\" width=\"112\" height=\"56\" rx=\"4\" class=\"tl\"/><text x=\"60\" y=\"148\" text-anchor=\"middle\" class=\"s b\">white hair</text><text x=\"60\" y=\"164\" text-anchor=\"middle\" class=\"s b r\">tamei</text><rect x=\"124\" y=\"128\" width=\"112\" height=\"56\" rx=\"4\" class=\"tl\"/><text x=\"180\" y=\"148\" text-anchor=\"middle\" class=\"s b\">spreading</text><text x=\"180\" y=\"164\" text-anchor=\"middle\" class=\"s b r\">tamei</text><rect x=\"244\" y=\"128\" width=\"112\" height=\"56\" rx=\"4\" class=\"vs\"/><text x=\"300\" y=\"148\" text-anchor=\"middle\" class=\"s b\">michya</text><text x=\"300\" y=\"164\" text-anchor=\"middle\" class=\"s m\">not a sign here</text><text x=\"180\" y=\"204\" text-anchor=\"middle\" class=\"s g\">No sign at the end of the week: he is let go, tahor.</text><text x=\"180\" y=\"220\" text-anchor=\"middle\" class=\"s m\">Michya does not count: it must be healthy flesh (Bartenura).</text></svg>",
+   "cap": "A baheres on a shechin or michvah is shut away for one week only. It becomes tamei by white hair or spreading, but not by michya, because the place is not healthy flesh (Bartenura)."
+  }
+ ]
+}

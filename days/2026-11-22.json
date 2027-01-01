@@ -1,0 +1,237 @@
+{
+ "date": "2026-11-22",
+ "refs": [
+  [
+   "Negaim",
+   2,
+   4
+  ],
+  [
+   "Negaim",
+   2,
+   5
+  ]
+ ],
+ "title": "נגעים פרק ב׳, משניות ד׳–ה׳",
+ "summary": "Mishna 4 teaches how a person stands when the kohen examines a nega: a man like someone hoeing (legs apart) or picking olives (arms raised); a woman like someone arranging dough (legs apart), nursing her child (so the area under the breast is seen), or weaving at an upright loom (so the right armpit is seen). Rabbi Yehuda adds: like someone spinning flax, for the left armpit. Bartenura explains that whatever stays hidden in these postures is 'beis hastarim' and is not examined, and the same postures apply to the shaving on the day of purification. Mishna 5 teaches that a kohen may examine anyone's negaim except his own, and Rabbi Meir adds not his relatives' either (Bartenura: the halacha is not like Rabbi Meir). Likewise a person may release anyone's vows except his own, and Rabbi Yehuda adds not his wife's vows that concern her and others; and one may examine any firstling for a blemish except his own.",
+ "card": [
+  {
+   "m": "2:4",
+   "he": "כְּעוֹדֵר · כְּמוֹסֵק · כְּאוֹרֶגֶת",
+   "pts": [
+    "Man: like hoeing or picking olives; woman: like arranging dough, nursing, weaving",
+    "Weaving shows the right armpit; R' Yehuda adds spinning flax (left)",
+    "What stays hidden = beis hastarim, not examined",
+    "Same posture for the shaving on his day of purification"
+   ]
+  },
+  {
+   "m": "2:5",
+   "he": "חוּץ מִנִּגְעֵי עַצְמוֹ",
+   "pts": [
+    "A kohen examines all negaim except his own; R' Meir: not relatives' either",
+    "One releases all vows except his own; R' Yehuda: not his wife's (her and others)",
+    "One examines all firstlings except his own"
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "he": "רְאִיַּת הַנֶּגַע",
+   "en": "Examining the nega",
+   "x": "The kohen must see the nega to judge it. The mishna sets the posture in which the person stands, which decides which parts of the body count as seen."
+  },
+  {
+   "he": "בֵּית הַסְּתָרִים",
+   "en": "Hidden places of the body",
+   "x": "Places not seen when the person stands in these postures. Bartenura: the verse says 'all that the kohen's eyes see', excluding beis hastarim, so a nega there is not examined."
+  },
+  {
+   "he": "תִּגְלַחַת",
+   "en": "The shaving",
+   "x": "On the day of his purification the metzora shaves his hair. Bartenura: only places where hair gathers and is seen, like the head, beard and eyebrows, not beis hastarim; the posture is the same as for the examination."
+  },
+  {
+   "he": "הַתָּרַת נְדָרִים",
+   "en": "Releasing vows",
+   "x": "A chacham (or three ordinary people) can release a vow. Bartenura: 'he shall not profane his word' — he himself cannot, but others can release it for him."
+  },
+  {
+   "he": "בְּכוֹר בַּעַל מוּם",
+   "en": "A blemished firstling",
+   "x": "A firstborn animal may be eaten once it has a blemish, after an expert examines it. Bartenura: one may not examine his own firstlings for this."
+  }
+ ],
+ "vocab": [
+  {
+   "he": "כְעוֹדֵר",
+   "en": "like one hoeing (digging the ground)"
+  },
+  {
+   "he": "וּכְמוֹסֵק זֵיתִים",
+   "en": "and like one picking olives"
+  },
+  {
+   "he": "כְּעוֹרֶכֶת",
+   "en": "like one arranging (dough)"
+  },
+  {
+   "he": "וּכְמֵנִיקָה",
+   "en": "and like one nursing"
+  },
+  {
+   "he": "כְּאוֹרֶגֶת",
+   "en": "like one weaving"
+  },
+  {
+   "he": "בְּעוֹמְדִין",
+   "en": "at an upright loom"
+  },
+  {
+   "he": "לַשֶּׁחִי",
+   "en": "for the armpit"
+  },
+  {
+   "he": "כְּטוֹוָה בְפִשְׁתָּן",
+   "en": "like one spinning flax"
+  },
+  {
+   "he": "לְתִגְלַחְתּוֹ",
+   "en": "for his shaving"
+  },
+  {
+   "he": "קְרוֹבָיו",
+   "en": "his relatives"
+  },
+  {
+   "he": "מַתִּיר",
+   "en": "releases (a vow)"
+  },
+  {
+   "he": "הַבְּכוֹרוֹת",
+   "en": "the firstborn animals"
+  }
+ ],
+ "questions": [
+  {
+   "q": "כֵּיצַד עוֹמֵד הָאִישׁ כְּשֶׁהַכֹּהֵן רוֹאֶה אֶת נִגְעוֹ?",
+   "a": "כְּעוֹדֵר וּכְמוֹסֵק זֵיתִים.",
+   "qEn": "How does a man stand when the kohen examines his nega?",
+   "aEn": "Like one hoeing and like one picking olives."
+  },
+  {
+   "q": "מָה מְגַלָּה הָאוֹרֶגֶת בְּעוֹמְדִין, וּמָה מוֹסִיף רַבִּי יְהוּדָה?",
+   "a": "אֶת הַשֶּׁחִי הַיְמָנִי; רַבִּי יְהוּדָה מוֹסִיף כְּטוֹוָה בְפִשְׁתָּן, לַשֶּׁחִי הַשְּׂמָאלִי.",
+   "qEn": "What does a woman weaving at an upright loom expose, and what does Rabbi Yehuda add?",
+   "aEn": "The right armpit; Rabbi Yehuda adds like one spinning flax, for the left armpit."
+  },
+  {
+   "q": "מָה דִּין מָקוֹם שֶׁאֵינוֹ נִרְאֶה בַּעֲמִידוֹת הָאֵלּוּ?",
+   "a": "הוּא בֵּית הַסְּתָרִים, וְאֵין רוֹאִין בּוֹ נֶגַע (\"לְכָל מַרְאֵה עֵינֵי הַכֹּהֵן\").",
+   "qEn": "What is the law of a place not seen in these postures?",
+   "aEn": "It is beis hastarim, and a nega there is not examined ('all that the kohen's eyes see')."
+  },
+  {
+   "q": "מַה לָּמְדוּ מִ\"כְּשֵׁם שֶׁנִּרְאֶה לְנִגְעוֹ כָּךְ הוּא נִרְאֶה לְתִגְלַחְתּוֹ\"?",
+   "a": "שֶׁבְּיוֹם טָהֳרָתוֹ מְגַלֵּחַ רַק מָקוֹם הַנִּרְאֶה בַּעֲמִידָה זוֹ, וְלֹא בֵּית הַסְּתָרִים.",
+   "qEn": "What do we learn from 'as he is seen for his nega, so for his shaving'?",
+   "aEn": "On his day of purification he shaves only places seen in this posture, not beis hastarim."
+  },
+  {
+   "q": "מַה מּוֹסִיף רַבִּי מֵאִיר בִּנְגָעִים, וּמִנַּיִן?",
+   "a": "אַף לֹא נִגְעֵי קְרוֹבָיו, שֶׁהֻקְּשׁוּ נְגָעִים לְרִיבִים (\"כָּל רִיב וְכָל נָגַע\"); וְאֵין הֲלָכָה כְּמוֹתוֹ.",
+   "qEn": "What does Rabbi Meir add about negaim, and from where?",
+   "aEn": "Not his relatives' negaim either, since negaim are compared to disputes ('every dispute and every nega'); the halacha is not like him."
+  },
+  {
+   "q": "לָמָּה אֵין אָדָם מַתִּיר נִדְרֵי עַצְמוֹ?",
+   "a": "שֶׁנֶּאֱמַר \"לֹא יַחֵל דְּבָרוֹ\": הוּא אֵינוֹ מֵחֵל, אֲבָל אֲחֵרִים מוֹחֲלִין לוֹ.",
+   "qEn": "Why can a person not release his own vows?",
+   "aEn": "Because it says 'he shall not profane his word': he cannot, but others can release them for him."
+  }
+ ],
+ "tf": [
+  {
+   "en": "A man is examined standing like one picking olives.",
+   "ok": true,
+   "why": "True — like one hoeing or picking olives (2:4)."
+  },
+  {
+   "en": "A nega in a place hidden in the examining posture is still examined.",
+   "ok": false,
+   "why": "No — that is beis hastarim and is not examined (2:4, Bartenura)."
+  },
+  {
+   "en": "A kohen may examine his own nega if no other kohen is present.",
+   "ok": false,
+   "why": "No — all negaim except his own (2:5)."
+  },
+  {
+   "en": "Rabbi Yehuda adds that a woman is also examined like one spinning flax.",
+   "ok": true,
+   "why": "True — for the left armpit (2:4)."
+  },
+  {
+   "en": "The halacha follows Rabbi Meir that a kohen may not examine his relatives' negaim.",
+   "ok": false,
+   "why": "No — Bartenura: the halacha is not like Rabbi Meir (2:5)."
+  },
+  {
+   "en": "A person may examine anyone's firstlings for a blemish except his own.",
+   "ok": true,
+   "why": "True (2:5)."
+  }
+ ],
+ "which": [
+  {
+   "en": "Examined like one hoeing",
+   "m": "2:4"
+  },
+  {
+   "en": "The same posture for the shaving",
+   "m": "2:4"
+  },
+  {
+   "en": "All vows may be released except his own",
+   "m": "2:5"
+  },
+  {
+   "en": "Not even the negaim of his relatives",
+   "m": "2:5"
+  }
+ ],
+ "who": [
+  {
+   "en": "A woman is also examined like one spinning flax, for the left armpit",
+   "who": "Rabbi Yehuda"
+  },
+  {
+   "en": "A kohen may not examine the negaim of his relatives",
+   "who": "Rabbi Meir"
+  },
+  {
+   "en": "One may not release his wife's vows that are between her and others",
+   "who": "Rabbi Yehuda"
+  }
+ ],
+ "pics": [
+  {
+   "m": "2:4",
+   "t": "The postures for examining",
+   "svg": "<svg viewBox=\"0 0 360 252\" role=\"img\" aria-label=\"Chart of the postures in which a nega is examined: a man like one hoeing or picking olives; a woman like one arranging dough, nursing, or weaving at an upright loom; Rabbi Yehuda adds spinning flax.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">How does the person stand to be examined?</text><text x=\"20\" y=\"38\" text-anchor=\"start\" class=\"b s\">Who</text><text x=\"112\" y=\"38\" text-anchor=\"start\" class=\"b s\">Stands like one…</text><text x=\"250\" y=\"38\" text-anchor=\"start\" class=\"b s\">So the kohen sees</text><rect x=\"16\" y=\"46\" width=\"328\" height=\"24\" rx=\"3\" class=\"vs\"/><text x=\"22\" y=\"62\" text-anchor=\"start\" class=\"s\">Man</text><text x=\"112\" y=\"62\" text-anchor=\"start\" class=\"s\">Hoeing</text><text x=\"250\" y=\"62\" text-anchor=\"start\" class=\"g s\">legs apart</text><rect x=\"16\" y=\"74\" width=\"328\" height=\"24\" rx=\"3\" class=\"vs\"/><text x=\"22\" y=\"90\" text-anchor=\"start\" class=\"s\">Man</text><text x=\"112\" y=\"90\" text-anchor=\"start\" class=\"s\">Picking olives</text><text x=\"250\" y=\"90\" text-anchor=\"start\" class=\"g s\">arms raised</text><rect x=\"16\" y=\"102\" width=\"328\" height=\"24\" rx=\"3\" class=\"vs\"/><text x=\"22\" y=\"118\" text-anchor=\"start\" class=\"s\">Woman</text><text x=\"112\" y=\"118\" text-anchor=\"start\" class=\"s\">Arranging dough</text><text x=\"250\" y=\"118\" text-anchor=\"start\" class=\"g s\">legs apart</text><rect x=\"16\" y=\"130\" width=\"328\" height=\"24\" rx=\"3\" class=\"vs\"/><text x=\"22\" y=\"146\" text-anchor=\"start\" class=\"s\">Woman</text><text x=\"112\" y=\"146\" text-anchor=\"start\" class=\"s\">Nursing her child</text><text x=\"250\" y=\"146\" text-anchor=\"start\" class=\"g s\">under the breast</text><rect x=\"16\" y=\"158\" width=\"328\" height=\"24\" rx=\"3\" class=\"vs\"/><text x=\"22\" y=\"174\" text-anchor=\"start\" class=\"s\">Woman</text><text x=\"112\" y=\"174\" text-anchor=\"start\" class=\"s\">Weaving, upright loom</text><text x=\"250\" y=\"174\" text-anchor=\"start\" class=\"g s\">right armpit</text><rect x=\"16\" y=\"186\" width=\"328\" height=\"24\" rx=\"3\" class=\"vs\"/><text x=\"22\" y=\"202\" text-anchor=\"start\" class=\"s\">R' Yehuda adds</text><text x=\"112\" y=\"202\" text-anchor=\"start\" class=\"s\">Spinning flax</text><text x=\"250\" y=\"202\" text-anchor=\"start\" class=\"g s\">left armpit</text><text x=\"180\" y=\"228\" text-anchor=\"middle\" class=\"m s\">What stays hidden in these postures is “beis hastarim”:</text><text x=\"180\" y=\"244\" text-anchor=\"middle\" class=\"m s\">not examined, and not shaved on his day of purification</text></svg>",
+   "cap": "The person stands so the kohen can see as much as is normally seen in daily work: a man like one hoeing or picking olives, a woman like one arranging dough, nursing, or weaving. Rabbi Yehuda adds spinning flax, for the left armpit."
+  },
+  {
+   "m": "2:4",
+   "t": "Seen or hidden",
+   "svg": "<svg viewBox=\"0 0 360 230\" role=\"img\" aria-label=\"Two stick figures. Left: arm down, the nega in the armpit is hidden and is not examined. Right: arm raised as when weaving, the armpit is seen and the nega is examined.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">A nega in the armpit</text><text x=\"90\" y=\"34\" text-anchor=\"middle\" class=\"s\">Arm down</text><text x=\"270\" y=\"34\" text-anchor=\"middle\" class=\"s\">Arm raised (weaving)</text><circle cx=\"90\" cy=\"58\" r=\"12\" class=\"pp hd\"/><line x1=\"90\" y1=\"70\" x2=\"90\" y2=\"132\" class=\"pp\"/><line x1=\"90\" y1=\"132\" x2=\"72\" y2=\"178\" class=\"pp\"/><line x1=\"90\" y1=\"132\" x2=\"108\" y2=\"178\" class=\"pp\"/><line x1=\"90\" y1=\"82\" x2=\"116\" y2=\"122\" class=\"pp\"/><line x1=\"90\" y1=\"82\" x2=\"82\" y2=\"128\" class=\"pp\"/><circle cx=\"84\" cy=\"88\" r=\"5\" class=\"tm\"/><circle cx=\"270\" cy=\"58\" r=\"12\" class=\"pp hd\"/><line x1=\"270\" y1=\"70\" x2=\"270\" y2=\"132\" class=\"pp\"/><line x1=\"270\" y1=\"132\" x2=\"252\" y2=\"178\" class=\"pp\"/><line x1=\"270\" y1=\"132\" x2=\"288\" y2=\"178\" class=\"pp\"/><line x1=\"270\" y1=\"82\" x2=\"296\" y2=\"122\" class=\"pp\"/><line x1=\"270\" y1=\"82\" x2=\"240\" y2=\"40\" class=\"pp\"/><circle cx=\"264\" cy=\"78\" r=\"5\" class=\"tm\"/><line x1=\"180\" y1=\"30\" x2=\"180\" y2=\"190\" class=\"ln\"/><text x=\"90\" y=\"200\" text-anchor=\"middle\" class=\"r s\">hidden: beis hastarim</text><text x=\"90\" y=\"214\" text-anchor=\"middle\" class=\"r s\">not examined</text><text x=\"270\" y=\"200\" text-anchor=\"middle\" class=\"g s\">seen in this posture</text><text x=\"270\" y=\"214\" text-anchor=\"middle\" class=\"g s\">examined</text></svg>",
+   "cap": "With the arm down the armpit is hidden, so a nega there is beis hastarim and is not examined. In the weaving posture the arm is raised and the armpit is seen. Bartenura: the shaving on the day of purification follows the same rule."
+  },
+  {
+   "m": "2:5",
+   "t": "Not for yourself",
+   "svg": "<svg viewBox=\"0 0 360 222\" role=\"img\" aria-label=\"Chart: negaim, vows and firstlings. Anyone may judge other people's but not his own. Rabbi Meir adds negaim of relatives; Rabbi Yehuda adds his wife's vows between her and others.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Judging for others, not for yourself</text><text x=\"118\" y=\"40\" text-anchor=\"middle\" class=\"b s\">Others'</text><text x=\"190\" y=\"40\" text-anchor=\"middle\" class=\"b s\">His own</text><text x=\"284\" y=\"40\" text-anchor=\"middle\" class=\"b s\">Also not (opinion)</text><text x=\"8\" y=\"74\" text-anchor=\"start\" class=\"b s\">Negaim</text><rect x=\"88\" y=\"50\" width=\"60\" height=\"40\" rx=\"4\" class=\"th\"/><text x=\"118\" y=\"68\" text-anchor=\"middle\" class=\"g s\">Look</text><text x=\"118\" y=\"82\" text-anchor=\"middle\" class=\"g s\">yes</text><rect x=\"160\" y=\"50\" width=\"60\" height=\"40\" rx=\"4\" class=\"tl\"/><text x=\"190\" y=\"68\" text-anchor=\"middle\" class=\"r s\">Look</text><text x=\"190\" y=\"82\" text-anchor=\"middle\" class=\"r s\">no</text><rect x=\"228\" y=\"50\" width=\"124\" height=\"40\" rx=\"4\" class=\"vs\"/><text x=\"290\" y=\"67\" text-anchor=\"middle\" class=\"s\">R' Meir: relatives'</text><text x=\"290\" y=\"82\" text-anchor=\"middle\" class=\"m s\">(not the halacha)</text><text x=\"8\" y=\"124\" text-anchor=\"start\" class=\"b s\">Vows</text><rect x=\"88\" y=\"100\" width=\"60\" height=\"40\" rx=\"4\" class=\"th\"/><text x=\"118\" y=\"118\" text-anchor=\"middle\" class=\"g s\">Release</text><text x=\"118\" y=\"132\" text-anchor=\"middle\" class=\"g s\">yes</text><rect x=\"160\" y=\"100\" width=\"60\" height=\"40\" rx=\"4\" class=\"tl\"/><text x=\"190\" y=\"118\" text-anchor=\"middle\" class=\"r s\">Release</text><text x=\"190\" y=\"132\" text-anchor=\"middle\" class=\"r s\">no</text><rect x=\"228\" y=\"100\" width=\"124\" height=\"40\" rx=\"4\" class=\"vs\"/><text x=\"290\" y=\"117\" text-anchor=\"middle\" class=\"s\">R' Yehuda: his wife's</text><text x=\"290\" y=\"132\" text-anchor=\"middle\" class=\"m s\">vows with others</text><text x=\"8\" y=\"174\" text-anchor=\"start\" class=\"b s\">Firstlings</text><rect x=\"88\" y=\"150\" width=\"60\" height=\"40\" rx=\"4\" class=\"th\"/><text x=\"118\" y=\"168\" text-anchor=\"middle\" class=\"g s\">Examine</text><text x=\"118\" y=\"182\" text-anchor=\"middle\" class=\"g s\">yes</text><rect x=\"160\" y=\"150\" width=\"60\" height=\"40\" rx=\"4\" class=\"tl\"/><text x=\"190\" y=\"168\" text-anchor=\"middle\" class=\"r s\">Examine</text><text x=\"190\" y=\"182\" text-anchor=\"middle\" class=\"r s\">no</text><rect x=\"228\" y=\"150\" width=\"124\" height=\"40\" rx=\"4\" class=\"vs\"/><text x=\"290\" y=\"175\" text-anchor=\"middle\" class=\"m s\">—</text><text x=\"180\" y=\"210\" text-anchor=\"middle\" class=\"m s\">His wife's vows: not alone, but he may join a beis din of three</text></svg>",
+   "cap": "A person may judge these for others but not for himself: negaim, vows and firstlings. Rabbi Meir adds his relatives' negaim, but the halacha is not like him; Rabbi Yehuda adds his wife's vows between her and others. Bartenura: he may still join a beis din of three for them."
+  }
+ ]
+}

@@ -1,0 +1,229 @@
+{
+ "date": "2026-11-23",
+ "refs": [
+  [
+   "Negaim",
+   3,
+   1
+  ],
+  [
+   "Negaim",
+   3,
+   2
+  ]
+ ],
+ "title": "נגעים פרק ג׳, משניות א׳–ב׳",
+ "summary": "Mishna 1 teaches who can become tamei with negaim: everyone, even a child (Bartenura), except a non-Jew and a ger toshav. Anyone who knows the laws may look at a nega, but only a kohen can declare it tamei or tahor: the expert tells him \"say tamei\" or \"say tahor,\" and the kohen repeats it, even if he himself does not know the laws (Bartenura). The kohen may not look at two negaim at once, whether on one man or on two; he finishes the first (isolating it, confirming it tamei, or freeing it) and then looks at the second. A person who is already isolated or confirmed tamei is not isolated or confirmed again for a new nega; but at the start, or at the end of a week, the kohen may judge both negaim, each as it needs. Mishna 2 teaches that a chasan who finds a nega is given the seven days of his wedding feast before the kohen looks, for himself, his house and his clothing, and anyone is given all the days of a Yom Tov.",
+ "card": [
+  {
+   "m": "3:1",
+   "he": "הַכֹּל מִטַּמְּאִין · בִּידֵי כֹהֵן · שְׁנֵי נְגָעִים",
+   "pts": [
+    "All become tamei with negaim, except a non-Jew and a ger toshav",
+    "Anyone may look; only the kohen says “tamei” or “tahor”",
+    "Not two negaim at once: finish one (isolate/confirm/free), then the next",
+    "Already isolated or confirmed: no second hesger or hechlet — except at a week's start or end"
+   ]
+  },
+  {
+   "m": "3:2",
+   "he": "חָתָן · רֶגֶל",
+   "pts": [
+    "Chasan with a nega: given the 7 feast days — him, his house, his clothes",
+    "Same on Yom Tov: all the days of the festival"
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "he": "הַסְגֵּר",
+   "en": "Hesger (isolation)",
+   "x": "When a nega has the right shade but no clear sign, the kohen isolates the person for a week to see how it develops. Bartenura: e.g. a nega in one of the four shades."
+  },
+  {
+   "he": "הֶחְלֵט",
+   "en": "Hechlet (confirmed tamei)",
+   "x": "The kohen declares the person a definite metzora (muchlat), e.g. because of white hair or healthy flesh (michya) in the nega (Bartenura)."
+  },
+  {
+   "he": "פְּטוֹר",
+   "en": "Freeing (declaring tahor)",
+   "x": "The kohen declares the nega tahor, e.g. if it is below the four shades of negaim (Bartenura)."
+  },
+  {
+   "he": "הַטֻּמְאָה וְהַטָּהֳרָה בִידֵי כֹהֵן",
+   "en": "Only the kohen's word rules",
+   "x": "An expert Yisrael may look and decide, but the person becomes tamei or tahor only when the kohen says so; the expert tells him what to say (Bartenura)."
+  },
+  {
+   "he": "וּבְיוֹם הֵרָאוֹת בּוֹ",
+   "en": "“And on the day it is seen”",
+   "x": "Bartenura: the Torah could have said only “when it is seen”; “on the day” teaches there is a day you look and a day you do not, like the wedding week and Yom Tov."
+  }
+ ],
+ "vocab": [
+  {
+   "he": "הַנָּכְרִים",
+   "en": "non-Jews"
+  },
+  {
+   "he": "גֵר תּוֹשָׁב",
+   "en": "a resident alien (a non-Jew who keeps the seven Noachide laws)"
+  },
+  {
+   "he": "כְּשֵׁרִים לִרְאוֹת",
+   "en": "fit to look at (inspect)"
+  },
+  {
+   "he": "כְּאֶחָד",
+   "en": "together, at once"
+  },
+  {
+   "he": "מַסְגִּירוֹ",
+   "en": "he isolates him (for a week)"
+  },
+  {
+   "he": "מַחְלִיטוֹ",
+   "en": "he confirms him as definitely tamei"
+  },
+  {
+   "he": "פּוֹטְרוֹ",
+   "en": "he frees him (declares him tahor)"
+  },
+  {
+   "he": "הַמֻּסְגָּר",
+   "en": "one who is (already) isolated"
+  },
+  {
+   "he": "הַמֻּחְלָט",
+   "en": "one who is (already) confirmed tamei"
+  },
+  {
+   "he": "בְּסוֹף שָׁבוּעַ",
+   "en": "at the end of a week"
+  },
+  {
+   "he": "שִׁבְעַת יְמֵי הַמִּשְׁתֶּה",
+   "en": "the seven days of the wedding feast"
+  },
+  {
+   "he": "וְלִכְסוּתוֹ",
+   "en": "and to his clothing"
+  }
+ ],
+ "questions": [
+  {
+   "q": "מִי אֵינוֹ מִטַּמֵּא בִּנְגָעִים?",
+   "a": "הַנָּכְרִים וְגֵר תּוֹשָׁב.",
+   "qEn": "Who does not become tamei with negaim?",
+   "aEn": "Non-Jews and a ger toshav."
+  },
+  {
+   "q": "מִי כָּשֵׁר לִרְאוֹת נְגָעִים, וּמִי מְטַמֵּא וּמְטַהֵר?",
+   "a": "הַכֹּל כְּשֵׁרִים לִרְאוֹת, אֲבָל הַטֻּמְאָה וְהַטָּהֳרָה בִידֵי כֹהֵן.",
+   "qEn": "Who may look at negaim, and who declares tamei or tahor?",
+   "aEn": "Anyone may look, but only the kohen declares tamei or tahor."
+  },
+  {
+   "q": "כֹּהֵן שֶׁאֵינוֹ בָקִי בִּנְגָעִים – מָה עוֹשִׂים?",
+   "a": "הֶחָכָם אוֹמֵר לוֹ ״אֱמֹר טָמֵא״ אוֹ ״אֱמֹר טָהוֹר״, וְהוּא אוֹמֵר (ברטנורא).",
+   "qEn": "What is done if the kohen is not expert in negaim?",
+   "aEn": "The chacham tells him “say tamei” or “say tahor,” and he says it (Bartenura)."
+  },
+  {
+   "q": "לָמָּה אֵין רוֹאִים שְׁנֵי נְגָעִים כְּאֶחָד?",
+   "a": "שֶׁאֵין הַכֹּהֵן יָכוֹל לִרְאוֹת יָפֶה שְׁנֵי נְגָעִים כְּאֶחָד (ברטנורא).",
+   "qEn": "Why are two negaim not inspected at once?",
+   "aEn": "The kohen cannot look well at two negaim at once (Bartenura)."
+  },
+  {
+   "q": "מֻסְגָּר שֶׁנּוֹלַד לוֹ נֶגַע שֵׁנִי – מַה הַדִּין, וּמָתַי דָּנִים אֶת שְׁנֵיהֶם?",
+   "a": "אֵין מַסְגִּירִין וְלֹא מַחְלִיטִין אוֹתוֹ; אֲבָל בַּתְּחִלָּה אוֹ בְּסוֹף שָׁבוּעַ דָּנִים אֶת שְׁנֵיהֶם.",
+   "qEn": "An isolated person gets a second nega: what is the law, and when are both judged?",
+   "aEn": "He is not isolated or confirmed for it; but at the start or at the end of a week both are judged."
+  },
+  {
+   "q": "חָתָן שֶׁנִּרְאָה בוֹ נֶגַע – מַה נּוֹתְנִין לוֹ, וּמִנַּיִן?",
+   "a": "שִׁבְעַת יְמֵי הַמִּשְׁתֶּה, לוֹ וּלְבֵיתוֹ וְלִכְסוּתוֹ; מִ״וּבְיוֹם הֵרָאוֹת בּוֹ״ (ברטנורא).",
+   "qEn": "A chasan who has a nega: what is he given, and from where do we learn it?",
+   "aEn": "The seven days of the feast, for him, his house and his clothing; from “and on the day it is seen” (Bartenura)."
+  }
+ ],
+ "tf": [
+  {
+   "en": "A child can become tamei with negaim.",
+   "ok": true,
+   "why": "True — everyone becomes tamei, even a child (3:1, Bartenura)."
+  },
+  {
+   "en": "A chacham who is not a kohen may declare a nega tamei himself.",
+   "ok": false,
+   "why": "No — tumah and tahara are in the kohen's hands (3:1)."
+  },
+  {
+   "en": "If two men have negaim, the kohen may look at both together.",
+   "ok": false,
+   "why": "No — one at a time, in one man or two men (3:1)."
+  },
+  {
+   "en": "A person already confirmed tamei is not isolated for a new nega.",
+   "ok": true,
+   "why": "True — “ein masgirin es hamuchlat” (3:1)."
+  },
+  {
+   "en": "A chasan's nega is looked at right away, even during the wedding week.",
+   "ok": false,
+   "why": "No — he is given the seven feast days (3:2)."
+  },
+  {
+   "en": "On Yom Tov a person is given all the days of the festival.",
+   "ok": true,
+   "why": "True — “kol yemos haregel” (3:2)."
+  }
+ ],
+ "which": [
+  {
+   "en": "Non-Jews do not become tamei with negaim",
+   "m": "3:1"
+  },
+  {
+   "en": "Looking at one nega, then going back to the second",
+   "m": "3:1"
+  },
+  {
+   "en": "The seven days of the wedding feast",
+   "m": "3:2"
+  },
+  {
+   "en": "For him, his house and his clothing",
+   "m": "3:2"
+  }
+ ],
+ "who": [],
+ "pics": [
+  {
+   "m": "3:1",
+   "t": "Anyone may look — the kohen rules",
+   "svg": "<svg viewBox=\"0 0 360 186\" role=\"img\" aria-label=\"A chacham who knows negaim looks at the nega and tells the kohen: say tamei. The kohen says tamei, and his word makes the person tamei.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Anyone may look — only the kohen rules</text><line x1=\"0\" y1=\"150\" x2=\"360\" y2=\"150\" class=\"ln\"/><circle cx=\"60\" cy=\"92\" r=\"8\" class=\"pp hd\"/><line x1=\"60\" y1=\"100\" x2=\"60\" y2=\"128\" class=\"pp\"/><line x1=\"60\" y1=\"128\" x2=\"51\" y2=\"150\" class=\"pp\"/><line x1=\"60\" y1=\"128\" x2=\"69\" y2=\"150\" class=\"pp\"/><line x1=\"60\" y1=\"108\" x2=\"48\" y2=\"122\" class=\"pp\"/><line x1=\"60\" y1=\"108\" x2=\"72\" y2=\"122\" class=\"pp\"/><text x=\"60\" y=\"166\" text-anchor=\"middle\" class=\"s b\">chacham</text><text x=\"60\" y=\"179\" text-anchor=\"middle\" class=\"s m\">(knows negaim)</text><circle cx=\"180\" cy=\"92\" r=\"8\" class=\"pp hd\"/><line x1=\"180\" y1=\"100\" x2=\"180\" y2=\"128\" class=\"pp\"/><line x1=\"180\" y1=\"128\" x2=\"171\" y2=\"150\" class=\"pp\"/><line x1=\"180\" y1=\"128\" x2=\"189\" y2=\"150\" class=\"pp\"/><line x1=\"180\" y1=\"108\" x2=\"168\" y2=\"122\" class=\"pp\"/><line x1=\"180\" y1=\"108\" x2=\"192\" y2=\"122\" class=\"pp\"/><rect x=\"186\" y=\"104\" width=\"10\" height=\"8\" rx=\"2\" class=\"tl\"/><text x=\"180\" y=\"166\" text-anchor=\"middle\" class=\"s\">person with</text><text x=\"180\" y=\"179\" text-anchor=\"middle\" class=\"s\">a nega</text><circle cx=\"300\" cy=\"92\" r=\"8\" class=\"pp hd\"/><line x1=\"300\" y1=\"100\" x2=\"300\" y2=\"128\" class=\"pp\"/><line x1=\"300\" y1=\"128\" x2=\"291\" y2=\"150\" class=\"pp\"/><line x1=\"300\" y1=\"128\" x2=\"309\" y2=\"150\" class=\"pp\"/><line x1=\"300\" y1=\"108\" x2=\"288\" y2=\"122\" class=\"pp\"/><line x1=\"300\" y1=\"108\" x2=\"312\" y2=\"122\" class=\"pp\"/><text x=\"300\" y=\"166\" text-anchor=\"middle\" class=\"s b\">kohen</text><text x=\"300\" y=\"179\" text-anchor=\"middle\" class=\"s m\">(even if he doesn’t know)</text><rect x=\"52.0\" y=\"34\" width=\"96\" height=\"22\" rx=\"10\" class=\"vs\"/><text x=\"100\" y=\"49\" text-anchor=\"middle\" class=\"m s b\">“Say: tamei!”</text><rect x=\"262.0\" y=\"34\" width=\"76\" height=\"22\" rx=\"10\" class=\"vs\"/><text x=\"300\" y=\"49\" text-anchor=\"middle\" class=\"r s b\">“Tamei!”</text><line x1=\"152\" y1=\"44\" x2=\"250\" y2=\"44\" class=\"ar2\"/><polygon points=\"258,44 250,40 250,48\" class=\"ah2\"/><text x=\"204\" y=\"36\" text-anchor=\"middle\" class=\"s m\">tells him</text></svg>",
+   "cap": "Anyone who knows negaim may look at one, but only the kohen's word makes it tamei or tahor. The expert tells the kohen “say tamei” or “say tahor,” and the kohen repeats it, even if he does not know the laws himself (Bartenura)."
+  },
+  {
+   "m": "3:1",
+   "t": "Two negaim: one at a time",
+   "svg": "<svg viewBox=\"0 0 360 194\" role=\"img\" aria-label=\"The kohen looks at the first nega and decides to isolate it, confirm it tamei or free it, and only then looks at the second nega.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Two negaim: one at a time</text><rect x=\"6\" y=\"70\" width=\"80\" height=\"40\" rx=\"6\" class=\"vs\"/><text x=\"46.0\" y=\"87.0\" text-anchor=\"middle\" class=\"s b\">1. Look at</text><text x=\"46.0\" y=\"101.0\" text-anchor=\"middle\" class=\"s b\">nega #1</text><rect x=\"118\" y=\"30\" width=\"118\" height=\"26\" rx=\"6\" class=\"tl\"/><text x=\"177.0\" y=\"47.0\" text-anchor=\"middle\" class=\"s\">isolate (hesger)</text><rect x=\"118\" y=\"77\" width=\"118\" height=\"26\" rx=\"6\" class=\"tl\"/><text x=\"177.0\" y=\"94.0\" text-anchor=\"middle\" class=\"s\">confirm (muchlat)</text><rect x=\"118\" y=\"124\" width=\"118\" height=\"26\" rx=\"6\" class=\"th\"/><text x=\"177.0\" y=\"141.0\" text-anchor=\"middle\" class=\"s\">free: tahor</text><line x1=\"86\" y1=\"84\" x2=\"111.9\" y2=\"48.6\" class=\"ar2\"/><polygon points=\"116,43 108.6,46.3 115.1,51.0\" class=\"ah2\"/><line x1=\"86\" y1=\"90\" x2=\"109.0\" y2=\"90.0\" class=\"ar2\"/><polygon points=\"116,90 109.0,86.0 109.0,94.0\" class=\"ah2\"/><line x1=\"86\" y1=\"96\" x2=\"111.9\" y2=\"131.4\" class=\"ar2\"/><polygon points=\"116,137 115.1,129.0 108.6,133.7\" class=\"ah2\"/><rect x=\"274\" y=\"70\" width=\"80\" height=\"40\" rx=\"6\" class=\"vs\"/><text x=\"314.0\" y=\"87.0\" text-anchor=\"middle\" class=\"s b\">2. Then</text><text x=\"314.0\" y=\"101.0\" text-anchor=\"middle\" class=\"s b\">nega #2</text><line x1=\"236\" y1=\"43\" x2=\"267.3\" y2=\"76.9\" class=\"ar2\"/><polygon points=\"272,82 270.2,74.1 264.3,79.6\" class=\"ah2\"/><line x1=\"236\" y1=\"90\" x2=\"265.0\" y2=\"90.0\" class=\"ar2\"/><polygon points=\"272,90 265.0,86.0 265.0,94.0\" class=\"ah2\"/><line x1=\"236\" y1=\"137\" x2=\"267.3\" y2=\"103.1\" class=\"ar2\"/><polygon points=\"272,98 264.3,100.4 270.2,105.9\" class=\"ah2\"/><text x=\"180\" y=\"172\" text-anchor=\"middle\" class=\"s r\">Not both together — in one man or in two men.</text><text x=\"180\" y=\"186\" text-anchor=\"middle\" class=\"s m\">The kohen can’t look well at two at once (Bartenura).</text></svg>",
+   "cap": "The kohen does not look at two negaim together, whether on one man or on two. He finishes the first one (isolates it, confirms it tamei, or frees it), and then goes back to the second."
+  },
+  {
+   "m": "3:1",
+   "t": "A new nega on someone already judged",
+   "svg": "<svg viewBox=\"0 0 360 218\" role=\"img\" aria-label=\"Chart: if the person is already isolated or already confirmed tamei, a new nega is not judged now. At the start, or at the end of a week, both negaim are judged.\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"360\" height=\"30\" class=\"cv\"/><text x=\"90\" y=\"19\" text-anchor=\"middle\" class=\"b s\">If the person is…</text><text x=\"260\" y=\"19\" text-anchor=\"middle\" class=\"b s\">…a new nega</text><line x1=\"0\" y1=\"30\" x2=\"360\" y2=\"30\" class=\"dm\"/><text x=\"90\" y=\"54\" text-anchor=\"middle\" class=\"s b\">already isolated</text><text x=\"90\" y=\"68\" text-anchor=\"middle\" class=\"s m\">(musgar)</text><text x=\"260\" y=\"54\" text-anchor=\"middle\" class=\"r s\">not isolated again,</text><text x=\"260\" y=\"68\" text-anchor=\"middle\" class=\"r s\">not confirmed now</text><line x1=\"0\" y1=\"84\" x2=\"360\" y2=\"84\" class=\"dm\"/><text x=\"90\" y=\"108\" text-anchor=\"middle\" class=\"s b\">already confirmed</text><text x=\"90\" y=\"122\" text-anchor=\"middle\" class=\"s m\">(muchlat)</text><text x=\"260\" y=\"108\" text-anchor=\"middle\" class=\"r s\">not confirmed again,</text><text x=\"260\" y=\"122\" text-anchor=\"middle\" class=\"r s\">not isolated now</text><line x1=\"0\" y1=\"138\" x2=\"360\" y2=\"138\" class=\"dm\"/><text x=\"90\" y=\"162\" text-anchor=\"middle\" class=\"s b\">at the start, or at</text><text x=\"90\" y=\"176\" text-anchor=\"middle\" class=\"s b\">the end of a week</text><text x=\"260\" y=\"162\" text-anchor=\"middle\" class=\"g s\">judge both negaim:</text><text x=\"260\" y=\"176\" text-anchor=\"middle\" class=\"g s\">isolate or confirm or free</text><line x1=\"0\" y1=\"192\" x2=\"360\" y2=\"192\" class=\"dm\"/><line x1=\"180\" y1=\"0\" x2=\"180\" y2=\"192\" class=\"dm\"/><text x=\"180\" y=\"210\" text-anchor=\"middle\" class=\"s m\">e.g. isolate one and free the other (Bartenura).</text></svg>",
+   "cap": "A person already isolated is not isolated or confirmed for a new nega, and one already confirmed tamei is not confirmed again or isolated. But at the start, or at the end of a week, the kohen judges both negaim, each as it needs."
+  },
+  {
+   "m": "3:2",
+   "t": "The chasan and Yom Tov",
+   "svg": "<svg viewBox=\"0 0 360 196\" role=\"img\" aria-label=\"A bridegroom gets the seven days of his wedding feast, and anyone gets all the days of the festival, before the kohen looks at a nega; this holds for him, his house and his clothing.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"6\" y=\"18\" text-anchor=\"start\" class=\"b s\">Chasan (bridegroom): the 7 days of the feast</text><rect x=\"6\" y=\"26\" width=\"28\" height=\"26\" rx=\"4\" class=\"th\"/><text x=\"20\" y=\"43\" text-anchor=\"middle\" class=\"s\">1</text><rect x=\"38\" y=\"26\" width=\"28\" height=\"26\" rx=\"4\" class=\"th\"/><text x=\"52\" y=\"43\" text-anchor=\"middle\" class=\"s\">2</text><rect x=\"70\" y=\"26\" width=\"28\" height=\"26\" rx=\"4\" class=\"th\"/><text x=\"84\" y=\"43\" text-anchor=\"middle\" class=\"s\">3</text><rect x=\"102\" y=\"26\" width=\"28\" height=\"26\" rx=\"4\" class=\"th\"/><text x=\"116\" y=\"43\" text-anchor=\"middle\" class=\"s\">4</text><rect x=\"134\" y=\"26\" width=\"28\" height=\"26\" rx=\"4\" class=\"th\"/><text x=\"148\" y=\"43\" text-anchor=\"middle\" class=\"s\">5</text><rect x=\"166\" y=\"26\" width=\"28\" height=\"26\" rx=\"4\" class=\"th\"/><text x=\"180\" y=\"43\" text-anchor=\"middle\" class=\"s\">6</text><rect x=\"198\" y=\"26\" width=\"28\" height=\"26\" rx=\"4\" class=\"th\"/><text x=\"212\" y=\"43\" text-anchor=\"middle\" class=\"s\">7</text><rect x=\"234\" y=\"26\" width=\"120\" height=\"26\" rx=\"4\" class=\"vs\"/><text x=\"294.0\" y=\"43\" text-anchor=\"middle\" class=\"s b\">then the kohen looks</text><text x=\"6\" y=\"80\" text-anchor=\"start\" class=\"b s\">Yom Tov: all the days of the festival</text><rect x=\"6\" y=\"88\" width=\"220\" height=\"26\" rx=\"4\" class=\"th\"/><text x=\"116\" y=\"105\" text-anchor=\"middle\" class=\"s\">all the days of Yom Tov</text><rect x=\"230\" y=\"88\" width=\"124\" height=\"26\" rx=\"4\" class=\"vs\"/><text x=\"292.0\" y=\"105\" text-anchor=\"middle\" class=\"s b\">then the kohen looks</text><rect x=\"10\" y=\"136\" width=\"14\" height=\"14\" rx=\"3\" class=\"th\"/><text x=\"30\" y=\"147\" text-anchor=\"start\" class=\"s g\">the kohen does not look at the nega yet</text><text x=\"180\" y=\"172\" text-anchor=\"middle\" class=\"s b\">Also for his house and his clothing.</text><text x=\"180\" y=\"188\" text-anchor=\"middle\" class=\"s m\">“U’vayom” — a day you look, and a day you don’t (Bartenura).</text></svg>",
+   "cap": "A chasan who finds a nega is given the seven days of his wedding feast, and anyone is given all the days of a Yom Tov, before the kohen looks at it. This applies to the person, his house and his clothing."
+  }
+ ]
+}

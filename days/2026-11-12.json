@@ -1,0 +1,244 @@
+{
+ "date": "2026-11-12",
+ "refs": [
+  [
+   "Ohalos",
+   17,
+   5
+  ],
+  [
+   "Ohalos",
+   18,
+   1
+  ]
+ ],
+ "title": "אהלות י״ז:ה׳ – י״ח:א׳",
+ "summary": "The first mishna finishes the laws of a field where a grave was lost. If someone built a house with an upper story there, the upper story stays tahor only if its doorway is directly above the house's doorway; otherwise we worry the grave is under the wall beneath the upper door, so the tumah rises and enters through that door. Next, soil from a beis hapras or from outside Eretz Yisrael that came stuck to vegetables: Rabbi Eliezer says small clods combine to the size of a packing-bag seal, but the Chachamim say one piece must be that size by itself; Rabbi Yehuda supports them with a story of letters from abroad carrying a se'ah or two of clay seals that the Chachamim did not worry about. The second mishna (start of perek 18) teaches how to harvest grapes in a beis hapras so the wine stays tahor — according to Beis Hillel, the harvesters and vessels get sprinkled (3rd and 7th day), they pick and carry the grapes out, and other people carry them to the winepress; if the two groups touch, the receivers become tamei. Beis Shammai require a cut that keeps the grapes from contact with tumah: hold the sickle with palm fiber or cut with a sharp stone, drop the grapes into a kefisha, and then the harvester himself may take them to the press. Rabbi Yose says this is only for a vineyard that later became a beis hapras; one who plants in a beis hapras must sell the grapes in the market.",
+ "card": [
+  {
+   "m": "17:5",
+   "he": "עֲלִיָּה · עֲפַר חוּצָה לָאָרֶץ · חוֹתַם הַמַּרְצוּפִין",
+   "pts": [
+    "House + upper story on lost-grave field: upper tahor only if doorways line up",
+    "Doors not aligned: upper story tamei (grave may be under wall below)",
+    "Beis hapras/chutz la'aretz soil on vegetables: R' Eliezer – clods combine to seal-size",
+    "Chachamim: need one piece seal-size; R' Yehuda's story of letters' seals backs them"
+   ]
+  },
+  {
+   "m": "18:1",
+   "he": "בּוֹצְרִים בֵּית הַפְּרָס · מַגָּל בְּסִיב · כְּפִישָׁה",
+   "pts": [
+    "Beis Hillel: sprinkle harvesters, pick, carry out; others take grapes to press",
+    "If harvesters touch the receivers, receivers become tamei",
+    "Beis Shammai: sickle held with palm fiber or flint, into kefisha, harvester brings it",
+    "R' Yose: only a vineyard that became beis hapras; planter there must sell grapes"
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "he": "בֵּית הַפְּרָס",
+   "en": "Beis hapras",
+   "x": "A field where a grave was plowed up and bones may be scattered; its soil is tamei by rabbinic decree, through touching and carrying."
+  },
+  {
+   "he": "אֶרֶץ הָעַמִּים",
+   "en": "Soil outside Eretz Yisrael",
+   "x": "The Chachamim decreed that soil from outside the Land is tamei like a beis hapras, by touching and carrying (Bartenura)."
+  },
+  {
+   "he": "כְּחוֹתַם הַמַּרְצוּפִין",
+   "en": "Size of a packing-bag seal",
+   "x": "The minimum lump of such soil that makes tamei; travelers' leather bags were sealed with a seal of clay of this size (Bartenura)."
+  },
+  {
+   "he": "טֻמְאָה בּוֹקַעַת וְעוֹלָה",
+   "en": "Tumah breaking upward",
+   "x": "Tumah from a grave under the ground or a wall rises straight up; so it may come up under the upper story's door and enter there (Bartenura)."
+  },
+  {
+   "he": "הֶכְשֵׁר",
+   "en": "Made susceptible to tumah",
+   "x": "Food can become tamei only after it is wet; grapes picked for the press count as made ready, but Bartenura says not for the rabbinic tumah of beis hapras, so the press with its liquids is the danger."
+  }
+ ],
+ "vocab": [
+  {
+   "he": "שֶׁאָבַד קֶבֶר בְּתוֹכָהּ",
+   "en": "in which a grave was lost (its exact place unknown)"
+  },
+  {
+   "he": "מְכֻוָּן כְּנֶגֶד",
+   "en": "lined up directly with"
+  },
+  {
+   "he": "שֶׁבָּא בְיָרָק",
+   "en": "that came along with (stuck to) vegetables"
+  },
+  {
+   "he": "מִצְטָרְפִין",
+   "en": "combine together (to reach the measure)"
+  },
+  {
+   "he": "מִמְּדִינַת הַיָּם",
+   "en": "from overseas"
+  },
+  {
+   "he": "בּוֹצְרִים",
+   "en": "harvest grapes"
+  },
+  {
+   "he": "מַזִּים",
+   "en": "sprinkle (the parah adumah water)"
+  },
+  {
+   "he": "וְשׁוֹנִים",
+   "en": "and do it a second time"
+  },
+  {
+   "he": "הַמַּגָּל בְּסִיב",
+   "en": "the sickle, with palm fiber"
+  },
+  {
+   "he": "בְּצוֹר",
+   "en": "with a sharp flint stone"
+  },
+  {
+   "he": "הַכְּפִישָׁה",
+   "en": "a large basket/vessel (used for pressing olives)"
+  },
+  {
+   "he": "יִמָּכֵר לַשּׁוּק",
+   "en": "must be sold in the market"
+  }
+ ],
+ "questions": [
+  {
+   "q": "בָּנָה בַּיִת וַעֲלִיָּה בְּשָׂדֶה שֶׁאָבַד בָּהּ קֶבֶר — מָתַי הָעֲלִיָּה טְהוֹרָה?",
+   "a": "כְּשֶׁפֶּתַח הָעֲלִיָּה מְכֻוָּן כְּנֶגֶד פֶּתַח הַבַּיִת.",
+   "qEn": "A house and upper story were built in a field where a grave was lost — when is the upper story tahor?",
+   "aEn": "When the upper story's doorway is directly above the house's doorway."
+  },
+  {
+   "q": "לָמָּה הָעֲלִיָּה טְמֵאָה כְּשֶׁאֵין הַפְּתָחִים מְכֻוָּנִים?",
+   "a": "שֶׁמָּא הַקֶּבֶר תַּחַת הַכֹּתֶל כְּנֶגֶד פֶּתַח הָעֲלִיָּה, וְהַטֻּמְאָה בּוֹקַעַת וְנִכְנֶסֶת דֶּרֶךְ הַפֶּתַח (ברטנורא).",
+   "qEn": "Why is the upper story tamei when the doors are not lined up?",
+   "aEn": "Maybe the grave is under the wall below the upper door; the tumah rises and enters through that door (Bartenura)."
+  },
+  {
+   "q": "מָה בֵּין רַבִּי אֱלִיעֶזֶר לַחֲכָמִים בַּעֲפַר חוּצָה לָאָרֶץ שֶׁבָּא בְיָרָק?",
+   "a": "לְרַבִּי אֱלִיעֶזֶר מִצְטָרְפִין לִכְחוֹתַם הַמַּרְצוּפִין; לַחֲכָמִים צָרִיךְ בְּמָקוֹם אֶחָד.",
+   "qEn": "What is the dispute between Rabbi Eliezer and the Chachamim about foreign soil on vegetables?",
+   "aEn": "Rabbi Eliezer: small pieces combine to seal-size; Chachamim: it must be seal-size in one place."
+  },
+  {
+   "q": "מָה הָיָה הַמַּעֲשֶׂה שֶׁהֵבִיא רַבִּי יְהוּדָה?",
+   "a": "אִגְּרוֹת מִמְּדִינַת הַיָּם עִם סְאָה וּסְאָתַיִם חוֹתָמוֹת, וְלֹא חָשׁוּ לָהֶם חֲכָמִים.",
+   "qEn": "What story did Rabbi Yehuda tell?",
+   "aEn": "Letters from overseas came with a se'ah or two of clay seals, and the Chachamim did not worry about tumah."
+  },
+  {
+   "q": "לְבֵית הִלֵּל, מִי מוֹלִיךְ אֶת הָעֲנָבִים לַגַּת, וְלָמָּה?",
+   "a": "אֲחֵרִים שֶׁלֹּא נִכְנְסוּ לְבֵית הַפְּרָס, כִּי בַּגַּת יֵשׁ מַשְׁקִין וְהָעֲנָבִים מֻכְשָׁרִים לְגַמְרֵי (ברטנורא).",
+   "qEn": "According to Beis Hillel, who takes the grapes to the winepress, and why?",
+   "aEn": "Others who did not enter the beis hapras, since the press is full of liquids that fully make the grapes susceptible (Bartenura)."
+  },
+  {
+   "q": "לְפִי רַבִּי יוֹסֵי, מָה דִּין הַנּוֹטֵעַ בְּבֵית הַפְּרָס?",
+   "a": "יִמָּכֵר לַשּׁוּק — קְנָס, שֶׁלֹּא הָיָה לוֹ לִטַּע שָׁם.",
+   "qEn": "According to Rabbi Yose, what is the law of one who plants in a beis hapras?",
+   "aEn": "The grapes must be sold in the market — a penalty, since he should not have planted there."
+  }
+ ],
+ "tf": [
+  {
+   "en": "In the lost-grave field, the upper story is tahor if its door is directly above the house's door.",
+   "ok": true,
+   "why": "True — 17:5."
+  },
+  {
+   "en": "The Chachamim say small clods of foreign soil combine to make the seal-size.",
+   "ok": false,
+   "why": "That is Rabbi Eliezer; the Chachamim require one seal-size piece (17:5)."
+  },
+  {
+   "en": "Rabbi Yehuda's story of the letters supports the Chachamim.",
+   "ok": true,
+   "why": "True — the seals were small pieces, and the sages did not worry (17:5, Bartenura)."
+  },
+  {
+   "en": "Beis Hillel say the harvesters themselves bring the grapes to the winepress.",
+   "ok": false,
+   "why": "Others receive them outside and bring them to the press (18:1)."
+  },
+  {
+   "en": "Beis Shammai allow cutting the grapes with a sharp flint and putting them in a kefisha.",
+   "ok": true,
+   "why": "True — 18:1."
+  },
+  {
+   "en": "Rabbi Yose says one who plants in a beis hapras may make wine there like anyone else.",
+   "ok": false,
+   "why": "He must sell the grapes in the market (18:1)."
+  }
+ ],
+ "which": [
+  {
+   "en": "A house and an upper story built over a lost grave",
+   "m": "17:5"
+  },
+  {
+   "en": "Letters from overseas with clay seals",
+   "m": "17:5"
+  },
+  {
+   "en": "Sprinkling the harvesters before picking grapes",
+   "m": "18:1"
+  },
+  {
+   "en": "Holding the sickle with palm fiber",
+   "m": "18:1"
+  }
+ ],
+ "who": [
+  {
+   "en": "Small clods of foreign soil combine to the size of a packing-bag seal",
+   "who": "Rabbi Eliezer"
+  },
+  {
+   "en": "The soil must be seal-size in one place",
+   "who": "the Chachamim"
+  },
+  {
+   "en": "Told of letters with a se'ah or two of seals that the sages ignored",
+   "who": "Rabbi Yehuda"
+  },
+  {
+   "en": "Others carry the grapes to the press; touching makes them tamei",
+   "who": "Beis Hillel"
+  },
+  {
+   "en": "Cut with palm-fiber-held sickle or flint, into a kefisha",
+   "who": "Beis Shammai"
+  },
+  {
+   "en": "The rules apply only to a vineyard that later became a beis hapras",
+   "who": "Rabbi Yose"
+  }
+ ],
+ "pics": [
+  {
+   "m": "17:5",
+   "t": "House and upper story on a lost-grave field",
+   "svg": "<svg viewBox=\"0 0 360 200\" role=\"img\" aria-label=\"Left: the upper door is right above the house door, the upper story is tahor. Right: the doors are on different sides; a grave may be under the wall below the upper door, so the upper story is tamei.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"85\" y=\"16\" text-anchor=\"middle\" class=\"b\">Doors line up</text><text x=\"275\" y=\"16\" text-anchor=\"middle\" class=\"b\">Doors don't line up</text><rect x=\"0\" y=\"150\" width=\"170\" height=\"12\" rx=\"0\" class=\"gr\"/><line x1=\"0\" y1=\"150\" x2=\"170\" y2=\"150\" class=\"ln\"/><rect x=\"190\" y=\"150\" width=\"170\" height=\"12\" rx=\"0\" class=\"gr\"/><line x1=\"190\" y1=\"150\" x2=\"360\" y2=\"150\" class=\"ln\"/><rect x=\"21\" y=\"34\" width=\"128\" height=\"6\" rx=\"0\" class=\"rf\"/><rect x=\"25\" y=\"98\" width=\"120\" height=\"5\" rx=\"0\" class=\"rf\"/><line x1=\"145\" y1=\"40\" x2=\"145\" y2=\"72\" class=\"ln\"/><line x1=\"145\" y1=\"100\" x2=\"145\" y2=\"122\" class=\"ln\"/><line x1=\"145\" y1=\"150\" x2=\"145\" y2=\"150\" class=\"ln\"/><line x1=\"25\" y1=\"40\" x2=\"25\" y2=\"150\" class=\"ln\"/><text x=\"85\" y=\"72\" text-anchor=\"middle\" class=\"m s\">upper story</text><text x=\"85\" y=\"128\" text-anchor=\"middle\" class=\"m s\">house</text><text x=\"85\" y=\"178\" text-anchor=\"middle\" class=\"g s\">upper story tahor</text><text x=\"162\" y=\"114\" text-anchor=\"start\" class=\"m s\">doors</text><rect x=\"211\" y=\"34\" width=\"128\" height=\"6\" rx=\"0\" class=\"rf\"/><rect x=\"215\" y=\"98\" width=\"120\" height=\"5\" rx=\"0\" class=\"rf\"/><line x1=\"335\" y1=\"40\" x2=\"335\" y2=\"72\" class=\"ln\"/><line x1=\"335\" y1=\"100\" x2=\"335\" y2=\"150\" class=\"ln\"/><line x1=\"215\" y1=\"40\" x2=\"215\" y2=\"122\" class=\"ln\"/><line x1=\"215\" y1=\"150\" x2=\"215\" y2=\"150\" class=\"ln\"/><text x=\"275\" y=\"72\" text-anchor=\"middle\" class=\"m s\">upper story</text><text x=\"275\" y=\"128\" text-anchor=\"middle\" class=\"m s\">house</text><rect x=\"323\" y=\"152\" width=\"24\" height=\"9\" rx=\"0\" class=\"op2\"/><text x=\"358\" y=\"176\" text-anchor=\"end\" class=\"r s\">grave here?</text><line x1=\"335\" y1=\"148\" x2=\"335\" y2=\"90\" class=\"ar\" stroke-dasharray=\"4 3\"/><polygon points=\"335.0,90.0 332.0,97.0 338.0,97.0\" class=\"ah\"/><line x1=\"335\" y1=\"86\" x2=\"318\" y2=\"86\" class=\"ar\" stroke-dasharray=\"4 3\"/><polygon points=\"318.0,86.0 325.0,89.0 325.0,83.0\" class=\"ah\"/><text x=\"275\" y=\"192\" text-anchor=\"middle\" class=\"r s\">upper story tamei</text><text x=\"190\" y=\"192\" text-anchor=\"middle\" class=\"s\"></text></svg>",
+   "cap": "If the upper door is right above the house door, the upper story is tahor whether the grave is inside the house or under its doorway. If not, maybe the grave is under the wall below the upper door: the tumah rises through the wall and enters the upper story by its door (Bartenura)."
+  },
+  {
+   "m": "18:1",
+   "t": "Harvesting grapes in a beis hapras",
+   "svg": "<svg viewBox=\"0 0 360 230\" role=\"img\" aria-label=\"Beis Hillel: harvesters pick and carry out, others take the grapes to the press. Beis Shammai: cut with palm-fiber-held sickle or flint into a kefisha, and the harvester brings it to the press.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"4\" y=\"16\" text-anchor=\"start\" class=\"b\">Beis Hillel</text><rect x=\"4\" y=\"24\" width=\"108\" height=\"56\" rx=\"6\" class=\"tl\"/><text x=\"58.0\" y=\"42\" text-anchor=\"middle\" class=\"s\">Harvesters</text><text x=\"58.0\" y=\"56\" text-anchor=\"middle\" class=\"s\">(sprinkled 3rd</text><text x=\"58.0\" y=\"70\" text-anchor=\"middle\" class=\"s\">& 7th day) pick</text><line x1=\"114\" y1=\"52\" x2=\"130\" y2=\"52\" class=\"ar2\"/><polygon points=\"130.0,52.0 123.0,49.0 123.0,55.0\" class=\"ah2\"/><rect x=\"134\" y=\"24\" width=\"104\" height=\"56\" rx=\"6\" class=\"th\"/><text x=\"186.0\" y=\"42\" text-anchor=\"middle\" class=\"s\">Others (who did</text><text x=\"186.0\" y=\"56\" text-anchor=\"middle\" class=\"s\">not go in) take</text><text x=\"186.0\" y=\"70\" text-anchor=\"middle\" class=\"s\">the grapes</text><line x1=\"240\" y1=\"52\" x2=\"256\" y2=\"52\" class=\"ar2\"/><polygon points=\"256.0,52.0 249.0,49.0 249.0,55.0\" class=\"ah2\"/><rect x=\"260\" y=\"24\" width=\"96\" height=\"56\" rx=\"6\" class=\"vs\"/><text x=\"308.0\" y=\"42\" text-anchor=\"middle\" class=\"s\">Winepress</text><line x1=\"123\" y1=\"24\" x2=\"123\" y2=\"84\" class=\"dm\" stroke-dasharray=\"3 3\"/><text x=\"123\" y=\"96\" text-anchor=\"middle\" class=\"m s\">edge of field</text><text x=\"240\" y=\"96\" text-anchor=\"middle\" class=\"r s\">if they touch: receivers tamei</text><text x=\"4\" y=\"124\" text-anchor=\"start\" class=\"b\">Beis Shammai</text><rect x=\"4\" y=\"132\" width=\"108\" height=\"56\" rx=\"6\" class=\"vs\"/><text x=\"58.0\" y=\"150\" text-anchor=\"middle\" class=\"s\">Sickle held with</text><text x=\"58.0\" y=\"164\" text-anchor=\"middle\" class=\"s\">palm fiber, or</text><text x=\"58.0\" y=\"178\" text-anchor=\"middle\" class=\"s\">cut with a flint</text><line x1=\"114\" y1=\"160\" x2=\"130\" y2=\"160\" class=\"ar2\"/><polygon points=\"130.0,160.0 123.0,157.0 123.0,163.0\" class=\"ah2\"/><rect x=\"134\" y=\"132\" width=\"104\" height=\"56\" rx=\"6\" class=\"vs\"/><text x=\"186.0\" y=\"150\" text-anchor=\"middle\" class=\"s\">into a kefisha</text><text x=\"186.0\" y=\"164\" text-anchor=\"middle\" class=\"s\">(big basket)</text><line x1=\"240\" y1=\"160\" x2=\"256\" y2=\"160\" class=\"ar2\"/><polygon points=\"256.0,160.0 249.0,157.0 249.0,163.0\" class=\"ah2\"/><rect x=\"260\" y=\"132\" width=\"96\" height=\"56\" rx=\"6\" class=\"vs\"/><text x=\"308.0\" y=\"150\" text-anchor=\"middle\" class=\"s\">Harvester</text><text x=\"308.0\" y=\"164\" text-anchor=\"middle\" class=\"s\">himself takes it</text><text x=\"308.0\" y=\"178\" text-anchor=\"middle\" class=\"s\">to the press</text><text x=\"180\" y=\"208\" text-anchor=\"middle\" class=\"m s\">R' Yose: only a vineyard that later became a beis hapras.</text><text x=\"180\" y=\"222\" text-anchor=\"middle\" class=\"m s\">One who planted there must sell the grapes in the market.</text></svg>",
+   "cap": "The goal is tahor wine. Beis Hillel: the harvesters (sprinkled on the 3rd and 7th day) pick and carry the grapes out, and others take them to the winepress; if the two groups touch, the receivers become tamei. Beis Shammai: the harvester uses things that cannot become tamei and may bring the grapes himself."
+  }
+ ]
+}

@@ -1,0 +1,252 @@
+{
+ "date": "2026-12-26",
+ "refs": [
+  [
+   "Negaim",
+   11,
+   7
+  ],
+  [
+   "Negaim",
+   11,
+   8
+  ]
+ ],
+ "title": "נגעים פרק י״א, משניות ז׳–ח׳",
+ "summary": "Mishna 7 deals with a garment woven in colored and white stripes (Bartenura: a summer garment). A nega on one white stripe that spreads to another white stripe counts as spreading, even though a colored stripe lies between, because a distant spreading also makes it tamei. They asked Rabbi Eliezer about a garment with only one white stripe, where the nega has nowhere to spread: must it be shut up? He said he had not heard a reason (Bartenura: he had received that it is shut up, but not why). Rabbi Yehuda ben Beseira explained: it may stay unchanged for two weeks, and a garment nega that stays unchanged for two weeks is tamei — and Rabbi Eliezer praised him for upholding the words of the Chachamim. A spreading next to the nega counts at any size; a distant spreading, or a nega that comes back after it was torn out, counts only at the size of a gris. Mishna 8: warp and woof threads can become tamei with negaim right away; Rabbi Yehuda says warp only after it has been boiled, woof right away; bundles of flax only after they have been bleached. Thread on a spool can become tamei only if there is enough to weave a piece three fingers by three, even all warp or all woof; broken threads cannot, and Rabbi Yehuda says even one break that was knotted cannot (the halacha is not like him).",
+ "card": [
+  {
+   "m": "11:7",
+   "he": "פִּסְפָּסִים · פִסְפָּס יָחִיד · הַפִּשְׂיוֹן",
+   "pts": [
+    "Striped garment: nega spreads white to white across colored stripes — counts",
+    "Only one white stripe: still shut up; may stay unchanged two weeks",
+    "R' Yehuda ben Beseira's reason; R' Eliezer praises him",
+    "Close spreading: any size; distant or returning: a gris"
+   ]
+  },
+  {
+   "m": "11:8",
+   "he": "הַשְּׁתִי וְהָעֵרֶב · פְּקַעַת · פְסִיקוֹת",
+   "pts": [
+    "Warp and woof tamei with negaim immediately; R' Yehuda: warp after boiling",
+    "Flax bundles: only after bleaching",
+    "Spool: enough to weave 3×3 fingers, even all warp or all woof",
+    "Broken threads: not tamei; R' Yehuda: even one knotted break"
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "he": "פִּשְׂיוֹן",
+   "en": "Spreading",
+   "x": "When a nega grows during the week it is shut up; on a garment this makes it tamei, and it is burned."
+  },
+  {
+   "he": "פִּשְׂיוֹן רָחוֹק",
+   "en": "Distant spreading",
+   "x": "Bartenura: the nega is at one end of the garment and the new spot at the other end; it counts only if it is the size of a gris."
+  },
+  {
+   "he": "הַחוֹזֵר",
+   "en": "A returning nega",
+   "x": "Bartenura: the nega dimmed in the second week and was torn out and burned, and then it appeared again on the garment; it counts at the size of a gris."
+  },
+  {
+   "he": "הָעוֹמֵד שְׁנֵי שָׁבוּעוֹת",
+   "en": "Unchanged for two weeks",
+   "x": "A garment nega that stays the same through both weeks of being shut up is tamei, so even a nega with no room to spread needs to be shut up."
+  },
+  {
+   "he": "שְׁתִי וָעֵרֶב",
+   "en": "Warp and woof",
+   "x": "The lengthwise and crosswise threads of weaving. Bartenura: in wool they look different — the warp is thin and the woof very thick — but in flax they do not."
+  }
+ ],
+ "vocab": [
+  {
+   "he": "קַיְטָא",
+   "en": "a summer garment (Bartenura); a light cloth"
+  },
+  {
+   "he": "פִּסְפָּסִים",
+   "en": "stripes or patches of different colors"
+  },
+  {
+   "he": "צְבוּעִים",
+   "en": "dyed, colored"
+  },
+  {
+   "he": "פּוֹשִׂין מִזֶּה לָזֶה",
+   "en": "it spreads from one to the other"
+  },
+  {
+   "he": "לֹא שָׁמַעְתִּי",
+   "en": "I have not heard (the reason)"
+  },
+  {
+   "he": "אֲלַמֵּד בּוֹ",
+   "en": "may I teach a reason for it?"
+  },
+  {
+   "he": "כַּגְּרִיס",
+   "en": "the size of a split bean"
+  },
+  {
+   "he": "מִשֶּׁיִּשָּׁלֵק",
+   "en": "after it is boiled (in hot water)"
+  },
+  {
+   "he": "הָאוּנִין שֶׁל פִּשְׁתָּן",
+   "en": "bundles of spun flax thread"
+  },
+  {
+   "he": "מִשֶּׁיִּתְלַבֵּנוּ",
+   "en": "after they are bleached white"
+  },
+  {
+   "he": "פְּקַעַת",
+   "en": "a spool or coil that thread is wound onto"
+  },
+  {
+   "he": "פְסִיקוֹת",
+   "en": "broken pieces of thread"
+  }
+ ],
+ "questions": [
+  {
+   "q": "בֶּגֶד שֶׁל פַּסִּים צְבוּעִים וּלְבָנִים, וּפָשָׂה הַנֶּגַע מִלָּבָן לְלָבָן — הַאִם זֶה פִּשְׂיוֹן?",
+   "a": "כֵּן, אַף עַל פִּי שֶׁהַצָּבוּעַ מַפְסִיק, כִּי פִּשְׂיוֹן רָחוֹק מְטַמֵּא בְּכַגְּרִיס.",
+   "qEn": "A garment with colored and white stripes, and the nega spread from one white stripe to another — is that spreading?",
+   "aEn": "Yes, even though a colored stripe is in between, because a distant spreading makes it tamei at the size of a gris."
+  },
+  {
+   "q": "מָה שָׁאֲלוּ אֶת רַבִּי אֱלִיעֶזֶר?",
+   "a": "פִּסְפָּס לָבָן יָחִיד, שֶׁאֵין לוֹ לְהֵיכָן לִפְשׂוֹת — הַאִם צָרִיךְ הֶסְגֵּר.",
+   "qEn": "What did they ask Rabbi Eliezer?",
+   "aEn": "About a single white stripe with nowhere to spread — does it need to be shut up?"
+  },
+  {
+   "q": "מָה הַטַּעַם שֶׁאָמַר רַבִּי יְהוּדָה בֶּן בְּתֵירָא?",
+   "a": "שֶׁמָּא יַעֲמֹד שְׁנֵי שָׁבוּעוֹת, וְהָעוֹמֵד בַּבְּגָדִים שְׁנֵי שָׁבוּעוֹת טָמֵא.",
+   "qEn": "What reason did Rabbi Yehuda ben Beseira give?",
+   "aEn": "It may stay unchanged two weeks, and a garment nega unchanged for two weeks is tamei."
+  },
+  {
+   "q": "מַה שִּׁעוּר הַפִּשְׂיוֹן הַסָּמוּךְ, הָרָחוֹק וְהַחוֹזֵר?",
+   "a": "הַסָּמוּךְ כָּל שֶׁהוּא; הָרָחוֹק וְהַחוֹזֵר כַּגְּרִיס.",
+   "qEn": "What is the size for a close spreading, a distant one and a returning nega?",
+   "aEn": "Close: any size; distant and returning: the size of a gris."
+  },
+  {
+   "q": "מָתַי הַשְּׁתִי וְהָעֵרֶב מִטַּמְּאִים בַּנְּגָעִים, לְתַנָּא קַמָּא וּלְרַבִּי יְהוּדָה?",
+   "a": "תַּנָּא קַמָּא: שְׁנֵיהֶם מִיָּד. רַבִּי יְהוּדָה: הַשְּׁתִי מִשֶּׁיִּשָּׁלֵק, וְהָעֵרֶב מִיָּד.",
+   "qEn": "When do warp and woof become tamei with negaim, according to the first Tanna and Rabbi Yehuda?",
+   "aEn": "First Tanna: both immediately. Rabbi Yehuda: warp after it is boiled, woof immediately."
+  },
+  {
+   "q": "כַּמָּה צָרִיךְ שֶׁיְּהֵא בַּפְּקַעַת כְּדֵי שֶׁתִּטַּמֵּא, וּמַה דִּין פְּסִיקוֹת?",
+   "a": "כְּדֵי לֶאֱרֹג שָׁלֹשׁ עַל שָׁלֹשׁ, אֲפִלּוּ כֻּלָּהּ שְׁתִי אוֹ עֵרֶב. פְּסִיקוֹת אֵינָהּ מִטַּמְּאָה; רַבִּי יְהוּדָה: אֲפִלּוּ פְּסִיקָה אַחַת וּקְשָׁרָהּ.",
+   "qEn": "How much must be on a spool for it to become tamei, and what about broken threads?",
+   "aEn": "Enough to weave three by three, even all warp or all woof. Broken threads do not become tamei; Rabbi Yehuda: even one break that was knotted."
+  }
+ ],
+ "tf": [
+  {
+   "en": "On a striped garment, a nega spreading from one white stripe to another across a colored stripe does not count.",
+   "ok": false,
+   "why": "It does count as spreading (11:7)."
+  },
+  {
+   "en": "Rabbi Eliezer said he had not heard about a single white stripe.",
+   "ok": true,
+   "why": "He said: I have not heard (11:7)."
+  },
+  {
+   "en": "A spreading close to the nega must be the size of a gris.",
+   "ok": false,
+   "why": "Close spreading counts at any size; distant and returning need a gris (11:7)."
+  },
+  {
+   "en": "According to Rabbi Yehuda, woof can become tamei immediately.",
+   "ok": true,
+   "why": "Rabbi Yehuda: warp after boiling, woof immediately (11:8)."
+  },
+  {
+   "en": "Bundles of flax become tamei with negaim before they are bleached.",
+   "ok": false,
+   "why": "Only after they are bleached (11:8)."
+  },
+  {
+   "en": "A spool with enough thread to weave three by three can become tamei even if it is all warp.",
+   "ok": true,
+   "why": "Even all warp or all woof (11:8)."
+  }
+ ],
+ "which": [
+  {
+   "en": "A garment with colored and white stripes",
+   "m": "11:7"
+  },
+  {
+   "en": "A returning nega counts at the size of a gris",
+   "m": "11:7"
+  },
+  {
+   "en": "Warp only after it is boiled",
+   "m": "11:8"
+  },
+  {
+   "en": "A spool of broken threads",
+   "m": "11:8"
+  }
+ ],
+ "who": [
+  {
+   "en": "Had not heard the reason a single white stripe is shut up",
+   "who": "Rabbi Eliezer"
+  },
+  {
+   "en": "It may stay unchanged two weeks, and that is tamei",
+   "who": "Rabbi Yehuda ben Beseira"
+  },
+  {
+   "en": "Warp and woof become tamei immediately",
+   "who": "the Chachamim"
+  },
+  {
+   "en": "Warp only after it is boiled; woof immediately",
+   "who": "Rabbi Yehuda"
+  },
+  {
+   "en": "Even one break that was knotted does not become tamei",
+   "who": "Rabbi Yehuda"
+  }
+ ],
+ "pics": [
+  {
+   "m": "11:7",
+   "t": "The striped garment",
+   "svg": "<svg viewBox=\"0 0 360 236\" role=\"img\" aria-label=\"Two panels for 11:7: a garment with colored and white stripes, where a nega on one white stripe spreads to another white stripe across a colored one and counts as spreading; and a garment with only one white stripe, which Rabbi Yehuda ben Beseira explains is still shut up because the nega may stay unchanged two weeks.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Striped garment (11:7)</text><rect x=\"14\" y=\"36\" width=\"24\" height=\"100\" class=\"vs\"/><rect x=\"38\" y=\"36\" width=\"24\" height=\"100\" class=\"dg\"/><rect x=\"62\" y=\"36\" width=\"24\" height=\"100\" class=\"vs\"/><rect x=\"86\" y=\"36\" width=\"24\" height=\"100\" class=\"dg\"/><rect x=\"110\" y=\"36\" width=\"24\" height=\"100\" class=\"vs\"/><rect x=\"134\" y=\"36\" width=\"24\" height=\"100\" class=\"dg\"/><circle cx=\"26\" cy=\"70\" r=\"7\" class=\"tm\"/><circle cx=\"74\" cy=\"100\" r=\"6\" class=\"tl\"/><line x1=\"34\" y1=\"76\" x2=\"66\" y2=\"95\" class=\"ar\"/><polygon points=\"71,98 62,97 66,90\" class=\"ah\"/><text x=\"86\" y=\"154\" text-anchor=\"middle\" class=\"s b\">white to white</text><text x=\"86\" y=\"170\" text-anchor=\"middle\" class=\"s m\">across a colored stripe</text><text x=\"86\" y=\"188\" text-anchor=\"middle\" class=\"s b r\">counts as spreading</text><text x=\"86\" y=\"204\" text-anchor=\"middle\" class=\"s m\">(distant: size of a gris)</text><line x1=\"180\" y1=\"30\" x2=\"180\" y2=\"214\" class=\"dm\"/><rect x=\"206\" y=\"36\" width=\"24\" height=\"100\" class=\"dg\"/><rect x=\"230\" y=\"36\" width=\"24\" height=\"100\" class=\"dg\"/><rect x=\"254\" y=\"36\" width=\"24\" height=\"100\" class=\"vs\"/><rect x=\"278\" y=\"36\" width=\"24\" height=\"100\" class=\"dg\"/><rect x=\"302\" y=\"36\" width=\"24\" height=\"100\" class=\"dg\"/><rect x=\"326\" y=\"36\" width=\"24\" height=\"100\" class=\"dg\"/><circle cx=\"266\" cy=\"80\" r=\"7\" class=\"tm\"/><text x=\"278\" y=\"154\" text-anchor=\"middle\" class=\"s b\">only ONE white stripe</text><text x=\"278\" y=\"170\" text-anchor=\"middle\" class=\"s m\">nowhere to spread</text><text x=\"278\" y=\"188\" text-anchor=\"middle\" class=\"s b\">still shut up:</text><text x=\"278\" y=\"204\" text-anchor=\"middle\" class=\"s r\">may stay unchanged 2 weeks</text><text x=\"180\" y=\"228\" text-anchor=\"middle\" class=\"s m\">Unchanged on a garment for two weeks = tamei.</text></svg>",
+   "cap": "Left: a nega on one white stripe spreads to another white stripe across a colored one — it counts as spreading. Right: with only one white stripe the nega has nowhere to spread, yet it is still shut up, because a garment nega that stays unchanged for two weeks is tamei."
+  },
+  {
+   "m": "11:7",
+   "t": "Size of the spreading",
+   "svg": "<svg viewBox=\"0 0 360 170\" role=\"img\" aria-label=\"Chart for 11:7: how large a spreading must be to count. Close to the nega, any size; distant, the size of a split bean (gris); a nega that returns after the piece was torn out, the size of a gris.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">How big must the spreading be? (11:7)</text><text x=\"8\" y=\"38\" text-anchor=\"start\" class=\"s m\">Kind</text><text x=\"136\" y=\"38\" text-anchor=\"start\" class=\"s m\">Where</text><text x=\"262\" y=\"38\" text-anchor=\"start\" class=\"s m\">Size</text><rect x=\"2\" y=\"48\" width=\"356\" height=\"30\" rx=\"5\" class=\"vs\"/><text x=\"8\" y=\"67\" text-anchor=\"start\" class=\"s b\">Close spreading</text><text x=\"136\" y=\"67\" text-anchor=\"start\" class=\"s\">next to the nega</text><text x=\"262\" y=\"67\" text-anchor=\"start\" class=\"s b r\">any size at all</text><rect x=\"2\" y=\"82\" width=\"356\" height=\"30\" rx=\"5\" class=\"vs\"/><text x=\"8\" y=\"101\" text-anchor=\"start\" class=\"s b\">Distant spreading</text><text x=\"136\" y=\"101\" text-anchor=\"start\" class=\"s\">other end of garment</text><text x=\"262\" y=\"101\" text-anchor=\"start\" class=\"s b r\">size of a gris</text><rect x=\"2\" y=\"116\" width=\"356\" height=\"30\" rx=\"5\" class=\"vs\"/><text x=\"8\" y=\"135\" text-anchor=\"start\" class=\"s b\">Returning nega</text><text x=\"136\" y=\"135\" text-anchor=\"start\" class=\"s\">after it was torn out</text><text x=\"262\" y=\"135\" text-anchor=\"start\" class=\"s b r\">size of a gris</text><text x=\"180\" y=\"160\" text-anchor=\"middle\" class=\"s m\">A gris = a split bean.</text></svg>",
+   "cap": "A spreading right next to the nega counts at any size. A distant spreading, or a nega that comes back after it was torn out, counts only at the size of a gris."
+  },
+  {
+   "m": "11:8",
+   "t": "Warp, woof and flax",
+   "svg": "<svg viewBox=\"0 0 360 184\" role=\"img\" aria-label=\"Chart for 11:8: when threads can become tamei with negaim. Warp and woof immediately, per the first Tanna; Rabbi Yehuda says warp only after it is boiled, woof immediately. Bundles of flax only after they are bleached.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">When can threads get a nega? (11:8)</text><text x=\"8\" y=\"38\" text-anchor=\"start\" class=\"s m\">Threads</text><text x=\"142\" y=\"38\" text-anchor=\"start\" class=\"s m\">First Tanna</text><text x=\"254\" y=\"38\" text-anchor=\"start\" class=\"s m\">R' Yehuda</text><rect x=\"2\" y=\"48\" width=\"356\" height=\"30\" rx=\"5\" class=\"vs\"/><text x=\"8\" y=\"67\" text-anchor=\"start\" class=\"s b\">Wool warp (shti)</text><text x=\"142\" y=\"67\" text-anchor=\"start\" class=\"s b r\">immediately</text><text x=\"254\" y=\"67\" text-anchor=\"start\" class=\"s b\">after boiling</text><rect x=\"2\" y=\"82\" width=\"356\" height=\"30\" rx=\"5\" class=\"vs\"/><text x=\"8\" y=\"101\" text-anchor=\"start\" class=\"s b\">Wool woof (erev)</text><text x=\"142\" y=\"101\" text-anchor=\"start\" class=\"s b r\">immediately</text><text x=\"254\" y=\"101\" text-anchor=\"start\" class=\"s b r\">immediately</text><rect x=\"2\" y=\"116\" width=\"356\" height=\"30\" rx=\"5\" class=\"vs\"/><text x=\"8\" y=\"135\" text-anchor=\"start\" class=\"s b\">Bundles of flax</text><text x=\"142\" y=\"135\" text-anchor=\"start\" class=\"s b\">after bleaching</text><text x=\"254\" y=\"135\" text-anchor=\"start\" class=\"s b\">after bleaching</text><text x=\"180\" y=\"166\" text-anchor=\"middle\" class=\"s m\">Bleaching: heated in an oven (Bartenura).</text><text x=\"180\" y=\"180\" text-anchor=\"middle\" class=\"s m\">Flax: no difference between warp and woof.</text></svg>",
+   "cap": "The first Tanna says warp and woof can become tamei with negaim right away. Rabbi Yehuda says warp only after boiling, woof right away. Flax bundles only after they are bleached."
+  },
+  {
+   "m": "11:8",
+   "t": "Thread on a spool",
+   "svg": "<svg viewBox=\"0 0 360 220\" role=\"img\" aria-label=\"Three panels for 11:8: a spool with enough unbroken thread to weave three by three fingers can become tamei; a spool of broken, unconnected threads cannot; a spool with one break that was knotted can become tamei according to the Chachamim, but not according to Rabbi Yehuda.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Thread on a spool (11:8)</text><rect x=\"50\" y=\"36\" width=\"20\" height=\"74\" rx=\"3\" class=\"cv\"/><rect x=\"30\" y=\"34\" width=\"60\" height=\"6\" rx=\"2\" class=\"ln\"/><rect x=\"30\" y=\"106\" width=\"60\" height=\"6\" rx=\"2\" class=\"ln\"/><line x1=\"34\" y1=\"48\" x2=\"86\" y2=\"48\" class=\"ln\"/><line x1=\"34\" y1=\"56\" x2=\"86\" y2=\"56\" class=\"ln\"/><line x1=\"34\" y1=\"64\" x2=\"86\" y2=\"64\" class=\"ln\"/><line x1=\"34\" y1=\"72\" x2=\"86\" y2=\"72\" class=\"ln\"/><line x1=\"34\" y1=\"80\" x2=\"86\" y2=\"80\" class=\"ln\"/><line x1=\"34\" y1=\"88\" x2=\"86\" y2=\"88\" class=\"ln\"/><line x1=\"34\" y1=\"96\" x2=\"86\" y2=\"96\" class=\"ln\"/><rect x=\"170\" y=\"36\" width=\"20\" height=\"74\" rx=\"3\" class=\"cv\"/><rect x=\"150\" y=\"34\" width=\"60\" height=\"6\" rx=\"2\" class=\"ln\"/><rect x=\"150\" y=\"106\" width=\"60\" height=\"6\" rx=\"2\" class=\"ln\"/><line x1=\"154\" y1=\"48\" x2=\"165\" y2=\"48\" class=\"ln\"/><line x1=\"171\" y1=\"48\" x2=\"206\" y2=\"48\" class=\"ln\"/><line x1=\"154\" y1=\"56\" x2=\"174\" y2=\"56\" class=\"ln\"/><line x1=\"180\" y1=\"56\" x2=\"206\" y2=\"56\" class=\"ln\"/><line x1=\"154\" y1=\"64\" x2=\"183\" y2=\"64\" class=\"ln\"/><line x1=\"189\" y1=\"64\" x2=\"206\" y2=\"64\" class=\"ln\"/><line x1=\"154\" y1=\"72\" x2=\"192\" y2=\"72\" class=\"ln\"/><line x1=\"198\" y1=\"72\" x2=\"206\" y2=\"72\" class=\"ln\"/><line x1=\"154\" y1=\"80\" x2=\"171\" y2=\"80\" class=\"ln\"/><line x1=\"177\" y1=\"80\" x2=\"206\" y2=\"80\" class=\"ln\"/><line x1=\"154\" y1=\"88\" x2=\"180\" y2=\"88\" class=\"ln\"/><line x1=\"186\" y1=\"88\" x2=\"206\" y2=\"88\" class=\"ln\"/><line x1=\"154\" y1=\"96\" x2=\"189\" y2=\"96\" class=\"ln\"/><line x1=\"195\" y1=\"96\" x2=\"206\" y2=\"96\" class=\"ln\"/><rect x=\"290\" y=\"36\" width=\"20\" height=\"74\" rx=\"3\" class=\"cv\"/><rect x=\"270\" y=\"34\" width=\"60\" height=\"6\" rx=\"2\" class=\"ln\"/><rect x=\"270\" y=\"106\" width=\"60\" height=\"6\" rx=\"2\" class=\"ln\"/><line x1=\"274\" y1=\"48\" x2=\"326\" y2=\"48\" class=\"ln\"/><line x1=\"274\" y1=\"56\" x2=\"326\" y2=\"56\" class=\"ln\"/><line x1=\"274\" y1=\"64\" x2=\"326\" y2=\"64\" class=\"ln\"/><line x1=\"274\" y1=\"72\" x2=\"326\" y2=\"72\" class=\"ln\"/><line x1=\"274\" y1=\"80\" x2=\"326\" y2=\"80\" class=\"ln\"/><line x1=\"274\" y1=\"88\" x2=\"326\" y2=\"88\" class=\"ln\"/><line x1=\"274\" y1=\"96\" x2=\"326\" y2=\"96\" class=\"ln\"/><circle cx=\"304\" cy=\"72\" r=\"4\" class=\"dg\"/><text x=\"331\" y=\"75\" text-anchor=\"start\" class=\"s m\">knot</text><text x=\"60\" y=\"132\" text-anchor=\"middle\" class=\"s b\">Whole thread</text><text x=\"60\" y=\"148\" text-anchor=\"middle\" class=\"s m\">enough for 3×3</text><text x=\"60\" y=\"164\" text-anchor=\"middle\" class=\"s m\">fingers</text><text x=\"60\" y=\"184\" text-anchor=\"middle\" class=\"s b r\">can become tamei</text><text x=\"180\" y=\"132\" text-anchor=\"middle\" class=\"s b\">Broken threads</text><text x=\"180\" y=\"148\" text-anchor=\"middle\" class=\"s m\">not joined</text><text x=\"180\" y=\"184\" text-anchor=\"middle\" class=\"s b g\">cannot: tahor</text><text x=\"300\" y=\"132\" text-anchor=\"middle\" class=\"s b\">One break, knotted</text><text x=\"300\" y=\"150\" text-anchor=\"middle\" class=\"s r\">Chachamim: joined</text><text x=\"300\" y=\"166\" text-anchor=\"middle\" class=\"s g\">R' Yehuda: not</text><text x=\"300\" y=\"184\" text-anchor=\"middle\" class=\"s m\">halacha: joined</text><text x=\"180\" y=\"210\" text-anchor=\"middle\" class=\"s m\">Even if it is all warp or all woof.</text></svg>",
+   "cap": "A spool can become tamei if it holds enough to weave three fingers by three. Broken, unconnected threads cannot. A single knotted break still counts as joined, but Rabbi Yehuda says it does not; the halacha is not like him (Bartenura)."
+  }
+ ]
+}

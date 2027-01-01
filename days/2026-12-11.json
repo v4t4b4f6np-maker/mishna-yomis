@@ -1,0 +1,240 @@
+{
+ "date": "2026-12-11",
+ "refs": [
+  [
+   "Negaim",
+   7,
+   5
+  ],
+  [
+   "Negaim",
+   8,
+   1
+  ]
+ ],
+ "title": "נגעים ז׳:ה׳ – ח׳:א׳",
+ "summary": "Mishna 5 (perek 7) deals with a white spot (baheres) that was cut off. If it came off without intent, the person is tahor, since the Torah says he is tamei 'all the days the nega is on him' (Bartenura). If he cut it off on purpose, Rabbi Eliezer says he becomes tahor only when a new nega appears and he becomes tahor from it, while the Chachamim, whom the halacha follows, say only when the tzaraas spreads over his whole body. Bartenura explains that they argue only when he cut exactly the spot; if he cut the flesh around it too, he can never become tahor, and if he left a bit of it, he can become tahor when it spreads over all. If the spot was on the tip of the foreskin, he does the bris milah anyway, because the mitzva of milah overrides the prohibition of cutting off tzaraas. Perek 8 mishna 1 teaches that if a person who was declared tamei becomes white over his whole body, he is tahor; but if the tips of his limbs show bare flesh again, he is tamei again until the spot shrinks to less than a gris. If he had been let go as tahor and then the white spread over his whole body, he becomes tamei; if the tips of his limbs show again, he stays tamei until the spot goes back to how it was before.",
+ "card": [
+  {
+   "m": "7:5",
+   "he": "וְנִקְצְצָה · קְצָצָהּ מִתְכַּוֵּן · רֹאשׁ הָעָרְלָה",
+   "pts": [
+    "Spot cut off without intent: tahor",
+    "Cut on purpose: R' Eliezer – tahor only after a new nega and its taharah",
+    "Chachamim (halacha): only once it spreads over his whole body",
+    "On the tip of the foreskin: do the milah (aseh overrides lav)"
+   ]
+  },
+  {
+   "m": "8:1",
+   "he": "הַפּוֹרֵחַ מִן הַטָּמֵא · רָאשֵׁי אֵבָרִים",
+   "pts": [
+    "Was tamei, white spread over all: tahor",
+    "Then tips of limbs show: tamei until spot is less than a gris",
+    "Was tahor (let go), white spread over all: tamei",
+    "Then tips show: tamei until the spot is back as before"
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "he": "קְצִיצַת בַּהֶרֶת",
+   "en": "Cutting off a spot",
+   "x": "Cutting away a nega is forbidden. A spot that came off by itself leaves him tahor, but one cut off on purpose does not help him; Bartenura says the Rabbis penalized him."
+  },
+  {
+   "he": "פָּרְחָה בְכֻלּוֹ",
+   "en": "Spread over the whole body",
+   "x": "When the white of the tzaraas covers the person from head to foot. Someone who was declared tamei becomes tahor through this (8:1)."
+  },
+  {
+   "he": "רָאשֵׁי אֵבָרִים",
+   "en": "Tips of the limbs",
+   "x": "The ends of the body like fingers, toes and the nose. If bare flesh shows there again after the white spread, he is tamei, as the Torah says 'on the day raw flesh appears in him, he is tamei'; Bartenura: if it is the size of a lentil."
+  },
+  {
+   "he": "מֻחְלָט וּפָטוּר",
+   "en": "Declared tamei, or let go",
+   "x": "After examination a kohen either declares a person surely tamei (muchlat) or lets him go as tahor (patur). The same spreading over all has opposite results for each (8:1)."
+  },
+  {
+   "he": "עֲשֵׂה דּוֹחֶה לֹא תַעֲשֶׂה",
+   "en": "A positive mitzva overrides a prohibition",
+   "x": "Where both cannot be kept, the mitzva to do something wins over a 'do not'. So milah, even not on the eighth day, overrides the prohibition of cutting off tzaraas (Bartenura)."
+  }
+ ],
+ "vocab": [
+  {
+   "he": "וְנִקְצְצָה",
+   "en": "and it was cut off"
+  },
+  {
+   "he": "קְצָצָהּ מִתְכַּוֵּן",
+   "en": "he cut it off on purpose"
+  },
+  {
+   "he": "לִכְשֶׁיִּוָּלֶד לוֹ נֶגַע אַחֵר",
+   "en": "when another nega appears on him"
+  },
+  {
+   "he": "עַד שֶׁתִּפְרַח בְּכֻלּוֹ",
+   "en": "until it spreads over all of him"
+  },
+  {
+   "he": "בְרֹאשׁ הָעָרְלָה",
+   "en": "on the tip of the foreskin"
+  },
+  {
+   "he": "יִמֹּל",
+   "en": "he should be circumcised"
+  },
+  {
+   "he": "הַפּוֹרֵחַ",
+   "en": "one whom (tzaraas) broke out over"
+  },
+  {
+   "he": "חָזְרוּ בוֹ",
+   "en": "they came back on him (reappeared)"
+  },
+  {
+   "he": "רָאשֵׁי אֵבָרִים",
+   "en": "the tips of the limbs"
+  },
+  {
+   "he": "שֶׁתִּתְמַעֵט",
+   "en": "that it shrinks (becomes less)"
+  },
+  {
+   "he": "מִכַּגְּרִיס",
+   "en": "than the size of a split bean (gris)"
+  },
+  {
+   "he": "לִכְמוֹת שֶׁהָיְתָה",
+   "en": "to how it was before"
+  }
+ ],
+ "questions": [
+  {
+   "q": "מִי שֶׁהָיְתָה בוֹ בַהֶרֶת וְנִקְצְצָה שֶׁלֹּא בְכַוָּנָה – מָה דִּינוֹ, וְלָמָּה?",
+   "a": "טָהוֹר, דִּכְתִיב ״כָּל יְמֵי אֲשֶׁר הַנֶּגַע בּוֹ״ – וְלֹא כְּשֶׁנִּקְצְצָה (ברטנורא).",
+   "qEn": "Someone's white spot was cut off without intent. What is his status, and why?",
+   "aEn": "Tahor, since the Torah says 'all the days the nega is on him', and now it is gone (Bartenura)."
+  },
+  {
+   "q": "קְצָצָהּ מִתְכַּוֵּן – מָה אוֹמֵר רַבִּי אֱלִיעֶזֶר, וּמָה אוֹמְרִים חֲכָמִים?",
+   "a": "רַבִּי אֱלִיעֶזֶר: לִכְשֶׁיִּוָּלֶד לוֹ נֶגַע אַחֵר וְיִטְהַר מִמֶּנּוּ. חֲכָמִים: עַד שֶׁתִּפְרַח בְּכֻלּוֹ. וַהֲלָכָה כַּחֲכָמִים.",
+   "qEn": "He cut it off on purpose. What do Rabbi Eliezer and the Chachamim say?",
+   "aEn": "Rabbi Eliezer: not until another nega appears and he becomes tahor from it. Chachamim: not until the tzaraas spreads over his whole body. The halacha follows the Chachamim."
+  },
+  {
+   "q": "קָצַץ הַבַּהֶרֶת עִם הַבָּשָׂר שֶׁסְּבִיבָהּ – מָה הַדִּין לְפִי הַבַּרְטְנוּרָא?",
+   "a": "אֵין לוֹ טָהֳרָה עוֹלָמִית, שֶׁקְּנָסוּהוּ חֲכָמִים.",
+   "qEn": "He cut off the spot together with the flesh around it. What is the ruling according to Bartenura?",
+   "aEn": "He can never become tahor; the Rabbis penalized him."
+  },
+  {
+   "q": "בַּהֶרֶת בְּרֹאשׁ הָעָרְלָה – מָה עוֹשִׂים, וְלָמָּה?",
+   "a": "יִמֹּל, שֶׁעֲשֵׂה דְמִילָה דּוֹחֶה לֹא תַעֲשֶׂה דְצָרַעַת, אֲפִלּוּ שֶׁלֹּא בִזְמַנָּהּ.",
+   "qEn": "A spot is on the tip of the foreskin. What is done, and why?",
+   "aEn": "He is circumcised, since the mitzva of milah overrides the prohibition of cutting tzaraas, even when it is not on the eighth day."
+  },
+  {
+   "q": "טָמֵא מֻחְלָט שֶׁפָּרְחָה בְכֻלּוֹ, וְחָזְרוּ בוֹ רָאשֵׁי אֵבָרִים – מָה דִּינוֹ, וְעַד מָתַי?",
+   "a": "טָמֵא, עַד שֶׁתִּתְמַעֵט בַּהַרְתּוֹ מִכַּגְּרִיס.",
+   "qEn": "A person declared tamei became white all over, and then the tips of his limbs showed again. What is his status, and until when?",
+   "aEn": "Tamei, until his spot shrinks to less than a gris."
+  },
+  {
+   "q": "טָהוֹר שֶׁפָּרְחָה בְכֻלּוֹ – מָה דִּינוֹ? וְאִם חָזְרוּ בוֹ רָאשֵׁי אֵבָרִים?",
+   "a": "טָמֵא; וְאִם חָזְרוּ רָאשֵׁי אֵבָרִים – טָמֵא עַד שֶׁתַּחֲזֹר בַּהַרְתּוֹ לִכְמוֹת שֶׁהָיְתָה.",
+   "qEn": "A tahor person became white all over. What is his status? And if the tips of his limbs show again?",
+   "aEn": "Tamei; and if the tips show again, he stays tamei until his spot goes back to how it was."
+  }
+ ],
+ "tf": [
+  {
+   "en": "A white spot that was cut off without intent leaves the person tahor.",
+   "ok": true,
+   "why": "True — 'venikzetza, tehorah' (7:5)."
+  },
+  {
+   "en": "The Chachamim say one who cut off his spot on purpose becomes tahor when another nega comes and goes.",
+   "ok": false,
+   "why": "False — that is Rabbi Eliezer; the Chachamim say only when it spreads over all (7:5)."
+  },
+  {
+   "en": "A spot on the tip of the foreskin may not be cut, so the bris milah is pushed off.",
+   "ok": false,
+   "why": "False — he is circumcised; milah overrides it (7:5)."
+  },
+  {
+   "en": "One declared tamei whose white spread over his whole body is tahor.",
+   "ok": true,
+   "why": "True — 'haporeach min hatamei, tahor' (8:1)."
+  },
+  {
+   "en": "A tahor person whose white spread over his whole body stays tahor.",
+   "ok": false,
+   "why": "False — from tahor, he becomes tamei (8:1)."
+  },
+  {
+   "en": "If the tips of the limbs show again after he became tahor by spreading, he is tamei until the spot is less than a gris.",
+   "ok": true,
+   "why": "True — the first case of 8:1."
+  }
+ ],
+ "which": [
+  {
+   "en": "A spot cut off on purpose",
+   "m": "7:5"
+  },
+  {
+   "en": "A spot on the tip of the foreskin",
+   "m": "7:5"
+  },
+  {
+   "en": "The tips of the limbs show bare flesh again",
+   "m": "8:1"
+  },
+  {
+   "en": "From tahor, spreading over all makes him tamei",
+   "m": "8:1"
+  }
+ ],
+ "who": [
+  {
+   "en": "One who cut off his spot on purpose is tahor only when another nega appears and he becomes tahor from it",
+   "who": "Rabbi Eliezer"
+  },
+  {
+   "en": "One who cut off his spot on purpose is tahor only when the tzaraas spreads over his whole body",
+   "who": "the Chachamim"
+  }
+ ],
+ "pics": [
+  {
+   "m": "7:5",
+   "t": "A white spot that was cut off",
+   "svg": "<svg viewBox=\"0 0 360 232\" role=\"img\" aria-label=\"Chart: a white spot cut off without intent is tahor. Cut off on purpose: Rabbi Eliezer says he becomes tahor only when another nega comes and he is purified from it; the Chachamim, the halacha, say only when tzaraas spreads over his whole body. A spot on the tip of the foreskin: he does the bris milah.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">A white spot that was cut off (7:5)</text><rect x=\"4\" y=\"26\" width=\"352\" height=\"22\" class=\"cv\"/><text x=\"12\" y=\"41\" class=\"s b\">Case</text><text x=\"352\" y=\"41\" text-anchor=\"end\" class=\"s b\">Ruling</text><text x=\"12\" y=\"66\" text-anchor=\"start\" class=\"s\">Cut off, not on purpose</text><text x=\"352\" y=\"66\" text-anchor=\"end\" class=\"s b g\">tahor</text><line x1=\"4\" y1=\"74\" x2=\"356\" y2=\"74\" class=\"dm\"/><text x=\"12\" y=\"92\" class=\"s b\">Cut off on purpose:</text><text x=\"22\" y=\"110\" class=\"s\">R' Eliezer: tahor only when a new nega</text><text x=\"22\" y=\"124\" class=\"s\">comes and he becomes tahor from it</text><text x=\"352\" y=\"110\" text-anchor=\"end\" class=\"s b r\">tamei</text><text x=\"352\" y=\"124\" text-anchor=\"end\" class=\"s m\">until then</text><text x=\"22\" y=\"144\" class=\"s\">Chachamim (halacha): only when the</text><text x=\"22\" y=\"158\" class=\"s\">tzaraas spreads over his whole body</text><text x=\"352\" y=\"144\" text-anchor=\"end\" class=\"s b r\">tamei</text><text x=\"352\" y=\"158\" text-anchor=\"end\" class=\"s m\">until then</text><line x1=\"4\" y1=\"168\" x2=\"356\" y2=\"168\" class=\"dm\"/><text x=\"12\" y=\"186\" class=\"s\">Spot on the tip of the foreskin</text><text x=\"352\" y=\"186\" text-anchor=\"end\" class=\"s b\">do the bris milah</text><text x=\"12\" y=\"202\" class=\"s m\">Even a late bris: the mitzva (aseh) overrides</text><text x=\"12\" y=\"216\" class=\"s m\">the prohibition (lav) of cutting off tzaraas (Bartenura)</text></svg>",
+   "cap": "If the spot came off without intent, he is tahor. If he cut it off on purpose, Rabbi Eliezer says he must wait for a new nega and become tahor from it; the Chachamim (the halacha) say only spreading over his whole body helps. A spot on the tip of the foreskin does not stop the bris."
+  },
+  {
+   "m": "7:5",
+   "t": "How much did he cut? (Bartenura)",
+   "svg": "<svg viewBox=\"0 0 360 206\" role=\"img\" aria-label=\"Three drawings from above of a spot cut on purpose, following Bartenura: cut together with the flesh around it, he can never become tahor; cut exactly along its edge, this is the dispute of Rabbi Eliezer and the Chachamim; cut leaving a little of the spot, he can become tahor when it spreads over his whole body.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Cut on purpose: how much was cut? (Bartenura)</text><g transform=\"translate(0,0)\"><text x=\"55\" y=\"44\" text-anchor=\"middle\" class=\"s b\">with flesh around</text><rect x=\"5\" y=\"54\" width=\"100\" height=\"80\" rx=\"8\" class=\"cv\"/><circle cx=\"55\" cy=\"94\" r=\"18\" class=\"tl\"/><circle cx=\"55\" cy=\"94\" r=\"30\" class=\"sz\" stroke-dasharray=\"4 3\"/><text x=\"55\" y=\"154\" text-anchor=\"middle\" class=\"s b r\">never tahor</text><text x=\"55\" y=\"169\" text-anchor=\"middle\" class=\"s r\">(a penalty)</text></g><g transform=\"translate(125,0)\"><text x=\"55\" y=\"44\" text-anchor=\"middle\" class=\"s b\">exactly the spot</text><rect x=\"5\" y=\"54\" width=\"100\" height=\"80\" rx=\"8\" class=\"cv\"/><circle cx=\"55\" cy=\"94\" r=\"18\" class=\"tl\"/><circle cx=\"55\" cy=\"94\" r=\"18\" class=\"sz\" stroke-dasharray=\"4 3\"/><text x=\"55\" y=\"154\" text-anchor=\"middle\" class=\"s b \">the dispute</text><text x=\"55\" y=\"169\" text-anchor=\"middle\" class=\"s \">R' Eliezer / Chachamim</text></g><g transform=\"translate(250,0)\"><text x=\"55\" y=\"44\" text-anchor=\"middle\" class=\"s b\">left a little</text><rect x=\"5\" y=\"54\" width=\"100\" height=\"80\" rx=\"8\" class=\"cv\"/><circle cx=\"55\" cy=\"94\" r=\"18\" class=\"tl\"/><circle cx=\"55\" cy=\"94\" r=\"11\" class=\"sz\" stroke-dasharray=\"4 3\"/><text x=\"55\" y=\"154\" text-anchor=\"middle\" class=\"s b g\">tahor if it</text><text x=\"55\" y=\"169\" text-anchor=\"middle\" class=\"s g\">spreads over all</text></g><text x=\"180\" y=\"196\" text-anchor=\"middle\" class=\"s m\">Pink circle = the white spot · dashed line = where he cut</text></svg>",
+   "cap": "Bartenura, from the Tosefta: if he cut the flesh around the spot too, he can never become tahor. If he left a little of the spot, he can become tahor when it spreads over all. Rabbi Eliezer and the Chachamim argue only when he cut exactly the spot."
+  },
+  {
+   "m": "8:1",
+   "t": "The white spread over his whole body",
+   "svg": "<svg viewBox=\"0 0 360 236\" role=\"img\" aria-label=\"Two timelines. A person declared tamei: the white spreads over his whole body, he is tahor; the tips of his limbs show again, he is tamei until the spot shrinks below the size of a gris. A person who was let go as tahor: the white spreads over his whole body, he is tamei; the tips show again, still tamei until the spot goes back to how it was.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">The white spread over his whole body (8:1)</text><text x=\"12\" y=\"38\" class=\"s b\">He was tamei (muchlat):</text><rect x=\"12\" y=\"44\" width=\"96\" height=\"40\" rx=\"4\" class=\"tl\"/><text x=\"60\" y=\"61\" text-anchor=\"middle\" class=\"s\">declared</text><text x=\"60\" y=\"76\" text-anchor=\"middle\" class=\"s\">tamei</text><text x=\"60\" y=\"100\" text-anchor=\"middle\" class=\"s b r\">tamei</text><line x1=\"111\" y1=\"64\" x2=\"122\" y2=\"64\" class=\"ar2\"/><polygon points=\"130,64 122,60 122,68\" class=\"ah2\"/><rect x=\"132\" y=\"44\" width=\"96\" height=\"40\" rx=\"4\" class=\"th\"/><text x=\"180\" y=\"61\" text-anchor=\"middle\" class=\"s\">white spreads</text><text x=\"180\" y=\"76\" text-anchor=\"middle\" class=\"s\">over all</text><text x=\"180\" y=\"100\" text-anchor=\"middle\" class=\"s b g\">tahor</text><line x1=\"231\" y1=\"64\" x2=\"242\" y2=\"64\" class=\"ar2\"/><polygon points=\"250,64 242,60 242,68\" class=\"ah2\"/><rect x=\"252\" y=\"44\" width=\"96\" height=\"40\" rx=\"4\" class=\"tl\"/><text x=\"300\" y=\"61\" text-anchor=\"middle\" class=\"s\">tips of limbs</text><text x=\"300\" y=\"76\" text-anchor=\"middle\" class=\"s\">show again</text><text x=\"300\" y=\"100\" text-anchor=\"middle\" class=\"s b r\">tamei</text><text x=\"300\" y=\"116\" text-anchor=\"middle\" class=\"s m\">until the spot is</text><text x=\"300\" y=\"129\" text-anchor=\"middle\" class=\"s m\">less than a gris</text><text x=\"12\" y=\"150\" class=\"s b\">He was tahor (let go):</text><rect x=\"12\" y=\"156\" width=\"96\" height=\"40\" rx=\"4\" class=\"th\"/><text x=\"60\" y=\"173\" text-anchor=\"middle\" class=\"s\">let go</text><text x=\"60\" y=\"188\" text-anchor=\"middle\" class=\"s\">as tahor</text><text x=\"60\" y=\"212\" text-anchor=\"middle\" class=\"s b g\">tahor</text><line x1=\"111\" y1=\"176\" x2=\"122\" y2=\"176\" class=\"ar2\"/><polygon points=\"130,176 122,172 122,180\" class=\"ah2\"/><rect x=\"132\" y=\"156\" width=\"96\" height=\"40\" rx=\"4\" class=\"tl\"/><text x=\"180\" y=\"173\" text-anchor=\"middle\" class=\"s\">white spreads</text><text x=\"180\" y=\"188\" text-anchor=\"middle\" class=\"s\">over all</text><text x=\"180\" y=\"212\" text-anchor=\"middle\" class=\"s b r\">tamei</text><line x1=\"231\" y1=\"176\" x2=\"242\" y2=\"176\" class=\"ar2\"/><polygon points=\"250,176 242,172 242,180\" class=\"ah2\"/><rect x=\"252\" y=\"156\" width=\"96\" height=\"40\" rx=\"4\" class=\"tl\"/><text x=\"300\" y=\"173\" text-anchor=\"middle\" class=\"s\">tips of limbs</text><text x=\"300\" y=\"188\" text-anchor=\"middle\" class=\"s\">show again</text><text x=\"300\" y=\"212\" text-anchor=\"middle\" class=\"s b r\">still tamei</text><text x=\"300\" y=\"228\" text-anchor=\"middle\" class=\"s m\">until the spot is as before</text></svg>",
+   "cap": "For one declared tamei, white over the whole body makes him tahor; if bare flesh shows again at the tips of his limbs, he is tamei until the spot is less than a gris. For one let go as tahor, the spreading makes him tamei, and if the tips show again he stays tamei until the spot is back as it was."
+  },
+  {
+   "m": "8:1",
+   "t": "The tips of the limbs",
+   "svg": "<svg viewBox=\"0 0 360 226\" role=\"img\" aria-label=\"Two figures. Left: a person white all over. Right: the same person with bare flesh showing again at the tips of the limbs, fingers, toes and nose, at least the size of a lentil.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">What “the tips of the limbs” means (8:1)</text><g transform=\"translate(20,0)\"><circle cx=\"70\" cy=\"48\" r=\"12\" class=\"vs\"/><rect x=\"54\" y=\"62\" width=\"32\" height=\"56\" rx=\"10\" class=\"vs\"/><line x1=\"56\" y1=\"68\" x2=\"30\" y2=\"112\" class=\"pp\"/><line x1=\"84\" y1=\"68\" x2=\"110\" y2=\"112\" class=\"pp\"/><line x1=\"62\" y1=\"118\" x2=\"52\" y2=\"170\" class=\"pp\"/><line x1=\"78\" y1=\"118\" x2=\"88\" y2=\"170\" class=\"pp\"/></g><g transform=\"translate(200,0)\"><circle cx=\"70\" cy=\"48\" r=\"12\" class=\"vs\"/><rect x=\"54\" y=\"62\" width=\"32\" height=\"56\" rx=\"10\" class=\"vs\"/><line x1=\"56\" y1=\"68\" x2=\"30\" y2=\"112\" class=\"pp\"/><line x1=\"84\" y1=\"68\" x2=\"110\" y2=\"112\" class=\"pp\"/><line x1=\"62\" y1=\"118\" x2=\"52\" y2=\"170\" class=\"pp\"/><line x1=\"78\" y1=\"118\" x2=\"88\" y2=\"170\" class=\"pp\"/><circle cx=\"30\" cy=\"112\" r=\"4\" class=\"tm\"/><circle cx=\"110\" cy=\"112\" r=\"4\" class=\"tm\"/><circle cx=\"52\" cy=\"170\" r=\"4\" class=\"tm\"/><circle cx=\"88\" cy=\"170\" r=\"4\" class=\"tm\"/><circle cx=\"70\" cy=\"50\" r=\"4\" class=\"tm\"/></g><text x=\"90\" y=\"194\" text-anchor=\"middle\" class=\"s b\">white over the whole body</text><text x=\"270\" y=\"194\" text-anchor=\"middle\" class=\"s b r\">bare flesh at the tips</text><text x=\"270\" y=\"210\" text-anchor=\"middle\" class=\"s m\">(at least the size of a lentil)</text><line x1=\"180\" y1=\"30\" x2=\"180\" y2=\"180\" class=\"dm\"/></svg>",
+   "cap": "The tips of the limbs are places like the fingers, toes and nose. Bare (raw) flesh showing there again makes him tamei, if it is at least the size of a lentil (Bartenura)."
+  }
+ ]
+}

@@ -1,0 +1,243 @@
+{
+ "date": "2026-12-27",
+ "refs": [
+  [
+   "Negaim",
+   11,
+   9
+  ],
+  [
+   "Negaim",
+   11,
+   10
+  ]
+ ],
+ "title": "נגעים פרק י״א, משניות ט׳–י׳",
+ "summary": "These two mishnayos ask which parts of a garment or of thread count as joined, so that a nega on one part makes the other part tamei too. Mishna 9: when thread is being wound from one coil to another, from one spool to another, or from the upper beam of the loom to the lower beam, or with the two halves of a shirt, a nega on one leaves the other tahor (Bartenura: they are not counted as joined). But the woof threads just put into the warp (nefesh hamaseches) and the warp threads standing on the loom can get negaim right away; Bartenura explains that all the warp threads count as joined, so a nega on one side makes the other side tamei. Rabbi Shimon says the warp is tamei only if its threads are closely ordered, and the halacha is not like him. Mishna 10: a nega on the standing warp leaves the woven cloth tahor, and a nega on the woven cloth leaves the standing warp tahor. A nega on a sheet means the fringes are burned with it, but a nega on the fringes leaves the sheet tahor. A shirt with a nega saves its hems from being burned, even if they are of purple (dyed) wool.",
+ "tr": [
+  "If someone winds thread from one ball onto another, or from one spool onto another, or from a loom's upper beam to its lower beam, and a nega appears on one of them, the second one is tahor. The same is true of the two panels of a shirt (not yet fully sewn together): if a nega appears on one, the other is tahor. The weft thread worked into the warp, and the warp threads standing on the loom, can become tamei with negaim right away. Rabbi Shimon says: the warp can become tamei only if its threads are set close together.",
+  "If a nega appears on the standing warp (the part that will not be woven), the woven cloth is tahor. If it appears on the woven cloth, that standing warp is tahor. If it appears on a sheet, he burns the fringes along with it. If it appears on the fringes, the sheet is tahor. When a nega appears on a shirt, its decorative hems are saved from burning, even if they are made of purple wool."
+ ],
+ "card": [
+  {
+   "m": "11:9",
+   "he": "פְּקַעַת · סְלִיל · כֹּבֶד · דַפֵּי חָלוּק",
+   "pts": [
+    "A thread being wound from one ball to another: a nega on one ball leaves the other tahor.",
+    "Same for two spools, the loom's upper and lower beams, or two halves of a shirt only loosely joined.",
+    "Weft just passed into the warp, and warp standing on the loom, can get a nega right away.",
+    "R' Shimon: warp can, but only if its threads are packed close together (not the halacha)."
+   ]
+  },
+  {
+   "m": "11:10",
+   "he": "שְׁתִי הָעוֹמֵד · אָרִיג · נִימִין · אֻמְרִיּוֹת",
+   "pts": [
+    "Nega on warp that won't be woven: the cloth is tahor. Nega on the cloth: that leftover warp is tahor.",
+    "Nega on a sheet: its fringes are burned with it. Nega on the fringes: the sheet stays tahor.",
+    "A shirt with a nega is burned, but its hems are spared, even hems of purple wool."
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "he": "חִבּוּר",
+   "en": "Being joined",
+   "x": "Two things count as one for a nega only if they are joined; Bartenura: two coils linked by a thread, or two loosely attached halves of a shirt, are not joined."
+  },
+  {
+   "he": "שְׁתִי הָעוֹמֵד",
+   "en": "The standing warp",
+   "x": "Bartenura: the warp threads standing between the upper and lower beams of the loom, waiting for the woof to be woven in; they all count as joined to each other."
+  },
+  {
+   "he": "נֶפֶשׁ הַמַּסֶּכֶת",
+   "en": "The woof just put in",
+   "x": "Bartenura: the woof thread that enters the warp 'like a soul into a body'; until it settles by the woven part it joins with the warp to make up a gris."
+  },
+  {
+   "he": "כַּגְּרִיס",
+   "en": "Size of a gris",
+   "x": "A nega must be the size of a split bean; this is why it matters whether the threads join together."
+  },
+  {
+   "he": "שְׂרֵפַת הַבֶּגֶד",
+   "en": "Burning the garment",
+   "x": "A garment with a tamei nega is burned; the mishna teaches which attached parts are burned with it (fringes of a sheet) and which are not (hems of a shirt)."
+  }
+ ],
+ "vocab": [
+  {
+   "he": "הַמַּעֲלֶה",
+   "en": "one who winds (thread) over"
+  },
+  {
+   "he": "פְּקַעַת",
+   "en": "a coil or ball of thread"
+  },
+  {
+   "he": "סְלִיל",
+   "en": "a spool (Bartenura: a hollow wooden tube for spun thread)"
+  },
+  {
+   "he": "הַכֹּבֶד הָעֶלְיוֹנָה",
+   "en": "the upper beam of a loom"
+  },
+  {
+   "he": "שְׁנֵי דַפֵּי חָלוּק",
+   "en": "the two halves (sides) of a shirt"
+  },
+  {
+   "he": "נֶפֶשׁ הַמַּסֶּכֶת",
+   "en": "the woof thread inserted into the warp"
+  },
+  {
+   "he": "רָצוּף",
+   "en": "closely ordered, threads set tightly side by side"
+  },
+  {
+   "he": "הָאָרִיג",
+   "en": "the woven part, finished cloth"
+  },
+  {
+   "he": "סָדִין",
+   "en": "a sheet"
+  },
+  {
+   "he": "הַנִּימִין",
+   "en": "fringe threads at the top and bottom of a sheet"
+  },
+  {
+   "he": "הָאֻמְרִיּוֹת",
+   "en": "the hems, the edging of a garment"
+  },
+  {
+   "he": "אַרְגָּמָן",
+   "en": "purple-dyed wool"
+  }
+ ],
+ "questions": [
+  {
+   "q": "הַמַּעֲלֶה חוּט מִפְּקַעַת לַחֲבֶרְתָּהּ וְנִרְאָה נֶגַע בְּאַחַת — מַה דִּין הַשְּׁנִיָּה?",
+   "a": "טְהוֹרָה, כִּי אֵינָן חִבּוּר.",
+   "qEn": "Someone is winding thread from one coil to another and a nega appears on one — what is the law of the other?",
+   "aEn": "It is tahor, because they are not joined."
+  },
+  {
+   "q": "אֵילוּ דְּבָרִים מִטַּמְּאִין בַּנְּגָעִים מִיָּד?",
+   "a": "נֶפֶשׁ הַמַּסֶּכֶת וְהַשְּׁתִי הָעוֹמֵד.",
+   "qEn": "Which things become tamei with negaim immediately?",
+   "aEn": "The woof just put in (nefesh hamaseches) and the standing warp."
+  },
+  {
+   "q": "מָה אוֹמֵר רַבִּי שִׁמְעוֹן עַל הַשְּׁתִי?",
+   "a": "מִטַּמֵּא רַק אִם הָיָה רָצוּף; וְאֵין הֲלָכָה כְּמוֹתוֹ.",
+   "qEn": "What does Rabbi Shimon say about the warp?",
+   "aEn": "It becomes tamei only if it is closely ordered; the halacha is not like him."
+  },
+  {
+   "q": "נִרְאָה נֶגַע בַּשְּׁתִי הָעוֹמֵד — מַה דִּין הָאָרִיג? וְאִם נִרְאָה בָּאָרִיג?",
+   "a": "הָאָרִיג טָהוֹר; וְאִם בָּאָרִיג, הַשְּׁתִי הָעוֹמֵד טָהוֹר.",
+   "qEn": "A nega appeared on the standing warp — what about the woven part? And if it appeared on the woven part?",
+   "aEn": "The woven part is tahor; and if on the woven part, the standing warp is tahor."
+  },
+  {
+   "q": "נִרְאָה נֶגַע בַּסָּדִין — מַה שׂוֹרְפִים? וְאִם בַּנִּימִין?",
+   "a": "שׂוֹרֵף גַּם אֶת הַנִּימִין; וְאִם בַּנִּימִין, הַסָּדִין טָהוֹר.",
+   "qEn": "A nega appeared on a sheet — what is burned? And if on the fringes?",
+   "aEn": "He burns the fringes too; if on the fringes, the sheet is tahor."
+  },
+  {
+   "q": "חָלוּק שֶׁנִּרְאָה בּוֹ נֶגַע — מַה דִּין הָאֻמְרִיּוֹת, וּמִנַּיִן?",
+   "a": "אֵינוֹ שׂוֹרְפָן, אֲפִלּוּ הֵן אַרְגָּמָן; מִ'בַּצֶּמֶר אוֹ בַפִּשְׁתִּים' (בַּרְטְנוּרָא).",
+   "qEn": "A shirt with a nega — what about its hems, and where is it learned from?",
+   "aEn": "They are not burned, even if purple wool; learned from 'in the wool or in the linen' (Bartenura)."
+  }
+ ],
+ "tf": [
+  {
+   "en": "If thread is being wound from one spool to another and a nega appears on one, both spools are tamei.",
+   "ok": false,
+   "why": "The other spool is tahor; they are not joined (11:9)."
+  },
+  {
+   "en": "The standing warp on a loom can get negaim immediately.",
+   "ok": true,
+   "why": "Nefesh hamaseches and standing warp, immediately (11:9)."
+  },
+  {
+   "en": "The halacha follows Rabbi Shimon that the warp is tamei only if closely ordered.",
+   "ok": false,
+   "why": "Bartenura: the halacha is not like Rabbi Shimon (11:9)."
+  },
+  {
+   "en": "A nega on the woven cloth makes the standing warp tamei too.",
+   "ok": false,
+   "why": "The standing warp stays tahor (11:10)."
+  },
+  {
+   "en": "If a nega appears on a sheet, its fringes are burned with it.",
+   "ok": true,
+   "why": "He burns the fringes (11:10)."
+  },
+  {
+   "en": "A shirt's hems are saved from burning only if they are not wool.",
+   "ok": false,
+   "why": "They are saved even if they are purple wool (11:10)."
+  }
+ ],
+ "which": [
+  {
+   "en": "Thread wound from the upper beam to the lower beam",
+   "m": "11:9"
+  },
+  {
+   "en": "Rabbi Shimon: the warp only if closely ordered",
+   "m": "11:9"
+  },
+  {
+   "en": "A nega on the fringes leaves the sheet tahor",
+   "m": "11:10"
+  },
+  {
+   "en": "Hems of a shirt, even purple wool",
+   "m": "11:10"
+  }
+ ],
+ "who": [
+  {
+   "en": "The standing warp gets negaim immediately",
+   "who": "the Chachamim"
+  },
+  {
+   "en": "The warp becomes tamei only if it is closely ordered",
+   "who": "Rabbi Shimon"
+  }
+ ],
+ "pics": [
+  {
+   "m": "11:9",
+   "t": "Coil to coil: not joined",
+   "svg": "<svg viewBox=\"0 0 360 208\" role=\"img\" aria-label=\"Picture for 11:9: thread being wound from one coil to another. A nega appears on one coil; the other coil stays tahor because they are not counted as joined. The same for spools, the two beams of a loom, and the two halves of a shirt.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Thread being wound from coil to coil (11:9)</text><circle cx=\"80\" cy=\"80\" r=\"34\" class=\"cv\"/><circle cx=\"80\" cy=\"80\" r=\"8\" class=\"vs\"/><circle cx=\"280\" cy=\"80\" r=\"26\" class=\"cv\"/><circle cx=\"280\" cy=\"80\" r=\"7\" class=\"vs\"/><path d=\"M80,46 Q180,20 280,54\" class=\"ln\" fill=\"none\"/><circle cx=\"62\" cy=\"72\" r=\"8\" class=\"tm\"/><text x=\"80\" y=\"134\" text-anchor=\"middle\" class=\"s b\">Nega on this coil</text><text x=\"80\" y=\"152\" text-anchor=\"middle\" class=\"s b r\">tamei</text><text x=\"280\" y=\"134\" text-anchor=\"middle\" class=\"s b\">The other coil</text><text x=\"280\" y=\"152\" text-anchor=\"middle\" class=\"s b g\">tahor</text><text x=\"180\" y=\"66\" text-anchor=\"middle\" class=\"s m\">thread joins them</text><text x=\"180\" y=\"180\" text-anchor=\"middle\" class=\"s m\">The same for spool to spool, upper beam to lower beam,</text><text x=\"180\" y=\"196\" text-anchor=\"middle\" class=\"s m\">and the two halves of a shirt: not joined.</text></svg>",
+   "cap": "Thread is being wound from one coil to another. A nega on one coil leaves the other tahor, since they are not counted as joined. The same is true of spools, the two loom beams, and the two halves of a shirt."
+  },
+  {
+   "m": "11:9",
+   "t": "The standing warp",
+   "svg": "<svg viewBox=\"0 0 360 236\" role=\"img\" aria-label=\"Picture for 11:9: warp threads standing on a loom between the upper and lower beams. A nega on threads at one side makes the other side tamei too, because the threads are counted as joined. Rabbi Shimon says only if the threads are closely ordered; the halacha is not like him.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">The standing warp on the loom (11:9)</text><rect x=\"40\" y=\"32\" width=\"170\" height=\"10\" rx=\"3\" class=\"rf\"/><rect x=\"40\" y=\"178\" width=\"170\" height=\"10\" rx=\"3\" class=\"rf\"/><text x=\"220\" y=\"41\" text-anchor=\"start\" class=\"s m\">upper beam</text><text x=\"220\" y=\"187\" text-anchor=\"start\" class=\"s m\">lower beam</text><line x1=\"52\" y1=\"42\" x2=\"52\" y2=\"178\" class=\"ln\"/><line x1=\"65\" y1=\"42\" x2=\"65\" y2=\"178\" class=\"ln\"/><line x1=\"78\" y1=\"42\" x2=\"78\" y2=\"178\" class=\"ln\"/><line x1=\"91\" y1=\"42\" x2=\"91\" y2=\"178\" class=\"ln\"/><line x1=\"104\" y1=\"42\" x2=\"104\" y2=\"178\" class=\"ln\"/><line x1=\"117\" y1=\"42\" x2=\"117\" y2=\"178\" class=\"ln\"/><line x1=\"130\" y1=\"42\" x2=\"130\" y2=\"178\" class=\"ln\"/><line x1=\"143\" y1=\"42\" x2=\"143\" y2=\"178\" class=\"ln\"/><line x1=\"156\" y1=\"42\" x2=\"156\" y2=\"178\" class=\"ln\"/><line x1=\"169\" y1=\"42\" x2=\"169\" y2=\"178\" class=\"ln\"/><line x1=\"182\" y1=\"42\" x2=\"182\" y2=\"178\" class=\"ln\"/><line x1=\"195\" y1=\"42\" x2=\"195\" y2=\"178\" class=\"ln\"/><circle cx=\"65\" cy=\"100\" r=\"7\" class=\"tm\"/><line x1=\"74\" y1=\"100\" x2=\"184\" y2=\"100\" class=\"ar\"/><polygon points=\"192,100 183,95 183,105\" class=\"ah\"/><text x=\"278\" y=\"78\" text-anchor=\"middle\" class=\"s b\">Nega on one side:</text><text x=\"278\" y=\"96\" text-anchor=\"middle\" class=\"s b r\">other side tamei too</text><text x=\"278\" y=\"116\" text-anchor=\"middle\" class=\"s m\">threads count as joined</text><text x=\"278\" y=\"140\" text-anchor=\"middle\" class=\"s\">R' Shimon: only if</text><text x=\"278\" y=\"156\" text-anchor=\"middle\" class=\"s\">closely ordered</text><text x=\"180\" y=\"212\" text-anchor=\"middle\" class=\"s m\">Also the woof threads just put in (nefesh hamaseches):</text><text x=\"180\" y=\"228\" text-anchor=\"middle\" class=\"s m\">they get negaim immediately. Halacha not like R' Shimon.</text></svg>",
+   "cap": "The warp threads standing on the loom count as joined to each other, so a nega on one side makes the other side tamei (Bartenura). Rabbi Shimon says only if the threads are closely ordered; the halacha is not like him."
+  },
+  {
+   "m": "11:10",
+   "t": "Warp and woven cloth",
+   "svg": "<svg viewBox=\"0 0 360 244\" role=\"img\" aria-label=\"Two panels for 11:10: on the left, a nega on the standing warp threads of a loom leaves the woven cloth tahor; on the right, a nega on the woven cloth leaves the standing warp tahor.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Warp and woven cloth: separate (11:10)</text><rect x=\"10\" y=\"32\" width=\"140\" height=\"8\" rx=\"3\" class=\"rf\"/><rect x=\"10\" y=\"192\" width=\"140\" height=\"8\" rx=\"3\" class=\"rf\"/><line x1=\"20\" y1=\"40\" x2=\"20\" y2=\"122\" class=\"ln\"/><line x1=\"33\" y1=\"40\" x2=\"33\" y2=\"122\" class=\"ln\"/><line x1=\"46\" y1=\"40\" x2=\"46\" y2=\"122\" class=\"ln\"/><line x1=\"59\" y1=\"40\" x2=\"59\" y2=\"122\" class=\"ln\"/><line x1=\"72\" y1=\"40\" x2=\"72\" y2=\"122\" class=\"ln\"/><line x1=\"85\" y1=\"40\" x2=\"85\" y2=\"122\" class=\"ln\"/><line x1=\"98\" y1=\"40\" x2=\"98\" y2=\"122\" class=\"ln\"/><line x1=\"111\" y1=\"40\" x2=\"111\" y2=\"122\" class=\"ln\"/><line x1=\"124\" y1=\"40\" x2=\"124\" y2=\"122\" class=\"ln\"/><line x1=\"137\" y1=\"40\" x2=\"137\" y2=\"122\" class=\"ln\"/><rect x=\"14\" y=\"122\" width=\"132\" height=\"70\" rx=\"0\" class=\"vs\"/><line x1=\"16\" y1=\"134\" x2=\"144\" y2=\"134\" class=\"ln\"/><line x1=\"16\" y1=\"146\" x2=\"144\" y2=\"146\" class=\"ln\"/><line x1=\"16\" y1=\"158\" x2=\"144\" y2=\"158\" class=\"ln\"/><line x1=\"16\" y1=\"170\" x2=\"144\" y2=\"170\" class=\"ln\"/><line x1=\"16\" y1=\"182\" x2=\"144\" y2=\"182\" class=\"ln\"/><circle cx=\"60\" cy=\"80\" r=\"8\" class=\"tm\"/><text x=\"80\" y=\"232\" text-anchor=\"middle\" class=\"s b g\">woven part: tahor</text><text x=\"80\" y=\"216\" text-anchor=\"middle\" class=\"s b\">nega on standing warp</text><rect x=\"210\" y=\"32\" width=\"140\" height=\"8\" rx=\"3\" class=\"rf\"/><rect x=\"210\" y=\"192\" width=\"140\" height=\"8\" rx=\"3\" class=\"rf\"/><line x1=\"220\" y1=\"40\" x2=\"220\" y2=\"122\" class=\"ln\"/><line x1=\"233\" y1=\"40\" x2=\"233\" y2=\"122\" class=\"ln\"/><line x1=\"246\" y1=\"40\" x2=\"246\" y2=\"122\" class=\"ln\"/><line x1=\"259\" y1=\"40\" x2=\"259\" y2=\"122\" class=\"ln\"/><line x1=\"272\" y1=\"40\" x2=\"272\" y2=\"122\" class=\"ln\"/><line x1=\"285\" y1=\"40\" x2=\"285\" y2=\"122\" class=\"ln\"/><line x1=\"298\" y1=\"40\" x2=\"298\" y2=\"122\" class=\"ln\"/><line x1=\"311\" y1=\"40\" x2=\"311\" y2=\"122\" class=\"ln\"/><line x1=\"324\" y1=\"40\" x2=\"324\" y2=\"122\" class=\"ln\"/><line x1=\"337\" y1=\"40\" x2=\"337\" y2=\"122\" class=\"ln\"/><rect x=\"214\" y=\"122\" width=\"132\" height=\"70\" rx=\"0\" class=\"vs\"/><line x1=\"216\" y1=\"134\" x2=\"344\" y2=\"134\" class=\"ln\"/><line x1=\"216\" y1=\"146\" x2=\"344\" y2=\"146\" class=\"ln\"/><line x1=\"216\" y1=\"158\" x2=\"344\" y2=\"158\" class=\"ln\"/><line x1=\"216\" y1=\"170\" x2=\"344\" y2=\"170\" class=\"ln\"/><line x1=\"216\" y1=\"182\" x2=\"344\" y2=\"182\" class=\"ln\"/><circle cx=\"270\" cy=\"158\" r=\"8\" class=\"tm\"/><text x=\"280\" y=\"232\" text-anchor=\"middle\" class=\"s b g\">standing warp: tahor</text><text x=\"280\" y=\"216\" text-anchor=\"middle\" class=\"s b\">nega on woven part</text><line x1=\"180\" y1=\"28\" x2=\"180\" y2=\"238\" class=\"dm\"/></svg>",
+   "cap": "A nega on the standing warp leaves the woven cloth tahor, and a nega on the woven cloth leaves the standing warp tahor."
+  },
+  {
+   "m": "11:10",
+   "t": "Sheet, fringes and hems",
+   "svg": "<svg viewBox=\"0 0 360 194\" role=\"img\" aria-label=\"Chart for 11:10: if the nega is on a sheet, the fringes are burned with it; if the nega is on the fringes, the sheet stays tahor; a shirt with a nega saves its hems from burning, even if they are purple wool.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Sheet, fringes and hems (11:10)</text><text x=\"8\" y=\"38\" text-anchor=\"start\" class=\"s m\">Nega is on</text><text x=\"150\" y=\"38\" text-anchor=\"start\" class=\"s m\">Ruling</text><rect x=\"2\" y=\"48\" width=\"356\" height=\"30\" rx=\"5\" class=\"vs\"/><text x=\"8\" y=\"67\" text-anchor=\"start\" class=\"s b\">the sheet</text><text x=\"150\" y=\"67\" text-anchor=\"start\" class=\"s b r\">burn the fringes too</text><rect x=\"2\" y=\"82\" width=\"356\" height=\"30\" rx=\"5\" class=\"vs\"/><text x=\"8\" y=\"101\" text-anchor=\"start\" class=\"s b\">the fringes</text><text x=\"150\" y=\"101\" text-anchor=\"start\" class=\"s b g\">the sheet stays tahor</text><rect x=\"2\" y=\"116\" width=\"356\" height=\"30\" rx=\"5\" class=\"vs\"/><text x=\"8\" y=\"135\" text-anchor=\"start\" class=\"s b\">a shirt</text><text x=\"150\" y=\"135\" text-anchor=\"start\" class=\"s b g\">its hems are not burned</text><text x=\"180\" y=\"168\" text-anchor=\"middle\" class=\"s m\">Hems: even if they are purple (dyed) wool.</text><text x=\"180\" y=\"184\" text-anchor=\"middle\" class=\"s m\">Bartenura: from the verse 'in the wool or in the linen'.</text></svg>",
+   "cap": "A nega on a sheet: the fringes are burned with it. A nega on the fringes: the sheet stays tahor. A shirt with a nega: its hems are not burned, even if they are purple wool."
+  }
+ ]
+}

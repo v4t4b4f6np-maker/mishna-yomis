@@ -1,0 +1,215 @@
+{
+ "date": "2026-12-06",
+ "refs": [
+  [
+   "Negaim",
+   6,
+   3
+  ],
+  [
+   "Negaim",
+   6,
+   4
+  ]
+ ],
+ "title": "נגעים פרק ו׳, משניות ג׳–ד׳",
+ "summary": "Mishna 3 is like the case before it, but the patch of healthy (raw) flesh inside the gris-sized white spot is less than a lentil, so it is not yet a sign of tumah. If the spot grew outward it is tamei, because it spread in the skin; if it shrank it is tahor, since it is no longer a gris. If the flesh grew to the size of a lentil it is tamei. If the flesh shrank because the spot spread onto it, Rabbi Meir says tamei, since he counts spreading inward like spreading outward; the Chachamim say tahor, because a nega does not spread inward, and the halacha follows the Chachamim (Bartenura). Mishna 4: a spot bigger than a gris with flesh bigger than a lentil is tamei whether they grew or shrank, as long as the spot does not go below a gris and the flesh does not go below a lentil.",
+ "card": [
+  {
+   "m": "6:3",
+   "he": "מִחְיָה פְחוּתָה מִכָּעֲדָשָׁה",
+   "pts": [
+    "Gris spot, healthy flesh less than a lentil",
+    "Spot grew: tamei (spread); spot shrank: tahor",
+    "Flesh grew to a lentil: tamei",
+    "Flesh shrank: R' Meir tamei, Chachamim tahor (no inward spreading)"
+   ]
+  },
+  {
+   "m": "6:4",
+   "he": "יְתֵרָה מִכַּגְּרִיס",
+   "pts": [
+    "Spot more than a gris, flesh more than a lentil",
+    "Grew or shrank: tamei",
+    "Only if not below a gris and a lentil"
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "he": "מִחְיָה",
+   "en": "Michya (healthy flesh)",
+   "x": "A patch of raw, healthy flesh inside the white spot. It is a sign of tumah only when it is at least the size of a lentil (6:3–6:4)."
+  },
+  {
+   "he": "פִּשְׂיוֹן",
+   "en": "Pisyon (spreading)",
+   "x": "When the white spot grows outward into the skin, it has spread and is tamei (Bartenura on 6:3)."
+  },
+  {
+   "he": "פִּשְׂיוֹן מִבִּפְנִים",
+   "en": "Spreading inward",
+   "x": "The spot growing onto the healthy flesh inside it. Rabbi Meir counts it like spreading outward; the Chachamim say it is not spreading (Bartenura)."
+  },
+  {
+   "he": "כַּשִּׁעוּר",
+   "en": "The minimum size",
+   "x": "For the white spot, a gris; for the healthy flesh, a lentil (Bartenura on 6:4)."
+  }
+ ],
+ "vocab": [
+  {
+   "he": "פְחוּתָה מִכָּעֲדָשָׁה",
+   "en": "less than the size of a lentil"
+  },
+  {
+   "he": "רָבְתָה",
+   "en": "it grew larger"
+  },
+  {
+   "he": "נִתְמַעֲטָה",
+   "en": "it grew smaller"
+  },
+  {
+   "he": "מְטַמֵּא",
+   "en": "rules it tamei"
+  },
+  {
+   "he": "מְטַהֲרִים",
+   "en": "rule it tahor"
+  },
+  {
+   "he": "שֶׁאֵין הַנֶּגַע פּוֹשֶׂה לְתוֹכָהּ",
+   "en": "because a nega does not spread into it (inward)"
+  },
+  {
+   "he": "יְתֵרָה מִכַּגְּרִיס",
+   "en": "more than a gris (split bean)"
+  },
+  {
+   "he": "רַבּוּ אוֹ שֶׁנִּתְמַעֲטוּ",
+   "en": "they grew larger or they grew smaller"
+  },
+  {
+   "he": "וּבִלְבַד",
+   "en": "provided that"
+  },
+  {
+   "he": "מִכַּשִּׁעוּר",
+   "en": "below the minimum size"
+  }
+ ],
+ "questions": [
+  {
+   "q": "בַּהֶרֶת כַּגְּרִיס וּבָהּ מִחְיָה פְחוּתָה מִכָּעֲדָשָׁה, רָבְתָה הַבַּהֶרֶת – מָה הַדִּין וְלָמָּה?",
+   "a": "טְמֵאָה, שֶׁהֲרֵי פָשְׂתָה בָעוֹר (ברטנורא).",
+   "qEn": "A gris spot with healthy flesh less than a lentil; the spot grew. What is the ruling and why?",
+   "aEn": "Tamei, because it spread in the skin (Bartenura)."
+  },
+  {
+   "q": "נִתְמַעֲטָה הַבַּהֶרֶת – מָה הַדִּין?",
+   "a": "טְהוֹרָה, וַאֲפִלּוּ הָיְתָה הַמִּחְיָה כָּעֲדָשָׁה (ברטנורא).",
+   "qEn": "The spot shrank: what is the ruling?",
+   "aEn": "Tahor, even if the flesh were a lentil (Bartenura)."
+  },
+  {
+   "q": "רָבְתָה הַמִּחְיָה – מָה הַדִּין?",
+   "a": "טְמֵאָה, כְּשֶׁנַּעֲשֵׂית כָּעֲדָשָׁה (ברטנורא).",
+   "qEn": "The healthy flesh grew: what is the ruling?",
+   "aEn": "Tamei, once it becomes the size of a lentil (Bartenura)."
+  },
+  {
+   "q": "נִתְמַעֲטָה הַמִּחְיָה – מַה הַמַּחֲלֹקֶת?",
+   "a": "רַבִּי מֵאִיר מְטַמֵּא, שֶׁפִּשְׂיוֹן מִבִּפְנִים כְּמוֹ מִבַּחוּץ; חֲכָמִים מְטַהֲרִים, שֶׁאֵין הַנֶּגַע פּוֹשֶׂה לְתוֹכָהּ. הֲלָכָה כַּחֲכָמִים.",
+   "qEn": "The healthy flesh shrank: what is the dispute?",
+   "aEn": "Rabbi Meir: tamei, spreading inward counts like outward. The Chachamim: tahor, a nega does not spread inward. The halacha follows the Chachamim."
+  },
+  {
+   "q": "בַּהֶרֶת יְתֵרָה מִכַּגְּרִיס וּמִחְיָה יְתֵרָה מִכָּעֲדָשָׁה, רַבּוּ אוֹ נִתְמַעֲטוּ – מָה הַדִּין?",
+   "a": "טְמֵאִין, וּבִלְבַד שֶׁלֹּא יִתְמַעֲטוּ מִכַּשִּׁעוּר.",
+   "qEn": "A spot more than a gris with flesh more than a lentil; they grew or shrank. What is the ruling?",
+   "aEn": "Tamei, provided they do not shrink below the minimum."
+  },
+  {
+   "q": "מַהוּ הַשִּׁעוּר שֶׁאָסוּר לָהֶם לְהִתְמַעֵט מִמֶּנּוּ?",
+   "a": "בַּהֶרֶת – כַּגְּרִיס; מִחְיָה – כָּעֲדָשָׁה (ברטנורא).",
+   "qEn": "What is the minimum they must not shrink below?",
+   "aEn": "The spot: a gris; the healthy flesh: a lentil (Bartenura)."
+  }
+ ],
+ "tf": [
+  {
+   "en": "A gris spot with flesh less than a lentil grew outward: it is tamei.",
+   "ok": true,
+   "why": "True — it spread in the skin (6:3)."
+  },
+  {
+   "en": "The healthy flesh grew to a lentil: it is tahor.",
+   "ok": false,
+   "why": "No — tamei (6:3)."
+  },
+  {
+   "en": "Rabbi Meir says the spot spreading onto the flesh inside it counts as spreading.",
+   "ok": true,
+   "why": "True — he rules tamei (6:3, Bartenura)."
+  },
+  {
+   "en": "The halacha follows Rabbi Meir about the flesh that shrank.",
+   "ok": false,
+   "why": "No — the halacha follows the Chachamim: tahor (6:3, Bartenura)."
+  },
+  {
+   "en": "A spot bigger than a gris with flesh bigger than a lentil becomes tahor if they shrink a little.",
+   "ok": false,
+   "why": "No — still tamei as long as they stay at least a gris and a lentil (6:4)."
+  }
+ ],
+ "which": [
+  {
+   "en": "Healthy flesh less than a lentil inside a gris spot",
+   "m": "6:3"
+  },
+  {
+   "en": "A nega does not spread inward",
+   "m": "6:3"
+  },
+  {
+   "en": "Spot more than a gris, flesh more than a lentil",
+   "m": "6:4"
+  },
+  {
+   "en": "Tamei whether they grew or shrank, if not below the minimum",
+   "m": "6:4"
+  }
+ ],
+ "who": [
+  {
+   "en": "The spot spread onto the healthy flesh and made it smaller: tamei",
+   "who": "Rabbi Meir"
+  },
+  {
+   "en": "The spot spread onto the healthy flesh and made it smaller: tahor, a nega does not spread inward",
+   "who": "the Chachamim"
+  }
+ ],
+ "pics": [
+  {
+   "m": "6:3",
+   "t": "Four changes",
+   "svg": "<svg viewBox=\"0 0 360 330\" role=\"img\" aria-label=\"A white spot the size of a gris with healthy flesh less than a lentil in it, and four changes. The spot grew outward: tamei. The spot shrank: tahor. The flesh grew to a lentil: tamei. The flesh shrank because the spot spread onto it: Rabbi Meir tamei, the Chachamim tahor.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">A gris spot, flesh less than a lentil (6:3)</text><rect x=\"30.0\" y=\"32.0\" width=\"54\" height=\"54\" class=\"tl\"/><rect x=\"51.5\" y=\"53.5\" width=\"11\" height=\"11\" class=\"vs\"/><rect x=\"30\" y=\"32\" width=\"54\" height=\"54\" class=\"sz\" stroke-dasharray=\"3 2\"/><text x=\"100\" y=\"46\" text-anchor=\"start\" class=\"s\">Start: white spot exactly a gris,</text><text x=\"100\" y=\"60\" text-anchor=\"start\" class=\"s\">healthy flesh smaller than a lentil</text><text x=\"100\" y=\"78\" text-anchor=\"start\" class=\"s m\">Dashed square = the original gris</text><line x1=\"0\" y1=\"98\" x2=\"360\" y2=\"98\" class=\"dm\"/><rect x=\"9.0\" y=\"109.0\" width=\"72\" height=\"72\" class=\"tl\"/><rect x=\"39.5\" y=\"139.5\" width=\"11\" height=\"11\" class=\"vs\"/><rect x=\"18\" y=\"118\" width=\"54\" height=\"54\" class=\"sz\" stroke-dasharray=\"3 2\"/><text x=\"100\" y=\"132\" text-anchor=\"start\" class=\"s b\">The spot grew</text><text x=\"100\" y=\"146\" text-anchor=\"start\" class=\"s\">outward</text><text x=\"100\" y=\"164\" text-anchor=\"start\" class=\"s r b\">tamei (spread)</text><rect x=\"199.0\" y=\"125.0\" width=\"40\" height=\"40\" class=\"tl\"/><rect x=\"214.5\" y=\"140.5\" width=\"9\" height=\"9\" class=\"vs\"/><rect x=\"192\" y=\"118\" width=\"54\" height=\"54\" class=\"sz\" stroke-dasharray=\"3 2\"/><text x=\"254\" y=\"132\" text-anchor=\"start\" class=\"s b\">The spot shrank</text><text x=\"254\" y=\"146\" text-anchor=\"start\" class=\"s\">under a gris</text><text x=\"254\" y=\"164\" text-anchor=\"start\" class=\"s g b\">tahor</text><line x1=\"0\" y1=\"206\" x2=\"360\" y2=\"206\" class=\"dm\"/><rect x=\"18.0\" y=\"222.0\" width=\"54\" height=\"54\" class=\"tl\"/><rect x=\"36.0\" y=\"240.0\" width=\"18\" height=\"18\" class=\"vs\"/><rect x=\"18\" y=\"222\" width=\"54\" height=\"54\" class=\"sz\" stroke-dasharray=\"3 2\"/><text x=\"100\" y=\"234\" text-anchor=\"start\" class=\"s b\">The flesh grew</text><text x=\"100\" y=\"248\" text-anchor=\"start\" class=\"s\">to a lentil</text><text x=\"100\" y=\"266\" text-anchor=\"start\" class=\"s r b\">tamei</text><rect x=\"192.0\" y=\"222.0\" width=\"54\" height=\"54\" class=\"tl\"/><rect x=\"216.5\" y=\"246.5\" width=\"5\" height=\"5\" class=\"vs\"/><rect x=\"192\" y=\"222\" width=\"54\" height=\"54\" class=\"sz\" stroke-dasharray=\"3 2\"/><text x=\"254\" y=\"234\" text-anchor=\"start\" class=\"s b\">The flesh shrank</text><text x=\"254\" y=\"248\" text-anchor=\"start\" class=\"s\">(spot spread on it)</text><text x=\"254\" y=\"266\" text-anchor=\"start\" class=\"s r b\">R. Meir: tamei</text><text x=\"254\" y=\"282\" text-anchor=\"start\" class=\"s g b\">Chachamim: tahor</text><line x1=\"184\" y1=\"106\" x2=\"184\" y2=\"290\" class=\"dm\"/><text x=\"180\" y=\"316\" text-anchor=\"middle\" class=\"s m\">Halacha like the Chachamim (Bartenura).</text></svg>",
+   "cap": "A white spot exactly a gris with healthy flesh smaller than a lentil. Spot grew outward: tamei, it spread. Spot shrank under a gris: tahor. Flesh grew to a lentil: tamei. Flesh shrank because the spot spread onto it: Rabbi Meir tamei, the Chachamim tahor, and the halacha is like the Chachamim."
+  },
+  {
+   "m": "6:3",
+   "t": "Spreading out vs. spreading in",
+   "svg": "<svg viewBox=\"0 0 360 230\" role=\"img\" aria-label=\"Comparison: on the left the spot spreads outward into the healthy skin around it, which everyone agrees is spreading. On the right the spot spreads inward onto the patch of healthy flesh inside it. Rabbi Meir counts this as spreading, tamei. The Chachamim say a nega does not spread inward, tahor.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Spreading out vs. spreading in (6:3)</text><text x=\"90\" y=\"38\" text-anchor=\"middle\" class=\"s b\">Outward</text><text x=\"270\" y=\"38\" text-anchor=\"middle\" class=\"s b\">Inward, onto the flesh</text><rect x=\"55\" y=\"62\" width=\"70\" height=\"70\" class=\"tl\"/><rect x=\"83\" y=\"90\" width=\"14\" height=\"14\" class=\"vs\"/><line x1=\"125\" y1=\"97\" x2=\"152\" y2=\"97\" class=\"ar\" stroke-dasharray=\"4 3\"/><line x1=\"55\" y1=\"97\" x2=\"28\" y2=\"97\" class=\"ar\" stroke-dasharray=\"4 3\"/><line x1=\"90\" y1=\"62\" x2=\"90\" y2=\"48\" class=\"ar\" stroke-dasharray=\"4 3\"/><line x1=\"90\" y1=\"132\" x2=\"90\" y2=\"146\" class=\"ar\" stroke-dasharray=\"4 3\"/><polygon points=\"156,97 149,94 149,100\" class=\"ah\"/><polygon points=\"24,97 31,94 31,100\" class=\"ah\"/><polygon points=\"90,44 87,51 93,51\" class=\"ah\"/><polygon points=\"90,150 87,143 93,143\" class=\"ah\"/><text x=\"90\" y=\"170\" text-anchor=\"middle\" class=\"s\">into the skin around it</text><text x=\"90\" y=\"188\" text-anchor=\"middle\" class=\"r b\">tamei (all agree)</text><rect x=\"235\" y=\"62\" width=\"70\" height=\"70\" class=\"tl\"/><rect x=\"263\" y=\"90\" width=\"14\" height=\"14\" class=\"vs\"/><line x1=\"240\" y1=\"97\" x2=\"257\" y2=\"97\" class=\"ar\"/><line x1=\"300\" y1=\"97\" x2=\"283\" y2=\"97\" class=\"ar\"/><line x1=\"270\" y1=\"67\" x2=\"270\" y2=\"84\" class=\"ar\"/><line x1=\"270\" y1=\"127\" x2=\"270\" y2=\"110\" class=\"ar\"/><polygon points=\"261,97 255,94 255,100\" class=\"ah\"/><polygon points=\"279,97 285,94 285,100\" class=\"ah\"/><polygon points=\"270,88 267,82 273,82\" class=\"ah\"/><polygon points=\"270,106 267,112 273,112\" class=\"ah\"/><text x=\"270\" y=\"152\" text-anchor=\"middle\" class=\"s\">flesh got smaller</text><text x=\"270\" y=\"170\" text-anchor=\"middle\" class=\"r b\">R. Meir: tamei</text><text x=\"270\" y=\"186\" text-anchor=\"middle\" class=\"s m\">(inside = like outside)</text><text x=\"270\" y=\"204\" text-anchor=\"middle\" class=\"g b\">Chachamim: tahor</text><line x1=\"180\" y1=\"30\" x2=\"180\" y2=\"210\" class=\"dm\"/><text x=\"180\" y=\"224\" text-anchor=\"middle\" class=\"s m\">Chachamim: a nega does not spread inward.</text></svg>",
+   "cap": "Spreading outward into the skin is tamei. When the spot spreads inward onto the healthy flesh, Rabbi Meir counts it as spreading (tamei); the Chachamim say a nega does not spread inward (tahor)."
+  },
+  {
+   "m": "6:4",
+   "t": "Both bigger than the minimum",
+   "svg": "<svg viewBox=\"0 0 360 236\" role=\"img\" aria-label=\"A white spot bigger than a gris with healthy flesh bigger than a lentil. Whether they grew or shrank, it is tamei, as long as the spot is still at least a gris and the flesh at least a lentil. Chart of the cases.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Both bigger than the minimum (6:4)</text><rect x=\"20\" y=\"34\" width=\"84\" height=\"84\" class=\"tl\"/><rect x=\"47\" y=\"61\" width=\"30\" height=\"30\" class=\"vs\"/><rect x=\"35\" y=\"49\" width=\"54\" height=\"54\" class=\"sz\" stroke-dasharray=\"3 2\"/><rect x=\"53\" y=\"67\" width=\"18\" height=\"18\" class=\"sz\" stroke-dasharray=\"2 2\"/><text x=\"62\" y=\"136\" text-anchor=\"middle\" class=\"s m\">dashed = gris and lentil</text><text x=\"124\" y=\"46\" text-anchor=\"start\" class=\"s\">Spot: more than a gris</text><text x=\"124\" y=\"62\" text-anchor=\"start\" class=\"s\">Flesh: more than a lentil</text><text x=\"124\" y=\"84\" text-anchor=\"start\" class=\"s b\">They grew, or they shrank:</text><text x=\"124\" y=\"102\" text-anchor=\"start\" class=\"r b\">tamei</text><line x1=\"0\" y1=\"150\" x2=\"360\" y2=\"150\" class=\"dm\"/><rect x=\"0\" y=\"156\" width=\"360\" height=\"22\" class=\"cv\"/><text x=\"6\" y=\"171\" text-anchor=\"start\" class=\"s b\">Only if they do not shrink below the minimum:</text><text x=\"6\" y=\"196\" text-anchor=\"start\" class=\"s\">Spot still at least a gris (9 lentils)</text><text x=\"6\" y=\"214\" text-anchor=\"start\" class=\"s\">Flesh still at least a lentil (4 hairs)</text><text x=\"354\" y=\"205\" text-anchor=\"end\" class=\"r b\">tamei</text><text x=\"180\" y=\"232\" text-anchor=\"middle\" class=\"s m\">Minimums from Bartenura: gris and lentil.</text></svg>",
+   "cap": "A spot bigger than a gris with flesh bigger than a lentil is tamei whether they grew or shrank, as long as the spot stays at least a gris and the flesh at least a lentil."
+  }
+ ]
+}

@@ -1,0 +1,213 @@
+{
+ "date": "2026-11-05",
+ "refs": [
+  [
+   "Ohalos",
+   15,
+   6
+  ],
+  [
+   "Ohalos",
+   15,
+   7
+  ]
+ ],
+ "title": "אהלות טו:ו–ז",
+ "summary": "A house is packed with straw almost to the ceiling, with less than a tefach of space between the straw and the roof beams, leaving only a clear passage from the door to the opposite wall. If the tumah is inside the straw, vessels in the passage become tamei. If the tumah is in the passage, vessels inside the straw stay tahor only if each has a space of a cubic tefach around it; otherwise they are tamei. If there is a tefach of space between the straw and the beams, the straw does not count as a partition at all, and the vessels are tamei either way. Mishna 7: a house filled with earth or pebbles that the owner decided to leave there permanently, or a heap of grain or a pile of stones (even as big as Achan's), is treated as solid ground: tumah buried inside it goes straight up and straight down, and even vessels right beside it (not touching) stay tahor.",
+ "concepts": [
+  {
+   "he": "פּוֹתֵחַ טֶפַח",
+   "en": "An open space of a tefach",
+   "x": "A gap at least a tefach (handbreadth) wide. Less than that does not count as an open space through which tumah spreads under an ohel."
+  },
+  {
+   "he": "טֶפַח עַל טֶפַח עַל רוּם טֶפַח",
+   "en": "A cubic tefach",
+   "x": "A space a tefach long, wide and high. A vessel with this much space around it is like being in its own 'room' and is protected from tumah outside it."
+  },
+  {
+   "he": "בִּטְּלוֹ",
+   "en": "He nullified it (made it permanent)",
+   "x": "The owner decided to leave the earth or pebbles in the house for good. Then they are treated like the ground itself, not like objects in the house."
+  },
+  {
+   "he": "טֻמְאָה בוֹקַעַת וְעוֹלָה",
+   "en": "Tumah 'cleaves' up and down",
+   "x": "Tumah buried with no space around it spreads only straight up and straight down, not to the sides. So what is beside it stays tahor (Bartenura)."
+  },
+  {
+   "he": "קֶבֶר סָתוּם",
+   "en": "A sealed grave",
+   "x": "Bartenura: if the tumah inside the heap has a cubic tefach of space around it, it is like a closed grave and makes everything around it tamei."
+  }
+ ],
+ "vocab": [
+  {
+   "he": "תֶבֶן",
+   "en": "straw"
+  },
+  {
+   "he": "קּוֹרוֹת",
+   "en": "roof beams"
+  },
+  {
+   "he": "יְצִיאָה",
+   "en": "the exit; the passage out"
+  },
+  {
+   "he": "בִּמְקוֹמָם",
+   "en": "in their place"
+  },
+  {
+   "he": "בֵּין כָּךְ וּבֵין כָּךְ",
+   "en": "either way; in both cases"
+  },
+  {
+   "he": "עָפָר",
+   "en": "earth; dirt"
+  },
+  {
+   "he": "צְרוֹרוֹת",
+   "en": "pebbles; small stones"
+  },
+  {
+   "he": "כְּרִי שֶׁל תְּבוּאָה",
+   "en": "a heap of grain"
+  },
+  {
+   "he": "גַל",
+   "en": "a pile; a mound"
+  },
+  {
+   "he": "כְגַלּוֹ שֶׁל עָכָן",
+   "en": "like Achan's mound (the huge pile of stones over Achan, Yehoshua 7)"
+  },
+  {
+   "he": "בְצַד",
+   "en": "beside; next to"
+  },
+  {
+   "he": "בּוֹקַעַת",
+   "en": "splits through; cleaves"
+  }
+ ],
+ "questions": [
+  {
+   "q": "בַּיִת מָלֵא תֶבֶן וְאֵין בֵּינוֹ לַקּוֹרוֹת פּוֹתֵחַ טֶפַח, וְטֻמְאָה בְּתוֹךְ הַתֶּבֶן – מַה דִּין הַכֵּלִים שֶׁכְּנֶגֶד הַיְצִיאָה?",
+   "a": "טְמֵאִים.",
+   "qEn": "A house is full of straw with less than a tefach below the beams, and the tumah is inside the straw. What about the vessels in the passage by the exit?",
+   "aEn": "They are tamei."
+  },
+  {
+   "q": "מַהִי הַ\"יְּצִיאָה\" לְפִי הַבַּרְטְנוּרָא?",
+   "a": "מָקוֹם פָּנוּי מִן הַפֶּתַח עַד הַכֹּתֶל שֶׁכְּנֶגְדּוֹ, שֶׁנִּכְנָסִים וְיוֹצְאִים בּוֹ לְהוֹצִיא וּלְהַכְנִיס תֶּבֶן.",
+   "qEn": "What is the 'exit' according to Bartenura?",
+   "aEn": "A clear path from the door to the opposite wall, used to go in and out to take straw out and bring it in."
+  },
+  {
+   "q": "טֻמְאָה בַּיְצִיאָה – מָתַי הַכֵּלִים שֶׁבְּתוֹךְ הַתֶּבֶן טְהוֹרִים?",
+   "a": "אִם יֵשׁ בִּמְקוֹמָם טֶפַח עַל טֶפַח עַל רוּם טֶפַח.",
+   "qEn": "The tumah is in the passage. When are the vessels inside the straw tahor?",
+   "aEn": "If each has a space of a cubic tefach."
+  },
+  {
+   "q": "מַה הַדִּין אִם יֵשׁ בֵּין הַתֶּבֶן לַקּוֹרוֹת פּוֹתֵחַ טֶפַח, וְלָמָּה?",
+   "a": "בֵּין כָּךְ וּבֵין כָּךְ טְמֵאִים, שֶׁהַתֶּבֶן לֹא נִתְבַּטֵּל וְהוּא כִּשְׁאָר חֲפָצִים שֶׁבַּבַּיִת.",
+   "qEn": "What if there is a tefach of space between the straw and the beams, and why?",
+   "aEn": "The vessels are tamei either way, because the straw is not nullified and is like any other objects in the house."
+  },
+  {
+   "q": "בַּיִת שֶׁמִּלְאוֹ עָפָר וּבִטְּלוֹ, וְטֻמְאָה בְּתוֹכוֹ בְּצַד הַכֵּלִים – מַה דִּין הַכֵּלִים?",
+   "a": "טְהוֹרִים, שֶׁהַטֻּמְאָה בּוֹקַעַת וְעוֹלָה, בּוֹקַעַת וְיוֹרֶדֶת.",
+   "qEn": "A house was filled with earth that the owner left there permanently, and the tumah is inside it next to vessels. What about the vessels?",
+   "aEn": "They are tahor, because the tumah goes only straight up and straight down."
+  },
+  {
+   "q": "מָתַי טֻמְאָה בְּתוֹךְ הַגַּל מְטַמְּאָה כָּל סְבִיבֶיהָ?",
+   "a": "אִם יֵשׁ בִּמְקוֹמָהּ טֶפַח עַל טֶפַח בְּרוּם טֶפַח – כְּקֶבֶר סָתוּם (ברטנורא).",
+   "qEn": "When does tumah inside the heap make everything around it tamei?",
+   "aEn": "If it has a cubic tefach of space around it, it is like a sealed grave (Bartenura)."
+  }
+ ],
+ "tf": [
+  {
+   "en": "In a house full of straw, tumah inside the straw makes the vessels in the passage tamei.",
+   "ok": true,
+   "why": "15:6: 'kelim shekeneged yetziah temeiim'."
+  },
+  {
+   "en": "Vessels hidden in the straw are always protected from tumah in the passage.",
+   "ok": false,
+   "why": "Only if they have a cubic tefach of space; otherwise tamei (15:6)."
+  },
+  {
+   "en": "If there is a tefach between the straw and the beams, the straw still protects the vessels inside it.",
+   "ok": false,
+   "why": "Then the vessels are tamei either way (15:6)."
+  },
+  {
+   "en": "Tumah buried in a heap of pebbles makes vessels right beside it tamei even if they do not touch it.",
+   "ok": false,
+   "why": "The tumah goes only up and down; vessels beside it stay tahor (15:7)."
+  },
+  {
+   "en": "Even a huge pile like Achan's mound does not change the rule that buried tumah goes straight up and down.",
+   "ok": true,
+   "why": "15:7: 'afilu k'galo shel Achan'."
+  }
+ ],
+ "which": [
+  {
+   "en": "A house filled with straw nearly up to the roof beams",
+   "m": "15:6"
+  },
+  {
+   "en": "Vessels in a cubic tefach of space stay tahor",
+   "m": "15:6"
+  },
+  {
+   "en": "A heap as large as Achan's mound",
+   "m": "15:7"
+  },
+  {
+   "en": "Tumah cleaves upward and downward",
+   "m": "15:7"
+  }
+ ],
+ "who": [],
+ "card": [
+  {
+   "m": "15:6",
+   "he": "בַּיִת מָלֵא תֶבֶן",
+   "pts": [
+    "Straw less than a tefach from the beams, clear passage from door to wall",
+    "Tumah in the straw: keilim in the passage tamei",
+    "Tumah in the passage: keilim in the straw tahor only with a cubic tefach",
+    "A tefach between straw and beams: tamei either way"
+   ]
+  },
+  {
+   "m": "15:7",
+   "he": "עָפָר וּבִטְּלוֹ · גַּל",
+   "pts": [
+    "Earth or pebbles left for good, a grain heap, a stone pile (even Achan's) = solid ground",
+    "Tumah inside goes only straight up and down",
+    "Keilim right beside it (not touching) stay tahor"
+   ]
+  }
+ ],
+ "pics": [
+  {
+   "m": "15:6",
+   "t": "A house packed with straw",
+   "svg": "<svg viewBox=\"0 0 360 184\" role=\"img\" aria-label=\"A house full of straw with a passage to the door. Left: tumah in the straw makes the vessel in the passage tamei. Right: tumah in the passage; a vessel in a cubic-tefach pocket of the straw is tahor, one without it tamei.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"85\" y=\"18\" text-anchor=\"middle\" class=\"b\">Tumah in the straw</text><text x=\"275\" y=\"18\" text-anchor=\"middle\" class=\"b\">Tumah in the passage</text><line x1=\"5\" y1=\"40\" x2=\"5\" y2=\"140\" class=\"ln\"/><line x1=\"165\" y1=\"40\" x2=\"165\" y2=\"140\" class=\"ln\"/><rect x=\"1\" y=\"34\" width=\"168\" height=\"6\" rx=\"0\" class=\"rf\"/><line x1=\"5\" y1=\"140\" x2=\"165\" y2=\"140\" class=\"ln\"/><rect x=\"5\" y=\"48\" width=\"112\" height=\"92\" rx=\"0\" class=\"st\"/><text x=\"61\" y=\"62\" text-anchor=\"middle\" class=\"m s\">straw</text><line x1=\"165\" y1=\"112\" x2=\"165\" y2=\"140\" class=\"bg\"/><text x=\"141\" y=\"31\" text-anchor=\"middle\" class=\"m s\">passage</text><circle cx=\"55\" cy=\"104\" r=\"6\" class=\"tm\"/><path d=\"M134.0,140 L132.0,128 Q132.0,124 136.0,124 L146.0,124 Q150.0,124 150.0,128 L148.0,140 Z\" class=\"tl\"/><line x1=\"65\" y1=\"104\" x2=\"133\" y2=\"116\" class=\"ar\" stroke-dasharray=\"4 3\"/><polygon points=\"133.0,116.0 126.3,117.9 127.3,111.9\" class=\"ah\"/><text x=\"141\" y=\"158\" text-anchor=\"middle\" class=\"r s\">tamei</text><line x1=\"101\" y1=\"40\" x2=\"101\" y2=\"48\" class=\"dm\"/><line x1=\"97\" y1=\"40\" x2=\"105\" y2=\"40\" class=\"dm\"/><line x1=\"97\" y1=\"48\" x2=\"105\" y2=\"48\" class=\"dm\"/><text x=\"106\" y=\"48.0\" text-anchor=\"start\" class=\"m s\"></text><text x=\"5\" y=\"176\" text-anchor=\"start\" class=\"m s\">straw nearly reaches the beams</text><line x1=\"195\" y1=\"40\" x2=\"195\" y2=\"140\" class=\"ln\"/><line x1=\"355\" y1=\"40\" x2=\"355\" y2=\"140\" class=\"ln\"/><rect x=\"191\" y=\"34\" width=\"168\" height=\"6\" rx=\"0\" class=\"rf\"/><line x1=\"195\" y1=\"140\" x2=\"355\" y2=\"140\" class=\"ln\"/><rect x=\"195\" y=\"48\" width=\"112\" height=\"92\" rx=\"0\" class=\"st\"/><text x=\"251\" y=\"62\" text-anchor=\"middle\" class=\"m s\">straw</text><line x1=\"355\" y1=\"112\" x2=\"355\" y2=\"140\" class=\"bg\"/><text x=\"331\" y=\"31\" text-anchor=\"middle\" class=\"m s\">passage</text><circle cx=\"335\" cy=\"134\" r=\"6\" class=\"tm\"/><rect x=\"213\" y=\"104\" width=\"30\" height=\"30\" rx=\"0\" class=\"pk\"/><path d=\"M223.0,132 L221.0,124 Q221.0,120 225.0,120 L231.0,120 Q235.0,120 235.0,124 L233.0,132 Z\" class=\"th\"/><path d=\"M285.0,140 L283.0,132 Q283.0,128 287.0,128 L293.0,128 Q297.0,128 297.0,132 L295.0,140 Z\" class=\"tl\"/><text x=\"228\" y=\"158\" text-anchor=\"middle\" class=\"g s\">tahor</text><text x=\"228\" y=\"171\" text-anchor=\"middle\" class=\"g s\">in a tefach³</text><text x=\"290\" y=\"158\" text-anchor=\"middle\" class=\"r s\">tamei</text><text x=\"290\" y=\"171\" text-anchor=\"middle\" class=\"r s\">no pocket</text></svg>",
+   "cap": "The straw almost reaches the beams, with a clear passage from the door to the far wall. If there is a full tefach between the straw and the beams, the straw does not protect anything and the vessels are tamei either way."
+  },
+  {
+   "m": "15:7",
+   "t": "Tumah buried in a filled house",
+   "svg": "<svg viewBox=\"0 0 360 184\" role=\"img\" aria-label=\"A house filled with earth left there for good. Tumah inside goes only straight up and straight down; a vessel beside it stays tahor.\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"60\" y1=\"36\" x2=\"60\" y2=\"160\" class=\"ln\"/><line x1=\"300\" y1=\"36\" x2=\"300\" y2=\"160\" class=\"ln\"/><rect x=\"56\" y=\"30\" width=\"248\" height=\"6\" rx=\"0\" class=\"rf\"/><rect x=\"60\" y=\"36\" width=\"240\" height=\"124\" rx=\"0\" class=\"st\"/><line x1=\"60\" y1=\"160\" x2=\"300\" y2=\"160\" class=\"ln\"/><text x=\"100\" y=\"140\" text-anchor=\"middle\" class=\"m s\">earth left for good</text><circle cx=\"160\" cy=\"100\" r=\"6\" class=\"tm\"/><line x1=\"160\" y1=\"92\" x2=\"160\" y2=\"40\" class=\"ar\" stroke-dasharray=\"4 3\"/><polygon points=\"160.0,40.0 163.0,46.3 157.0,46.3\" class=\"ah\"/><line x1=\"160\" y1=\"108\" x2=\"160\" y2=\"156\" class=\"ar\" stroke-dasharray=\"4 3\"/><polygon points=\"160.0,156.0 157.0,149.7 163.0,149.7\" class=\"ah\"/><text x=\"160\" y=\"24\" text-anchor=\"middle\" class=\"r s\">straight up</text><text x=\"160\" y=\"176\" text-anchor=\"middle\" class=\"r s\">straight down</text><path d=\"M179.0,108 L177.0,96 Q177.0,92 181.0,92 L191.0,92 Q195.0,92 195.0,96 L193.0,108 Z\" class=\"th\"/><text x=\"206\" y=\"92\" text-anchor=\"start\" class=\"g s\">beside it,</text><text x=\"206\" y=\"105\" text-anchor=\"start\" class=\"g s\">not touching:</text><text x=\"206\" y=\"118\" text-anchor=\"start\" class=\"g s\">tahor</text></svg>",
+   "cap": "Earth or pebbles the owner left in the house for good, or a heap of grain or stones (even as big as Achan's), count like solid ground. The tumah goes only straight up and down, so a vessel next to it that does not touch it stays tahor."
+  }
+ ]
+}

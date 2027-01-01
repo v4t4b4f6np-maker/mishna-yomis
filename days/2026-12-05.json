@@ -1,0 +1,226 @@
+{
+ "date": "2026-12-05",
+ "refs": [
+  [
+   "Negaim",
+   6,
+   1
+  ],
+  [
+   "Negaim",
+   6,
+   2
+  ]
+ ],
+ "title": "נגעים פרק ו׳, משניות א׳–ב׳",
+ "summary": "Mishna 1 gives the smallest size of a baheres (bright white spot) that can be a nega: a Cilician split bean (gris), squared. A gris is half a bean, and the beans of Cilicia are large (Bartenura). A gris has the area of nine lentils, and a lentil has the area of four hairs, so the spot must be at least 36 hairs. This is the exact minimum: a round or odd-shaped spot counts only if a square Cilician gris fits inside it (Bartenura). Mishna 2 is about a spot exactly a gris with healthy (raw) flesh the size of a lentil in it. If the spot grew outward it is tamei because it spread; if it shrank it is tahor, since it is no longer a gris. If the flesh shrank it is tahor. If the flesh grew, the text printed here says tamei, but the Bartenura's text says tahor: the flesh grew into the spot, so it is no longer surrounded by the spot on every side.",
+ "card": [
+  {
+   "m": "6:1",
+   "he": "כַּגְּרִיס הַקִּלְקִי מְרֻבָּע",
+   "pts": [
+    "Smallest bright spot: a Cilician split bean (gris), squared",
+    "Gris = 9 lentils; lentil = 4 hairs; 36 hairs in all",
+    "Round spot: counts only if a square gris fits inside (Bartenura)"
+   ]
+  },
+  {
+   "m": "6:2",
+   "he": "מִחְיָה כָעֲדָשָׁה",
+   "pts": [
+    "Gris spot with a lentil of healthy flesh inside it",
+    "Spot grew outward: tamei (spreading); spot shrank: tahor",
+    "Flesh shrank: tahor",
+    "Flesh grew: text here tamei; Bartenura tahor (not surrounded)"
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "he": "בַּהֶרֶת",
+   "en": "Baheres (bright white spot)",
+   "x": "The bright white spot on the skin that can be a nega. Mishna 1 gives its smallest size."
+  },
+  {
+   "he": "גְּרִיס",
+   "en": "Gris (split bean)",
+   "x": "Half a bean (Bartenura). The measure is a bean of Cilicia, where beans are large, made into a square."
+  },
+  {
+   "he": "מְרֻבָּע",
+   "en": "Squared",
+   "x": "The gris is measured as a square; this is the exact minimum. A round spot is tamei only if such a square fits inside it (Bartenura)."
+  },
+  {
+   "he": "מִחְיָה",
+   "en": "Michya (healthy flesh)",
+   "x": "A patch of raw, healthy flesh inside the spot, a lentil in size. It is a sign of tumah only when the spot surrounds it on every side (Bartenura)."
+  },
+  {
+   "he": "פִּשְׂיוֹן",
+   "en": "Pisyon (spreading)",
+   "x": "When the spot grows outward it has spread, and it is tamei (Bartenura on 6:2)."
+  }
+ ],
+ "vocab": [
+  {
+   "he": "גּוּפָהּ שֶׁל בַּהֶרֶת",
+   "en": "the (smallest) size of a bright spot"
+  },
+  {
+   "he": "הַקִּלְקִי",
+   "en": "Cilician (from Cilicia, where beans are large)"
+  },
+  {
+   "he": "מְרֻבָּע",
+   "en": "square"
+  },
+  {
+   "he": "מְקוֹם הַגְּרִיס",
+   "en": "the area of a gris"
+  },
+  {
+   "he": "תֵּשַׁע עֲדָשׁוֹת",
+   "en": "nine lentils"
+  },
+  {
+   "he": "אַרְבַּע שְׂעָרוֹת",
+   "en": "four hairs"
+  },
+  {
+   "he": "נִמְצְאוּ",
+   "en": "it comes out to (in all)"
+  },
+  {
+   "he": "שְׁלשִׁים וָשֵׁשׁ",
+   "en": "thirty-six"
+  },
+  {
+   "he": "מִחְיָה כָעֲדָשָׁה",
+   "en": "healthy flesh the size of a lentil"
+  },
+  {
+   "he": "רָבְתָה",
+   "en": "it grew larger"
+  },
+  {
+   "he": "נִתְמַעֲטָה",
+   "en": "it grew smaller"
+  }
+ ],
+ "questions": [
+  {
+   "q": "מַה שִּׁעוּר גּוּפָהּ שֶׁל בַּהֶרֶת?",
+   "a": "כַּגְּרִיס הַקִּלְקִי מְרֻבָּע.",
+   "qEn": "What is the smallest size of a bright spot?",
+   "aEn": "A Cilician split bean (gris), squared."
+  },
+  {
+   "q": "כַּמָּה עֲדָשׁוֹת בִּמְקוֹם הַגְּרִיס, וְכַמָּה שְׂעָרוֹת בִּמְקוֹם עֲדָשָׁה?",
+   "a": "תֵּשַׁע עֲדָשׁוֹת; אַרְבַּע שְׂעָרוֹת. נִמְצְאוּ שְׁלשִׁים וָשֵׁשׁ שְׂעָרוֹת.",
+   "qEn": "How many lentils fit in a gris, and how many hairs in a lentil?",
+   "aEn": "Nine lentils; four hairs. So 36 hairs in all."
+  },
+  {
+   "q": "בַּהֶרֶת עֲגֻלָּה – מָתַי הִיא טְמֵאָה?",
+   "a": "אִם יֵשׁ בָּהּ כְּדֵי שֶׁיִּכָּנֵס בְּתוֹכָהּ כַּגְּרִיס הַקִּלְקִי מְרֻבָּע (ברטנורא).",
+   "qEn": "A round spot: when is it tamei?",
+   "aEn": "If a square Cilician gris can fit inside it (Bartenura)."
+  },
+  {
+   "q": "בַּהֶרֶת כַּגְּרִיס וּבָהּ מִחְיָה כָעֲדָשָׁה, רָבְתָה הַבַּהֶרֶת – מָה הַדִּין וְלָמָּה?",
+   "a": "טְמֵאָה, מִשּׁוּם פִּשְׂיוֹן (ברטנורא).",
+   "qEn": "A gris spot with a lentil of healthy flesh; the spot grew larger. What is the ruling and why?",
+   "aEn": "Tamei, because it spread (Bartenura)."
+  },
+  {
+   "q": "נִתְמַעֲטָה הַבַּהֶרֶת – מָה הַדִּין?",
+   "a": "טְהוֹרָה, דְּלֵיכָּא כַגְּרִיס (ברטנורא).",
+   "qEn": "The spot grew smaller: what is the ruling?",
+   "aEn": "Tahor, since it is no longer a gris (Bartenura)."
+  },
+  {
+   "q": "רָבְתָה הַמִּחְיָה – מָה אוֹמֵר הַבַּרְטְנוּרָא?",
+   "a": "טְהוֹרָה, שֶׁכָּנְסָה הַבַּהֶרֶת וְאֵין הַמִּחְיָה מְבֻצֶּרֶת – צָרִיךְ בַּהֶרֶת מִכָּל צַד סָבִיב לַמִּחְיָה.",
+   "qEn": "The healthy flesh grew: what does the Bartenura say?",
+   "aEn": "Tahor: the spot was pushed in, and the flesh is no longer surrounded by the spot on every side. (The text printed here says tamei.)"
+  }
+ ],
+ "tf": [
+  {
+   "en": "The smallest bright spot is a Cilician split bean, squared.",
+   "ok": true,
+   "why": "True — 'kagris hakilki meruba' (6:1)."
+  },
+  {
+   "en": "A gris has the area of four lentils.",
+   "ok": false,
+   "why": "No — nine lentils (6:1)."
+  },
+  {
+   "en": "A lentil has the area of nine hairs.",
+   "ok": false,
+   "why": "No — four hairs; 36 hairs in a gris (6:1)."
+  },
+  {
+   "en": "A round spot counts only if a square gris fits inside it.",
+   "ok": true,
+   "why": "True — Bartenura on 6:1."
+  },
+  {
+   "en": "A gris spot with a lentil of flesh shrank: it is still tamei.",
+   "ok": false,
+   "why": "No — tahor, it is less than a gris (6:2)."
+  },
+  {
+   "en": "A gris spot with a lentil of flesh grew outward: tamei.",
+   "ok": true,
+   "why": "True — tamei because it spread (6:2)."
+  }
+ ],
+ "which": [
+  {
+   "en": "A gris equals nine lentils",
+   "m": "6:1"
+  },
+  {
+   "en": "The smallest spot is 36 hairs",
+   "m": "6:1"
+  },
+  {
+   "en": "A gris spot with a lentil of healthy flesh in it",
+   "m": "6:2"
+  },
+  {
+   "en": "The spot grew larger: tamei because it spread",
+   "m": "6:2"
+  }
+ ],
+ "who": [],
+ "pics": [
+  {
+   "m": "6:1",
+   "t": "36 hairs in the smallest spot",
+   "svg": "<svg viewBox=\"0 0 360 206\" role=\"img\" aria-label=\"A square the size of a Cilician split bean, divided into 9 lentils, three by three; each lentil divided into 4 hairs, two by two; 36 hairs in all.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">The smallest bright spot (6:1)</text><rect x=\"24\" y=\"34\" width=\"120\" height=\"120\" class=\"tl\"/><rect x=\"24\" y=\"34\" width=\"40\" height=\"40\" class=\"cv\"/><line x1=\"44\" y1=\"34\" x2=\"44\" y2=\"154\" class=\"dm\"/><line x1=\"24\" y1=\"54\" x2=\"144\" y2=\"54\" class=\"dm\"/><line x1=\"64\" y1=\"34\" x2=\"64\" y2=\"154\" class=\"ln\"/><line x1=\"24\" y1=\"74\" x2=\"144\" y2=\"74\" class=\"ln\"/><line x1=\"84\" y1=\"34\" x2=\"84\" y2=\"154\" class=\"dm\"/><line x1=\"24\" y1=\"94\" x2=\"144\" y2=\"94\" class=\"dm\"/><line x1=\"104\" y1=\"34\" x2=\"104\" y2=\"154\" class=\"ln\"/><line x1=\"24\" y1=\"114\" x2=\"144\" y2=\"114\" class=\"ln\"/><line x1=\"124\" y1=\"34\" x2=\"124\" y2=\"154\" class=\"dm\"/><line x1=\"24\" y1=\"134\" x2=\"144\" y2=\"134\" class=\"dm\"/><rect x=\"24\" y=\"34\" width=\"120\" height=\"120\" class=\"sz\"/><text x=\"84\" y=\"172\" text-anchor=\"middle\" class=\"s b\">1 gris, squared</text><text x=\"168\" y=\"48\" text-anchor=\"start\" class=\"s\">Whole square = a Cilician</text><text x=\"168\" y=\"62\" text-anchor=\"start\" class=\"s\">split bean (gris), squared</text><text x=\"168\" y=\"88\" text-anchor=\"start\" class=\"s\">Thick lines: 9 lentils</text><text x=\"168\" y=\"102\" text-anchor=\"start\" class=\"s m\">(3 × 3)</text><text x=\"168\" y=\"128\" text-anchor=\"start\" class=\"s\">Gray lentil = 4 hairs</text><text x=\"168\" y=\"142\" text-anchor=\"start\" class=\"s m\">(thin lines, 2 × 2)</text><text x=\"168\" y=\"168\" text-anchor=\"start\" class=\"b\">9 × 4 = 36 hairs</text><text x=\"180\" y=\"196\" text-anchor=\"middle\" class=\"s m\">Smaller than this is not a nega.</text></svg>",
+   "cap": "The smallest bright spot is a square the size of a Cilician split bean (gris). It holds 9 lentils (3 × 3), and each lentil holds 4 hairs (2 × 2), so 36 hairs in all."
+  },
+  {
+   "m": "6:1",
+   "t": "A round spot",
+   "svg": "<svg viewBox=\"0 0 360 242\" role=\"img\" aria-label=\"Left: a round bright spot big enough that a square the size of a gris fits inside it: tamei. Right: a smaller round spot where the square sticks out: tahor.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">A round spot: does a square gris fit? (6:1)</text><text x=\"90\" y=\"40\" text-anchor=\"middle\" class=\"s b\">Big enough</text><text x=\"270\" y=\"40\" text-anchor=\"middle\" class=\"s b\">Too small</text><circle cx=\"90\" cy=\"104\" r=\"52\" class=\"tl\"/><rect x=\"55\" y=\"69\" width=\"70\" height=\"70\" class=\"sz\"/><text x=\"90\" y=\"108\" text-anchor=\"middle\" class=\"s\">gris</text><circle cx=\"270\" cy=\"104\" r=\"38\" class=\"tl\"/><rect x=\"235\" y=\"69\" width=\"70\" height=\"70\" class=\"sz\" stroke-dasharray=\"4 3\"/><text x=\"270\" y=\"108\" text-anchor=\"middle\" class=\"s\">gris</text><text x=\"90\" y=\"176\" text-anchor=\"middle\" class=\"s\">square fits inside</text><text x=\"90\" y=\"194\" text-anchor=\"middle\" class=\"r b\">tamei</text><text x=\"270\" y=\"176\" text-anchor=\"middle\" class=\"s\">square sticks out</text><text x=\"270\" y=\"194\" text-anchor=\"middle\" class=\"g b\">tahor</text><line x1=\"180\" y1=\"34\" x2=\"180\" y2=\"196\" class=\"dm\"/><text x=\"180\" y=\"220\" text-anchor=\"middle\" class=\"s m\">Bartenura: a round or odd-shaped spot counts</text><text x=\"180\" y=\"234\" text-anchor=\"middle\" class=\"s m\">only if a square Cilician gris fits inside it.</text></svg>",
+   "cap": "The gris is measured as a square. A round or odd-shaped spot is tamei only if a square Cilician gris fits inside it; if not, it is tahor (Bartenura)."
+  },
+  {
+   "m": "6:2",
+   "t": "The starting case",
+   "svg": "<svg viewBox=\"0 0 360 184\" role=\"img\" aria-label=\"Plan from above: a white spot the size of a gris, three by three lentils, with a lentil of healthy flesh in the middle square, surrounded by the spot on every side. Tamei.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">A gris spot with a lentil of healthy flesh (6:2)</text><rect x=\"30\" y=\"34\" width=\"120\" height=\"120\" class=\"tl\"/><line x1=\"70\" y1=\"34\" x2=\"70\" y2=\"154\" class=\"dm\"/><line x1=\"30\" y1=\"74\" x2=\"150\" y2=\"74\" class=\"dm\"/><line x1=\"110\" y1=\"34\" x2=\"110\" y2=\"154\" class=\"dm\"/><line x1=\"30\" y1=\"114\" x2=\"150\" y2=\"114\" class=\"dm\"/><rect x=\"70\" y=\"74\" width=\"40\" height=\"40\" class=\"vs\"/><text x=\"90\" y=\"98\" text-anchor=\"middle\" class=\"s b\">flesh</text><text x=\"90\" y=\"172\" text-anchor=\"middle\" class=\"s\">gris = 9 lentils</text><text x=\"168\" y=\"52\" text-anchor=\"start\" class=\"s\">Pink: the white spot (baheres),</text><text x=\"168\" y=\"66\" text-anchor=\"start\" class=\"s\">exactly a gris</text><text x=\"168\" y=\"92\" text-anchor=\"start\" class=\"s\">Middle: healthy (raw) flesh,</text><text x=\"168\" y=\"106\" text-anchor=\"start\" class=\"s\">exactly a lentil</text><text x=\"168\" y=\"132\" text-anchor=\"start\" class=\"s\">The spot must surround the</text><text x=\"168\" y=\"146\" text-anchor=\"start\" class=\"s\">flesh on every side (Bartenura)</text><text x=\"168\" y=\"172\" text-anchor=\"start\" class=\"r b\">Now: tamei</text></svg>",
+   "cap": "A white spot exactly a gris, with healthy flesh exactly a lentil in the middle. The spot surrounds the flesh on every side, so the flesh is a sign of tumah."
+  },
+  {
+   "m": "6:2",
+   "t": "Four changes",
+   "svg": "<svg viewBox=\"0 0 360 244\" role=\"img\" aria-label=\"Four changes to a gris spot with a lentil of flesh. The spot grew outward: tamei because of spreading. The spot shrank below a gris: tahor. The flesh grew and pushed the spot in: Bartenura tahor, while the text printed here says tamei. The flesh shrank: tahor.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">What changed? (6:2)</text><text x=\"6\" y=\"32\" text-anchor=\"start\" class=\"s m\">Dashed square = the original gris</text><rect x=\"14.0\" y=\"44.0\" width=\"72\" height=\"72\" class=\"tl\"/><rect x=\"41.0\" y=\"71.0\" width=\"18\" height=\"18\" class=\"vs\"/><rect x=\"23\" y=\"53\" width=\"54\" height=\"54\" class=\"sz\" stroke-dasharray=\"3 2\"/><text x=\"96\" y=\"62\" text-anchor=\"start\" class=\"s b\">The spot grew</text><text x=\"96\" y=\"76\" text-anchor=\"start\" class=\"s\">outward</text><text x=\"96\" y=\"94\" text-anchor=\"start\" class=\"r b\">tamei: spreading</text><rect x=\"210.0\" y=\"60.0\" width=\"40\" height=\"40\" class=\"tl\"/><rect x=\"223.0\" y=\"73.0\" width=\"14\" height=\"14\" class=\"vs\"/><rect x=\"203\" y=\"53\" width=\"54\" height=\"54\" class=\"sz\" stroke-dasharray=\"3 2\"/><text x=\"276\" y=\"62\" text-anchor=\"start\" class=\"s b\">The spot shrank</text><text x=\"276\" y=\"76\" text-anchor=\"start\" class=\"s\">under a gris</text><text x=\"276\" y=\"94\" text-anchor=\"start\" class=\"g b\">tahor</text><line x1=\"0\" y1=\"124\" x2=\"360\" y2=\"124\" class=\"dm\"/><rect x=\"23.0\" y=\"159.0\" width=\"54\" height=\"54\" class=\"tl\"/><rect x=\"32.0\" y=\"168.0\" width=\"36\" height=\"36\" class=\"vs\"/><rect x=\"23\" y=\"159\" width=\"54\" height=\"54\" class=\"sz\" stroke-dasharray=\"3 2\"/><text x=\"96\" y=\"162\" text-anchor=\"start\" class=\"s b\">The flesh grew</text><text x=\"96\" y=\"176\" text-anchor=\"start\" class=\"s\">spot pushed in</text><text x=\"96\" y=\"194\" text-anchor=\"start\" class=\"g b\">Bartenura: tahor</text><text x=\"96\" y=\"208\" text-anchor=\"start\" class=\"s m\">(text here: tamei)</text><rect x=\"203.0\" y=\"159.0\" width=\"54\" height=\"54\" class=\"tl\"/><rect x=\"226.0\" y=\"182.0\" width=\"8\" height=\"8\" class=\"vs\"/><rect x=\"203\" y=\"159\" width=\"54\" height=\"54\" class=\"sz\" stroke-dasharray=\"3 2\"/><text x=\"276\" y=\"162\" text-anchor=\"start\" class=\"s b\">The flesh</text><text x=\"276\" y=\"176\" text-anchor=\"start\" class=\"s b\">shrank</text><text x=\"276\" y=\"194\" text-anchor=\"start\" class=\"g b\">tahor</text><text x=\"180\" y=\"236\" text-anchor=\"middle\" class=\"s m\">Bartenura: flesh grew, the spot no longer surrounds it.</text></svg>",
+   "cap": "Spot grew outward: tamei, it spread. Spot shrank: tahor, it is under a gris. Flesh shrank: tahor. Flesh grew: the text printed here says tamei, but the Bartenura's text says tahor, because the spot no longer surrounds the flesh."
+  }
+ ]
+}
