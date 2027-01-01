@@ -5,7 +5,7 @@ Address: https://mishnayomis.org
 
 - `index.html`: the page
 - `days/`: each day's material, with `days/index.json` listing the dates
-- `texts/`: mishna and Bartenura (Torat Emet, by way of Sefaria, CC BY-NC)
+- `texts/`: mishna and Bartenura (Torat Emet, by way of Sefaria, CC BY-NC-SA 2.5; material adapted from them is under the same license)
 - `video/`, `img/comics/`: animated videos and comics, from 2026-12-29 on
 - `fonts/`, `js/`: fonts and PDF libraries, kept here so that the page loads nothing from other sites
 
