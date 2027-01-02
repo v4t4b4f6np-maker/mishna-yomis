@@ -1,0 +1,237 @@
+{
+ "date": "2027-01-04",
+ "refs": [
+  [
+   "Negaim",
+   13,
+   6
+  ],
+  [
+   "Negaim",
+   13,
+   7
+  ]
+ ],
+ "title": "נגעים פרק י״ג משניות ו׳–ז׳",
+ "summary": "Mishna 13:6 deals with a house that has a nega and has something over it: it was built inside a bigger house, or it stands under a tree. Rabbi Elazar ben Azarya says a person who goes into the outer house stays tahor, because each house stands by itself, like a house and its upper floor (Bartenura). Rabbi Eliezer argues that if even one stone of the nega house makes everything under the same roof tamei, surely the whole house does; the Bartenura says the halacha follows Rabbi Eliezer. Mishna 13:7 teaches that if a metzora stands under a tree and a tahor person passes under it, the tahor person is tamei; if the tahor person stands there and the metzora only passes by, he stays tahor, but if the metzora stopped, he is tamei. The reason (Bartenura) is the pasuk \"outside the camp is his dwelling\": the place where the metzora stops becomes his dwelling and makes tamei, but passing through does not. The same is true of a stone with a nega: carried past, the person stays tahor; put down there, or if the one carrying it stopped, he is tamei.",
+ "tr": [
+  "A house that covers over a house with a nega (for example, the nega house is built inside another house), and also a tree that covers over a house with a nega: a person who goes into the outer one is tahor. These are the words of Rabbi Elazar ben Azarya. Rabbi Eliezer said: If one stone from it makes tamei by coming in (everyone who comes in under the same roof with it becomes tamei), should the house itself not make tamei by coming in?",
+  "If the tamei person (the metzora) stands under a tree and a tahor person passes by under it, the tahor person is tamei. If the tahor person stands under the tree and the tamei person passes by, he is tahor. If the tamei person stopped there, he is tamei. The same is true of a stone with a nega: if it is carried past, he is tahor. If the one carrying it put it down there, he is tamei."
+ ],
+ "card": [
+  {
+   "m": "13:6",
+   "he": "בַּיִת שֶׁהוּא מֵסֵךְ · אִילָן · הַנִּכְנָס לַחִיצוֹן",
+   "pts": [
+    "A nega house built inside a bigger house, or standing under a tree, has something covering it.",
+    "R' Elazar ben Azarya: one who enters the outer house stays tahor, since each house stands alone.",
+    "R' Eliezer: one stone of it makes all under its roof tamei, so surely the whole house does (halacha)."
+   ]
+  },
+  {
+   "m": "13:7",
+   "he": "הַטָּמֵא עוֹמֵד · הַטָּהוֹר עוֹבֵר · אֶבֶן הַמְנֻגַּעַת",
+   "pts": [
+    "A metzora (person with a tamei nega) stands under a tree: a tahor person passing under it becomes tamei.",
+    "A tahor person stands under the tree and the metzora only passes by: he stays tahor.",
+    "If the metzora stopped there, the tahor person is tamei, because where he stops is his 'dwelling.'",
+    "A stone with a nega carried past leaves him tahor, but if it is put down, he is tamei."
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "he": "מְטַמֵּא בְּבִיאָה",
+   "en": "Makes tamei by coming in",
+   "x": "Something that makes a person tamei just by being under the same roof with him, without touching. Even one stone of a nega house makes everything in the ohel (the roofed space) with it tamei (Bartenura)."
+  },
+  {
+   "he": "מֵסֵךְ",
+   "en": "Covering over",
+   "x": "Something that spreads over the nega house from above, such as a bigger house it is built inside, or a tree it stands under."
+  },
+  {
+   "he": "בַּיִת וַעֲלִיָּה",
+   "en": "A house and its upper floor",
+   "x": "If a metzora is in the house, the upper floor stays tahor. The Bartenura uses this to explain Rabbi Elazar ben Azarya: the outer house and the nega house each stand by themselves."
+  },
+  {
+   "he": "מוֹשָׁבוֹ",
+   "en": "His dwelling",
+   "x": "The Torah says of the metzora \"outside the camp is his dwelling,\" so the place where he stays is tamei. Where he stops under a tree becomes his dwelling; where he only passes by does not (Bartenura)."
+  },
+  {
+   "he": "אֶבֶן הַמְנֻגַּעַת",
+   "en": "A stone with a nega",
+   "x": "A stone from a house with a nega. It makes tamei by coming in, and under a tree it follows the same rule as the metzora: carried past, tahor; put down, tamei."
+  }
+ ],
+ "vocab": [
+  {
+   "he": "מֵסֵךְ",
+   "en": "covers over, spreads over"
+  },
+  {
+   "he": "עַל גַּבֵּי",
+   "en": "over, on top of"
+  },
+  {
+   "he": "בַיִת הַמְנֻגָּע",
+   "en": "the house with a nega"
+  },
+  {
+   "he": "אִילָן",
+   "en": "a tree"
+  },
+  {
+   "he": "הַנִּכְנָס לַחִיצוֹן",
+   "en": "one who goes into the outer one"
+  },
+  {
+   "he": "בְּבִיאָה",
+   "en": "by coming in"
+  },
+  {
+   "he": "הוּא עַצְמוֹ",
+   "en": "it itself"
+  },
+  {
+   "he": "עוֹמֵד",
+   "en": "stands (still)"
+  },
+  {
+   "he": "עוֹבֵר",
+   "en": "passes by"
+  },
+  {
+   "he": "אִם עָמַד",
+   "en": "if he stopped"
+  },
+  {
+   "he": "אֶבֶן הַמְנֻגַּעַת",
+   "en": "the stone with a nega"
+  },
+  {
+   "he": "הִנִּיחָהּ",
+   "en": "he put it down"
+  }
+ ],
+ "questions": [
+  {
+   "q": "לְפִי רַבִּי אֶלְעָזָר בֶּן עֲזַרְיָה, מַה דִּין הַנִּכְנָס לַבַּיִת הַחִיצוֹן שֶׁמֵּסֵךְ עַל בַּיִת מְנֻגָּע?",
+   "a": "טָהוֹר, כִּי זֶה עוֹמֵד לְעַצְמוֹ וְזֶה עוֹמֵד לְעַצְמוֹ, כְּמוֹ בַּיִת וַעֲלִיָּה.",
+   "qEn": "According to Rabbi Elazar ben Azarya, what is the law of one who goes into the outer house that covers a nega house?",
+   "aEn": "Tahor, because each house stands by itself, like a house and its upper floor (Bartenura)."
+  },
+  {
+   "q": "מָה הַקַּל וָחֹמֶר שֶׁל רַבִּי אֱלִיעֶזֶר?",
+   "a": "אִם אֶבֶן אַחַת מִן הַבַּיִת מְטַמְּאָה בְּבִיאָה, הַבַּיִת כֻּלּוֹ לֹא כָּל שֶׁכֵּן. וַהֲלָכָה כְּמוֹתוֹ.",
+   "qEn": "What is Rabbi Eliezer's kal vachomer (argument from the lighter case)?",
+   "aEn": "If one stone of the house makes tamei by coming in, surely the whole house does. The halacha follows him (Bartenura)."
+  },
+  {
+   "q": "הַטָּמֵא עוֹמֵד תַּחַת הָאִילָן וְהַטָּהוֹר עוֹבֵר, מַה דִּין הַטָּהוֹר?",
+   "a": "טָמֵא, כִּי מְקוֹם הָאִילָן נַעֲשָׂה מוֹשָׁבוֹ שֶׁל הַטָּמֵא.",
+   "qEn": "The tamei person stands under the tree and the tahor person passes by. What is the law of the tahor person?",
+   "aEn": "Tamei, because the place under the tree became the metzora's dwelling (Bartenura)."
+  },
+  {
+   "q": "הַטָּהוֹר עוֹמֵד תַּחַת הָאִילָן וְהַטָּמֵא עוֹבֵר, מַה דִּינוֹ?",
+   "a": "טָהוֹר. וְאִם עָמַד הַטָּמֵא, טָמֵא.",
+   "qEn": "The tahor person stands under the tree and the tamei person passes by. What is his law?",
+   "aEn": "Tahor. But if the tamei person stopped, he is tamei."
+  },
+  {
+   "q": "מַה דִּין אֶבֶן מְנֻגַּעַת שֶׁעָבְרָה תַּחַת הָאִילָן?",
+   "a": "הַטָּהוֹר הָעוֹמֵד שָׁם טָהוֹר. אִם הִנִּיחָהּ, אוֹ שֶׁעָמַד הַנּוֹשְׂאָהּ, טָמֵא.",
+   "qEn": "What is the law of a stone with a nega carried under the tree?",
+   "aEn": "The tahor person standing there stays tahor. If it was put down, or the one carrying it stopped (Bartenura), he is tamei."
+  },
+  {
+   "q": "מִנַּיִן שֶׁמְּקוֹם מוֹשַׁב הַמְּצֹרָע טָמֵא?",
+   "a": "מִן הַפָּסוּק \"מִחוּץ לַמַּחֲנֶה מוֹשָׁבוֹ\".",
+   "qEn": "How do we know that the place where the metzora stays is tamei?",
+   "aEn": "From the pasuk \"outside the camp is his dwelling\" (Bartenura)."
+  }
+ ],
+ "tf": [
+  {
+   "en": "Rabbi Elazar ben Azarya says one who goes into the outer house over a nega house is tamei.",
+   "ok": false,
+   "why": "False: he says tahor (13:6)."
+  },
+  {
+   "en": "The Bartenura says the halacha follows Rabbi Eliezer, who makes one who enters the outer house tamei.",
+   "ok": true,
+   "why": "True: the halacha follows Rabbi Eliezer (13:6, Bartenura)."
+  },
+  {
+   "en": "If a tahor person stands under a tree and a metzora passes by without stopping, the tahor person is tamei.",
+   "ok": false,
+   "why": "False: he stays tahor unless the metzora stopped (13:7)."
+  },
+  {
+   "en": "If a metzora stands under a tree, a tahor person who passes under it becomes tamei.",
+   "ok": true,
+   "why": "True: the metzora's place became his dwelling (13:7)."
+  },
+  {
+   "en": "A stone with a nega makes a person under a tree tamei even when it is only carried past.",
+   "ok": false,
+   "why": "False: carried past, he is tahor; only if it is put down is he tamei (13:7)."
+  },
+  {
+   "en": "If the one carrying a stone with a nega stops under the tree, the tahor person there is tamei even if the stone was not put down.",
+   "ok": true,
+   "why": "True: the Bartenura says stopping is the same as putting it down (13:7)."
+  }
+ ],
+ "which": [
+  {
+   "en": "A nega house built inside another house",
+   "m": "13:6"
+  },
+  {
+   "en": "If one stone makes tamei, surely the whole house does",
+   "m": "13:6"
+  },
+  {
+   "en": "The metzora stands still; the tahor person passes by",
+   "m": "13:7"
+  },
+  {
+   "en": "A stone with a nega is put down under a tree",
+   "m": "13:7"
+  }
+ ],
+ "who": [
+  {
+   "en": "One who goes into the outer house over a nega house is tahor.",
+   "who": "Rabbi Elazar ben Azarya"
+  },
+  {
+   "en": "If one stone of a nega house makes tamei by coming in, surely the house itself does.",
+   "who": "Rabbi Eliezer"
+  }
+ ],
+ "pics": [
+  {
+   "m": "13:6",
+   "t": "A nega house inside a house, or under a tree",
+   "svg": "<svg viewBox=\"0 0 360 258\" role=\"img\" aria-label=\"Two side views. Left: a house with a nega built inside a bigger house; a person goes into the outer house. Right: a house with a nega under a tree; a person goes under the tree. Rabbi Elazar ben Azarya says the person is tahor; Rabbi Eliezer says tamei, and the halacha follows him.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">A nega house with something over it (13:6)</text><rect x=\"0\" y=\"170\" width=\"360\" height=\"14\" class=\"gr\"/><line x1=\"0\" y1=\"170\" x2=\"360\" y2=\"170\" class=\"ln\"/><line x1=\"180\" y1=\"30\" x2=\"180\" y2=\"200\" class=\"dm\"/><rect x=\"12\" y=\"62\" width=\"156\" height=\"108\" class=\"vs\"/><rect x=\"6\" y=\"54\" width=\"168\" height=\"9\" class=\"rf\"/><text x=\"90\" y=\"46\" text-anchor=\"middle\" class=\"s m\">outer house</text><rect x=\"92\" y=\"108\" width=\"66\" height=\"62\" class=\"tl\"/><rect x=\"88\" y=\"102\" width=\"74\" height=\"7\" class=\"rf\"/><rect x=\"114\" y=\"128\" width=\"14\" height=\"11\" class=\"tm\"/><text x=\"125\" y=\"152\" text-anchor=\"middle\" class=\"s r\">nega</text><text x=\"125\" y=\"164\" text-anchor=\"middle\" class=\"s r\">house</text><circle cx=\"48\" cy=\"132\" r=\"6\" class=\"pp hd\"/><line x1=\"48\" y1=\"138\" x2=\"48\" y2=\"156\" class=\"pp\"/><line x1=\"40\" y1=\"144\" x2=\"56\" y2=\"144\" class=\"pp\"/><line x1=\"48\" y1=\"156\" x2=\"41\" y2=\"170\" class=\"pp\"/><line x1=\"48\" y1=\"156\" x2=\"56\" y2=\"169\" class=\"pp\"/><text x=\"48\" y=\"120\" text-anchor=\"middle\" class=\"s\">enters</text><text x=\"90\" y=\"198\" text-anchor=\"middle\" class=\"s\">house built inside a house</text><line x1=\"272\" y1=\"170\" x2=\"272\" y2=\"100\" class=\"ln\"/><ellipse cx=\"272\" cy=\"78\" rx=\"60\" ry=\"32\" class=\"cv\"/><rect x=\"286\" y=\"118\" width=\"62\" height=\"52\" class=\"tl\"/><rect x=\"282\" y=\"112\" width=\"70\" height=\"7\" class=\"rf\"/><rect x=\"306\" y=\"124\" width=\"14\" height=\"11\" class=\"tm\"/><text x=\"317\" y=\"151\" text-anchor=\"middle\" class=\"s r\">nega</text><text x=\"317\" y=\"164\" text-anchor=\"middle\" class=\"s r\">house</text><circle cx=\"230\" cy=\"132\" r=\"6\" class=\"pp hd\"/><line x1=\"230\" y1=\"138\" x2=\"230\" y2=\"156\" class=\"pp\"/><line x1=\"222\" y1=\"144\" x2=\"238\" y2=\"144\" class=\"pp\"/><line x1=\"230\" y1=\"156\" x2=\"223\" y2=\"170\" class=\"pp\"/><line x1=\"230\" y1=\"156\" x2=\"238\" y2=\"169\" class=\"pp\"/><text x=\"230\" y=\"120\" text-anchor=\"middle\" class=\"s\">enters</text><text x=\"270\" y=\"198\" text-anchor=\"middle\" class=\"s\">house under a tree</text><rect x=\"6\" y=\"208\" width=\"348\" height=\"44\" rx=\"6\" class=\"vs\"/><text x=\"180\" y=\"226\" text-anchor=\"middle\" class=\"s g\">R’ Elazar ben Azarya: tahor (each stands alone)</text><text x=\"180\" y=\"243\" text-anchor=\"middle\" class=\"s b r\">R’ Eliezer: tamei, like one stone of it (halacha)</text></svg>",
+   "cap": "A house with a nega is built inside a bigger house, or stands under a tree. Rabbi Elazar ben Azarya says one who goes into the outer house stays tahor, since each stands by itself. Rabbi Eliezer says he is tamei, since even one stone of the nega house makes tamei by coming in; the halacha follows Rabbi Eliezer (Bartenura)."
+  },
+  {
+   "m": "13:7",
+   "t": "Standing still or passing by",
+   "svg": "<svg viewBox=\"0 0 360 250\" role=\"img\" aria-label=\"Two side views under a tree. Left: the metzora stands still under the tree and a tahor person passes under it; the one passing is tamei. Right: a tahor person stands under the tree and the metzora passes by; the one standing stays tahor.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Who stands still under the tree? (13:7)</text><rect x=\"0\" y=\"150\" width=\"360\" height=\"12\" class=\"gr\"/><line x1=\"0\" y1=\"150\" x2=\"360\" y2=\"150\" class=\"ln\"/><line x1=\"180\" y1=\"28\" x2=\"180\" y2=\"200\" class=\"dm\"/><line x1=\"90\" y1=\"150\" x2=\"90\" y2=\"80\" class=\"ln\"/><ellipse cx=\"90\" cy=\"58\" rx=\"56\" ry=\"32\" class=\"cv\"/><circle cx=\"76\" cy=\"112\" r=\"6\" class=\"pl hd\"/><line x1=\"76\" y1=\"118\" x2=\"76\" y2=\"136\" class=\"pl\"/><line x1=\"68\" y1=\"124\" x2=\"84\" y2=\"124\" class=\"pl\"/><line x1=\"76\" y1=\"136\" x2=\"72\" y2=\"150\" class=\"pl\"/><line x1=\"76\" y1=\"136\" x2=\"80\" y2=\"150\" class=\"pl\"/><text x=\"76\" y=\"174\" text-anchor=\"middle\" class=\"s r\">metzora stands</text><circle cx=\"122\" cy=\"112\" r=\"6\" class=\"pp hd\"/><line x1=\"122\" y1=\"118\" x2=\"122\" y2=\"136\" class=\"pp\"/><line x1=\"114\" y1=\"124\" x2=\"130\" y2=\"124\" class=\"pp\"/><line x1=\"122\" y1=\"136\" x2=\"115\" y2=\"150\" class=\"pp\"/><line x1=\"122\" y1=\"136\" x2=\"130\" y2=\"149\" class=\"pp\"/><line x1=\"104\" y1=\"98\" x2=\"142\" y2=\"98\" class=\"ar2\"/><polygon points=\"150,98 141,93 141,103\" class=\"ah2\"/><text x=\"135\" y=\"186\" text-anchor=\"middle\" class=\"s\">tahor passes</text><text x=\"90\" y=\"204\" text-anchor=\"middle\" class=\"s b r\">passer is tamei</text><line x1=\"270\" y1=\"150\" x2=\"270\" y2=\"80\" class=\"ln\"/><ellipse cx=\"270\" cy=\"58\" rx=\"56\" ry=\"32\" class=\"cv\"/><circle cx=\"256\" cy=\"112\" r=\"6\" class=\"pp hd\"/><line x1=\"256\" y1=\"118\" x2=\"256\" y2=\"136\" class=\"pp\"/><line x1=\"248\" y1=\"124\" x2=\"264\" y2=\"124\" class=\"pp\"/><line x1=\"256\" y1=\"136\" x2=\"252\" y2=\"150\" class=\"pp\"/><line x1=\"256\" y1=\"136\" x2=\"260\" y2=\"150\" class=\"pp\"/><text x=\"250\" y=\"174\" text-anchor=\"middle\" class=\"s\">tahor stands</text><circle cx=\"302\" cy=\"112\" r=\"6\" class=\"pl hd\"/><line x1=\"302\" y1=\"118\" x2=\"302\" y2=\"136\" class=\"pl\"/><line x1=\"294\" y1=\"124\" x2=\"310\" y2=\"124\" class=\"pl\"/><line x1=\"302\" y1=\"136\" x2=\"295\" y2=\"150\" class=\"pl\"/><line x1=\"302\" y1=\"136\" x2=\"310\" y2=\"149\" class=\"pl\"/><line x1=\"284\" y1=\"98\" x2=\"322\" y2=\"98\" class=\"ar\"/><polygon points=\"330,98 321,93 321,103\" class=\"ah\"/><text x=\"318\" y=\"186\" text-anchor=\"middle\" class=\"s r\">metzora passes</text><text x=\"270\" y=\"204\" text-anchor=\"middle\" class=\"s b g\">stander is tahor</text><rect x=\"6\" y=\"214\" width=\"348\" height=\"30\" rx=\"6\" class=\"vs\"/><text x=\"180\" y=\"233\" text-anchor=\"middle\" class=\"s m\">Where the metzora stops is his “dwelling”: it makes tamei.</text></svg>",
+   "cap": "When the metzora stands under the tree, the place becomes his \"dwelling,\" and a tahor person who passes under it is tamei. When the tahor person stands there and the metzora only passes by, he stays tahor."
+  },
+  {
+   "m": "13:7",
+   "t": "The five cases under a tree",
+   "svg": "<svg viewBox=\"0 0 360 240\" role=\"img\" aria-label=\"Chart of five cases under a tree: metzora stands and tahor passes, tamei; tahor stands and metzora passes, tahor; metzora stops, tamei; a stone with a nega carried past, tahor; stone put down or carrier stops, tamei.\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"180\" y=\"16\" text-anchor=\"middle\" class=\"b\">Under a tree: the five cases (13:7)</text><rect x=\"8\" y=\"28\" width=\"344\" height=\"30\" rx=\"4\" class=\"vs\"/><text x=\"18\" y=\"47\" text-anchor=\"start\" class=\"s\">Metzora stands; tahor person passes</text><rect x=\"268\" y=\"34\" width=\"76\" height=\"18\" rx=\"3\" class=\"tl\"/><text x=\"306\" y=\"47\" text-anchor=\"middle\" class=\"s b r\">tamei</text><rect x=\"8\" y=\"64\" width=\"344\" height=\"30\" rx=\"4\" class=\"vs\"/><text x=\"18\" y=\"83\" text-anchor=\"start\" class=\"s\">Tahor person stands; metzora passes</text><rect x=\"268\" y=\"70\" width=\"76\" height=\"18\" rx=\"3\" class=\"th\"/><text x=\"306\" y=\"83\" text-anchor=\"middle\" class=\"s b g\">tahor</text><rect x=\"8\" y=\"100\" width=\"344\" height=\"30\" rx=\"4\" class=\"vs\"/><text x=\"18\" y=\"119\" text-anchor=\"start\" class=\"s\">Tahor person stands; metzora stops</text><rect x=\"268\" y=\"106\" width=\"76\" height=\"18\" rx=\"3\" class=\"tl\"/><text x=\"306\" y=\"119\" text-anchor=\"middle\" class=\"s b r\">tamei</text><rect x=\"8\" y=\"136\" width=\"344\" height=\"30\" rx=\"4\" class=\"vs\"/><text x=\"18\" y=\"155\" text-anchor=\"start\" class=\"s\">Stone with a nega carried past</text><rect x=\"268\" y=\"142\" width=\"76\" height=\"18\" rx=\"3\" class=\"th\"/><text x=\"306\" y=\"155\" text-anchor=\"middle\" class=\"s b g\">tahor</text><rect x=\"8\" y=\"172\" width=\"344\" height=\"30\" rx=\"4\" class=\"vs\"/><text x=\"18\" y=\"191\" text-anchor=\"start\" class=\"s\">Stone put down, or carrier stops</text><rect x=\"268\" y=\"178\" width=\"76\" height=\"18\" rx=\"3\" class=\"tl\"/><text x=\"306\" y=\"191\" text-anchor=\"middle\" class=\"s b r\">tamei</text><text x=\"180\" y=\"218\" text-anchor=\"middle\" class=\"s m\">Each ruling is for the tahor person under the tree.</text><text x=\"180\" y=\"232\" text-anchor=\"middle\" class=\"s m\">Bartenura: stopping, even without putting it down, is tamei.</text></svg>",
+   "cap": "If the metzora stops, the tahor person under the tree is tamei. A stone with a nega works the same way: carried past, tahor; put down, or if the carrier stops (Bartenura), tamei."
+  }
+ ]
+}
